@@ -1,7 +1,15 @@
 {
- "updated": "2026-11-28T23:11:21.245213+00:00",
+ "updated": "2026-11-28T23:23:01.311619+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9871531,
+   "ts": "2026-11-28T23:22:10+00:00",
+   "ingested": "2026-11-28T23:23:01.311198+00:00",
+   "headline": "Saudi-led coalition: intercepts and destroys two ballistic missiles launched by Yemen's Houthis toward eastern province",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9871525,
    "ts": "2026-11-28T22:21:05+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-11-24T19:27:33+00:00",
    "ingested": "2026-11-24T19:29:05.072836+00:00",
    "headline": "The US and Saudi Arabia discussed the need for Hezbollah\u2019s disarmament in Lebanon.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9866602,
-   "ts": "2026-11-24T19:20:59+00:00",
-   "ingested": "2026-11-24T19:22:25.074206+00:00",
-   "headline": "BoC's Gov. Macklem: Having the inflation forecast not going up is better.",
    "channel": "rss",
    "source": "financialjuice"
   }
