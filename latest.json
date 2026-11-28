@@ -1,7 +1,15 @@
 {
- "updated": "2026-11-28T23:23:01.311619+00:00",
+ "updated": "2026-11-28T23:24:41.245649+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9871532,
+   "ts": "2026-11-28T23:23:42+00:00",
+   "ingested": "2026-11-28T23:24:41.245270+00:00",
+   "headline": "Saudi-led coalition: falling shrapnel from interception causes no civilian injuries",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9871531,
    "ts": "2026-11-28T23:22:10+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-11-24T19:31:00+00:00",
    "ingested": "2026-11-24T19:32:35.078856+00:00",
    "headline": "NYMEX WTI Crude January futures settle at $82.05 a barrel, up $1.88, 2.35%.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9866603,
-   "ts": "2026-11-24T19:27:33+00:00",
-   "ingested": "2026-11-24T19:29:05.072836+00:00",
-   "headline": "The US and Saudi Arabia discussed the need for Hezbollah\u2019s disarmament in Lebanon.",
    "channel": "rss",
    "source": "financialjuice"
   }
