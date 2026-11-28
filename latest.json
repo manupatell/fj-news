@@ -1,7 +1,15 @@
 {
- "updated": "2026-11-28T22:08:01.229996+00:00",
+ "updated": "2026-11-28T22:16:21.248002+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9871524,
+   "ts": "2026-11-28T22:14:51+00:00",
+   "ingested": "2026-11-28T22:16:21.247563+00:00",
+   "headline": "Saudi civil defense issues warning over potential threat in Al Ahsa and Abqaiq governorates",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9871510,
    "ts": "2026-11-28T21:27:13+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-11-24T19:16:55+00:00",
    "ingested": "2026-11-24T19:17:25.086873+00:00",
    "headline": "BoC's Gov. Macklem: When it comes to the inflation rate, we take below and above equally seriously.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9866596,
-   "ts": "2026-11-24T19:14:49+00:00",
-   "ingested": "2026-11-24T19:15:45.087700+00:00",
-   "headline": "BoC's Gov. Macklem: If energy prices come down faster, inflation should too, and there should be less reason to raise rates.",
    "channel": "rss",
    "source": "financialjuice"
   }
