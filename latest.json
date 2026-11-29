@@ -1,7 +1,15 @@
 {
- "updated": "2026-11-29T22:00:09.774459+00:00",
+ "updated": "2026-11-29T22:08:29.734913+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9871886,
+   "ts": "2026-11-29T22:06:52+00:00",
+   "ingested": "2026-11-29T22:08:29.734451+00:00",
+   "headline": "Spain's PM Pedro Sanchez calls PP leader Feijoo to concede defeat in Sunday's election - EFE",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9871851,
    "ts": "2026-11-29T20:17:47+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-11-24T21:07:19+00:00",
    "ingested": "2026-11-24T21:08:05.109174+00:00",
    "headline": "Dell Technologies Q3 Earnings & FY Guidance $DELL",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9866667,
-   "ts": "2026-11-24T20:17:25+00:00",
-   "ingested": "2026-11-24T20:18:05.148132+00:00",
-   "headline": "Nomura: We see the BOC to hike in December, previous forecast was January.",
    "channel": "rss",
    "source": "financialjuice"
   }
