@@ -1,7 +1,15 @@
 {
- "updated": "2026-11-29T20:15:09.769179+00:00",
+ "updated": "2026-11-29T20:16:49.714376+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9871841,
+   "ts": "2026-11-29T20:16:17+00:00",
+   "ingested": "2026-11-29T20:16:49.713880+00:00",
+   "headline": "Saudi-led coalition: intercepts and destroys three cruise missiles launched by Yemen's Houthis toward western province",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9871834,
    "ts": "2026-11-29T20:14:32+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-11-24T20:15:56+00:00",
    "ingested": "2026-11-24T20:16:25.087732+00:00",
    "headline": "IRGC Navy: A fourth oil tanker exploded after striking a sea mine east of the Strait of Hormuz, other vessels turned back amid warnings over unauthorized routes - Press TV",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9866660,
-   "ts": "2026-11-24T20:14:01+00:00",
-   "ingested": "2026-11-24T20:14:45.106226+00:00",
-   "headline": "China's Huawei convicted at US criminal trial on 10 of 12 counts, including conspiracy to steal trade secrets and bank fraud",
    "channel": "rss",
    "source": "financialjuice"
   }
