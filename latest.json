@@ -1,7 +1,15 @@
 {
- "updated": "2026-11-29T20:06:49.712247+00:00",
+ "updated": "2026-11-29T20:15:09.769179+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9871834,
+   "ts": "2026-11-29T20:14:32+00:00",
+   "ingested": "2026-11-29T20:15:09.768673+00:00",
+   "headline": "Spain's Socialist Party slightly ahead in Sunday's election on 30.6%, conservative People's Party a close second - early tally with around 10% of votes counted",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9871818,
    "ts": "2026-11-29T19:03:49+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-11-24T20:14:01+00:00",
    "ingested": "2026-11-24T20:14:45.106226+00:00",
    "headline": "China's Huawei convicted at US criminal trial on 10 of 12 counts, including conspiracy to steal trade secrets and bank fraud",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9866659,
-   "ts": "2026-11-24T20:11:24+00:00",
-   "ingested": "2026-11-24T20:13:05.120436+00:00",
-   "headline": "China's Huawei convicted at a US criminal trial in a case stemming from Iran business.",
    "channel": "rss",
    "source": "financialjuice"
   }
