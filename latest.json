@@ -1,7 +1,15 @@
 {
- "updated": "2026-11-29T19:03:29.679719+00:00",
+ "updated": "2026-11-29T19:05:09.726517+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9871818,
+   "ts": "2026-11-29T19:03:49+00:00",
+   "ingested": "2026-11-29T19:05:09.725969+00:00",
+   "headline": "Yemen's Houthis say they struck two Saudi gas plants in eastern province",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9871815,
    "ts": "2026-11-29T19:02:00+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-11-24T20:11:24+00:00",
    "ingested": "2026-11-24T20:13:05.120436+00:00",
    "headline": "China's Huawei convicted at a US criminal trial in a case stemming from Iran business.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9866632,
-   "ts": "2026-11-24T19:46:13+00:00",
-   "ingested": "2026-11-24T19:47:45.084473+00:00",
-   "headline": "Brent Crude futures settle at $91.40/bbl, up $2.03, 2.27%.",
    "channel": "rss",
    "source": "financialjuice"
   }
