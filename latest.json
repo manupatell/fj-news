@@ -1,7 +1,15 @@
 {
- "updated": "2026-11-30T04:13:02.375507+00:00",
+ "updated": "2026-11-30T04:14:42.296555+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9872148,
+   "ts": "2026-11-30T04:13:22+00:00",
+   "ingested": "2026-11-30T04:14:42.296076+00:00",
+   "headline": "PAJ chairman: Japanese government and Adnoc CEO expected to discuss Japan's oil reserves with producers, joint reserves in Asia later today",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9872147,
    "ts": "2026-11-30T04:11:20+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-11-25T11:03:49+00:00",
    "ingested": "2026-11-25T11:04:28.958198+00:00",
    "headline": "ECB's Kocher: Demand not driving prices at the moment",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9867591,
-   "ts": "2026-11-25T11:03:38+00:00",
-   "ingested": "2026-11-25T11:04:28.958211+00:00",
-   "headline": "ECB's Kocher: Economy is resilient, but it's still fragile",
    "channel": "rss",
    "source": "financialjuice"
   }
