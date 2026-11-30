@@ -1,7 +1,15 @@
 {
- "updated": "2026-11-30T13:56:30.851138+00:00",
+ "updated": "2026-11-30T13:59:50.911504+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9872846,
+   "ts": "2026-11-30T13:59:24+00:00",
+   "ingested": "2026-11-30T13:59:50.911051+00:00",
+   "headline": "UKMTO gets report of Nov. 27 incident near Khasab, Oman",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9872845,
    "ts": "2026-11-30T13:54:58+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-11-25T14:51:09+00:00",
    "ingested": "2026-11-25T14:51:29.594584+00:00",
    "headline": "WH Sr. Adviser Hassett's interview on Fox Business ends.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9867996,
-   "ts": "2026-11-25T14:50:11+00:00",
-   "ingested": "2026-11-25T14:51:29.594598+00:00",
-   "headline": "WH Sr. Adviser Hassett: I expect more 4% quarters and more GDP upward revisions.",
    "channel": "rss",
    "source": "financialjuice"
   }
