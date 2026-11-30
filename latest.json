@@ -1,7 +1,15 @@
 {
- "updated": "2026-11-30T04:23:02.313831+00:00",
+ "updated": "2026-11-30T04:24:42.317737+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9872156,
+   "ts": "2026-11-30T04:24:12+00:00",
+   "ingested": "2026-11-30T04:24:42.317236+00:00",
+   "headline": "US tsunami warning system: tsunami advisory now in effect for Aleutian Islands, Samalga Pass, Alaska (30 miles SW of Nikolski) to Attu",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9872155,
    "ts": "2026-11-30T04:22:12+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-11-25T11:42:02+00:00",
    "ingested": "2026-11-25T11:42:48.945752+00:00",
    "headline": "ECB policymakers see mrr decision in December or possibly early 2027 - Source",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9867638,
-   "ts": "2026-11-25T11:41:54+00:00",
-   "ingested": "2026-11-25T11:42:48.945766+00:00",
-   "headline": "ECB debated raising the minimum reserve requirement on Wednesday - Source familiar with the discussion",
    "channel": "rss",
    "source": "financialjuice"
   }
