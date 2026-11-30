@@ -1,7 +1,15 @@
 {
- "updated": "2026-11-30T22:42:25.581872+00:00",
+ "updated": "2026-11-30T22:44:05.638512+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9873507,
+   "ts": "2026-11-30T22:43:01+00:00",
+   "ingested": "2026-11-30T22:44:05.638164+00:00",
+   "headline": "S&P Dow Jones Indices: Crypto-mining firms to shift from application software to internet services and infrastructure",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9873506,
    "ts": "2026-11-30T22:42:05+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-11-26T07:28:04+00:00",
    "ingested": "2026-11-26T07:29:21.858819+00:00",
    "headline": "EU's Trade Chief Sefcovic: Strongly reject USTR decision",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9869010,
-   "ts": "2026-11-26T07:21:09+00:00",
-   "ingested": "2026-11-26T07:22:41.854934+00:00",
-   "headline": "China's commerce ministry: Implementation of reciprocal tariff reduction arrangement as soon as possible will help expand bilateral trade",
    "channel": "rss",
    "source": "financialjuice"
   }
