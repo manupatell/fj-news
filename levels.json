@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-11-30T00:02:38.938009+00:00",
- "updated_et": "2026-11-29 19:02 ET",
+ "updated_utc": "2026-11-30T08:01:53.605693+00:00",
+ "updated_et": "2026-11-30 03:01 ET",
  "note": "Yahoo futures are exchange-delayed: ES(CME) ~10 min, CL(NYMEX) and GC(COMEX) ~30 min. bar_age_min fields were measured at BUILD time and this file is only rewritten when the market moves - compute the true age as now minus last.time_utc. A symbol or live_proxy carrying stale:true is retained data from an earlier run kept through a fetch failure. Session = latest available; on weekends that is Friday's. For a real-time price use live_proxy: fetch its quote_url for the ETF's last price and multiply by ratio.",
  "symbols": {
   "ES": {
@@ -10,7 +10,7 @@
     "price": 7342.0,
     "time_utc": "2026-11-29T23:52:30+00:00",
     "time_et": "2026-11-29 18:52 ET",
-    "bar_age_min": 10.2
+    "bar_age_min": 489.4
    },
    "live_proxy": {
     "etf": "SPY",
@@ -157,19 +157,21 @@
     {
      "name": "Employment Situation",
      "when_et": "2026-12-04 08:30 ET",
-     "minutes_until": 6567
+     "minutes_until": 6088
     },
     {
      "name": "Consumer Price Index",
      "when_et": "2026-12-10 08:30 ET",
-     "minutes_until": 15207
+     "minutes_until": 14728
     },
     {
      "name": "Producer Price Index",
      "when_et": "2026-12-15 08:30 ET",
-     "minutes_until": 22407
+     "minutes_until": 21928
     }
-   ]
+   ],
+   "stale": true,
+   "stale_reason": "HTTP Error 429: Too Many Requests"
   },
   "CL": {
    "name": "WTI Crude Oil",
@@ -178,7 +180,7 @@
     "price": 83.13,
     "time_utc": "2026-11-29T23:52:40+00:00",
     "time_et": "2026-11-29 18:52 ET",
-    "bar_age_min": 10.1
+    "bar_age_min": 489.2
    },
    "live_proxy": {
     "etf": "USO",
@@ -323,21 +325,23 @@
     {
      "name": "API Crude Inventories",
      "when_et": "2026-12-01 16:30 ET",
-     "minutes_until": 2727,
+     "minutes_until": 2248,
      "note": "approximate; not holiday-adjusted"
     },
     {
      "name": "EIA Weekly Petroleum Status Report",
      "when_et": "2026-12-02 10:30 ET",
-     "minutes_until": 3807
+     "minutes_until": 3328
     },
     {
      "name": "API Crude Inventories",
      "when_et": "2026-12-08 16:30 ET",
-     "minutes_until": 12807,
+     "minutes_until": 12328,
      "note": "approximate; not holiday-adjusted"
     }
-   ]
+   ],
+   "stale": true,
+   "stale_reason": "HTTP Error 429: Too Many Requests"
   },
   "GC": {
    "name": "Gold",
@@ -346,7 +350,7 @@
     "price": 3714.0,
     "time_utc": "2026-11-29T23:52:49+00:00",
     "time_et": "2026-11-29 18:52 ET",
-    "bar_age_min": 10.1
+    "bar_age_min": 489.1
    },
    "live_proxy": {
     "etf": "GLD",
@@ -493,19 +497,21 @@
     {
      "name": "Employment Situation",
      "when_et": "2026-12-04 08:30 ET",
-     "minutes_until": 6567
+     "minutes_until": 6088
     },
     {
      "name": "Consumer Price Index",
      "when_et": "2026-12-10 08:30 ET",
-     "minutes_until": 15207
+     "minutes_until": 14728
     },
     {
      "name": "Producer Price Index",
      "when_et": "2026-12-15 08:30 ET",
-     "minutes_until": 22407
+     "minutes_until": 21928
     }
-   ]
+   ],
+   "stale": true,
+   "stale_reason": "HTTP Error 429: Too Many Requests"
   }
  }
 }
