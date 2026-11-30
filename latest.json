@@ -1,7 +1,31 @@
 {
- "updated": "2026-11-30T04:44:42.306915+00:00",
+ "updated": "2026-11-30T04:46:22.303927+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9872176,
+   "ts": "2026-11-30T04:45:54+00:00",
+   "ingested": "2026-11-30T04:46:22.303445+00:00",
+   "headline": "Russia hit cargo vessel in Black Sea used for dual use in Ukraine: Russian defence ministry",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9872175,
+   "ts": "2026-11-30T04:45:52+00:00",
+   "ingested": "2026-11-30T04:46:22.303462+00:00",
+   "headline": "BoJ Governor Ueda: Corporate earnings around AI remain robust in Japan",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9872174,
+   "ts": "2026-11-30T04:45:41+00:00",
+   "ingested": "2026-11-30T04:46:22.303474+00:00",
+   "headline": "BoJ Governor Ueda: Annual demand remains very strong, this trend continues in November",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9872170,
    "ts": "2026-11-30T04:44:21+00:00",
@@ -3975,30 +3999,6 @@
    "ts": "2026-11-25T13:10:21+00:00",
    "ingested": "2026-11-25T13:11:08.971221+00:00",
    "headline": "Senior US Official: Has concluded investigations into structural excess capacity and production and determined that action is warranted against 14 of our largest trading partners",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9867745,
-   "ts": "2026-11-25T13:09:17+00:00",
-   "ingested": "2026-11-25T13:11:08.971232+00:00",
-   "headline": "US proposes up to a 20% tariff on the EU after a trade probe.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9867732,
-   "ts": "2026-11-25T13:00:10+00:00",
-   "ingested": "2026-11-25T13:01:08.980395+00:00",
-   "headline": "Secured overnight financing rate: 3.94% November 24th vs 3.92% November 23rd",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9867687,
-   "ts": "2026-11-25T12:15:20+00:00",
-   "ingested": "2026-11-25T12:16:08.955081+00:00",
-   "headline": "UK's PM Burnham: EU deal removes threat of made in Europe to UK firms",
    "channel": "rss",
    "source": "financialjuice"
   }
