@@ -1,7 +1,31 @@
 {
- "updated": "2026-11-30T14:01:30.833530+00:00",
+ "updated": "2026-11-30T14:03:10.835536+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9872870,
+   "ts": "2026-11-30T14:02:54+00:00",
+   "ingested": "2026-11-30T14:03:10.834982+00:00",
+   "headline": "Apple partnerships expand access to news content in Siri AI responses. $AAPL",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9872852,
+   "ts": "2026-11-30T14:02:16+00:00",
+   "ingested": "2026-11-30T14:03:10.835004+00:00",
+   "headline": "Nvidia creates chief compliance officer role reporting to CEO and board; evaluating external candidates. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9872850,
+   "ts": "2026-11-30T14:01:38+00:00",
+   "ingested": "2026-11-30T14:03:10.835025+00:00",
+   "headline": "UKMTO gets report of Nov. 27 incident near Khasab, Oman; tanker hit by projectile while transiting Hormuz on Nov. 27.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9872849,
    "ts": "2026-11-30T14:01:14+00:00",
@@ -3975,30 +3999,6 @@
    "ts": "2026-11-25T15:00:00+00:00",
    "ingested": "2026-11-25T15:01:29.606172+00:00",
    "headline": "US New Home Sales Change MoM Actual 14.2% (Forecast -3.8%, Previous -0.6%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9868001,
-   "ts": "2026-11-25T14:57:32+00:00",
-   "ingested": "2026-11-25T14:58:09.600592+00:00",
-   "headline": "BoE Gov. Bailey: Businesses still say it is hard to pass on cost increases.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9868000,
-   "ts": "2026-11-25T14:55:56+00:00",
-   "ingested": "2026-11-25T14:56:29.606443+00:00",
-   "headline": "BoE Gov. Bailey: The risk premium in interest rates futures reflects uncertainty about energy prices, not about the BoE policy response.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9867999,
-   "ts": "2026-11-25T14:54:52+00:00",
-   "ingested": "2026-11-25T14:56:29.606459+00:00",
-   "headline": "BoE Gov. Bailey: It is more likely than not that we will have to raise interest rates more if energy prices stay elevated.",
    "channel": "rss",
    "source": "financialjuice"
   }
