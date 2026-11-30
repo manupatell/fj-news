@@ -1,7 +1,95 @@
 {
- "updated": "2026-11-30T05:59:42.326808+00:00",
+ "updated": "2026-11-30T08:51:30.829200+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9872417,
+   "ts": "2026-11-30T08:17:05+00:00",
+   "ingested": "2026-11-30T08:51:30.828474+00:00",
+   "headline": "SK Hynix seeks to begin us DRAM fab construction in December - Maeil",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9872400,
+   "ts": "2026-11-30T08:02:15+00:00",
+   "ingested": "2026-11-30T08:51:30.828500+00:00",
+   "headline": "Currency Strength Chart: Strongest: USD, JPY, CAD, EUR, GBP, AUD, CHF, NZD - Weakest",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9872399,
+   "ts": "2026-11-30T08:00:00+00:00",
+   "ingested": "2026-11-30T08:51:30.828520+00:00",
+   "headline": "Swiss KOF Indicator Actual 106.1 (Forecast 107.9, Previous 107.6)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9872398,
+   "ts": "2026-11-30T08:00:00+00:00",
+   "ingested": "2026-11-30T08:51:30.828536+00:00",
+   "headline": "Swiss GDP YoY Actual 2.7% (Forecast 3.2%, Previous 2.8%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9872397,
+   "ts": "2026-11-30T08:00:00+00:00",
+   "ingested": "2026-11-30T08:51:30.828585+00:00",
+   "headline": "Swiss GDP QoQ Actual -0.1% (Forecast 0.2%, Previous 1.9%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9872331,
+   "ts": "2026-11-30T07:00:29+00:00",
+   "ingested": "2026-11-30T08:51:30.828603+00:00",
+   "headline": "German Real Retail Sales YoY Actual -2.1% (Forecast -, Previous -2.3%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9872328,
+   "ts": "2026-11-30T07:00:29+00:00",
+   "ingested": "2026-11-30T08:51:30.828619+00:00",
+   "headline": "German Import Prices YoY Actual 12.2% (Forecast 11.7%, Previous 10.4%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9872329,
+   "ts": "2026-11-30T07:00:04+00:00",
+   "ingested": "2026-11-30T08:51:30.828633+00:00",
+   "headline": "German Real Retail Sales MoM Actual 0.5% (Forecast 1.5%, Previous -2.0%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9872327,
+   "ts": "2026-11-30T07:00:04+00:00",
+   "ingested": "2026-11-30T08:51:30.828647+00:00",
+   "headline": "German Imports Prices MoM Actual 1.8% (Forecast 1.4%, Previous 2.1%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9872326,
+   "ts": "2026-11-30T06:58:06+00:00",
+   "ingested": "2026-11-30T08:51:30.828666+00:00",
+   "headline": "Iraq's Deputy PM for Energy Affairs: Talks with OPEC are ongoing to raise Iraq's oil production quota to 5.9 million barrels per day.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9872269,
+   "ts": "2026-11-30T06:11:33+00:00",
+   "ingested": "2026-11-30T08:51:30.828736+00:00",
+   "headline": "Japanese Housing Starts YoY Actual -10.0% (Forecast -6.65%, Previous -2.7%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9872238,
    "ts": "2026-11-30T05:42:30+00:00",
@@ -3911,94 +3999,6 @@
    "ts": "2026-11-25T13:38:20+00:00",
    "ingested": "2026-11-25T13:39:49.605752+00:00",
    "headline": "USTR Greer: Many countries are creating capacities that are not justified by economics",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9867819,
-   "ts": "2026-11-25T13:37:08+00:00",
-   "ingested": "2026-11-25T13:38:09.564716+00:00",
-   "headline": "USTR Greer: Trade deals solve a lot of the excess capacity issues.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9867817,
-   "ts": "2026-11-25T13:36:33+00:00",
-   "ingested": "2026-11-25T13:38:09.564729+00:00",
-   "headline": "USTR Greer: Tariff rates won't go into effect for a couple months.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9867818,
-   "ts": "2026-11-25T13:30:47+00:00",
-   "ingested": "2026-11-25T13:38:09.564741+00:00",
-   "headline": "US Core PCE Price Index YoY Actual 3.3% (Forecast 3.2%, Previous 3.1%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9867816,
-   "ts": "2026-11-25T13:36:17+00:00",
-   "ingested": "2026-11-25T13:36:29.559944+00:00",
-   "headline": "USTR Greer: Tariff rates will hew toward deal rates.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9867789,
-   "ts": "2026-11-25T13:30:26+00:00",
-   "ingested": "2026-11-25T13:31:08.971328+00:00",
-   "headline": "US PCE Price Index YoY Actual 3.8% (Forecast 3.8%, Previous 3.6% ,Revision 3.7%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9867790,
-   "ts": "2026-11-25T13:30:25+00:00",
-   "ingested": "2026-11-25T13:31:08.971343+00:00",
-   "headline": "US Core PCE Price Index MoM Actual 0.3% (Forecast 0.3%, Previous 0.3%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9867788,
-   "ts": "2026-11-25T13:30:25+00:00",
-   "ingested": "2026-11-25T13:31:08.971353+00:00",
-   "headline": "US PCE Prices Prelim Actual 2.1% (Forecast -, Previous 2.1%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9867787,
-   "ts": "2026-11-25T13:30:25+00:00",
-   "ingested": "2026-11-25T13:31:08.971362+00:00",
-   "headline": "US PCE Price Index MoM Actual 0.3% (Forecast 0.3%, Previous 0.5%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9867784,
-   "ts": "2026-11-25T13:30:22+00:00",
-   "ingested": "2026-11-25T13:31:08.971371+00:00",
-   "headline": "US Personal Income MoM Actual 0.7% (Forecast 0.4%, Previous 0.2%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9867783,
-   "ts": "2026-11-25T13:30:22+00:00",
-   "ingested": "2026-11-25T13:31:08.971381+00:00",
-   "headline": "US GDP QoQ 2nd Estimate Actual 4.3% (Forecast 3.5%, Previous 3.4%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9867778,
-   "ts": "2026-11-25T13:30:17+00:00",
-   "ingested": "2026-11-25T13:31:08.971389+00:00",
-   "headline": "US Core Durable Goods Actual 0.5% (Forecast 0.5%, Previous 0.5%)",
    "channel": "rss",
    "source": "financialjuice"
   }
