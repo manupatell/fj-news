@@ -1,7 +1,103 @@
 {
- "updated": "2026-11-30T01:11:22.262914+00:00",
+ "updated": "2026-11-30T01:18:02.263543+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9871975,
+   "ts": "2026-11-30T01:17:45+00:00",
+   "ingested": "2026-11-30T01:18:02.262935+00:00",
+   "headline": "BoJ Governor Ueda: monthly core CPI may exceed 3% near fiscal year-end",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9871974,
+   "ts": "2026-11-30T01:17:44+00:00",
+   "ingested": "2026-11-30T01:18:02.262951+00:00",
+   "headline": "BoJ governor Ueda: pursuing price stability via monetary policy lays groundwork for firms to actively invest in growth",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9871973,
+   "ts": "2026-11-30T01:17:44+00:00",
+   "ingested": "2026-11-30T01:18:02.262965+00:00",
+   "headline": "BoJ Governor Ueda: stabilising core inflation at 2% is key to avoiding excessive price rises, maintaining inflation at suitable level over medium term",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9871972,
+   "ts": "2026-11-30T01:17:41+00:00",
+   "ingested": "2026-11-30T01:18:02.262978+00:00",
+   "headline": "BoJ Governor Ueda: consumer prices for a broad range of items expected to keep rising for now",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9871971,
+   "ts": "2026-11-30T01:17:41+00:00",
+   "ingested": "2026-11-30T01:18:02.262990+00:00",
+   "headline": "Saudi civil defense: danger has passed in Najran city, Wadi Al-Dawasir and As-Sulayyil governorates",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9871970,
+   "ts": "2026-11-30T01:17:40+00:00",
+   "ingested": "2026-11-30T01:18:02.263001+00:00",
+   "headline": "BoJ Governor Ueda: growing number of companies cite rise in material costs and labor shortages as investment constraints",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9871969,
+   "ts": "2026-11-30T01:17:37+00:00",
+   "ingested": "2026-11-30T01:18:02.263012+00:00",
+   "headline": "BoJ Governor Ueda: price pressures in B2B transactions are clearly spreading to consumer prices recently",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9871968,
+   "ts": "2026-11-30T01:17:36+00:00",
+   "ingested": "2026-11-30T01:18:02.263023+00:00",
+   "headline": "BoJ Governor Ueda: firms likely to sustain wage growth despite temporary price drop, supporting underlying inflation",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9871967,
+   "ts": "2026-11-30T01:17:35+00:00",
+   "ingested": "2026-11-30T01:18:02.263037+00:00",
+   "headline": "BoJ Governor Ueda: Japan\u2019s economic growth expected to increase moderately from fiscal 2027 onward",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9871966,
+   "ts": "2026-11-30T01:17:34+00:00",
+   "ingested": "2026-11-30T01:18:02.263048+00:00",
+   "headline": "BoJ Governor Ueda: labour and management seem eager to boost pay in next year's wage talks",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9871965,
+   "ts": "2026-11-30T01:17:34+00:00",
+   "ingested": "2026-11-30T01:18:02.263058+00:00",
+   "headline": "BoJ Governor Ueda: economy likely supported by factors like rise in AI-related demand, government initiatives",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9871964,
+   "ts": "2026-11-30T01:17:32+00:00",
+   "ingested": "2026-11-30T01:18:02.263069+00:00",
+   "headline": "BoJ Governor Ueda: Inflation expectations may become unstable from various shocks, pushing core inflation away from 2%",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9871953,
    "ts": "2026-11-30T01:10:22+00:00",
@@ -3903,102 +3999,6 @@
    "ts": "2026-11-25T06:00:03+00:00",
    "ingested": "2026-11-25T06:00:49.453195+00:00",
    "headline": "Amazon: Hyundai is first confirmed launch partner for Amazon Autos in UK",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9867242,
-   "ts": "2026-11-25T06:00:03+00:00",
-   "ingested": "2026-11-25T06:00:49.453213+00:00",
-   "headline": "Amazon: used cars from dealers, including Vertu, to be offered at launch of Amazon Autos in UK",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9867213,
-   "ts": "2026-11-25T05:26:48+00:00",
-   "ingested": "2026-11-25T05:27:29.391851+00:00",
-   "headline": "Malaysia communications regulator files 2 lawsuits against Google",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9867167,
-   "ts": "2026-11-25T04:42:19+00:00",
-   "ingested": "2026-11-25T04:44:09.389102+00:00",
-   "headline": "Iran revolutionary guards' navy: two tankers blaze on unauthorized route through Strait of Hormuz - state media",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9867093,
-   "ts": "2026-11-25T02:44:31+00:00",
-   "ingested": "2026-11-25T02:45:49.351784+00:00",
-   "headline": "Saudi-led coalition: air defenses intercepted and destroyed four drones in Ras Tanura in eastern province",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9867065,
-   "ts": "2026-11-25T02:09:07+00:00",
-   "ingested": "2026-11-25T02:10:49.335695+00:00",
-   "headline": "Saudi-led coalition: targeted operational capabilities at Hodeidah port",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9866951,
-   "ts": "2026-11-25T01:29:27+00:00",
-   "ingested": "2026-11-25T01:30:49.372672+00:00",
-   "headline": "Hong Kong-listed shares of Minimax 0100.hk poised to open 6% lower",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9866906,
-   "ts": "2026-11-25T00:30:01+00:00",
-   "ingested": "2026-11-25T01:25:39.365860+00:00",
-   "headline": "Australian CPI YoY NSA Actual 4.9% (Forecast 4.7%, Previous 4.3%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9866905,
-   "ts": "2026-11-25T00:30:01+00:00",
-   "ingested": "2026-11-25T01:25:39.365898+00:00",
-   "headline": "Australian Construction Work Done QoQ Actual 0.9% (Forecast 0.7%, Previous -2.1%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9866904,
-   "ts": "2026-11-25T00:30:00+00:00",
-   "ingested": "2026-11-25T01:25:39.365929+00:00",
-   "headline": "Australian CPI Trimmed Mean YoY Actual 3.8% (Forecast 3.6%, Previous 3.6%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9866879,
-   "ts": "2026-11-24T23:50:01+00:00",
-   "ingested": "2026-11-25T01:25:39.365957+00:00",
-   "headline": "Japanese Service PPI Actual 4.2% (Forecast 3.6%, Previous 3.7%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9866802,
-   "ts": "2026-11-24T22:34:12+00:00",
-   "ingested": "2026-11-24T22:34:45.139440+00:00",
-   "headline": "Saudi-led coalition: intercepts and destroys two drones over eastern region",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9866784,
-   "ts": "2026-11-24T22:17:31+00:00",
-   "ingested": "2026-11-24T22:18:05.126559+00:00",
-   "headline": "Houthi-run Saba news agency reports attacks on Yemen's Hodeidah port",
    "channel": "rss",
    "source": "financialjuice"
   }
