@@ -26898,3 +26898,5 @@
 {"guid": 9871920, "ts": "2026-11-30T00:00:25+00:00", "ingested": "2026-11-30T00:21:02.010080+00:00", "headline": "NBNZ Business Outlook Actual 57.0 (Forecast -, Previous 52.5)", "channel": "rss", "source": "financialjuice"}
 {"guid": 9871921, "ts": "2026-11-30T00:00:26+00:00", "ingested": "2026-11-30T00:21:02.010061+00:00", "headline": "NBNZ Own Activity Actual 49.6 (Forecast -, Previous 46.2)", "channel": "rss", "source": "financialjuice"}
 {"guid": 9871933, "ts": "2026-11-30T00:21:44+00:00", "ingested": "2026-11-30T00:22:41.942913+00:00", "headline": "Taiwan\u2019s Gigabyte: We did not present Alice Huang to Nvidia\u2019s Jensen Huang", "channel": "rss", "source": "financialjuice"}
+{"guid": 9871934, "ts": "2026-11-30T00:30:25+00:00", "ingested": "2026-11-30T00:36:01.942045+00:00", "headline": "Australian Business Inventories Actual 0.4% (Forecast -0.3%, Previous -0.2%)", "channel": "rss", "source": "financialjuice"}
+{"guid": 9871935, "ts": "2026-11-30T00:30:26+00:00", "ingested": "2026-11-30T00:36:01.942030+00:00", "headline": " Australian Gross Company Profits Actual 1.5% (Forecast 1.4%, Previous 1.8%)", "channel": "rss", "source": "financialjuice"}
