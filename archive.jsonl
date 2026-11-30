@@ -27001,3 +27001,5 @@
 {"guid": 9872542, "ts": "2026-11-30T10:00:31+00:00", "ingested": "2026-11-30T10:01:30.780964+00:00", "headline": "Italian HICP Prelim YoY Actual 5.6% (Forecast 5.7%, Previous 5.6%)", "channel": "rss", "source": "financialjuice"}
 {"guid": 9872543, "ts": "2026-11-30T10:00:31+00:00", "ingested": "2026-11-30T10:01:30.780942+00:00", "headline": "Italian HICP Prelim MoM Actual -0.3% (Forecast -0.2%, Previous 1.2%)", "channel": "rss", "source": "financialjuice"}
 {"guid": 9872559, "ts": "2026-11-30T10:02:29+00:00", "ingested": "2026-11-30T10:03:10.775789+00:00", "headline": "Deutsche Bank: Oil - FJElite", "channel": "rss", "source": "financialjuice"}
+{"guid": 9872560, "ts": "2026-11-30T10:04:43+00:00", "ingested": "2026-11-30T10:06:30.768865+00:00", "headline": "IEA\u2019s Birol: European gas storage levels are \u201cnot comforting at all\u201d.", "channel": "rss", "source": "financialjuice"}
+{"guid": 9872561, "ts": "2026-11-30T10:06:13+00:00", "ingested": "2026-11-30T10:06:30.768844+00:00", "headline": "IEA's Birol: Don\u2019t expect a physical shortage on gas.", "channel": "rss", "source": "financialjuice"}
