@@ -1,7 +1,15 @@
 {
- "updated": "2026-11-30T04:58:02.330548+00:00",
+ "updated": "2026-11-30T04:59:42.298947+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9872194,
+   "ts": "2026-11-30T04:58:19+00:00",
+   "ingested": "2026-11-30T04:59:42.298494+00:00",
+   "headline": "BoJ governor Ueda: sharp drop in fund demand as rates rise suggests tightening financial conditions",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9872193,
    "ts": "2026-11-30T04:57:16+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-11-25T13:30:06+00:00",
    "ingested": "2026-11-25T13:31:08.971442+00:00",
    "headline": "US Real Personal Consumption MoM Actual 0% (Forecast 0.1%, Previous 0.0%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9867780,
-   "ts": "2026-11-25T13:30:05+00:00",
-   "ingested": "2026-11-25T13:31:08.971450+00:00",
-   "headline": "US Core PCE Prices Prelim Actual 2.5% (Forecast 2.5%, Previous 2.5%)",
    "channel": "rss",
    "source": "financialjuice"
   }
