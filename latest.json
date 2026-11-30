@@ -1,7 +1,39 @@
 {
- "updated": "2026-11-30T23:45:25.594933+00:00",
+ "updated": "2026-11-30T23:50:25.598909+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9873584,
+   "ts": "2026-11-30T23:50:04+00:00",
+   "ingested": "2026-11-30T23:50:25.598569+00:00",
+   "headline": "Japan firms\u2019 Jul-Sep sales rise 5.9% year/year: MOF",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9873583,
+   "ts": "2026-11-30T23:50:04+00:00",
+   "ingested": "2026-11-30T23:50:25.598583+00:00",
+   "headline": "Japan's corporate capital expenditure rises 2.2% quarter on quarter in July-September: MOF",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9873582,
+   "ts": "2026-11-30T23:50:04+00:00",
+   "ingested": "2026-11-30T23:50:25.598592+00:00",
+   "headline": "Japan firms' recurring profits rise 12% in July-September year/year: MOF",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9873581,
+   "ts": "2026-11-30T23:50:04+00:00",
+   "ingested": "2026-11-30T23:50:25.598600+00:00",
+   "headline": "Japan July-September corporate capital spending rises 5.4% year/year: MOF",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9873555,
    "ts": "2026-11-30T23:30:26+00:00",
@@ -3967,38 +3999,6 @@
    "ts": "2026-11-26T09:43:21+00:00",
    "ingested": "2026-11-26T11:32:15.805755+00:00",
    "headline": "Europe Sentiment: More News On The Tariff Front - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9869163,
-   "ts": "2026-11-26T09:29:54+00:00",
-   "ingested": "2026-11-26T11:32:15.805767+00:00",
-   "headline": "Fitch on US Chip Controls: Huawei's ascend chips unlikely to substitute rapidly for NVIDIA hardware in overseas facilities.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9869162,
-   "ts": "2026-11-26T09:27:26+00:00",
-   "ingested": "2026-11-26T11:32:15.805778+00:00",
-   "headline": "Fitch on US chip controls: Prolonged weakness at neocloud tenants could affect lease payments, renewals and occupancy.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9869140,
-   "ts": "2026-11-26T09:07:52+00:00",
-   "ingested": "2026-11-26T11:32:15.805792+00:00",
-   "headline": "Germany\u2019s Chancellor Merz: Current proposals on eu budget are no basis for deal.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9869129,
-   "ts": "2026-11-26T09:00:20+00:00",
-   "ingested": "2026-11-26T11:32:15.805802+00:00",
-   "headline": "Eurozone Loans to Households Actual 3.1% (Forecast -, Previous 3.1%)",
    "channel": "rss",
    "source": "financialjuice"
   }
