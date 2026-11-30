@@ -1,7 +1,23 @@
 {
- "updated": "2026-11-30T04:53:02.315209+00:00",
+ "updated": "2026-11-30T04:54:42.298838+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9872191,
+   "ts": "2026-11-30T04:53:55+00:00",
+   "ingested": "2026-11-30T04:54:42.298331+00:00",
+   "headline": "BoJ Governor Ueda: we cannot ease vigilance against rising price risks",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9872190,
+   "ts": "2026-11-30T04:53:48+00:00",
+   "ingested": "2026-11-30T04:54:42.298378+00:00",
+   "headline": "BoJ Governor Ueda: data since previous meeting in October show inflation roughly in line with forecast",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9872189,
    "ts": "2026-11-30T04:51:22+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-11-25T13:17:15+00:00",
    "ingested": "2026-11-25T13:17:48.981923+00:00",
    "headline": "Russia\u2019s Deputy PM Novak: OPEC+ to review capacity limit assessments - Tass.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9867761,
-   "ts": "2026-11-25T13:15:40+00:00",
-   "ingested": "2026-11-25T13:16:09.015254+00:00",
-   "headline": "US proposes 15% tariff net of MFN on Switzerland after probe.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9867760,
-   "ts": "2026-11-25T13:15:32+00:00",
-   "ingested": "2026-11-25T13:16:09.015268+00:00",
-   "headline": "Senior US Official: US proposes new tariffs following investigations into structural excess capacity",
    "channel": "rss",
    "source": "financialjuice"
   }
