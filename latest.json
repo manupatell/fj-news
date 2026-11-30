@@ -1,7 +1,23 @@
 {
- "updated": "2026-11-30T09:16:30.763683+00:00",
+ "updated": "2026-11-30T09:18:10.752515+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9872482,
+   "ts": "2026-11-30T09:12:02+00:00",
+   "ingested": "2026-11-30T09:18:10.752017+00:00",
+   "headline": "Saxony CPI YoY Actual 2.7% (Forecast -, Previous 2.8%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9872481,
+   "ts": "2026-11-30T09:12:02+00:00",
+   "ingested": "2026-11-30T09:18:10.752039+00:00",
+   "headline": "Saxony CPI MoM Actual -0.3% (Forecast -, Previous -0.2%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9872464,
    "ts": "2026-11-30T09:01:02+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-11-25T13:43:15+00:00",
    "ingested": "2026-11-25T13:44:49.571071+00:00",
    "headline": "USTR Greer: The US met with Canadians last week on trade",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9867828,
-   "ts": "2026-11-25T13:43:09+00:00",
-   "ingested": "2026-11-25T13:44:49.571085+00:00",
-   "headline": "USTR Greer: Autos, steel, and aluminum are sticking points with Canada.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9867827,
-   "ts": "2026-11-25T13:42:42+00:00",
-   "ingested": "2026-11-25T13:43:09.600825+00:00",
-   "headline": "USTR Greer, on Canada trade: Still have some sticking points - CNBC interview",
    "channel": "rss",
    "source": "financialjuice"
   }
