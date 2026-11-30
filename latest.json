@@ -1,7 +1,23 @@
 {
- "updated": "2026-11-30T13:59:50.911504+00:00",
+ "updated": "2026-11-30T14:01:30.833530+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9872849,
+   "ts": "2026-11-30T14:01:14+00:00",
+   "ingested": "2026-11-30T14:01:30.833026+00:00",
+   "headline": "Nvidia expands national security & export controls, implements US Commerce remote access rules worldwide; to require fleet intelligence for non-US neoclouds. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9872847,
+   "ts": "2026-11-30T13:59:41+00:00",
+   "ingested": "2026-11-30T14:01:30.833048+00:00",
+   "headline": "Effective Fed Funds Rate 3.88% Nov. 27 vs 3.88% Nov. 25",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9872846,
    "ts": "2026-11-30T13:59:24+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-11-25T14:54:52+00:00",
    "ingested": "2026-11-25T14:56:29.606459+00:00",
    "headline": "BoE Gov. Bailey: It is more likely than not that we will have to raise interest rates more if energy prices stay elevated.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9867998,
-   "ts": "2026-11-25T14:52:10+00:00",
-   "ingested": "2026-11-25T14:53:09.589699+00:00",
-   "headline": "BoE's Mann: My job is to bring down inflation risk premia.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9867997,
-   "ts": "2026-11-25T14:51:09+00:00",
-   "ingested": "2026-11-25T14:51:29.594584+00:00",
-   "headline": "WH Sr. Adviser Hassett's interview on Fox Business ends.",
    "channel": "rss",
    "source": "financialjuice"
   }
