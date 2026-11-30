@@ -1,7 +1,15 @@
 {
- "updated": "2026-11-30T04:56:22.358369+00:00",
+ "updated": "2026-11-30T04:58:02.330548+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9872193,
+   "ts": "2026-11-30T04:57:16+00:00",
+   "ingested": "2026-11-30T04:58:02.330069+00:00",
+   "headline": "BoJ Governor Ueda: immediate risk of core inflation, inflation expectations rising sharply not high",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9872192,
    "ts": "2026-11-30T04:55:28+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-11-25T13:30:05+00:00",
    "ingested": "2026-11-25T13:31:08.971450+00:00",
    "headline": "US Core PCE Prices Prelim Actual 2.5% (Forecast 2.5%, Previous 2.5%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9867775,
-   "ts": "2026-11-25T13:18:16+00:00",
-   "ingested": "2026-11-25T13:19:28.972162+00:00",
-   "headline": "US proposes at least a 15% 'deal rate' tariff on the EU.",
    "channel": "rss",
    "source": "financialjuice"
   }
