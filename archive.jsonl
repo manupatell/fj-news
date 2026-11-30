@@ -26985,3 +26985,6 @@
 {"guid": 9872459, "ts": "2026-11-30T09:00:26+00:00", "ingested": "2026-11-30T09:01:30.752639+00:00", "headline": "Bavaria CPI MoM Actual -0.5% (Forecast -, Previous 0.0%)", "channel": "rss", "source": "financialjuice"}
 {"guid": 9872460, "ts": "2026-11-30T09:00:26+00:00", "ingested": "2026-11-30T09:01:30.752621+00:00", "headline": "Bavaria CPI YoY Actual 2.6% (Forecast -, Previous 2.8%)", "channel": "rss", "source": "financialjuice"}
 {"guid": 9872461, "ts": "2026-11-30T09:00:38+00:00", "ingested": "2026-11-30T09:01:30.752589+00:00", "headline": "North-Rhine CPI YoY Actual 2.5% (Forecast -, Previous 2.7%)", "channel": "rss", "source": "financialjuice"}
+{"guid": 9872462, "ts": "2026-11-30T09:00:57+00:00", "ingested": "2026-11-30T09:06:30.755396+00:00", "headline": "North Rhine CPI MoM Actual -0.5% (Forecast -, Previous -0.2%)", "channel": "rss", "source": "financialjuice"}
+{"guid": 9872463, "ts": "2026-11-30T09:01:02+00:00", "ingested": "2026-11-30T09:06:30.755379+00:00", "headline": "Italian Consumer Confidence Actual 91.3 (Forecast 90, Previous 90.3)", "channel": "rss", "source": "financialjuice"}
+{"guid": 9872464, "ts": "2026-11-30T09:01:02+00:00", "ingested": "2026-11-30T09:06:30.755357+00:00", "headline": "Italian Mfg Business Confidence Actual 91.1 (Forecast 91.5, Previous 91.9 ,Revision 91.7)", "channel": "rss", "source": "financialjuice"}
