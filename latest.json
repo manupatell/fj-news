@@ -1,7 +1,31 @@
 {
- "updated": "2026-11-30T08:59:50.885474+00:00",
+ "updated": "2026-11-30T09:01:30.753144+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9872461,
+   "ts": "2026-11-30T09:00:38+00:00",
+   "ingested": "2026-11-30T09:01:30.752589+00:00",
+   "headline": "North-Rhine CPI YoY Actual 2.5% (Forecast -, Previous 2.7%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9872460,
+   "ts": "2026-11-30T09:00:26+00:00",
+   "ingested": "2026-11-30T09:01:30.752621+00:00",
+   "headline": "Bavaria CPI YoY Actual 2.6% (Forecast -, Previous 2.8%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9872459,
+   "ts": "2026-11-30T09:00:26+00:00",
+   "ingested": "2026-11-30T09:01:30.752639+00:00",
+   "headline": "Bavaria CPI MoM Actual -0.5% (Forecast -, Previous 0.0%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9872458,
    "ts": "2026-11-30T08:59:25+00:00",
@@ -3975,30 +3999,6 @@
    "ts": "2026-11-25T13:41:19+00:00",
    "ingested": "2026-11-25T13:43:09.600860+00:00",
    "headline": "USTR Greer: Proposing $30B worth of Chinese goods exempt from tariff",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9867823,
-   "ts": "2026-11-25T13:40:30+00:00",
-   "ingested": "2026-11-25T13:41:29.571840+00:00",
-   "headline": "USTR Greer: Proposing to exempt some Chinese consumer goods",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9867822,
-   "ts": "2026-11-25T13:39:26+00:00",
-   "ingested": "2026-11-25T13:39:49.605728+00:00",
-   "headline": "USTR Greer: We will implement some items from board of trade.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9867821,
-   "ts": "2026-11-25T13:39:17+00:00",
-   "ingested": "2026-11-25T13:39:49.605742+00:00",
-   "headline": "USTR Greer: Tariffs in most cases will top up just a few percentage points",
    "channel": "rss",
    "source": "financialjuice"
   }
