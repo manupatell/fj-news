@@ -1,7 +1,15 @@
 {
- "updated": "2026-11-30T04:54:42.298838+00:00",
+ "updated": "2026-11-30T04:56:22.358369+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9872192,
+   "ts": "2026-11-30T04:55:28+00:00",
+   "ingested": "2026-11-30T04:56:22.357902+00:00",
+   "headline": "BoJ Governor Ueda: headline consumer inflation likely to keep rising, potentially impacting underlying inflation and inflation expectations",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9872191,
    "ts": "2026-11-30T04:53:55+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-11-25T13:18:16+00:00",
    "ingested": "2026-11-25T13:19:28.972162+00:00",
    "headline": "US proposes at least a 15% 'deal rate' tariff on the EU.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9867774,
-   "ts": "2026-11-25T13:17:15+00:00",
-   "ingested": "2026-11-25T13:17:48.981923+00:00",
-   "headline": "Russia\u2019s Deputy PM Novak: OPEC+ to review capacity limit assessments - Tass.",
    "channel": "rss",
    "source": "financialjuice"
   }
