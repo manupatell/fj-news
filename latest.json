@@ -1,7 +1,23 @@
 {
- "updated": "2026-11-30T14:04:50.842822+00:00",
+ "updated": "2026-11-30T14:08:10.840119+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9872875,
+   "ts": "2026-11-30T14:06:42+00:00",
+   "ingested": "2026-11-30T14:08:10.839540+00:00",
+   "headline": "Anthropic launches Mythos 5.2, Opus 5.5 in AWS GovCloud US. $ANT",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9872874,
+   "ts": "2026-11-30T14:06:28+00:00",
+   "ingested": "2026-11-30T14:08:10.839594+00:00",
+   "headline": "Nvidia: Working with administration to establish appropriate limits, including which chips can be exported to countries of concern and in what quantities. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9872873,
    "ts": "2026-11-30T14:04:12+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-11-25T15:01:31+00:00",
    "ingested": "2026-11-25T15:03:09.620133+00:00",
    "headline": "BoE's Deputy Governor Lombardelli: Latest wage data is mixed, slowdown in services price inflation may have stalled",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9868008,
-   "ts": "2026-11-25T15:01:10+00:00",
-   "ingested": "2026-11-25T15:01:29.606129+00:00",
-   "headline": "BoE's Lombardelli: I'm less certain that underlying disinflation is on track",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9868007,
-   "ts": "2026-11-25T15:00:57+00:00",
-   "ingested": "2026-11-25T15:01:29.606142+00:00",
-   "headline": "BoE's Dhingra: Disinflation on track, some sectors doing better",
    "channel": "rss",
    "source": "financialjuice"
   }
