@@ -1,7 +1,15 @@
 {
- "updated": "2026-11-30T01:56:22.255820+00:00",
+ "updated": "2026-11-30T01:58:02.308464+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9872006,
+   "ts": "2026-11-30T01:57:34+00:00",
+   "ingested": "2026-11-30T01:58:02.308002+00:00",
+   "headline": "BoJ governor Ueda: stock prices volatile amid uncertainty on US AI regulation, monitoring moves closely",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9872005,
    "ts": "2026-11-30T01:55:54+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-11-25T09:24:37+00:00",
    "ingested": "2026-11-25T10:14:18.946623+00:00",
    "headline": "Europe Sentiment: Tariffs Back In The Spotlight? - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9867443,
-   "ts": "2026-11-25T09:00:00+00:00",
-   "ingested": "2026-11-25T10:14:18.946632+00:00",
-   "headline": "Swiss ZEW Expectations Actual 2.3 (Forecast -, Previous -15.3)",
    "channel": "rss",
    "source": "financialjuice"
   }
