@@ -1,7 +1,15 @@
 {
- "updated": "2026-11-30T14:11:30.844172+00:00",
+ "updated": "2026-11-30T14:16:30.841312+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9872883,
+   "ts": "2026-11-30T14:15:47+00:00",
+   "ingested": "2026-11-30T14:16:30.840813+00:00",
+   "headline": "Nomura: AI Sentiment Remains Weak, but Near-Term Short Covering Risk Is Rising  - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9872877,
    "ts": "2026-11-30T14:10:05+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-11-25T15:02:00+00:00",
    "ingested": "2026-11-25T15:03:09.620105+00:00",
    "headline": "US 4-Week Bill Bid-to-Cover Actual 2.640 (Forecast -, Previous 2.550)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9868014,
-   "ts": "2026-11-25T15:02:00+00:00",
-   "ingested": "2026-11-25T15:03:09.620119+00:00",
-   "headline": "US 4-Week Bill High Yield Actual 4.115% (Forecast -, Previous 4.050%)",
    "channel": "rss",
    "source": "financialjuice"
   }
