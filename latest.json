@@ -1,7 +1,15 @@
 {
- "updated": "2026-11-30T01:23:02.237826+00:00",
+ "updated": "2026-11-30T01:24:42.242542+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9871978,
+   "ts": "2026-11-30T01:22:56+00:00",
+   "ingested": "2026-11-30T01:24:42.242056+00:00",
+   "headline": "BoJ governor Ueda: key factor for Japan, global economies in mid- to long-term will be how AI-related demand holds up",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9871977,
    "ts": "2026-11-30T01:22:00+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-11-25T06:27:48+00:00",
    "ingested": "2026-11-25T06:29:09.404888+00:00",
    "headline": "China's Zhu: China and the US to open a 'new chapter\u2019 of trade talks in January",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9867271,
-   "ts": "2026-11-25T06:16:53+00:00",
-   "ingested": "2026-11-25T06:17:29.402604+00:00",
-   "headline": "China's Zhu: China is able to run a looser fiscal policy next year",
    "channel": "rss",
    "source": "financialjuice"
   }
