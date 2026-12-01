@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-01T02:53:45.665796+00:00",
+ "updated": "2026-12-01T02:58:45.986822+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9873825,
+   "ts": "2026-12-01T02:57:06+00:00",
+   "ingested": "2026-12-01T02:58:45.986530+00:00",
+   "headline": "South Korea unification ministry official: North Korea leader Kim expected to reach Beijing around 3 pm",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9873824,
    "ts": "2026-12-01T02:52:44+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-11-26T12:38:38+00:00",
    "ingested": "2026-11-26T12:39:05.720489+00:00",
    "headline": "ECB officials: Short-term growth outlook was weaker",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9869395,
-   "ts": "2026-11-26T12:37:39+00:00",
-   "ingested": "2026-11-26T12:39:05.720505+00:00",
-   "headline": "ECB officials: Transmission of rate hikes is working smoothly",
    "channel": "rss",
    "source": "financialjuice"
   }
