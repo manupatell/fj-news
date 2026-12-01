@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-01T02:52:05.679182+00:00",
+ "updated": "2026-12-01T02:53:45.665796+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9873824,
+   "ts": "2026-12-01T02:52:44+00:00",
+   "ingested": "2026-12-01T02:53:45.665536+00:00",
+   "headline": "Saudi-led coalition: efforts to target civilians will be met firmly",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9873823,
    "ts": "2026-12-01T02:50:38+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-11-26T12:37:39+00:00",
    "ingested": "2026-11-26T12:39:05.720505+00:00",
    "headline": "ECB officials: Transmission of rate hikes is working smoothly",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9869394,
-   "ts": "2026-11-26T12:34:45+00:00",
-   "ingested": "2026-11-26T12:35:45.736119+00:00",
-   "headline": "ECB officials saw no clear signs of second-round effects",
    "channel": "rss",
    "source": "financialjuice"
   }
