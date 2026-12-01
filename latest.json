@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-01T14:13:23.129829+00:00",
+ "updated": "2026-12-01T14:20:03.182807+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9874669,
+   "ts": "2026-12-01T14:18:38+00:00",
+   "ingested": "2026-12-01T14:20:03.182288+00:00",
+   "headline": "Iraq wants to facilitate production, export increases.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9874668,
+   "ts": "2026-12-01T14:18:27+00:00",
+   "ingested": "2026-12-01T14:20:03.182308+00:00",
+   "headline": "Iraq held meeting with international oil companies on Tuesday.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9874667,
+   "ts": "2026-12-01T14:18:25+00:00",
+   "ingested": "2026-12-01T14:20:03.182324+00:00",
+   "headline": "Iraq: won't allow anything to impede foreign oil companies",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9874640,
    "ts": "2026-12-01T14:12:35+00:00",
@@ -3975,30 +3999,6 @@
    "ts": "2026-11-27T13:50:50+00:00",
    "ingested": "2026-11-27T13:52:24.066979+00:00",
    "headline": "German budget passes with \u20ac210 billion in new borrowing.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870661,
-   "ts": "2026-11-27T13:47:46+00:00",
-   "ingested": "2026-11-27T13:49:04.048421+00:00",
-   "headline": "German Lower House of Parliament passes 2027 budget - Vote Count.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870626,
-   "ts": "2026-11-27T13:30:20+00:00",
-   "ingested": "2026-11-27T13:35:44.057719+00:00",
-   "headline": "US Retail Inventories Ex-Auto Adv. Actual 0.6% (Forecast -, Previous 0.5%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870627,
-   "ts": "2026-11-27T13:30:02+00:00",
-   "ingested": "2026-11-27T13:30:44.049026+00:00",
-   "headline": "Canadian Current Account Actual 4.482B (Forecast 9.4B, Previous 8.84B)",
    "channel": "rss",
    "source": "financialjuice"
   }
