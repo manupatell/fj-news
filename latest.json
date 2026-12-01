@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-01T16:01:43.171888+00:00",
+ "updated": "2026-12-01T16:03:23.186110+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9874853,
+   "ts": "2026-12-01T16:02:38+00:00",
+   "ingested": "2026-12-01T16:03:23.185562+00:00",
+   "headline": "China tested new space weapon in Earth's orbit in October - four sources.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9874837,
+   "ts": "2026-12-01T16:02:23+00:00",
+   "ingested": "2026-12-01T16:03:23.185584+00:00",
+   "headline": "Japan to set first defense export target at $6.3bn by 2035 - Nikkei",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9874836,
    "ts": "2026-12-01T16:01:15+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-11-28T03:12:03+00:00",
    "ingested": "2026-11-28T03:13:42.080424+00:00",
    "headline": "Saudi-led coalition: cruise missile launched by Yemen's Houthis toward Riyadh intercepted and destroyed",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871079,
-   "ts": "2026-11-27T22:45:11+00:00",
-   "ingested": "2026-11-27T22:45:49.618047+00:00",
-   "headline": "Cryptostar Corp shareholders to vote on up to 30-for-1 stock consolidation",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871078,
-   "ts": "2026-11-27T22:43:53+00:00",
-   "ingested": "2026-11-27T22:44:09.615266+00:00",
-   "headline": "Cryptostar Holdings forms strategic alliance with U.S. AI platform provider",
    "channel": "rss",
    "source": "financialjuice"
   }
