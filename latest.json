@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-01T14:56:43.151008+00:00",
+ "updated": "2026-12-01T14:58:23.143036+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9874737,
+   "ts": "2026-12-01T14:58:10+00:00",
+   "ingested": "2026-12-01T14:58:23.142501+00:00",
+   "headline": "NVIDIA CFO: NVIDIA 10-Q is coming soon. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9874736,
+   "ts": "2026-12-01T14:57:15+00:00",
+   "ingested": "2026-12-01T14:58:23.142526+00:00",
+   "headline": "Iranian chief negotiator Ghalibaf: America must know that if the naval blockade continues, Iran will definitely take action - Fars News",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9874735,
+   "ts": "2026-12-01T14:56:37+00:00",
+   "ingested": "2026-12-01T14:58:23.142548+00:00",
+   "headline": "Nvidia CFO: Higher Cost of Capital Forcing Neocloud Customers to Reassess Expansion; Nvidia Being More Selective, Assessing Their Capital and Ability to Fund Compute $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9874734,
    "ts": "2026-12-01T14:56:06+00:00",
@@ -3975,30 +3999,6 @@
    "ts": "2026-11-27T16:44:22+00:00",
    "ingested": "2026-11-27T16:45:44.121408+00:00",
    "headline": "Russia's Foreign Ministry: Russia reserves the right to take retaliatory measures against Latvia - RIA News.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870827,
-   "ts": "2026-11-27T16:18:19+00:00",
-   "ingested": "2026-11-27T16:19:04.106774+00:00",
-   "headline": "US CENTCOM: The vessel had departed an Iranian port and tried to run blockade.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870814,
-   "ts": "2026-11-27T16:16:16+00:00",
-   "ingested": "2026-11-27T16:17:24.123940+00:00",
-   "headline": "US forces disabled commercial vessel in Gulf of Oman on Nov. 26th.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870811,
-   "ts": "2026-11-27T16:07:47+00:00",
-   "ingested": "2026-11-27T16:09:04.098556+00:00",
-   "headline": "Russian Foreign Ministry: Latvia has made its airspace available for transit of Ukrainian drones intended for carrying out attacks against Russian targets.",
    "channel": "rss",
    "source": "financialjuice"
   }
