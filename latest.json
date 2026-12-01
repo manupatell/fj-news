@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-01T01:38:05.646432+00:00",
+ "updated": "2026-12-01T01:41:25.661197+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9873685,
+   "ts": "2026-12-01T01:40:54+00:00",
+   "ingested": "2026-12-01T01:41:25.660798+00:00",
+   "headline": "China finance ministry auctions 2-month deposits at 1.35% yield: statement",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9873684,
+   "ts": "2026-12-01T01:39:48+00:00",
+   "ingested": "2026-12-01T01:41:25.660812+00:00",
+   "headline": "Microsoft: some users in the US might experience mail flow delays in Outlook",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9873672,
    "ts": "2026-12-01T01:26:31+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-11-26T12:32:26+00:00",
    "ingested": "2026-11-26T12:34:05.719956+00:00",
    "headline": "ECB officials questioned how long AI can support global growth",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9869388,
-   "ts": "2026-11-26T12:32:12+00:00",
-   "ingested": "2026-11-26T12:32:25.718024+00:00",
-   "headline": "ECB officials agreed in October that the price outlook had worsened",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9869387,
-   "ts": "2026-11-26T12:32:04+00:00",
-   "ingested": "2026-11-26T12:32:25.718044+00:00",
-   "headline": "ECB: They could have supported raising interest rates at the current meeting",
    "channel": "rss",
    "source": "financialjuice"
   }
