@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-01T01:17:55.670235+00:00",
+ "updated": "2026-12-01T01:19:45.653510+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9873669,
+   "ts": "2026-12-01T01:19:14+00:00",
+   "ingested": "2026-12-01T01:19:45.653175+00:00",
+   "headline": "South Korea president Lee: interest rate change unavoidable to stabilize prices",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9873665,
    "ts": "2026-12-01T01:16:27+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-11-26T12:30:47+00:00",
    "ingested": "2026-11-26T12:32:25.718098+00:00",
    "headline": "ECB Accounts: Uncertainty remained high, and the full inflationary impact of the energy shock had yet to play out.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9869334,
-   "ts": "2026-11-26T11:59:45+00:00",
-   "ingested": "2026-11-26T12:00:45.709416+00:00",
-   "headline": "UKMTO gets report of incident November 25th, 18nm from Khasab, Oman",
    "channel": "rss",
    "source": "financialjuice"
   }
