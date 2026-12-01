@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-01T13:12:23.114668+00:00",
+ "updated": "2026-12-01T13:14:03.133043+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9874518,
+   "ts": "2026-12-01T13:13:00+00:00",
+   "ingested": "2026-12-01T13:14:03.132533+00:00",
+   "headline": "BlackRock Investment Institute moves to tactical overweight on US equities in 2027 outlook, says US companies' ability to adopt AI quickly can broaden earnings growth",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9874517,
+   "ts": "2026-12-01T13:12:46+00:00",
+   "ingested": "2026-12-01T13:14:03.132556+00:00",
+   "headline": "Blackrock investment institute goes underweight euro area government bonds on lingering fiscal concerns, uncertain political backdrop.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9874515,
    "ts": "2026-12-01T13:11:19+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-11-27T08:00:00+00:00",
    "ingested": "2026-11-27T08:00:49.449770+00:00",
    "headline": "Spanish HICP MoM Flash  Actual -0.7% (Forecast -0.2%, Previous 0.5%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870254,
-   "ts": "2026-11-27T08:00:00+00:00",
-   "ingested": "2026-11-27T08:00:49.449780+00:00",
-   "headline": "Spanish CPI MoM Flash Actual -0.6% (Forecast 0%, Previous 0.60%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870253,
-   "ts": "2026-11-27T07:49:11+00:00",
-   "ingested": "2026-11-27T07:54:09.448758+00:00",
-   "headline": "French HICP MoM Prelim  Actual -0.7% (Forecast -0.4%, Previous 0.4%)",
    "channel": "rss",
    "source": "financialjuice"
   }
