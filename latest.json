@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-01T14:46:43.204029+00:00",
+ "updated": "2026-12-01T14:50:03.144109+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9874728,
+   "ts": "2026-12-01T14:49:24+00:00",
+   "ingested": "2026-12-01T14:50:03.143557+00:00",
+   "headline": "NVIDIA CFO: Our competitive position hasn't weakened.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9874696,
    "ts": "2026-12-01T14:45:09+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-11-27T15:03:21+00:00",
    "ingested": "2026-11-27T15:04:04.102935+00:00",
    "headline": "Ukraine's FM: Russia wants to include oil transportation in the ceasefire deal.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870746,
-   "ts": "2026-11-27T15:03:02+00:00",
-   "ingested": "2026-11-27T15:04:04.102950+00:00",
-   "headline": "Ukraine's FM: Ukraine Submitted Black Sea ceasefire for food export offer to international allies.",
    "channel": "rss",
    "source": "financialjuice"
   }
