@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-01T14:20:03.182807+00:00",
+ "updated": "2026-12-01T14:28:23.135658+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9874670,
+   "ts": "2026-12-01T14:27:38+00:00",
+   "ingested": "2026-12-01T14:28:23.135225+00:00",
+   "headline": "UK Payment Systems Regulator: We found evidence that MasterCard and Visa\u2019s UK margins may be higher than expected in a competitive market. $MA $V",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9874669,
    "ts": "2026-12-01T14:18:38+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-11-27T13:52:08+00:00",
    "ingested": "2026-11-27T13:52:24.066960+00:00",
    "headline": "Barclays: Inflows into equity fund have gained momentum as markets sold off recently - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870662,
-   "ts": "2026-11-27T13:50:50+00:00",
-   "ingested": "2026-11-27T13:52:24.066979+00:00",
-   "headline": "German budget passes with \u20ac210 billion in new borrowing.",
    "channel": "rss",
    "source": "financialjuice"
   }
