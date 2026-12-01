@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-01T13:41:43.128593+00:00",
+ "updated": "2026-12-01T13:43:23.123385+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9874587,
+   "ts": "2026-12-01T13:41:51+00:00",
+   "ingested": "2026-12-01T13:43:23.122790+00:00",
+   "headline": "BoE's Breeden: See no obvious path for energy prices to fall as futures predict",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9874586,
    "ts": "2026-12-01T13:40:57+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-11-27T10:00:35+00:00",
    "ingested": "2026-11-27T12:57:14.096754+00:00",
    "headline": "Russia\u2019s Deputy PM Novak: Russia's energy ministry is in contact with united states on diesel supply deal.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870373,
-   "ts": "2026-11-27T09:45:35+00:00",
-   "ingested": "2026-11-27T12:57:14.096769+00:00",
-   "headline": "Credit \u00c1gricole: Eurozone Inflation - FJElite",
    "channel": "rss",
    "source": "financialjuice"
   }
