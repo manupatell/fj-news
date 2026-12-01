@@ -1,7 +1,87 @@
 {
- "updated": "2026-12-01T00:25:25.624040+00:00",
+ "updated": "2026-12-01T00:30:25.657321+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9873634,
+   "ts": "2026-12-01T00:30:11+00:00",
+   "ingested": "2026-12-01T00:30:25.656830+00:00",
+   "headline": "Australia private sector house approvals drop 2.5% m/m in October, seasonally adjusted",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9873633,
+   "ts": "2026-12-01T00:30:11+00:00",
+   "ingested": "2026-12-01T00:30:25.656843+00:00",
+   "headline": "Australia Oct building approvals fall 1.1% m/m, seasonally adjusted",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9873632,
+   "ts": "2026-12-01T00:30:11+00:00",
+   "ingested": "2026-12-01T00:30:25.656853+00:00",
+   "headline": "Australia Q3 current account deficit A$37.7 billion, seasonally adjusted (Poll: deficit A$24.9 billion)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9873631,
+   "ts": "2026-12-01T00:30:11+00:00",
+   "ingested": "2026-12-01T00:30:25.656863+00:00",
+   "headline": "Australia net exports drag on Q3 GDP by 0.9 percentage points: poll was -0.2 percentage points",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9873630,
+   "ts": "2026-12-01T00:30:03+00:00",
+   "ingested": "2026-12-01T00:30:25.656873+00:00",
+   "headline": "South Korea S&P Global November manufacturing PMI at 52.4 vs 51.3 in October",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9873629,
+   "ts": "2026-12-01T00:30:03+00:00",
+   "ingested": "2026-12-01T00:30:25.656907+00:00",
+   "headline": "Taiwan S&P Global November manufacturing PMI at 55.7 versus 54.9 in October",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9873628,
+   "ts": "2026-12-01T00:30:03+00:00",
+   "ingested": "2026-12-01T00:30:25.656920+00:00",
+   "headline": "Japan s&p global november final manufacturing PMI at 53.6 vs flash 53.7",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9873625,
+   "ts": "2026-12-01T00:30:02+00:00",
+   "ingested": "2026-12-01T00:30:25.656929+00:00",
+   "headline": "Australian Building Approvals Actual -1.1% (Forecast -3.6%, Previous 5.1%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9873624,
+   "ts": "2026-12-01T00:30:01+00:00",
+   "ingested": "2026-12-01T00:30:25.656937+00:00",
+   "headline": "S. Korean Manufacturing PMI Actual 52.4 (Forecast -, Previous 51.3)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9873623,
+   "ts": "2026-12-01T00:30:00+00:00",
+   "ingested": "2026-12-01T00:30:25.656945+00:00",
+   "headline": "Japanese Mfg PMI Actual 53.6 (Forecast -, Previous 53.7)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9873622,
    "ts": "2026-12-01T00:25:09+00:00",
@@ -3919,86 +3999,6 @@
    "ts": "2026-11-26T11:31:05+00:00",
    "ingested": "2026-11-26T11:32:15.805538+00:00",
    "headline": "BoE Breeden: We think UK households can absorb increased interest rates",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9869297,
-   "ts": "2026-11-26T11:24:17+00:00",
-   "ingested": "2026-11-26T11:32:15.805557+00:00",
-   "headline": "BoE Breeden: Need to push hard on boosting resilience of gilt repo market",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9869296,
-   "ts": "2026-11-26T11:24:08+00:00",
-   "ingested": "2026-11-26T11:32:15.805571+00:00",
-   "headline": "BoE Gov. Bailey: We need to have other countries come on board with AI model testing",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9869295,
-   "ts": "2026-11-26T11:23:51+00:00",
-   "ingested": "2026-11-26T11:32:15.805584+00:00",
-   "headline": "BoE Gov. Bailey: We need to have more testing of AI models before and after release",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9869294,
-   "ts": "2026-11-26T11:23:39+00:00",
-   "ingested": "2026-11-26T11:32:15.805595+00:00",
-   "headline": "BoE Gov. Bailey: AI companies are right to be cautious about releasing the latest models",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9869293,
-   "ts": "2026-11-26T11:23:27+00:00",
-   "ingested": "2026-11-26T11:32:15.805607+00:00",
-   "headline": "BoE Gov. Bailey: AI markets are very concentrated; what has gone on at Nvidia is a matter for the US",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9869265,
-   "ts": "2026-11-26T10:55:34+00:00",
-   "ingested": "2026-11-26T11:32:15.805617+00:00",
-   "headline": "Italy's PM Meloni: I don't plan to sign off on the the EU budget at present",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9869264,
-   "ts": "2026-11-26T10:55:22+00:00",
-   "ingested": "2026-11-26T11:32:15.805627+00:00",
-   "headline": "Italy's PM Meloni: We're light-years away from resolving issue of EU budget",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9869263,
-   "ts": "2026-11-26T10:49:27+00:00",
-   "ingested": "2026-11-26T11:32:15.805640+00:00",
-   "headline": "Iran's supreme leader, Mojtaba Khamenei, in a written statement: Basij volunteer militia should work towards realising 'every Iranian, a Basiji' slogan - State TV",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9869262,
-   "ts": "2026-11-26T10:49:08+00:00",
-   "ingested": "2026-11-26T11:32:15.805650+00:00",
-   "headline": "China proposes encouraging AI firms to pay for quality data",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9869248,
-   "ts": "2026-11-26T10:34:24+00:00",
-   "ingested": "2026-11-26T11:32:15.805659+00:00",
-   "headline": "BoE maintains countercyclical buffer at 2%",
    "channel": "rss",
    "source": "financialjuice"
   }
