@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-01T12:50:43.127619+00:00",
+ "updated": "2026-12-01T13:00:43.099546+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9874497,
+   "ts": "2026-12-01T13:00:30+00:00",
+   "ingested": "2026-12-01T13:00:43.099056+00:00",
+   "headline": "Secured Overnight Financing Rate 4.03% Nov. 30 vs 3.98% Nov. 27",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9874449,
    "ts": "2026-12-01T12:29:12+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-11-27T07:00:23+00:00",
    "ingested": "2026-11-27T07:02:29.443618+00:00",
    "headline": "Swedish Trade Balance Actual -1.6B (Forecast -, Previous 4.1B)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870135,
-   "ts": "2026-11-27T06:00:23+00:00",
-   "ingested": "2026-11-27T06:00:49.423057+00:00",
-   "headline": "Russia prolongs aviation fuel export ban until March 31: IFX",
    "channel": "rss",
    "source": "financialjuice"
   }
