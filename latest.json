@@ -1,7 +1,79 @@
 {
- "updated": "2026-12-01T13:48:23.129505+00:00",
+ "updated": "2026-12-01T13:50:03.123281+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9874621,
+   "ts": "2026-12-01T13:49:35+00:00",
+   "ingested": "2026-12-01T13:50:03.122627+00:00",
+   "headline": "NVIDIA's Huang: There are earnest policy debates on how America can win the AI race, including its approach to China and open models.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9874620,
+   "ts": "2026-12-01T13:49:25+00:00",
+   "ingested": "2026-12-01T13:50:03.122648+00:00",
+   "headline": "Huang: Nvidia has not sold restricted chips to China $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9874619,
+   "ts": "2026-12-01T13:49:10+00:00",
+   "ingested": "2026-12-01T13:50:03.122666+00:00",
+   "headline": "Nvidia's CEO Huang: I believe America is stronger when uUs companies compete $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9874618,
+   "ts": "2026-12-01T13:48:55+00:00",
+   "ingested": "2026-12-01T13:50:03.122683+00:00",
+   "headline": "JPMorgan: Oil Risks Persist While Tech Rebound Looks Mostly Technical - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9874617,
+   "ts": "2026-12-01T13:48:50+00:00",
+   "ingested": "2026-12-01T13:50:03.122697+00:00",
+   "headline": "Huang: Access to advanced technology carries risks $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9874616,
+   "ts": "2026-12-01T13:48:44+00:00",
+   "ingested": "2026-12-01T13:50:03.122711+00:00",
+   "headline": "Jensen Huang: US winning AI competition is vital for national security.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9874615,
+   "ts": "2026-12-01T13:48:44+00:00",
+   "ingested": "2026-12-01T13:50:03.122726+00:00",
+   "headline": "Nvidia's CEO Huang: Nvidia has complied with all applicable export controls $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9874614,
+   "ts": "2026-12-01T13:48:34+00:00",
+   "ingested": "2026-12-01T13:50:03.122739+00:00",
+   "headline": "Huang: Megaspeed did not divert chips to China $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9874612,
+   "ts": "2026-12-01T13:48:17+00:00",
+   "ingested": "2026-12-01T13:50:03.122752+00:00",
+   "headline": "Huang to say he never got defensive briefing from US - FT $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9874609,
    "ts": "2026-12-01T13:47:42+00:00",
@@ -3927,78 +3999,6 @@
    "ts": "2026-11-27T12:59:34+00:00",
    "ingested": "2026-11-27T13:00:44.046102+00:00",
    "headline": "Secured overnight financing rate 3.95% November 25th vs 3.94% November 24th",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870585,
-   "ts": "2026-11-27T12:49:08+00:00",
-   "ingested": "2026-11-27T12:57:14.096584+00:00",
-   "headline": "Iraq's oil minister: We are in talks with OPEC to raise Iraq's production ceiling",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870576,
-   "ts": "2026-11-27T12:42:07+00:00",
-   "ingested": "2026-11-27T12:57:14.096606+00:00",
-   "headline": "Iraq's oil minister: Iraq's oil production capacity will increase",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870546,
-   "ts": "2026-11-27T12:16:30+00:00",
-   "ingested": "2026-11-27T12:57:14.096620+00:00",
-   "headline": "ECB's Dolenc: Two hikes to date aren't enough to tame inflation",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870540,
-   "ts": "2026-11-27T12:05:09+00:00",
-   "ingested": "2026-11-27T12:57:14.096631+00:00",
-   "headline": "PBOC: Uncertainty increasing.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870539,
-   "ts": "2026-11-27T12:05:00+00:00",
-   "ingested": "2026-11-27T12:57:14.096643+00:00",
-   "headline": "PBOC vows to defuse risks and keep Yuan stable",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870527,
-   "ts": "2026-11-27T11:44:10+00:00",
-   "ingested": "2026-11-27T12:57:14.096655+00:00",
-   "headline": "Two Chinese firms installed the high-end NVIDIA Blackwell GPUs at the Shanghai site $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870483,
-   "ts": "2026-11-27T11:25:13+00:00",
-   "ingested": "2026-11-27T12:57:14.096665+00:00",
-   "headline": "Saudi-led coalition intercepts drone targeting Riyadh",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870482,
-   "ts": "2026-11-27T11:18:33+00:00",
-   "ingested": "2026-11-27T12:57:14.096675+00:00",
-   "headline": "Iran claims tanker hit mine north of Oman's Ghanam Island - IRIB",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870481,
-   "ts": "2026-11-27T11:17:29+00:00",
-   "ingested": "2026-11-27T12:57:14.096688+00:00",
-   "headline": "Iran's revolutionary guards' navy: Tanker hits mine on 'unauthorized' route near Hormuz Strait - State media",
    "channel": "rss",
    "source": "financialjuice"
   }
