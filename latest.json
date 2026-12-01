@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-01T14:31:43.129550+00:00",
+ "updated": "2026-12-01T14:40:03.174929+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9874692,
+   "ts": "2026-12-01T14:38:52+00:00",
+   "ingested": "2026-12-01T14:40:03.174448+00:00",
+   "headline": "Nvidia CFO Cress: AI company plans, and growth are intact $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9874691,
+   "ts": "2026-12-01T14:38:36+00:00",
+   "ingested": "2026-12-01T14:40:03.174470+00:00",
+   "headline": "NVIDIA CFO: There is no evidence that ai spending is peaking. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9874671,
    "ts": "2026-12-01T14:30:28+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-11-27T14:00:22+00:00",
    "ingested": "2026-11-27T14:00:44.059118+00:00",
    "headline": "MUFG: JPY NEER Move During AI Sell-Off Has Been Marginal - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870665,
-   "ts": "2026-11-27T13:59:54+00:00",
-   "ingested": "2026-11-27T14:00:44.059141+00:00",
-   "headline": "Effective Fed funds rate 3.88% November 25th vs 3.88% November 24th.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870664,
-   "ts": "2026-11-27T13:57:59+00:00",
-   "ingested": "2026-11-27T13:59:04.052572+00:00",
-   "headline": "US Sentiment: Risk-On Back, Still a Ways to Go to Pre Huang Affair Levels - FJElite",
    "channel": "rss",
    "source": "financialjuice"
   }
