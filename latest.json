@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-01T02:48:45.698537+00:00",
+ "updated": "2026-12-01T02:50:25.677938+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9873822,
+   "ts": "2026-12-01T02:49:56+00:00",
+   "ingested": "2026-12-01T02:50:25.677636+00:00",
+   "headline": "Saudi-led coalition: two missiles fired by Yemen's Houthis towards Riyadh region intercepted and destroyed",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9873785,
    "ts": "2026-12-01T02:17:45+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-11-26T12:34:20+00:00",
    "ingested": "2026-11-26T12:35:45.736134+00:00",
    "headline": "ECB officials had concerns that the 2% target may only be hit after 2028",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9869392,
-   "ts": "2026-11-26T12:32:45+00:00",
-   "ingested": "2026-11-26T12:34:05.719917+00:00",
-   "headline": "ECB: The argument was made that although second-round effects had not emerged yet, monetary policy needed to act to pre-empt them.",
    "channel": "rss",
    "source": "financialjuice"
   }
