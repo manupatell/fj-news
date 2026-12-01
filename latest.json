@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-01T00:20:25.676148+00:00",
+ "updated": "2026-12-01T00:25:25.624040+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9873622,
+   "ts": "2026-12-01T00:25:09+00:00",
+   "ingested": "2026-12-01T00:25:25.623634+00:00",
+   "headline": "US Southern Command: strike on vessel in Caribbean kills six people",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9873621,
+   "ts": "2026-12-01T00:23:47+00:00",
+   "ingested": "2026-12-01T00:25:25.623647+00:00",
+   "headline": "China PBOC likely to set yuan midpoint at 6.6574 per dollar: estimate",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9873592,
    "ts": "2026-12-01T00:00:02+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-11-26T10:34:24+00:00",
    "ingested": "2026-11-26T11:32:15.805659+00:00",
    "headline": "BoE maintains countercyclical buffer at 2%",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9869247,
-   "ts": "2026-11-26T10:34:09+00:00",
-   "ingested": "2026-11-26T11:32:15.805668+00:00",
-   "headline": "BoE warns AI financing is \"increasingly complex, circular, opaque\"",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9869246,
-   "ts": "2026-11-26T10:32:12+00:00",
-   "ingested": "2026-11-26T11:32:15.805678+00:00",
-   "headline": "BoE: Recent AI incidents show a prominent threat to financial stability",
    "channel": "rss",
    "source": "financialjuice"
   }
