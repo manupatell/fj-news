@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-01T15:40:03.194623+00:00",
+ "updated": "2026-12-01T15:48:23.207437+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9874826,
+   "ts": "2026-12-01T15:47:50+00:00",
+   "ingested": "2026-12-01T15:48:23.206898+00:00",
+   "headline": "Schumer re-elected Senate Democratic leader - Punchbowl",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9874809,
    "ts": "2026-12-01T15:39:40+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-11-27T21:20:55+00:00",
    "ingested": "2026-11-27T21:52:29.611995+00:00",
    "headline": "France Fin. Min. Lescure: France's economic outlook is still uncertain.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871031,
-   "ts": "2026-11-27T21:20:02+00:00",
-   "ingested": "2026-11-27T21:52:29.612014+00:00",
-   "headline": "France Fin. Min. Lescure: S&P says it is urgent to secure the budget.",
    "channel": "rss",
    "source": "financialjuice"
   }
