@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-01T15:53:23.161080+00:00",
+ "updated": "2026-12-01T15:55:03.161863+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9874828,
+   "ts": "2026-12-01T15:54:47+00:00",
+   "ingested": "2026-12-01T15:55:03.161415+00:00",
+   "headline": "Fed Vice Chair Bowman: expect to finalize 'Basel' bank capital rules before end of the year",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9874827,
    "ts": "2026-12-01T15:52:37+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-11-27T22:09:34+00:00",
    "ingested": "2026-11-27T22:10:49.618711+00:00",
    "headline": "Saudi civil defense issues warning over possible threat in Al Kharj",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871061,
-   "ts": "2026-11-27T22:08:22+00:00",
-   "ingested": "2026-11-27T22:09:09.602460+00:00",
-   "headline": "Saudi civil defense issues warning over potential risk in eastern province",
    "channel": "rss",
    "source": "financialjuice"
   }
