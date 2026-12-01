@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-01T01:26:25.679131+00:00",
+ "updated": "2026-12-01T01:28:05.686323+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9873672,
+   "ts": "2026-12-01T01:26:31+00:00",
+   "ingested": "2026-12-01T01:28:05.685988+00:00",
+   "headline": "Canadian government: unauthorized activity detected in networks over past several weeks appears linked to cyber threat",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9873671,
    "ts": "2026-12-01T01:24:51+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-11-26T12:32:04+00:00",
    "ingested": "2026-11-26T12:32:25.718044+00:00",
    "headline": "ECB: They could have supported raising interest rates at the current meeting",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9869385,
-   "ts": "2026-11-26T12:31:56+00:00",
-   "ingested": "2026-11-26T12:32:25.718067+00:00",
-   "headline": "ECB: A large number of members noted that, as the incoming data since the September governing council meeting had confirmed the case for further policy tightening",
    "channel": "rss",
    "source": "financialjuice"
   }
