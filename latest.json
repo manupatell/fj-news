@@ -1,7 +1,55 @@
 {
- "updated": "2026-12-01T15:00:05.951474+00:00",
+ "updated": "2026-12-01T15:01:43.153703+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9874744,
+   "ts": "2026-12-01T15:00:28+00:00",
+   "ingested": "2026-12-01T15:01:43.153184+00:00",
+   "headline": "US Construction Spending MoM Actual 1.7% (Forecast 0.7%, Previous -1.9%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9874745,
+   "ts": "2026-12-01T15:00:05+00:00",
+   "ingested": "2026-12-01T15:01:43.153207+00:00",
+   "headline": "US JOLTS Job Openings Actual 7.739M (Forecast 7.4315M, Previous 7.523M, Revised 7.525M)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9874743,
+   "ts": "2026-12-01T15:00:00+00:00",
+   "ingested": "2026-12-01T15:01:43.153224+00:00",
+   "headline": "US ISM Manufacturing PMI Actual 55.4 (Forecast 55, Previous 55.5)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9874742,
+   "ts": "2026-12-01T15:00:00+00:00",
+   "ingested": "2026-12-01T15:01:43.153239+00:00",
+   "headline": "US ISM Mfg. Employment Index Actual 54.2 (Forecast 52.2, Previous 52.4)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9874741,
+   "ts": "2026-12-01T15:00:00+00:00",
+   "ingested": "2026-12-01T15:01:43.153252+00:00",
+   "headline": "US ISM Mfg. Prices Paid Actual 70.2 (Forecast 71, Previous 75.2)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9874740,
+   "ts": "2026-12-01T15:00:00+00:00",
+   "ingested": "2026-12-01T15:01:43.153268+00:00",
+   "headline": "US ISM Mfg. New Orders Index Actual 56.9 (Forecast 55, Previous 55.5)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9874739,
    "ts": "2026-12-01T14:59:26+00:00",
@@ -3951,54 +3999,6 @@
    "ts": "2026-11-27T19:31:02+00:00",
    "ingested": "2026-11-27T21:52:29.612114+00:00",
    "headline": "NYMEX WTI Crude January futures settle at $83.08 a barrel, down 60 cents, 0.72%.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870932,
-   "ts": "2026-11-27T18:31:32+00:00",
-   "ingested": "2026-11-27T18:32:24.179901+00:00",
-   "headline": "Turkish Foreign Minister: Mecca pact allies agreed on some principles for new additions to alliance.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870926,
-   "ts": "2026-11-27T18:23:15+00:00",
-   "ingested": "2026-11-27T18:24:04.139061+00:00",
-   "headline": "OpenAI countersues Apple for stealing trade secrets - FT. $AAPL",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870925,
-   "ts": "2026-11-27T18:18:08+00:00",
-   "ingested": "2026-11-27T18:19:04.134878+00:00",
-   "headline": "Venezuela's Rodriguez expects oil output at 1.3m b/d by year-end.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870897,
-   "ts": "2026-11-27T17:46:00+00:00",
-   "ingested": "2026-11-27T17:47:24.125662+00:00",
-   "headline": "Second Russian military flotilla bound for Libya has turned around in Mediterranean after warship sunk on Nov 22nd - three sources.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870861,
-   "ts": "2026-11-27T17:06:00+00:00",
-   "ingested": "2026-11-27T17:07:24.115054+00:00",
-   "headline": "France joins the Dutch in opposing proposed US export curbs.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870850,
-   "ts": "2026-11-27T16:57:29+00:00",
-   "ingested": "2026-11-27T16:59:04.111128+00:00",
-   "headline": "US Military: military aircraft launched precision munitions that struck the stern of Palau-flagged M/V Pacific Archer.",
    "channel": "rss",
    "source": "financialjuice"
   }
