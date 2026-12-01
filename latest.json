@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-01T14:40:03.174929+00:00",
+ "updated": "2026-12-01T14:45:03.145213+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9874694,
+   "ts": "2026-12-01T14:44:07+00:00",
+   "ingested": "2026-12-01T14:45:03.144751+00:00",
+   "headline": "Western allies to weigh increasing boardings and inspections of Russian shadow fleet tankers - Concept paper ahead of Ministerial meeting",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9874692,
    "ts": "2026-12-01T14:38:52+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-11-27T14:07:02+00:00",
    "ingested": "2026-11-27T14:07:24.094657+00:00",
    "headline": "Goldman Sachs on EUR/USD - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870666,
-   "ts": "2026-11-27T14:00:22+00:00",
-   "ingested": "2026-11-27T14:00:44.059118+00:00",
-   "headline": "MUFG: JPY NEER Move During AI Sell-Off Has Been Marginal - FJElite",
    "channel": "rss",
    "source": "financialjuice"
   }
