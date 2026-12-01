@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-01T02:50:25.677938+00:00",
+ "updated": "2026-12-01T02:52:05.679182+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9873823,
+   "ts": "2026-12-01T02:50:38+00:00",
+   "ingested": "2026-12-01T02:52:05.678928+00:00",
+   "headline": "Saudi-led coalition: intercepts and destroys six drones targeting eastern region",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9873822,
    "ts": "2026-12-01T02:49:56+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-11-26T12:34:45+00:00",
    "ingested": "2026-11-26T12:35:45.736119+00:00",
    "headline": "ECB officials saw no clear signs of second-round effects",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9869393,
-   "ts": "2026-11-26T12:34:20+00:00",
-   "ingested": "2026-11-26T12:35:45.736134+00:00",
-   "headline": "ECB officials had concerns that the 2% target may only be hit after 2028",
    "channel": "rss",
    "source": "financialjuice"
   }
