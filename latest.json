@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-01T14:50:03.144109+00:00",
+ "updated": "2026-12-01T14:51:43.215586+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9874729,
+   "ts": "2026-12-01T14:50:38+00:00",
+   "ingested": "2026-12-01T14:51:43.215098+00:00",
+   "headline": "NVIDIA CFO: Cloud providers are replacing Chinese customers.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9874728,
    "ts": "2026-12-01T14:49:24+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-11-27T15:03:41+00:00",
    "ingested": "2026-11-27T15:04:04.102918+00:00",
    "headline": "Ukraine's FM: Oil could only be part of a bigger energy ceasefire deal.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870747,
-   "ts": "2026-11-27T15:03:21+00:00",
-   "ingested": "2026-11-27T15:04:04.102935+00:00",
-   "headline": "Ukraine's FM: Russia wants to include oil transportation in the ceasefire deal.",
    "channel": "rss",
    "source": "financialjuice"
   }
