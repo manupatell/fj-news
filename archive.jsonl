@@ -27351,3 +27351,5 @@
 {"guid": 9874828, "ts": "2026-12-01T15:54:47+00:00", "ingested": "2026-12-01T15:55:03.161415+00:00", "headline": "Fed Vice Chair Bowman: expect to finalize 'Basel' bank capital rules before end of the year", "channel": "rss", "source": "financialjuice"}
 {"guid": 9874829, "ts": "2026-12-01T15:56:13+00:00", "ingested": "2026-12-01T15:56:43.203791+00:00", "headline": "HSBC downgrades Spain to neutral from overweight", "channel": "rss", "source": "financialjuice"}
 {"guid": 9874830, "ts": "2026-12-01T15:56:32+00:00", "ingested": "2026-12-01T15:56:43.203771+00:00", "headline": "HSBC downgrades Italy to underweight from overweight", "channel": "rss", "source": "financialjuice"}
+{"guid": 9874831, "ts": "2026-12-01T15:58:39+00:00", "ingested": "2026-12-01T16:00:03.168434+00:00", "headline": "Waymo selects AMD to power autonomous driving compute at scale $AMD", "channel": "rss", "source": "financialjuice"}
+{"guid": 9874832, "ts": "2026-12-01T15:59:26+00:00", "ingested": "2026-12-01T16:00:03.168413+00:00", "headline": "AMD and Waymo in multiyear embedded compute pact $AMD", "channel": "rss", "source": "financialjuice"}
