@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-01T11:25:43.079231+00:00",
+ "updated": "2026-12-01T11:27:23.087575+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9874387,
+   "ts": "2026-12-01T11:25:44+00:00",
+   "ingested": "2026-12-01T11:27:23.087130+00:00",
+   "headline": "NATO's Route: The timing of the US force posture review is up to the US to decide",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9874360,
    "ts": "2026-12-01T11:13:56+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-11-27T05:32:33+00:00",
    "ingested": "2026-11-27T05:34:09.423605+00:00",
    "headline": "Hong Kong shares of Hua Hong Grace Semiconductor 1347.hk rise over 18%",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870113,
-   "ts": "2026-11-27T05:32:33+00:00",
-   "ingested": "2026-11-27T05:34:09.423616+00:00",
-   "headline": "Shares of Shanghai iLuvatar CoreX Semiconductor 9903.HK rise 23%",
    "channel": "rss",
    "source": "financialjuice"
   }
