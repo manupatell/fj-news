@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-01T13:43:23.123385+00:00",
+ "updated": "2026-12-01T13:45:03.161969+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9874588,
+   "ts": "2026-12-01T13:44:07+00:00",
+   "ingested": "2026-12-01T13:45:03.161443+00:00",
+   "headline": "Senior State Department official on the US force posture review: We're not stepping back from Europe",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9874587,
    "ts": "2026-12-01T13:41:51+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-11-27T10:01:16+00:00",
    "ingested": "2026-11-27T12:57:14.096741+00:00",
    "headline": "Russia\u2019s Deputy PM Novak: Haven't heard about plans for Venezuela and Iraq to quit OPEC deal",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870394,
-   "ts": "2026-11-27T10:00:35+00:00",
-   "ingested": "2026-11-27T12:57:14.096754+00:00",
-   "headline": "Russia\u2019s Deputy PM Novak: Russia's energy ministry is in contact with united states on diesel supply deal.",
    "channel": "rss",
    "source": "financialjuice"
   }
