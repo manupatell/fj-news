@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-01T15:48:23.207437+00:00",
+ "updated": "2026-12-01T15:53:23.161080+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9874827,
+   "ts": "2026-12-01T15:52:37+00:00",
+   "ingested": "2026-12-01T15:53:23.160548+00:00",
+   "headline": "US Department of Energy: Export authorization allows additional exports of up to 0.69 BCF/d US LNG to non-free trade agreement & FTA countries.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9874826,
    "ts": "2026-12-01T15:47:50+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-11-27T22:08:22+00:00",
    "ingested": "2026-11-27T22:09:09.602460+00:00",
    "headline": "Saudi civil defense issues warning over potential risk in eastern province",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871032,
-   "ts": "2026-11-27T21:20:55+00:00",
-   "ingested": "2026-11-27T21:52:29.611995+00:00",
-   "headline": "France Fin. Min. Lescure: France's economic outlook is still uncertain.",
    "channel": "rss",
    "source": "financialjuice"
   }
