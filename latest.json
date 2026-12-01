@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-01T15:55:03.161863+00:00",
+ "updated": "2026-12-01T15:56:43.204269+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9874830,
+   "ts": "2026-12-01T15:56:32+00:00",
+   "ingested": "2026-12-01T15:56:43.203771+00:00",
+   "headline": "HSBC downgrades Italy to underweight from overweight",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9874829,
+   "ts": "2026-12-01T15:56:13+00:00",
+   "ingested": "2026-12-01T15:56:43.203791+00:00",
+   "headline": "HSBC downgrades Spain to neutral from overweight",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9874828,
    "ts": "2026-12-01T15:54:47+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-11-27T22:13:32+00:00",
    "ingested": "2026-11-27T22:14:09.608036+00:00",
    "headline": "Week Ahead: Focus on AI, China Trade & Employment - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871063,
-   "ts": "2026-11-27T22:11:58+00:00",
-   "ingested": "2026-11-27T22:12:29.597922+00:00",
-   "headline": "Saudi civil defense: danger has passed in Al Kharj",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871062,
-   "ts": "2026-11-27T22:09:34+00:00",
-   "ingested": "2026-11-27T22:10:49.618711+00:00",
-   "headline": "Saudi civil defense issues warning over possible threat in Al Kharj",
    "channel": "rss",
    "source": "financialjuice"
   }
