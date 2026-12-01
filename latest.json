@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-01T13:45:03.161969+00:00",
+ "updated": "2026-12-01T13:46:43.128338+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9874589,
+   "ts": "2026-12-01T13:45:12+00:00",
+   "ingested": "2026-12-01T13:46:43.127806+00:00",
+   "headline": "US Sentiment: US-Nvidia Stake Proposal ahead of Congressional Scrutiny Leaves Equities Higher - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9874588,
    "ts": "2026-12-01T13:44:07+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-11-27T10:15:29+00:00",
    "ingested": "2026-11-27T12:57:14.096725+00:00",
    "headline": "Italian Non-EU Flash Trade Balance Actual 2.34B (Forecast -, Previous 2.83B)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870395,
-   "ts": "2026-11-27T10:01:16+00:00",
-   "ingested": "2026-11-27T12:57:14.096741+00:00",
-   "headline": "Russia\u2019s Deputy PM Novak: Haven't heard about plans for Venezuela and Iraq to quit OPEC deal",
    "channel": "rss",
    "source": "financialjuice"
   }
