@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-01T13:05:43.111002+00:00",
+ "updated": "2026-12-01T13:12:23.114668+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9874515,
+   "ts": "2026-12-01T13:11:19+00:00",
+   "ingested": "2026-12-01T13:12:23.113852+00:00",
+   "headline": "Mast: We are looking at whether Huang, NVIDIA worked to divert chips.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9874514,
+   "ts": "2026-12-01T13:10:33+00:00",
+   "ingested": "2026-12-01T13:12:23.113879+00:00",
+   "headline": "Mast: Doing damage assessment with Huang today.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9874513,
    "ts": "2026-12-01T13:04:44+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-11-27T07:49:11+00:00",
    "ingested": "2026-11-27T07:54:09.448758+00:00",
    "headline": "French HICP MoM Prelim  Actual -0.7% (Forecast -0.4%, Previous 0.4%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870242,
-   "ts": "2026-11-27T07:46:27+00:00",
-   "ingested": "2026-11-27T07:47:29.476125+00:00",
-   "headline": "French CPI MoM NSA Prelim Actual -0.7% (Forecast -0.2%, Previous 0.4%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870241,
-   "ts": "2026-11-27T07:46:26+00:00",
-   "ingested": "2026-11-27T07:47:29.476140+00:00",
-   "headline": "French CPI YoY NSA Prelim Actual 2.9% (Forecast 3.4%, Previous 3.4%)",
    "channel": "rss",
    "source": "financialjuice"
   }
