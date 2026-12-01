@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-01T15:01:43.153703+00:00",
+ "updated": "2026-12-01T15:03:23.161859+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9874751,
+   "ts": "2026-12-01T15:02:18+00:00",
+   "ingested": "2026-12-01T15:03:23.161407+00:00",
+   "headline": "Iran's chief negotiator Galibaf: If we don't export oil, no one else can do it, whether it's attacked on a ship, at a dock, or in a pipeline -  cited by Fars News",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9874744,
    "ts": "2026-12-01T15:00:28+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-11-27T19:31:33+00:00",
    "ingested": "2026-11-27T21:52:29.612104+00:00",
    "headline": "NYMEX Gasoline December futures settle at $2.4439 a gallon.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870970,
-   "ts": "2026-11-27T19:31:02+00:00",
-   "ingested": "2026-11-27T21:52:29.612114+00:00",
-   "headline": "NYMEX WTI Crude January futures settle at $83.08 a barrel, down 60 cents, 0.72%.",
    "channel": "rss",
    "source": "financialjuice"
   }
