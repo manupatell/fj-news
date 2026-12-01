@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-01T15:35:03.210614+00:00",
+ "updated": "2026-12-01T15:38:23.183791+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9874808,
+   "ts": "2026-12-01T15:37:16+00:00",
+   "ingested": "2026-12-01T15:38:23.183128+00:00",
+   "headline": "Lockheed CEO: The US Defence budget does not meet threat escalation.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9874772,
    "ts": "2026-12-01T15:13:25+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-11-27T21:18:19+00:00",
    "ingested": "2026-11-27T21:52:29.612027+00:00",
    "headline": "S&P: France outlook cut to negative on budget consolidation risks; 'A+/A-1' ratings confirmed",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871029,
-   "ts": "2026-11-27T21:18:17+00:00",
-   "ingested": "2026-11-27T21:52:29.612037+00:00",
-   "headline": "S&P revises France outlook to negative, affirms A+/A-1 ratings",
    "channel": "rss",
    "source": "financialjuice"
   }
