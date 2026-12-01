@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-01T15:13:23.198439+00:00",
+ "updated": "2026-12-01T15:15:03.163539+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9874772,
+   "ts": "2026-12-01T15:13:25+00:00",
+   "ingested": "2026-12-01T15:15:03.163099+00:00",
+   "headline": "Coinbase: What Anthropic\u2019s Quantum research means for crypto is findings do not affect Bitcoin or Ethereum signatures $ANT",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9874771,
    "ts": "2026-12-01T15:12:19+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-11-27T21:18:17+00:00",
    "ingested": "2026-11-27T21:52:29.612037+00:00",
    "headline": "S&P revises France outlook to negative, affirms A+/A-1 ratings",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871023,
-   "ts": "2026-11-27T21:14:55+00:00",
-   "ingested": "2026-11-27T21:52:29.612048+00:00",
-   "headline": "S&P: France's real GDP growth is likely to remain subdued in 2027 after two consecutive years of weak economic performance.",
    "channel": "rss",
    "source": "financialjuice"
   }
