@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-01T14:58:23.143036+00:00",
+ "updated": "2026-12-01T15:00:05.951474+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9874739,
+   "ts": "2026-12-01T14:59:26+00:00",
+   "ingested": "2026-12-01T15:00:05.951048+00:00",
+   "headline": "NVIDIA CFO: The company absorbed some supply cost increases and passed some on to customers through pricing. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9874737,
    "ts": "2026-12-01T14:58:10+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-11-27T16:57:29+00:00",
    "ingested": "2026-11-27T16:59:04.111128+00:00",
    "headline": "US Military: military aircraft launched precision munitions that struck the stern of Palau-flagged M/V Pacific Archer.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870842,
-   "ts": "2026-11-27T16:44:22+00:00",
-   "ingested": "2026-11-27T16:45:44.121408+00:00",
-   "headline": "Russia's Foreign Ministry: Russia reserves the right to take retaliatory measures against Latvia - RIA News.",
    "channel": "rss",
    "source": "financialjuice"
   }
