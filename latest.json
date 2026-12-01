@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-01T00:30:25.657321+00:00",
+ "updated": "2026-12-01T00:35:55.661225+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9873627,
+   "ts": "2026-12-01T00:30:26+00:00",
+   "ingested": "2026-12-01T00:35:55.660812+00:00",
+   "headline": "Australian Private House Approvals Actual -2.5% (Forecast -, Previous -5.3%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9873626,
+   "ts": "2026-12-01T00:30:26+00:00",
+   "ingested": "2026-12-01T00:35:55.660825+00:00",
+   "headline": "Australian Current Account Balance Actual -37.7B (Forecast -, Previous -27.2B)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9873634,
    "ts": "2026-12-01T00:30:11+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-11-26T11:49:05+00:00",
    "ingested": "2026-11-26T11:50:45.733452+00:00",
    "headline": "BoE's Braddick: AI bubble risks are a very live part of our approach to supervision, and portfolio management has improved",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9869316,
-   "ts": "2026-11-26T11:35:11+00:00",
-   "ingested": "2026-11-26T11:35:45.704138+00:00",
-   "headline": "BoE Gov. Bailey: We cannot forget about the risks of quantum computing that are coming down the track while we focus on AI risks",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9869303,
-   "ts": "2026-11-26T11:31:05+00:00",
-   "ingested": "2026-11-26T11:32:15.805538+00:00",
-   "headline": "BoE Breeden: We think UK households can absorb increased interest rates",
    "channel": "rss",
    "source": "financialjuice"
   }
