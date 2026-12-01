@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-01T13:27:23.132626+00:00",
+ "updated": "2026-12-01T13:29:03.110684+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9874548,
+   "ts": "2026-12-01T13:27:39+00:00",
+   "ingested": "2026-12-01T13:29:03.110186+00:00",
+   "headline": "BoE's Breeden: Much less clear that monetary policy is weighing on business activity",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9874547,
+   "ts": "2026-12-01T13:27:26+00:00",
+   "ingested": "2026-12-01T13:29:03.110210+00:00",
+   "headline": "BoE Breeden: It is really clear that mortgage market and housing market is suffering, monetary policy weighing there.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9874546,
    "ts": "2026-12-01T13:26:57+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-11-27T08:55:20+00:00",
    "ingested": "2026-11-27T12:57:14.096848+00:00",
    "headline": "German Unemployment Total NSA Actual 2.936M (Forecast -, Previous 2.955M)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870323,
-   "ts": "2026-11-27T08:55:20+00:00",
-   "ingested": "2026-11-27T12:57:14.096859+00:00",
-   "headline": "German Unemployment Total SA Actual 3.025M (Forecast -, Previous 3.016M)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870322,
-   "ts": "2026-11-27T08:55:01+00:00",
-   "ingested": "2026-11-27T08:55:49.469184+00:00",
-   "headline": "German Unemployment Change SA Actual 9k (Forecast 4.5k, Previous 4k)",
    "channel": "rss",
    "source": "financialjuice"
   }
