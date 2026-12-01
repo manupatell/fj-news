@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-01T14:51:43.215586+00:00",
+ "updated": "2026-12-01T14:53:23.141017+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9874730,
+   "ts": "2026-12-01T14:51:54+00:00",
+   "ingested": "2026-12-01T14:53:23.140565+00:00",
+   "headline": "Iraqi Prime Minister discusses with Trump developments in Iraq and the region and ongoing political developments in his country - Iraqi State News Agency.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9874729,
    "ts": "2026-12-01T14:50:38+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-11-27T15:17:46+00:00",
    "ingested": "2026-11-27T15:19:04.080918+00:00",
    "headline": "Crypto Fear & Greed Index: 12/100 - Extreme Fear",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870748,
-   "ts": "2026-11-27T15:03:41+00:00",
-   "ingested": "2026-11-27T15:04:04.102918+00:00",
-   "headline": "Ukraine's FM: Oil could only be part of a bigger energy ceasefire deal.",
    "channel": "rss",
    "source": "financialjuice"
   }
