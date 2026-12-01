@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-01T13:30:03.185777+00:00",
+ "updated": "2026-12-01T13:33:23.134649+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9874581,
+   "ts": "2026-12-01T13:32:41+00:00",
+   "ingested": "2026-12-01T13:33:23.134097+00:00",
+   "headline": "BoE's Breeden: Sectors driving investment are linked to AI",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9874579,
+   "ts": "2026-12-01T13:32:30+00:00",
+   "ingested": "2026-12-01T13:33:23.134124+00:00",
+   "headline": "ECB's Buch: Sudden repricing in financial markets, limited fiscal policy space to buffer shocks and higher financing costs could lead to an amplification of shocks in the financial system.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9874576,
+   "ts": "2026-12-01T13:32:22+00:00",
+   "ingested": "2026-12-01T13:33:23.134150+00:00",
+   "headline": "ECB's Buch: Effects of shocks on banks\u2019 balance sheets can emerge with a considerable lag.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9874549,
    "ts": "2026-12-01T13:29:35+00:00",
@@ -3975,30 +3999,6 @@
    "ts": "2026-11-27T09:00:58+00:00",
    "ingested": "2026-11-27T12:57:14.096802+00:00",
    "headline": "Italian Industrial Sales MoM Actual 3.0% (Forecast -, Previous -0.9%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870330,
-   "ts": "2026-11-27T09:00:58+00:00",
-   "ingested": "2026-11-27T12:57:14.096813+00:00",
-   "headline": "ECB Survey: Expectations for nominal income growth over the next 12 months declined.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870329,
-   "ts": "2026-11-27T09:00:47+00:00",
-   "ingested": "2026-11-27T12:57:14.096824+00:00",
-   "headline": "ECB Survey: Expectations 3-yrs ahead up slightly, 5-yrs ahead unchanged.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870327,
-   "ts": "2026-11-27T09:00:39+00:00",
-   "ingested": "2026-11-27T12:57:14.096838+00:00",
-   "headline": "ECB Survey: Inflation expectations 1-yr ahead rise to 3.5% in October from 3.1% in September; perceived inflation also up sharply.",
    "channel": "rss",
    "source": "financialjuice"
   }
