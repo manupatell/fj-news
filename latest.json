@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-01T02:17:05.695869+00:00",
+ "updated": "2026-12-01T02:18:45.662899+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9873785,
+   "ts": "2026-12-01T02:17:45+00:00",
+   "ingested": "2026-12-01T02:18:45.662613+00:00",
+   "headline": "Microsoft on Outlook issue in US: service restored to healthy state and problem resolved",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9873687,
    "ts": "2026-12-01T01:45:03+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-11-26T12:32:45+00:00",
    "ingested": "2026-11-26T12:34:05.719917+00:00",
    "headline": "ECB: The argument was made that although second-round effects had not emerged yet, monetary policy needed to act to pre-empt them.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9869391,
-   "ts": "2026-11-26T12:32:38+00:00",
-   "ingested": "2026-11-26T12:34:05.719934+00:00",
-   "headline": "ECB: A hike at the current meeting would simply frontload the necessary monetary policy tightening.",
    "channel": "rss",
    "source": "financialjuice"
   }
