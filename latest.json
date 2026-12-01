@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-01T14:55:03.176311+00:00",
+ "updated": "2026-12-01T14:56:43.151008+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9874734,
+   "ts": "2026-12-01T14:56:06+00:00",
+   "ingested": "2026-12-01T14:56:43.150553+00:00",
+   "headline": "NVIDIA CFO: Higher cost of capital is forcing NeoCloud customers to reassess long-term expansion plans.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9874733,
+   "ts": "2026-12-01T14:55:57+00:00",
+   "ingested": "2026-12-01T14:56:43.150579+00:00",
+   "headline": "Nvidia CFO: US data-center power availability largely on track for 2027, with some capacity in place for early 2028, but further work needed $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9874732,
    "ts": "2026-12-01T14:54:22+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-11-27T16:07:47+00:00",
    "ingested": "2026-11-27T16:09:04.098556+00:00",
    "headline": "Russian Foreign Ministry: Latvia has made its airspace available for transit of Ukrainian drones intended for carrying out attacks against Russian targets.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870806,
-   "ts": "2026-11-27T16:00:20+00:00",
-   "ingested": "2026-11-27T16:05:44.108501+00:00",
-   "headline": "Canadian Budget Balance Actual -5.14B (Forecast -, Previous -0.22B)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870768,
-   "ts": "2026-11-27T15:27:13+00:00",
-   "ingested": "2026-11-27T15:29:04.087802+00:00",
-   "headline": "Putin will hold a meeting on the development of the Navy's multi-purpose nuclear submarine group today in Severodvinsk - RIA News",
    "channel": "rss",
    "source": "financialjuice"
   }
