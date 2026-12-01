@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-01T14:45:03.145213+00:00",
+ "updated": "2026-12-01T14:46:43.204029+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9874696,
+   "ts": "2026-12-01T14:45:09+00:00",
+   "ingested": "2026-12-01T14:46:43.203547+00:00",
+   "headline": "Nvidia CFO: New US export controls have not changed its growth forecast for next fiscal year, with demand still exceeding supply. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9874695,
+   "ts": "2026-12-01T14:45:00+00:00",
+   "ingested": "2026-12-01T14:46:43.203570+00:00",
+   "headline": "US S&P Manufacturing PMI Final Actual 53.8 (Forecast 54.5, Previous 54.5)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9874694,
    "ts": "2026-12-01T14:44:07+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-11-27T15:03:02+00:00",
    "ingested": "2026-11-27T15:04:04.102950+00:00",
    "headline": "Ukraine's FM: Ukraine Submitted Black Sea ceasefire for food export offer to international allies.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870730,
-   "ts": "2026-11-27T15:01:10+00:00",
-   "ingested": "2026-11-27T15:02:24.111890+00:00",
-   "headline": "Iran's IRGC Aerospace Force Commander Mousavi: The enemy should expect action in the air and at sea.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870684,
-   "ts": "2026-11-27T14:07:02+00:00",
-   "ingested": "2026-11-27T14:07:24.094657+00:00",
-   "headline": "Goldman Sachs on EUR/USD - FJElite",
    "channel": "rss",
    "source": "financialjuice"
   }
