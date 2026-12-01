@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-01T15:38:23.183791+00:00",
+ "updated": "2026-12-01T15:40:03.194623+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9874809,
+   "ts": "2026-12-01T15:39:40+00:00",
+   "ingested": "2026-12-01T15:40:03.194097+00:00",
+   "headline": "Iran's Parliament Speaker Ghalibaf: We must remove the US dollar from our trade cycle. Issuing foreign currency bonds is one of the capacities that we can utilize.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9874808,
    "ts": "2026-12-01T15:37:16+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-11-27T21:20:02+00:00",
    "ingested": "2026-11-27T21:52:29.612014+00:00",
    "headline": "France Fin. Min. Lescure: S&P says it is urgent to secure the budget.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871030,
-   "ts": "2026-11-27T21:18:19+00:00",
-   "ingested": "2026-11-27T21:52:29.612027+00:00",
-   "headline": "S&P: France outlook cut to negative on budget consolidation risks; 'A+/A-1' ratings confirmed",
    "channel": "rss",
    "source": "financialjuice"
   }
