@@ -27500,3 +27500,4 @@
 {"guid": 9876303, "ts": "2026-12-02T13:02:24+00:00", "ingested": "2026-12-02T13:02:42.503393+00:00", "headline": "Secured Overnight Financing Rate 4.02% December 1 vs 4.03% November 30", "channel": "rss", "source": "financialjuice"}
 {"guid": 9876316, "ts": "2026-12-02T13:15:00+00:00", "ingested": "2026-12-02T13:16:02.498168+00:00", "headline": "US ADP Employment Change Actual 76k (Forecast 80k, Previous 86k, Revised 67K)", "channel": "rss", "source": "financialjuice"}
 {"guid": 9876326, "ts": "2026-12-02T13:15:36+00:00", "ingested": "2026-12-02T13:16:02.498152+00:00", "headline": "UKMTO gets report of incident involving LNG tanker in Hormuz", "channel": "rss", "source": "financialjuice"}
+{"guid": 9876327, "ts": "2026-12-02T13:15:57+00:00", "ingested": "2026-12-02T13:17:42.496373+00:00", "headline": "UKMTO: LNG tanker struck by unknown projectile while on outbound transit of the Strait of Hormuz.", "channel": "rss", "source": "financialjuice"}
