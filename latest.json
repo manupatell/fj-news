@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-02T09:36:02.447511+00:00",
+ "updated": "2026-12-02T09:46:02.444287+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9876041,
+   "ts": "2026-12-02T09:45:47+00:00",
+   "ingested": "2026-12-02T09:46:02.443860+00:00",
+   "headline": "JPMorgan: Energy - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9876018,
    "ts": "2026-12-02T09:25:03+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-11-30T04:58:19+00:00",
    "ingested": "2026-11-30T04:59:42.298494+00:00",
    "headline": "BoJ governor Ueda: sharp drop in fund demand as rates rise suggests tightening financial conditions",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872193,
-   "ts": "2026-11-30T04:57:16+00:00",
-   "ingested": "2026-11-30T04:58:02.330069+00:00",
-   "headline": "BoJ Governor Ueda: immediate risk of core inflation, inflation expectations rising sharply not high",
    "channel": "rss",
    "source": "financialjuice"
   }
