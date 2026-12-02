@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-02T13:37:42.513529+00:00",
+ "updated": "2026-12-02T13:41:02.494299+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9876371,
+   "ts": "2026-12-02T13:39:50+00:00",
+   "ingested": "2026-12-02T13:41:02.493849+00:00",
+   "headline": "Nvidia General Counsel Teter arrives on Capitol Hill. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9876370,
    "ts": "2026-12-02T13:36:06+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-11-30T11:07:59+00:00",
    "ingested": "2026-11-30T11:13:10.788738+00:00",
    "headline": "Italian PPI YoY Actual 16.0% (Forecast -, Previous 13.8%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872614,
-   "ts": "2026-11-30T11:07:59+00:00",
-   "ingested": "2026-11-30T11:13:10.788759+00:00",
-   "headline": "Italian PPI MoM Actual 1.6% (Forecast -, Previous 2.9%)",
    "channel": "rss",
    "source": "financialjuice"
   }
