@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-02T09:46:02.444287+00:00",
+ "updated": "2026-12-02T09:52:42.433860+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9876056,
+   "ts": "2026-12-02T09:52:26+00:00",
+   "ingested": "2026-12-02T09:52:42.433334+00:00",
+   "headline": "ING: Oil - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9876041,
    "ts": "2026-12-02T09:45:47+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-11-30T04:59:37+00:00",
    "ingested": "2026-11-30T05:01:22.299456+00:00",
    "headline": "BoJ governor Ueda: next year's wage talks likely to lead to increases similar to this year",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872194,
-   "ts": "2026-11-30T04:58:19+00:00",
-   "ingested": "2026-11-30T04:59:42.298494+00:00",
-   "headline": "BoJ governor Ueda: sharp drop in fund demand as rates rise suggests tightening financial conditions",
    "channel": "rss",
    "source": "financialjuice"
   }
