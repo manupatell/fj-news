@@ -27464,3 +27464,4 @@
 {"guid": 9876018, "ts": "2026-12-02T09:25:03+00:00", "ingested": "2026-12-02T09:26:02.436827+00:00", "headline": "Europe Sentiment: Huang Investigation Continues - FJElite", "channel": "rss", "source": "financialjuice"}
 {"guid": 9876041, "ts": "2026-12-02T09:45:47+00:00", "ingested": "2026-12-02T09:46:02.443860+00:00", "headline": "JPMorgan: Energy - FJElite", "channel": "rss", "source": "financialjuice"}
 {"guid": 9876056, "ts": "2026-12-02T09:52:26+00:00", "ingested": "2026-12-02T09:52:42.433334+00:00", "headline": "ING: Oil - FJElite", "channel": "rss", "source": "financialjuice"}
+{"guid": 9876057, "ts": "2026-12-02T10:00:01+00:00", "ingested": "2026-12-02T10:01:02.429084+00:00", "headline": "Eurozone Unemployment Rate Actual 6.6% (Forecast 6.5%, Previous 6.5%)", "channel": "rss", "source": "financialjuice"}
