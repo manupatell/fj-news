@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-02T12:22:42.475629+00:00",
+ "updated": "2026-12-02T12:24:22.484661+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9876259,
+   "ts": "2026-12-02T12:22:35+00:00",
+   "ingested": "2026-12-02T12:24:22.484191+00:00",
+   "headline": "Fed will hike Fed funds rate on December 9 to 4.00%-4.25%, said all 93 economists.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9876258,
    "ts": "2026-12-02T12:22:20+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-11-30T09:30:09+00:00",
    "ingested": "2026-11-30T09:31:30.920098+00:00",
    "headline": "UK Mortgage Lending Actual 3.987B (Forecast 3.45B, Previous 3.866B)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872505,
-   "ts": "2026-11-30T09:30:08+00:00",
-   "ingested": "2026-11-30T09:31:30.920118+00:00",
-   "headline": "BoE Consumer Credit Actual 1.917B (Forecast 2B, Previous 1.914B)",
    "channel": "rss",
    "source": "financialjuice"
   }
