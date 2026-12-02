@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-02T10:39:22.443648+00:00",
+ "updated": "2026-12-02T10:41:02.444792+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9876113,
+   "ts": "2026-12-02T10:40:42+00:00",
+   "ingested": "2026-12-02T10:41:02.444226+00:00",
+   "headline": "BoE's Mann: Expectations depend on BoE acting, not just talking",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9876112,
+   "ts": "2026-12-02T10:40:30+00:00",
+   "ingested": "2026-12-02T10:41:02.444243+00:00",
+   "headline": "US Secretary of State Rubio: Nvidia told the US government they will be 'fully cooperative'. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9876111,
+   "ts": "2026-12-02T10:39:58+00:00",
+   "ingested": "2026-12-02T10:41:02.444255+00:00",
+   "headline": "US Secretary of State Rubio: Core issue on Nvidia is national security & chip exports $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9876110,
+   "ts": "2026-12-02T10:39:44+00:00",
+   "ingested": "2026-12-02T10:41:02.444270+00:00",
+   "headline": "US Secretary of State Rubio: Trump 'not desperate\u2019 to have a meeting with Kim",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9876109,
    "ts": "2026-12-02T10:38:36+00:00",
@@ -3967,38 +3999,6 @@
    "ts": "2026-11-30T07:00:29+00:00",
    "ingested": "2026-11-30T08:51:30.828619+00:00",
    "headline": "German Import Prices YoY Actual 12.2% (Forecast 11.7%, Previous 10.4%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872329,
-   "ts": "2026-11-30T07:00:04+00:00",
-   "ingested": "2026-11-30T08:51:30.828633+00:00",
-   "headline": "German Real Retail Sales MoM Actual 0.5% (Forecast 1.5%, Previous -2.0%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872327,
-   "ts": "2026-11-30T07:00:04+00:00",
-   "ingested": "2026-11-30T08:51:30.828647+00:00",
-   "headline": "German Imports Prices MoM Actual 1.8% (Forecast 1.4%, Previous 2.1%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872326,
-   "ts": "2026-11-30T06:58:06+00:00",
-   "ingested": "2026-11-30T08:51:30.828666+00:00",
-   "headline": "Iraq's Deputy PM for Energy Affairs: Talks with OPEC are ongoing to raise Iraq's oil production quota to 5.9 million barrels per day.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872269,
-   "ts": "2026-11-30T06:11:33+00:00",
-   "ingested": "2026-11-30T08:51:30.828736+00:00",
-   "headline": "Japanese Housing Starts YoY Actual -10.0% (Forecast -6.65%, Previous -2.7%)",
    "channel": "rss",
    "source": "financialjuice"
   }
