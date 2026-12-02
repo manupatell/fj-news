@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-02T09:06:02.417346+00:00",
+ "updated": "2026-12-02T09:12:42.414793+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9876000,
+   "ts": "2026-12-02T09:11:50+00:00",
+   "ingested": "2026-12-02T09:12:42.414309+00:00",
+   "headline": "Hungary PM Magyar: Hungarian state should hold majority stake in MBH bank - Forbes interview",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9875999,
+   "ts": "2026-12-02T09:11:42+00:00",
+   "ingested": "2026-12-02T09:12:42.414327+00:00",
+   "headline": "Spain October motor fuel consumption drops 2.8% y/y, down 0.8% from September: cores flash estimate",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9875978,
    "ts": "2026-12-02T09:00:29+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-11-30T04:55:28+00:00",
    "ingested": "2026-11-30T04:56:22.357902+00:00",
    "headline": "BoJ Governor Ueda: headline consumer inflation likely to keep rising, potentially impacting underlying inflation and inflation expectations",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872191,
-   "ts": "2026-11-30T04:53:55+00:00",
-   "ingested": "2026-11-30T04:54:42.298331+00:00",
-   "headline": "BoJ Governor Ueda: we cannot ease vigilance against rising price risks",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872190,
-   "ts": "2026-11-30T04:53:48+00:00",
-   "ingested": "2026-11-30T04:54:42.298378+00:00",
-   "headline": "BoJ Governor Ueda: data since previous meeting in October show inflation roughly in line with forecast",
    "channel": "rss",
    "source": "financialjuice"
   }
