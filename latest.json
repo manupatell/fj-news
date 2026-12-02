@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-02T13:59:22.501757+00:00",
+ "updated": "2026-12-02T14:01:02.514842+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9876404,
+   "ts": "2026-12-02T14:00:42+00:00",
+   "ingested": "2026-12-02T14:01:02.514320+00:00",
+   "headline": "Mast confirms Huang said Nvidia chips were smuggled to China. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9876396,
+   "ts": "2026-12-02T14:00:21+00:00",
+   "ingested": "2026-12-02T14:01:02.514338+00:00",
+   "headline": "Poll: Canadian Dollar forecast to strengthen 4.2% to C$1.37 per US Dollar in 12 months (vs C$1.37 in November poll)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9876395,
+   "ts": "2026-12-02T14:00:05+00:00",
+   "ingested": "2026-12-02T14:01:02.514350+00:00",
+   "headline": "Nvidia CEO Jensen Huang on Capitol Hill again this morning - witness. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9876394,
+   "ts": "2026-12-02T13:59:49+00:00",
+   "ingested": "2026-12-02T14:01:02.514361+00:00",
+   "headline": "Effective Fed Funds Rate 3.89% December 1 vs 3.89% November 30.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9876392,
    "ts": "2026-12-02T13:57:40+00:00",
@@ -3967,38 +3999,6 @@
    "ts": "2026-11-30T13:00:03+00:00",
    "ingested": "2026-11-30T13:01:30.815595+00:00",
    "headline": "German CPI YoY Prelim  Actual 2.6% (Forecast 2.7%, Previous 2.80%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872759,
-   "ts": "2026-11-30T13:00:03+00:00",
-   "ingested": "2026-11-30T13:01:30.815618+00:00",
-   "headline": "German CPI MoM Prelim  Actual -0.5% (Forecast -0.3%, Previous -0.20%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872758,
-   "ts": "2026-11-30T13:00:02+00:00",
-   "ingested": "2026-11-30T13:01:30.815635+00:00",
-   "headline": "German HICP YoY Prelim  Actual 2.7% (Forecast 2.7%, Previous 2.80%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872757,
-   "ts": "2026-11-30T13:00:02+00:00",
-   "ingested": "2026-11-30T13:01:30.815650+00:00",
-   "headline": "German HICP MoM Prelim  Actual -0.6% (Forecast -0.5%, Previous -0.10%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872756,
-   "ts": "2026-11-30T12:59:44+00:00",
-   "ingested": "2026-11-30T13:01:30.815665+00:00",
-   "headline": "Secured Overnight Financing Rate 3.98% Nov. 27 vs 3.95% Nov. 25",
    "channel": "rss",
    "source": "financialjuice"
   }
