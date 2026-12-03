@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-03T12:04:48.527609+00:00",
+ "updated": "2026-12-03T12:06:28.521904+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9878064,
+   "ts": "2026-12-03T12:05:28+00:00",
+   "ingested": "2026-12-03T12:06:28.521442+00:00",
+   "headline": "Fitch on Greater China: Semiconductor orders continue to rise, pointing to a strong start for exports in 2027",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9878063,
    "ts": "2026-12-03T12:04:03+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-11-30T19:15:43+00:00",
    "ingested": "2026-11-30T22:01:55.674043+00:00",
    "headline": "Russian cargo ship Baltic Leader last tracked about 180 km off Egyptian coast on November 11th, European security source - two maritime sources",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9873279,
-   "ts": "2026-11-30T19:15:00+00:00",
-   "ingested": "2026-11-30T22:01:55.674053+00:00",
-   "headline": "Russian cargo ship Baltic Leader, likely struck by small attack craft and drones of unknown origin, likely sank - Three Sources",
    "channel": "rss",
    "source": "financialjuice"
   }
