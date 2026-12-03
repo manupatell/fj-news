@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-03T15:26:28.578148+00:00",
+ "updated": "2026-12-03T15:28:08.583761+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9878396,
+   "ts": "2026-12-03T15:27:08+00:00",
+   "ingested": "2026-12-03T15:28:08.583271+00:00",
+   "headline": "Nvidia's CEO Huang: Revenue reporting change was to be helpful to shareholders.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878395,
+   "ts": "2026-12-03T15:26:55+00:00",
+   "ingested": "2026-12-03T15:28:08.583286+00:00",
+   "headline": "Nvidia's CEO Huang: Nvidia to provide info on chips shipped.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878394,
+   "ts": "2026-12-03T15:26:42+00:00",
+   "ingested": "2026-12-03T15:28:08.583298+00:00",
+   "headline": "US Sen. Scott asks NVIDIA for Singapore and Malaysia accounting.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9878392,
    "ts": "2026-12-03T15:25:03+00:00",
@@ -3975,30 +3999,6 @@
    "ts": "2026-12-01T02:49:56+00:00",
    "ingested": "2026-12-01T02:50:25.677636+00:00",
    "headline": "Saudi-led coalition: two missiles fired by Yemen's Houthis towards Riyadh region intercepted and destroyed",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9873785,
-   "ts": "2026-12-01T02:17:45+00:00",
-   "ingested": "2026-12-01T02:18:45.662613+00:00",
-   "headline": "Microsoft on Outlook issue in US: service restored to healthy state and problem resolved",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9873687,
-   "ts": "2026-12-01T01:45:03+00:00",
-   "ingested": "2026-12-01T01:46:25.633550+00:00",
-   "headline": "Ratingdog China general manufacturing PMI at 51.6 in November, forecast 51.5",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9873686,
-   "ts": "2026-12-01T01:45:00+00:00",
-   "ingested": "2026-12-01T01:46:25.633563+00:00",
-   "headline": "Chinese Manufacturing  PMI Actual 51.6 (Forecast 51.4, Previous 52.0)",
    "channel": "rss",
    "source": "financialjuice"
   }
