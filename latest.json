@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-03T13:54:48.561913+00:00",
+ "updated": "2026-12-03T13:59:48.561301+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9878221,
+   "ts": "2026-12-03T13:59:34+00:00",
+   "ingested": "2026-12-03T13:59:48.560823+00:00",
+   "headline": "Effective Fed Funds Rate 3.89% December 2 vs 3.89% December 1",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9878220,
    "ts": "2026-12-03T13:54:08+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-11-30T20:03:45+00:00",
    "ingested": "2026-11-30T22:01:55.673921+00:00",
    "headline": "US Advisory: China used rules to block cooperation with the EU probes of NuTech and JD.com.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9873348,
-   "ts": "2026-11-30T20:03:14+00:00",
-   "ingested": "2026-11-30T22:01:55.673928+00:00",
-   "headline": "US Advisory: China measures threaten foreign ownership of physical and intellectual property.",
    "channel": "rss",
    "source": "financialjuice"
   }
