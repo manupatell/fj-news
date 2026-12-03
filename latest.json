@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-03T15:51:28.618735+00:00",
+ "updated": "2026-12-03T15:53:08.596925+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9878462,
+   "ts": "2026-12-03T15:52:55+00:00",
+   "ingested": "2026-12-03T15:53:08.596460+00:00",
+   "headline": "Lutnick and deputies impeded probes into Nvidia chip smuggling - CBS. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878461,
+   "ts": "2026-12-03T15:52:43+00:00",
+   "ingested": "2026-12-03T15:53:08.596477+00:00",
+   "headline": "Nvidia's CEO Huang: I learned Megaspeed was diverting around 2025.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9878460,
    "ts": "2026-12-03T15:50:31+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-01T07:31:41+00:00",
    "ingested": "2026-12-01T10:55:33.171596+00:00",
    "headline": "Swiss Retail Sales YoY Actual 3.8% (Forecast -, Previous 1.6%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9874061,
-   "ts": "2026-12-01T07:10:00+00:00",
-   "ingested": "2026-12-01T10:55:33.171612+00:00",
-   "headline": "Japan-US defense chiefs\u2019 meeting to be postponed - Kyodo",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9874060,
-   "ts": "2026-12-01T07:02:26+00:00",
-   "ingested": "2026-12-01T10:55:33.171625+00:00",
-   "headline": "Iran claims 2 tankers hit mines off Oman's Khasab, Musandam",
    "channel": "rss",
    "source": "financialjuice"
   }
