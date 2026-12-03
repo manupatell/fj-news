@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-03T15:34:48.576024+00:00",
+ "updated": "2026-12-03T15:38:08.606852+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9878434,
+   "ts": "2026-12-03T15:37:45+00:00",
+   "ingested": "2026-12-03T15:38:08.606358+00:00",
+   "headline": "Nvidia's CEO Huang on Megaspeed: We've done site visits, and found no evidence. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9878432,
    "ts": "2026-12-03T15:33:42+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-01T05:02:18+00:00",
    "ingested": "2026-12-01T10:55:33.171775+00:00",
    "headline": "Nscale\u2019s China AI deals under scrutiny amid new US chip regulations: FT",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9873913,
-   "ts": "2026-12-01T05:00:04+00:00",
-   "ingested": "2026-12-01T10:55:33.171795+00:00",
-   "headline": "South Korea, Japan renew $10 billion currency swap agreement for three years: South Korea's finance ministry",
    "channel": "rss",
    "source": "financialjuice"
   }
