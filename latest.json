@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-03T11:43:08.514005+00:00",
+ "updated": "2026-12-03T11:46:28.521315+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9878021,
+   "ts": "2026-12-03T11:45:31+00:00",
+   "ingested": "2026-12-03T11:46:28.520798+00:00",
+   "headline": "Scott to say national security is still being jeopardized - Politico",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9878019,
    "ts": "2026-12-03T11:42:06+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-11-30T18:51:30+00:00",
    "ingested": "2026-11-30T22:01:55.674075+00:00",
    "headline": "OpenAI: We would rather never build superintelligence than build it in a way that surrenders humanity\u2019s control over its own future",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9873262,
-   "ts": "2026-11-30T18:51:17+00:00",
-   "ingested": "2026-11-30T22:01:55.674083+00:00",
-   "headline": "OpenAI proposes principles, including evolving limits on how smart superintelligence becomes relative to people",
    "channel": "rss",
    "source": "financialjuice"
   }
