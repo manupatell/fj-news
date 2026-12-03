@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-03T15:28:08.583761+00:00",
+ "updated": "2026-12-03T15:29:48.610131+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9878399,
+   "ts": "2026-12-03T15:29:38+00:00",
+   "ingested": "2026-12-03T15:29:48.609664+00:00",
+   "headline": "Nvidia's CEO Huang: We will get to the bottom of potential chip smuggling.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878398,
+   "ts": "2026-12-03T15:29:10+00:00",
+   "ingested": "2026-12-03T15:29:48.609681+00:00",
+   "headline": "Nvidia's CEO Huang: I don't believe Megaspeed diverted chips to China.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878397,
+   "ts": "2026-12-03T15:28:33+00:00",
+   "ingested": "2026-12-03T15:29:48.609693+00:00",
+   "headline": "Nvidia's CEO Huang: Alice Huang called me after being detained.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9878396,
    "ts": "2026-12-03T15:27:08+00:00",
@@ -3975,30 +3999,6 @@
    "ts": "2026-12-01T02:57:06+00:00",
    "ingested": "2026-12-01T02:58:45.986530+00:00",
    "headline": "South Korea unification ministry official: North Korea leader Kim expected to reach Beijing around 3 pm",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9873824,
-   "ts": "2026-12-01T02:52:44+00:00",
-   "ingested": "2026-12-01T02:53:45.665536+00:00",
-   "headline": "Saudi-led coalition: efforts to target civilians will be met firmly",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9873823,
-   "ts": "2026-12-01T02:50:38+00:00",
-   "ingested": "2026-12-01T02:52:05.678928+00:00",
-   "headline": "Saudi-led coalition: intercepts and destroys six drones targeting eastern region",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9873822,
-   "ts": "2026-12-01T02:49:56+00:00",
-   "ingested": "2026-12-01T02:50:25.677636+00:00",
-   "headline": "Saudi-led coalition: two missiles fired by Yemen's Houthis towards Riyadh region intercepted and destroyed",
    "channel": "rss",
    "source": "financialjuice"
   }
