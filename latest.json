@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-03T14:58:08.573446+00:00",
+ "updated": "2026-12-03T14:59:48.570326+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9878324,
+   "ts": "2026-12-03T14:59:21+00:00",
+   "ingested": "2026-12-03T14:59:48.569853+00:00",
+   "headline": "Binance conducts comprehensive review of cryptographic dependencies - Blog.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9878323,
    "ts": "2026-12-03T14:57:56+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-01T00:00:02+00:00",
    "ingested": "2026-12-01T00:00:25.669423+00:00",
    "headline": "S. Korea Nov Trade Surplus at provisional $48.61 billion vs $42.65 billion in Oct",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9873589,
-   "ts": "2026-12-01T00:00:01+00:00",
-   "ingested": "2026-12-01T00:00:25.669431+00:00",
-   "headline": "S. Korean Exports Prelim Actual 100.2% (Forecast 99.4%, Previous 93.9%)",
    "channel": "rss",
    "source": "financialjuice"
   }
