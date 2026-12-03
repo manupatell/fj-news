@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-03T14:34:48.571334+00:00",
+ "updated": "2026-12-03T14:36:28.568240+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9878296,
+   "ts": "2026-12-03T14:35:34+00:00",
+   "ingested": "2026-12-03T14:36:28.567720+00:00",
+   "headline": "BoE's Greene: Letting markets do the work is no strategy.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878295,
+   "ts": "2026-12-03T14:35:23+00:00",
+   "ingested": "2026-12-03T14:36:28.567737+00:00",
+   "headline": "Japan Finance Minister Katayama held an online meeting with US Treasury Secretary Bessent.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9878294,
    "ts": "2026-12-03T14:33:16+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-11-30T23:06:23+00:00",
    "ingested": "2026-11-30T23:07:45.607634+00:00",
    "headline": "Anthropic releases theoretical lattice cryptography papers: results lack practical impact on current security systems",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9873527,
-   "ts": "2026-11-30T23:05:11+00:00",
-   "ingested": "2026-11-30T23:06:05.588447+00:00",
-   "headline": "Anthropic: publishes theoretical studies on lattice cryptography",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9873526,
-   "ts": "2026-11-30T23:05:11+00:00",
-   "ingested": "2026-11-30T23:06:05.588460+00:00",
-   "headline": "Lts lack practical, real-world impact on current security systems",
    "channel": "rss",
    "source": "financialjuice"
   }
