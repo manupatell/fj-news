@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-03T15:21:28.573765+00:00",
+ "updated": "2026-12-03T15:23:08.569903+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9878390,
+   "ts": "2026-12-03T15:22:52+00:00",
+   "ingested": "2026-12-03T15:23:08.569466+00:00",
+   "headline": "US Sen. Scott: Lutnick has agreed to testify in open session.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878389,
+   "ts": "2026-12-03T15:22:30+00:00",
+   "ingested": "2026-12-03T15:23:08.569482+00:00",
+   "headline": "Senator Tillis requests to subpoena Commerce Secretary Lutnick ahead of the December 17th hearing.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9878388,
    "ts": "2026-12-03T15:19:44+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-01T01:39:48+00:00",
    "ingested": "2026-12-01T01:41:25.660812+00:00",
    "headline": "Microsoft: some users in the US might experience mail flow delays in Outlook",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9873672,
-   "ts": "2026-12-01T01:26:31+00:00",
-   "ingested": "2026-12-01T01:28:05.685988+00:00",
-   "headline": "Canadian government: unauthorized activity detected in networks over past several weeks appears linked to cyber threat",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9873671,
-   "ts": "2026-12-01T01:24:51+00:00",
-   "ingested": "2026-12-01T01:26:25.678795+00:00",
-   "headline": "China central bank injects record amount through daily overnight reverse repos - source calculation",
    "channel": "rss",
    "source": "financialjuice"
   }
