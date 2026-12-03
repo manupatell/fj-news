@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-03T16:14:48.589400+00:00",
+ "updated": "2026-12-03T16:16:28.598848+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9878489,
+   "ts": "2026-12-03T16:15:25+00:00",
+   "ingested": "2026-12-03T16:16:28.598423+00:00",
+   "headline": "Fed bids for 4-week bills total $10.3 bln.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9878485,
    "ts": "2026-12-03T16:13:57+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-01T08:23:05+00:00",
    "ingested": "2026-12-01T10:55:33.171413+00:00",
    "headline": "RBA's Gov. Bullock: Slow demand growth implies the unemployment rate will rise",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9874151,
-   "ts": "2026-12-01T08:22:51+00:00",
-   "ingested": "2026-12-01T10:55:33.171427+00:00",
-   "headline": "RBA's Gov. Bullock: Unemployment is still not historically high",
    "channel": "rss",
    "source": "financialjuice"
   }
