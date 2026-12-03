@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-03T15:08:08.610429+00:00",
+ "updated": "2026-12-03T15:16:28.599663+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9878364,
+   "ts": "2026-12-03T15:15:50+00:00",
+   "ingested": "2026-12-03T15:16:28.599234+00:00",
+   "headline": "Nvidia's CEO Huang: The US is best served when global AI is built on US tech. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9878360,
    "ts": "2026-12-03T15:07:38+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-01T00:30:11+00:00",
    "ingested": "2026-12-01T00:30:25.656843+00:00",
    "headline": "Australia Oct building approvals fall 1.1% m/m, seasonally adjusted",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9873632,
-   "ts": "2026-12-01T00:30:11+00:00",
-   "ingested": "2026-12-01T00:30:25.656853+00:00",
-   "headline": "Australia Q3 current account deficit A$37.7 billion, seasonally adjusted (Poll: deficit A$24.9 billion)",
    "channel": "rss",
    "source": "financialjuice"
   }
