@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-03T15:39:48.584404+00:00",
+ "updated": "2026-12-03T15:41:28.580440+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9878439,
+   "ts": "2026-12-03T15:41:18+00:00",
+   "ingested": "2026-12-03T15:41:28.579946+00:00",
+   "headline": "Huang: Doing our best to impose chip tracking on customers. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878438,
+   "ts": "2026-12-03T15:41:09+00:00",
+   "ingested": "2026-12-03T15:41:28.579961+00:00",
+   "headline": "Fear and Greed Index: 47/100 = Neutral",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878437,
+   "ts": "2026-12-03T15:40:09+00:00",
+   "ingested": "2026-12-03T15:41:28.579974+00:00",
+   "headline": "Nvidia's CEO Huang: We know our customers, we know they comply with controls.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878436,
+   "ts": "2026-12-03T15:39:42+00:00",
+   "ingested": "2026-12-03T15:41:28.579989+00:00",
+   "headline": "Nvidia's CEO Huang: I know of an instance related to system maker whose employees worked to divert to China some computer systems with our chips in it.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9878435,
    "ts": "2026-12-03T15:38:06+00:00",
@@ -3967,38 +3999,6 @@
    "ts": "2026-12-01T06:00:02+00:00",
    "ingested": "2026-12-01T10:55:33.171703+00:00",
    "headline": "Netherlands S&P Global November manufacturing PMI at 56.0, up from 55.0 in October",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9873972,
-   "ts": "2026-12-01T06:00:02+00:00",
-   "ingested": "2026-12-01T10:55:33.171718+00:00",
-   "headline": "Russia S&P Global November manufacturing PMI at 48.9 vs 49.9 in October",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9873971,
-   "ts": "2026-12-01T05:59:19+00:00",
-   "ingested": "2026-12-01T10:55:33.171733+00:00",
-   "headline": "Eisenkot, Trump discussed Iran, disarming Hamas, and other matters: Eisenkot's office",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9873970,
-   "ts": "2026-12-01T05:58:42+00:00",
-   "ingested": "2026-12-01T10:55:33.171746+00:00",
-   "headline": "Israel's Eisenkot spoke by phone with Trump: Eisenkot's office",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9873951,
-   "ts": "2026-12-01T05:23:09+00:00",
-   "ingested": "2026-12-01T10:55:33.171760+00:00",
-   "headline": "Russian defence ministry: Russian forces strike cargo ship in Black Sea",
    "channel": "rss",
    "source": "financialjuice"
   }
