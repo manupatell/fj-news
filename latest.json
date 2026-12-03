@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-03T14:29:48.562443+00:00",
+ "updated": "2026-12-03T14:31:28.563316+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9878280,
+   "ts": "2026-12-03T14:31:14+00:00",
+   "ingested": "2026-12-03T14:31:28.562823+00:00",
+   "headline": "BoE's Greene: Lasting peace agreement needed to change view.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878279,
+   "ts": "2026-12-03T14:30:42+00:00",
+   "ingested": "2026-12-03T14:31:28.562838+00:00",
+   "headline": "BoE's Greene: We are behind the curve, need to be more restrictive.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878274,
+   "ts": "2026-12-03T14:29:45+00:00",
+   "ingested": "2026-12-03T14:31:28.562855+00:00",
+   "headline": "BoE\u2019s Greene: I am still not convinced that policy is meaningfully restrictive.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9878273,
    "ts": "2026-12-03T14:28:23+00:00",
@@ -3975,30 +3999,6 @@
    "ts": "2026-11-30T23:04:10+00:00",
    "ingested": "2026-11-30T23:05:05.639964+00:00",
    "headline": "OpenAI tells researchers to avoid cryptography-breaking math - The Information",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9873507,
-   "ts": "2026-11-30T22:43:01+00:00",
-   "ingested": "2026-11-30T22:44:05.638164+00:00",
-   "headline": "S&P Dow Jones Indices: Crypto-mining firms to shift from application software to internet services and infrastructure",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9873506,
-   "ts": "2026-11-30T22:42:05+00:00",
-   "ingested": "2026-11-30T22:42:25.581484+00:00",
-   "headline": "S&P Dow Jones Indices: new sub-industry to be created for foundation model and platform providers in software industry",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9873482,
-   "ts": "2026-11-30T22:09:20+00:00",
-   "ingested": "2026-11-30T22:09:35.584940+00:00",
-   "headline": "Thames Water creditors increase funding package to over \u00a31bn to tackle past failings: Sky News",
    "channel": "rss",
    "source": "financialjuice"
   }
