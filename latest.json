@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-03T15:29:48.610131+00:00",
+ "updated": "2026-12-03T15:31:28.576684+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9878400,
+   "ts": "2026-12-03T15:30:01+00:00",
+   "ingested": "2026-12-03T15:31:28.576273+00:00",
+   "headline": "EIA Natural Gas Change BCF Actual -24B (Forecast -21B, Previous -24B)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9878399,
    "ts": "2026-12-03T15:29:38+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-01T05:00:04+00:00",
    "ingested": "2026-12-01T10:55:33.171811+00:00",
    "headline": "India HSBC and S&P Global November final manufacturing PMI at 55.7, above forecast 55.3",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9873825,
-   "ts": "2026-12-01T02:57:06+00:00",
-   "ingested": "2026-12-01T02:58:45.986530+00:00",
-   "headline": "South Korea unification ministry official: North Korea leader Kim expected to reach Beijing around 3 pm",
    "channel": "rss",
    "source": "financialjuice"
   }
