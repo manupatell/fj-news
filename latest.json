@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-03T15:24:48.575950+00:00",
+ "updated": "2026-12-03T15:26:28.578148+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9878392,
+   "ts": "2026-12-03T15:25:03+00:00",
+   "ingested": "2026-12-03T15:26:28.577727+00:00",
+   "headline": "Nvidia's CEO Huang blames leaks on complex supply chains.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9878391,
    "ts": "2026-12-03T15:24:13+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-01T01:45:00+00:00",
    "ingested": "2026-12-01T01:46:25.633563+00:00",
    "headline": "Chinese Manufacturing  PMI Actual 51.6 (Forecast 51.4, Previous 52.0)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9873685,
-   "ts": "2026-12-01T01:40:54+00:00",
-   "ingested": "2026-12-01T01:41:25.660798+00:00",
-   "headline": "China finance ministry auctions 2-month deposits at 1.35% yield: statement",
    "channel": "rss",
    "source": "financialjuice"
   }
