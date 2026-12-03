@@ -27684,3 +27684,5 @@
 {"guid": 9878330, "ts": "2026-12-03T15:00:33+00:00", "ingested": "2026-12-03T15:03:08.579967+00:00", "headline": "US Factory Orders MoM Actual 1.0% (Forecast 0.4%, Previous 1.8%, Revised 2%)", "channel": "rss", "source": "financialjuice"}
 {"guid": 9878331, "ts": "2026-12-03T15:00:33+00:00", "ingested": "2026-12-03T15:03:08.579954+00:00", "headline": "US Durable Goods Revised Actual 0.2% (Forecast 0.2%, Previous 0.2%)", "channel": "rss", "source": "financialjuice"}
 {"guid": 9878340, "ts": "2026-12-03T15:01:42+00:00", "ingested": "2026-12-03T15:03:08.579938+00:00", "headline": "NVIDIA-backed BaseTen raises $3 billion to help firms run AI. $NVDA", "channel": "rss", "source": "financialjuice"}
+{"guid": 9878358, "ts": "2026-12-03T15:03:00+00:00", "ingested": "2026-12-03T15:04:48.584022+00:00", "headline": "Russia summons ambassadors of France and Britain - Interfax.", "channel": "rss", "source": "financialjuice"}
+{"guid": 9878359, "ts": "2026-12-03T15:04:36+00:00", "ingested": "2026-12-03T15:04:48.584006+00:00", "headline": "US Sen. Scott asks NVIDIA to preserve chip records - Fox Business. $NVDA", "channel": "rss", "source": "financialjuice"}

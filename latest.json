@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-03T15:03:08.580456+00:00",
+ "updated": "2026-12-03T15:04:48.584500+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9878359,
+   "ts": "2026-12-03T15:04:36+00:00",
+   "ingested": "2026-12-03T15:04:48.584006+00:00",
+   "headline": "US Sen. Scott asks NVIDIA to preserve chip records - Fox Business. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878358,
+   "ts": "2026-12-03T15:03:00+00:00",
+   "ingested": "2026-12-03T15:04:48.584022+00:00",
+   "headline": "Russia summons ambassadors of France and Britain - Interfax.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9878340,
    "ts": "2026-12-03T15:01:42+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-01T00:30:11+00:00",
    "ingested": "2026-12-01T00:30:25.656863+00:00",
    "headline": "Australia net exports drag on Q3 GDP by 0.9 percentage points: poll was -0.2 percentage points",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9873630,
-   "ts": "2026-12-01T00:30:03+00:00",
-   "ingested": "2026-12-01T00:30:25.656873+00:00",
-   "headline": "South Korea S&P Global November manufacturing PMI at 52.4 vs 51.3 in October",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9873629,
-   "ts": "2026-12-01T00:30:03+00:00",
-   "ingested": "2026-12-01T00:30:25.656907+00:00",
-   "headline": "Taiwan S&P Global November manufacturing PMI at 55.7 versus 54.9 in October",
    "channel": "rss",
    "source": "financialjuice"
   }
