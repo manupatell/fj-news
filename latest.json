@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-03T16:01:28.589393+00:00",
+ "updated": "2026-12-03T16:03:08.586730+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9878470,
+   "ts": "2026-12-03T16:02:00+00:00",
+   "ingested": "2026-12-03T16:03:08.586301+00:00",
+   "headline": "Nvidia CEO Huang: To my knowledge, there are no ongoing DOJ investigations into Alice Huang and Megaspeed. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9878469,
    "ts": "2026-12-03T16:00:48+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-01T08:03:46+00:00",
    "ingested": "2026-12-01T10:55:33.171531+00:00",
    "headline": "Megaspeed, once controlled by Chinese businesswoman Alice Huang, approved about $13 billion in AI equipment and data-centre contracts - Documents",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9874126,
-   "ts": "2026-12-01T08:03:45+00:00",
-   "ingested": "2026-12-01T10:55:33.171548+00:00",
-   "headline": "More than $10 billion of that total involved Alibaba-owned apex and aivres, a US computer-server company with links to China's Inspur - Documents Show",
    "channel": "rss",
    "source": "financialjuice"
   }
