@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-03T15:53:08.596925+00:00",
+ "updated": "2026-12-03T15:54:48.597365+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9878463,
+   "ts": "2026-12-03T15:54:15+00:00",
+   "ingested": "2026-12-03T15:54:48.596921+00:00",
+   "headline": "Nvidia CEO Huang: Megaspeed didn't want us looking at some of its boxes. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9878462,
    "ts": "2026-12-03T15:52:55+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-01T07:36:01+00:00",
    "ingested": "2026-12-01T10:55:33.171582+00:00",
    "headline": "Eurogroup chief Pierrakakis: We expect the French budget to pass",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9874081,
-   "ts": "2026-12-01T07:31:41+00:00",
-   "ingested": "2026-12-01T10:55:33.171596+00:00",
-   "headline": "Swiss Retail Sales YoY Actual 3.8% (Forecast -, Previous 1.6%)",
    "channel": "rss",
    "source": "financialjuice"
   }
