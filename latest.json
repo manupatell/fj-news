@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-03T15:41:28.580440+00:00",
+ "updated": "2026-12-03T15:48:08.581239+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9878442,
+   "ts": "2026-12-03T15:47:03+00:00",
+   "ingested": "2026-12-03T15:48:08.580679+00:00",
+   "headline": "Nvidia's CEO Huang: Trump never brought up allegations about Alice. I don't believe Alice Huang is a Chinese asset.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9878439,
    "ts": "2026-12-03T15:41:18+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-01T06:13:16+00:00",
    "ingested": "2026-12-01T10:55:33.171687+00:00",
    "headline": "Dutch Retail Sales YoY Actual 3.4% (Forecast -, Previous 3.7%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9873973,
-   "ts": "2026-12-01T06:00:02+00:00",
-   "ingested": "2026-12-01T10:55:33.171703+00:00",
-   "headline": "Netherlands S&P Global November manufacturing PMI at 56.0, up from 55.0 in October",
    "channel": "rss",
    "source": "financialjuice"
   }
