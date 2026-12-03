@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-03T15:16:28.599663+00:00",
+ "updated": "2026-12-03T15:18:08.575686+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9878380,
+   "ts": "2026-12-03T15:17:47+00:00",
+   "ingested": "2026-12-03T15:18:08.575173+00:00",
+   "headline": "Nvidia's CEO Huang: No firm alone can stop smuggling. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878366,
+   "ts": "2026-12-03T15:16:58+00:00",
+   "ingested": "2026-12-03T15:18:08.575190+00:00",
+   "headline": "Nvidia CEO Huang: Nvidia invested in trade compliance\n.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878365,
+   "ts": "2026-12-03T15:16:50+00:00",
+   "ingested": "2026-12-03T15:18:08.575236+00:00",
+   "headline": "Nvidia's CEO Huang: Export compliance is essential to protecting national security. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9878364,
    "ts": "2026-12-03T15:15:50+00:00",
@@ -3975,30 +3999,6 @@
    "ts": "2026-12-01T00:30:26+00:00",
    "ingested": "2026-12-01T00:35:55.660812+00:00",
    "headline": "Australian Private House Approvals Actual -2.5% (Forecast -, Previous -5.3%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9873626,
-   "ts": "2026-12-01T00:30:26+00:00",
-   "ingested": "2026-12-01T00:35:55.660825+00:00",
-   "headline": "Australian Current Account Balance Actual -37.7B (Forecast -, Previous -27.2B)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9873634,
-   "ts": "2026-12-01T00:30:11+00:00",
-   "ingested": "2026-12-01T00:30:25.656830+00:00",
-   "headline": "Australia private sector house approvals drop 2.5% m/m in October, seasonally adjusted",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9873633,
-   "ts": "2026-12-01T00:30:11+00:00",
-   "ingested": "2026-12-01T00:30:25.656843+00:00",
-   "headline": "Australia Oct building approvals fall 1.1% m/m, seasonally adjusted",
    "channel": "rss",
    "source": "financialjuice"
   }
