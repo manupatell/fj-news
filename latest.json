@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-03T16:11:28.592679+00:00",
+ "updated": "2026-12-03T16:13:08.641147+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9878482,
+   "ts": "2026-12-03T16:11:28+00:00",
+   "ingested": "2026-12-03T16:13:08.640668+00:00",
+   "headline": "Yemen's Houthis: Attacked Al-Shagiq power station in Saudi Arabia - Statement",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878481,
+   "ts": "2026-12-03T16:11:24+00:00",
+   "ingested": "2026-12-03T16:13:08.640685+00:00",
+   "headline": "Yemen's Houthis: Attacked pumping station in Saudi East-West oil pipeline - Statement.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9878480,
    "ts": "2026-12-03T16:11:15+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-01T08:18:38+00:00",
    "ingested": "2026-12-01T10:55:33.171470+00:00",
    "headline": "RBA's Gov. Bullock: Big concern that inflation expectations get cemented.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9874147,
-   "ts": "2026-12-01T08:18:34+00:00",
-   "ingested": "2026-12-01T10:55:33.171484+00:00",
-   "headline": "RBA's Gov. Bullock: There is a lot of uncertainty, we have to be agile",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9874129,
-   "ts": "2026-12-01T08:15:27+00:00",
-   "ingested": "2026-12-01T10:55:33.171497+00:00",
-   "headline": "Spanish Manufacturing PMI Actual 52.3 (Forecast 52.5, Previous 52.2)",
    "channel": "rss",
    "source": "financialjuice"
   }
