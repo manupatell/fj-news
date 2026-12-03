@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-03T12:03:08.523576+00:00",
+ "updated": "2026-12-03T12:04:48.527609+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9878063,
+   "ts": "2026-12-03T12:04:03+00:00",
+   "ingested": "2026-12-03T12:04:48.527129+00:00",
+   "headline": "Anthropic announces plans for an applied frontier AI lab in India, focused on public benefit - Statement",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9878047,
    "ts": "2026-12-03T12:01:42+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-11-30T19:15:00+00:00",
    "ingested": "2026-11-30T22:01:55.674053+00:00",
    "headline": "Russian cargo ship Baltic Leader, likely struck by small attack craft and drones of unknown origin, likely sank - Three Sources",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9873264,
-   "ts": "2026-11-30T18:51:40+00:00",
-   "ingested": "2026-11-30T22:01:55.674065+00:00",
-   "headline": "OpenAI: Propose that progress beyond successive capability thresholds should require demonstrating that sufficient safeguards are in place",
    "channel": "rss",
    "source": "financialjuice"
   }
