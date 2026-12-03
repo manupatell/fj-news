@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-03T15:38:08.606852+00:00",
+ "updated": "2026-12-03T15:39:48.584404+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9878435,
+   "ts": "2026-12-03T15:38:06+00:00",
+   "ingested": "2026-12-03T15:39:48.583975+00:00",
+   "headline": "Nvidia's CEO Huang: Megaspeed affiliates are possibly holding companies.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9878434,
    "ts": "2026-12-03T15:37:45+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-01T05:23:09+00:00",
    "ingested": "2026-12-01T10:55:33.171760+00:00",
    "headline": "Russian defence ministry: Russian forces strike cargo ship in Black Sea",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9873916,
-   "ts": "2026-12-01T05:02:18+00:00",
-   "ingested": "2026-12-01T10:55:33.171775+00:00",
-   "headline": "Nscale\u2019s China AI deals under scrutiny amid new US chip regulations: FT",
    "channel": "rss",
    "source": "financialjuice"
   }
