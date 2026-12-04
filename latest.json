@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-04T17:47:21.550083+00:00",
+ "updated": "2026-12-04T17:49:01.564174+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9880582,
+   "ts": "2026-12-04T17:48:08+00:00",
+   "ingested": "2026-12-04T17:49:01.563627+00:00",
+   "headline": "Nvidia's CEO Huang's security clearance was revoked after he resigned - NYT $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9880551,
    "ts": "2026-12-04T17:27:08+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-02T06:00:04+00:00",
    "ingested": "2026-12-02T08:32:42.489394+00:00",
    "headline": "European Investment Bank to deploy new ClimateSet risk tool across nearly all direct lending, EIB executive says",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9875805,
-   "ts": "2026-12-02T06:00:04+00:00",
-   "ingested": "2026-12-02T08:32:42.489405+00:00",
-   "headline": "Climate risks highlighted by EIB tool may result in financing conditions, EIB executive says",
    "channel": "rss",
    "source": "financialjuice"
   }
