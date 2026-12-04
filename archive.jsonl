@@ -27993,3 +27993,7 @@
 {"guid": 9880819, "ts": "2026-12-04T21:07:31+00:00", "ingested": "2026-12-04T21:08:11.647377+00:00", "headline": "Samsung is said to near $15B Modexus deal in data center push", "channel": "rss", "source": "financialjuice"}
 {"guid": 9880820, "ts": "2026-12-04T21:08:40+00:00", "ingested": "2026-12-04T21:09:11.671504+00:00", "headline": "Gold CFTC Positions Week of December 1st - FJElite", "channel": "rss", "source": "financialjuice"}
 {"guid": 9880821, "ts": "2026-12-04T21:09:03+00:00", "ingested": "2026-12-04T21:09:21.622010+00:00", "headline": "Copper CFTC Positions Week of December 1st - FJElite", "channel": "rss", "source": "financialjuice"}
+{"guid": 9880822, "ts": "2026-12-04T21:09:26+00:00", "ingested": "2026-12-04T21:11:01.657058+00:00", "headline": "WTI CFTC Positions Week of December 1st - FJElite", "channel": "rss", "source": "financialjuice"}
+{"guid": 9880823, "ts": "2026-12-04T21:09:51+00:00", "ingested": "2026-12-04T21:11:01.657045+00:00", "headline": "ES CFTC Positions Week of December 1st - FJElite", "channel": "rss", "source": "financialjuice"}
+{"guid": 9880824, "ts": "2026-12-04T21:10:20+00:00", "ingested": "2026-12-04T21:11:01.657031+00:00", "headline": "NQ CFTC Positions Week of December 1st - FJElite", "channel": "rss", "source": "financialjuice"}
+{"guid": 9880825, "ts": "2026-12-04T21:10:45+00:00", "ingested": "2026-12-04T21:11:01.657011+00:00", "headline": "VIX CFTC Positions Week of December 1st - FJElite", "channel": "rss", "source": "financialjuice"}
