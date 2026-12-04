@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-04T20:36:41.594019+00:00",
+ "updated": "2026-12-04T20:41:41.622651+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9880789,
+   "ts": "2026-12-04T20:40:43+00:00",
+   "ingested": "2026-12-04T20:41:41.622168+00:00",
+   "headline": "WH Sr. Adviser Hassett: Think the Fed will raise rates, but they shouldn't",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9880787,
    "ts": "2026-12-04T20:35:48+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-02T11:17:11+00:00",
    "ingested": "2026-12-02T11:17:42.460951+00:00",
    "headline": "ECB's Kocher: ECB is likely to revise higher CPI outlook",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876138,
-   "ts": "2026-12-02T10:57:32+00:00",
-   "ingested": "2026-12-02T10:59:22.445944+00:00",
-   "headline": "US Secretary of State Rubio: Want to see at least a 90-day humanitarian period in Sudan",
    "channel": "rss",
    "source": "financialjuice"
   }
