@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-04T09:31:02.217292+00:00",
+ "updated": "2026-12-04T09:32:42.206036+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9879813,
+   "ts": "2026-12-04T09:31:10+00:00",
+   "ingested": "2026-12-04T09:32:42.205426+00:00",
+   "headline": "Europe Sentiment: Stocks Drop As OpenAI Shows Low Revenue - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9879801,
    "ts": "2026-12-04T09:30:00+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-01T14:50:38+00:00",
    "ingested": "2026-12-01T14:51:43.215098+00:00",
    "headline": "NVIDIA CFO: Cloud providers are replacing Chinese customers.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9874728,
-   "ts": "2026-12-01T14:49:24+00:00",
-   "ingested": "2026-12-01T14:50:03.143557+00:00",
-   "headline": "NVIDIA CFO: Our competitive position hasn't weakened.",
    "channel": "rss",
    "source": "financialjuice"
   }
