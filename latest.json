@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-04T20:56:51.600574+00:00",
+ "updated": "2026-12-04T20:58:51.633232+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9880807,
+   "ts": "2026-12-04T20:57:44+00:00",
+   "ingested": "2026-12-04T20:58:51.632520+00:00",
+   "headline": "Exxon Mobil executives inspected key heavy oil project in Venezuela in which China's CNPC has a stake - sources $XOM",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9880792,
    "ts": "2026-12-04T20:44:52+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-02T12:00:32+00:00",
    "ingested": "2026-12-02T12:06:02.474004+00:00",
    "headline": "US MBA 30-Yr Mortgage Rate Actual 7.28% (Forecast -, Previous 7.38%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876217,
-   "ts": "2026-12-02T12:00:00+00:00",
-   "ingested": "2026-12-02T12:01:02.467412+00:00",
-   "headline": "US MBA Mortgage Applications Actual -3.6% (Forecast -, Previous 6.1%)",
    "channel": "rss",
    "source": "financialjuice"
   }
