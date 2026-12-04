@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-04T16:59:21.558748+00:00",
+ "updated": "2026-12-04T17:03:51.536183+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9880518,
+   "ts": "2026-12-04T17:02:03+00:00",
+   "ingested": "2026-12-04T17:03:51.535662+00:00",
+   "headline": "Russia sees no European readiness on security talks - TASS",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9880515,
    "ts": "2026-12-04T16:58:31+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-02T05:27:19+00:00",
    "ingested": "2026-12-02T08:32:42.489456+00:00",
    "headline": "Turkish automotive sales in November decline 29.3% year-on-year: association",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9875754,
-   "ts": "2026-12-02T05:07:39+00:00",
-   "ingested": "2026-12-02T08:32:42.489466+00:00",
-   "headline": "RBI to hold second overnight variable rate repo auction under LAF for 500 billion rupees",
    "channel": "rss",
    "source": "financialjuice"
   }
