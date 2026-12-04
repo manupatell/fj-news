@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-04T11:26:22.248066+00:00",
+ "updated": "2026-12-04T11:28:02.266790+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9879959,
+   "ts": "2026-12-04T11:26:54+00:00",
+   "ingested": "2026-12-04T11:28:02.266317+00:00",
+   "headline": "Ukraine foreign minister: Russian companies have been forced to shut 20,000 oil wells this year",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879958,
+   "ts": "2026-12-04T11:26:34+00:00",
+   "ingested": "2026-12-04T11:28:02.266332+00:00",
+   "headline": "French transport minister: France to support approval of Tesla's self-driving technology at EU meeting December 15th $TSLA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9879895,
    "ts": "2026-12-04T10:22:57+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-01T15:03:15+00:00",
    "ingested": "2026-12-01T15:05:03.160514+00:00",
    "headline": "Democrats urge probe of Google AI policies in schools - Politico. $GOOGL",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9874751,
-   "ts": "2026-12-01T15:02:18+00:00",
-   "ingested": "2026-12-01T15:03:23.161407+00:00",
-   "headline": "Iran's chief negotiator Galibaf: If we don't export oil, no one else can do it, whether it's attacked on a ship, at a dock, or in a pipeline -  cited by Fars News",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9874744,
-   "ts": "2026-12-01T15:00:28+00:00",
-   "ingested": "2026-12-01T15:01:43.153184+00:00",
-   "headline": "US Construction Spending MoM Actual 1.7% (Forecast 0.7%, Previous -1.9%)",
    "channel": "rss",
    "source": "financialjuice"
   }
