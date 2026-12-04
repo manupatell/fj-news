@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-04T17:12:21.535532+00:00",
+ "updated": "2026-12-04T17:19:01.544196+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9880549,
+   "ts": "2026-12-04T17:18:44+00:00",
+   "ingested": "2026-12-04T17:19:01.543714+00:00",
+   "headline": "IAEA: Sarov incident occurred during \"experimental work involving non-nuclear explosives\"; affected area immediately isolated, resulting fire promptly contained and extinguished",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9880526,
    "ts": "2026-12-04T17:11:17+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-02T05:46:48+00:00",
    "ingested": "2026-12-02T08:32:42.489427+00:00",
    "headline": "India mines secretary: planning to build reserves of critical minerals",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9875788,
-   "ts": "2026-12-02T05:35:10+00:00",
-   "ingested": "2026-12-02T08:32:42.489437+00:00",
-   "headline": "India mines secy: seeking critical minerals in Bolivia, Mali, Mozambique, Malawi",
    "channel": "rss",
    "source": "financialjuice"
   }
