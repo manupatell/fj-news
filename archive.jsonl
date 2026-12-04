@@ -27821,3 +27821,5 @@
 {"guid": 9879801, "ts": "2026-12-04T09:30:00+00:00", "ingested": "2026-12-04T09:31:02.216657+00:00", "headline": "UK Construction PMI Actual 43 (Forecast 44.3, Previous 43.6)", "channel": "rss", "source": "financialjuice"}
 {"guid": 9879813, "ts": "2026-12-04T09:31:10+00:00", "ingested": "2026-12-04T09:32:42.205426+00:00", "headline": "Europe Sentiment: Stocks Drop As OpenAI Shows Low Revenue - FJElite", "channel": "rss", "source": "financialjuice"}
 {"guid": 9879840, "ts": "2026-12-04T09:47:32+00:00", "ingested": "2026-12-04T09:49:22.225803+00:00", "headline": "Credit \u00c1gricole: FX Weekly - FJElite", "channel": "rss", "source": "financialjuice"}
+{"guid": 9879841, "ts": "2026-12-04T09:56:46+00:00", "ingested": "2026-12-04T09:57:42.231942+00:00", "headline": "ING: The USD - FJElite", "channel": "rss", "source": "financialjuice"}
+{"guid": 9879842, "ts": "2026-12-04T09:57:17+00:00", "ingested": "2026-12-04T09:57:42.231929+00:00", "headline": "ING: The EUR - FJElite", "channel": "rss", "source": "financialjuice"}

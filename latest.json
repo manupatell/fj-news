@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-04T09:49:22.226426+00:00",
+ "updated": "2026-12-04T09:57:42.232530+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9879842,
+   "ts": "2026-12-04T09:57:17+00:00",
+   "ingested": "2026-12-04T09:57:42.231929+00:00",
+   "headline": "ING: The EUR - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879841,
+   "ts": "2026-12-04T09:56:46+00:00",
+   "ingested": "2026-12-04T09:57:42.231942+00:00",
+   "headline": "ING: The USD - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9879840,
    "ts": "2026-12-04T09:47:32+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-01T14:54:22+00:00",
    "ingested": "2026-12-01T14:55:03.175804+00:00",
    "headline": "Trump to Eisenkot: Netanyahu is tough on Iran, but I hear you are even tougher - Israel's N12 News",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9874731,
-   "ts": "2026-12-01T14:54:10+00:00",
-   "ingested": "2026-12-01T14:55:03.175827+00:00",
-   "headline": "Trump expects Eisenkot's commitment to US partnership against Iran to be at least as strong as Netanyahu's - Israel's N12 News:",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9874730,
-   "ts": "2026-12-01T14:51:54+00:00",
-   "ingested": "2026-12-01T14:53:23.140565+00:00",
-   "headline": "Iraqi Prime Minister discusses with Trump developments in Iraq and the region and ongoing political developments in his country - Iraqi State News Agency.",
    "channel": "rss",
    "source": "financialjuice"
   }
