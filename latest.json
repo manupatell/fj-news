@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-04T21:11:01.657584+00:00",
+ "updated": "2026-12-04T21:12:51.665380+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9880827,
+   "ts": "2026-12-04T21:11:31+00:00",
+   "ingested": "2026-12-04T21:12:51.664804+00:00",
+   "headline": "ZN CFTC Positions Week of December 1st - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9880826,
+   "ts": "2026-12-04T21:11:08+00:00",
+   "ingested": "2026-12-04T21:12:51.664825+00:00",
+   "headline": "ZT CFTC Positions Week of December 1st - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9880825,
    "ts": "2026-12-04T21:10:45+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-02T13:15:36+00:00",
    "ingested": "2026-12-02T13:16:02.498152+00:00",
    "headline": "UKMTO gets report of incident involving LNG tanker in Hormuz",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876316,
-   "ts": "2026-12-02T13:15:00+00:00",
-   "ingested": "2026-12-02T13:16:02.498168+00:00",
-   "headline": "US ADP Employment Change Actual 76k (Forecast 80k, Previous 86k, Revised 67K)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876303,
-   "ts": "2026-12-02T13:02:24+00:00",
-   "ingested": "2026-12-02T13:02:42.503393+00:00",
-   "headline": "Secured Overnight Financing Rate 4.02% December 1 vs 4.03% November 30",
    "channel": "rss",
    "source": "financialjuice"
   }

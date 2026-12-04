@@ -27997,3 +27997,5 @@
 {"guid": 9880823, "ts": "2026-12-04T21:09:51+00:00", "ingested": "2026-12-04T21:11:01.657045+00:00", "headline": "ES CFTC Positions Week of December 1st - FJElite", "channel": "rss", "source": "financialjuice"}
 {"guid": 9880824, "ts": "2026-12-04T21:10:20+00:00", "ingested": "2026-12-04T21:11:01.657031+00:00", "headline": "NQ CFTC Positions Week of December 1st - FJElite", "channel": "rss", "source": "financialjuice"}
 {"guid": 9880825, "ts": "2026-12-04T21:10:45+00:00", "ingested": "2026-12-04T21:11:01.657011+00:00", "headline": "VIX CFTC Positions Week of December 1st - FJElite", "channel": "rss", "source": "financialjuice"}
+{"guid": 9880826, "ts": "2026-12-04T21:11:08+00:00", "ingested": "2026-12-04T21:12:51.664825+00:00", "headline": "ZT CFTC Positions Week of December 1st - FJElite", "channel": "rss", "source": "financialjuice"}
+{"guid": 9880827, "ts": "2026-12-04T21:11:31+00:00", "ingested": "2026-12-04T21:12:51.664804+00:00", "headline": "ZN CFTC Positions Week of December 1st - FJElite", "channel": "rss", "source": "financialjuice"}
