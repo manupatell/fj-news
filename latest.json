@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-04T18:28:51.552729+00:00",
+ "updated": "2026-12-04T18:31:41.638795+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9880634,
+   "ts": "2026-12-04T18:31:30+00:00",
+   "ingested": "2026-12-04T18:31:41.638262+00:00",
+   "headline": "JD Vance meets Qatari, Emirati officials - Axios",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9880626,
    "ts": "2026-12-04T18:27:32+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-02T09:11:42+00:00",
    "ingested": "2026-12-02T09:12:42.414327+00:00",
    "headline": "Spain October motor fuel consumption drops 2.8% y/y, down 0.8% from September: cores flash estimate",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9875978,
-   "ts": "2026-12-02T09:00:29+00:00",
-   "ingested": "2026-12-02T09:06:02.416904+00:00",
-   "headline": "Italian Unemployment Rate Actual 6.5% (Forecast 6.3%, Previous 6.3% ,Revision 6.4%)",
    "channel": "rss",
    "source": "financialjuice"
   }
