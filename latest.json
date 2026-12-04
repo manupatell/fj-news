@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-04T18:20:31.559345+00:00",
+ "updated": "2026-12-04T18:26:41.605199+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9880625,
+   "ts": "2026-12-04T18:26:17+00:00",
+   "ingested": "2026-12-04T18:26:41.604500+00:00",
+   "headline": "LIVE: Trump speaks at the inauguration of a new TSMC chip plant in Phoenix",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9880624,
    "ts": "2026-12-04T18:20:17+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-02T08:45:35+00:00",
    "ingested": "2026-12-02T08:46:02.410003+00:00",
    "headline": "US Secretary of State Rubio: We are very concerned about the threat of Ukraine war spreading.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9875962,
-   "ts": "2026-12-02T08:45:19+00:00",
-   "ingested": "2026-12-02T08:46:02.410019+00:00",
-   "headline": "US Secretary of State Rubio: NATO alliance 'stronger than ever before'.",
    "channel": "rss",
    "source": "financialjuice"
   }
