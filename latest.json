@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-04T18:00:41.596777+00:00",
+ "updated": "2026-12-04T18:02:21.549279+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9880594,
+   "ts": "2026-12-04T18:01:24+00:00",
+   "ingested": "2026-12-04T18:02:21.548708+00:00",
+   "headline": "Bitcoin slides below $50,000 on AI-driven encryption fears",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9880593,
+   "ts": "2026-12-04T18:01:09+00:00",
+   "ingested": "2026-12-04T18:02:21.548728+00:00",
+   "headline": "US Baker Hughes Oil Rig Count Actual 470 (Forecast -, Previous 470)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9880586,
    "ts": "2026-12-04T17:58:59+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-02T07:30:32+00:00",
    "ingested": "2026-12-02T08:32:42.489285+00:00",
    "headline": "Swiss CPI MoM Actual -0.3% (Forecast -0.2%, Previous 0.2%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9875900,
-   "ts": "2026-12-02T07:30:28+00:00",
-   "ingested": "2026-12-02T08:32:42.489296+00:00",
-   "headline": "Swiss Core CPI YoY Actual 0.6% (Forecast 0.6%, Previous 0.5%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9875886,
-   "ts": "2026-12-02T07:16:29+00:00",
-   "ingested": "2026-12-02T08:32:42.489308+00:00",
-   "headline": "UK AI Minister: The UK seeks to fill \"unique gap\" on global AI policy",
    "channel": "rss",
    "source": "financialjuice"
   }
