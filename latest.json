@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-04T17:05:41.572385+00:00",
+ "updated": "2026-12-04T17:12:21.535532+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9880526,
+   "ts": "2026-12-04T17:11:17+00:00",
+   "ingested": "2026-12-04T17:12:21.535027+00:00",
+   "headline": "Gemini: We're confident that elliptic curve cryptography is not broken - Website.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9880525,
    "ts": "2026-12-04T17:04:45+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-02T05:35:10+00:00",
    "ingested": "2026-12-02T08:32:42.489437+00:00",
    "headline": "India mines secy: seeking critical minerals in Bolivia, Mali, Mozambique, Malawi",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9875774,
-   "ts": "2026-12-02T05:27:19+00:00",
-   "ingested": "2026-12-02T08:32:42.489447+00:00",
-   "headline": "Turkish automotive sales drop 16.91% year-on-year January-November: association",
    "channel": "rss",
    "source": "financialjuice"
   }
