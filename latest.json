@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-04T17:19:01.544196+00:00",
+ "updated": "2026-12-04T17:24:01.615534+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9880550,
+   "ts": "2026-12-04T17:23:30+00:00",
+   "ingested": "2026-12-04T17:24:01.614985+00:00",
+   "headline": "WEF: World Economic Forum votes to offer position of Chair to Christine Lagarde.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9880549,
    "ts": "2026-12-04T17:18:44+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-02T05:50:34+00:00",
    "ingested": "2026-12-02T08:32:42.489415+00:00",
    "headline": "China's Xi met North Korea leader for tea meeting with wives present: Xinhua",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9875792,
-   "ts": "2026-12-02T05:46:48+00:00",
-   "ingested": "2026-12-02T08:32:42.489427+00:00",
-   "headline": "India mines secretary: planning to build reserves of critical minerals",
    "channel": "rss",
    "source": "financialjuice"
   }
