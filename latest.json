@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-04T21:47:41.616189+00:00",
+ "updated": "2026-12-04T21:49:21.656171+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9880882,
+   "ts": "2026-12-04T21:47:48+00:00",
+   "ingested": "2026-12-04T21:49:21.655627+00:00",
+   "headline": "Nvidia: Re-evaluating and reviewing its disclosures following recent hearings before US congressional committees $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9880886,
+   "ts": "2026-12-04T21:46:19+00:00",
+   "ingested": "2026-12-04T21:49:21.655653+00:00",
+   "headline": "Nvidia: Files non-timely 10-Q with US SEC",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9880871,
    "ts": "2026-12-04T21:47:29+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-02T14:01:32+00:00",
    "ingested": "2026-12-02T14:02:42.502756+00:00",
    "headline": "Nvidia joins agentic SOC Alliance. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876404,
-   "ts": "2026-12-02T14:00:42+00:00",
-   "ingested": "2026-12-02T14:01:02.514320+00:00",
-   "headline": "Mast confirms Huang said Nvidia chips were smuggled to China. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876396,
-   "ts": "2026-12-02T14:00:21+00:00",
-   "ingested": "2026-12-02T14:01:02.514338+00:00",
-   "headline": "Poll: Canadian Dollar forecast to strengthen 4.2% to C$1.37 per US Dollar in 12 months (vs C$1.37 in November poll)",
    "channel": "rss",
    "source": "financialjuice"
   }
