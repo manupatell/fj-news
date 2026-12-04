@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-04T19:19:21.581500+00:00",
+ "updated": "2026-12-04T19:24:21.581941+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9880698,
+   "ts": "2026-12-04T19:23:25+00:00",
+   "ingested": "2026-12-04T19:24:21.581472+00:00",
+   "headline": "IRGC: Oil tanker involved in illegal oil transfer explodes in eastern Strait of Hormuz - Fars News",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9880686,
    "ts": "2026-12-04T19:09:06+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-02T09:45:47+00:00",
    "ingested": "2026-12-02T09:46:02.443860+00:00",
    "headline": "JPMorgan: Energy - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876018,
-   "ts": "2026-12-02T09:25:03+00:00",
-   "ingested": "2026-12-02T09:26:02.436827+00:00",
-   "headline": "Europe Sentiment: Huang Investigation Continues - FJElite",
    "channel": "rss",
    "source": "financialjuice"
   }
