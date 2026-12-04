@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-04T21:19:11.666295+00:00",
+ "updated": "2026-12-04T21:20:51.659764+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9880840,
+   "ts": "2026-12-04T21:20:31+00:00",
+   "ingested": "2026-12-04T21:20:51.659189+00:00",
+   "headline": "JPY CFTC Positions Week of December 1st - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9880839,
+   "ts": "2026-12-04T21:20:16+00:00",
+   "ingested": "2026-12-04T21:20:51.659217+00:00",
+   "headline": "SpaceX: Apollo affiliate to purchase equipment for up to $51.30 bln; rent attributable to financed cost expected to total $43.60 bln, initial rent payment totals $7.70 bln if all equipment bought - SEC Filing - $SPCX",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9880838,
+   "ts": "2026-12-04T21:20:01+00:00",
+   "ingested": "2026-12-04T21:20:51.659232+00:00",
+   "headline": "GBP CFTC Positions Week of December 1st - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9880837,
    "ts": "2026-12-04T21:18:54+00:00",
@@ -3975,30 +3999,6 @@
    "ts": "2026-12-02T13:48:11+00:00",
    "ingested": "2026-12-02T13:49:22.502408+00:00",
    "headline": "Anthropic's Claude Managed Agents now on Amazon Bedrock. $ANT",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876372,
-   "ts": "2026-12-02T13:45:08+00:00",
-   "ingested": "2026-12-02T13:46:02.504743+00:00",
-   "headline": "Huang's spokesperson not saying reason for hill visit - Fox. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876371,
-   "ts": "2026-12-02T13:39:50+00:00",
-   "ingested": "2026-12-02T13:41:02.493849+00:00",
-   "headline": "Nvidia General Counsel Teter arrives on Capitol Hill. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876370,
-   "ts": "2026-12-02T13:36:06+00:00",
-   "ingested": "2026-12-02T13:37:42.513081+00:00",
-   "headline": "Jensen Huang seen on capitol hill Wednesday - Fox Business. $NVDA",
    "channel": "rss",
    "source": "financialjuice"
   }
