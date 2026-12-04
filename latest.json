@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-04T18:14:01.600495+00:00",
+ "updated": "2026-12-04T18:19:01.589690+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9880623,
+   "ts": "2026-12-04T18:18:34+00:00",
+   "ingested": "2026-12-04T18:19:01.589166+00:00",
+   "headline": "US Representative Meeks: Also wants Lutnick, Kessler or Rubio to testify",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9880622,
+   "ts": "2026-12-04T18:17:53+00:00",
+   "ingested": "2026-12-04T18:19:01.589188+00:00",
+   "headline": "US Representative Meeks: Will call Huang and Teter back to testify in 2027 $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9880605,
    "ts": "2026-12-04T18:03:18+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-02T08:01:31+00:00",
    "ingested": "2026-12-02T08:32:42.489241+00:00",
    "headline": "Currency Strength Chart: Strongest: NZD, AUD, CAD, EUR, CHF, GBP, JPY, USD - Weakest",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9875914,
-   "ts": "2026-12-02T07:45:00+00:00",
-   "ingested": "2026-12-02T08:32:42.489260+00:00",
-   "headline": "French Budget Balance Actual -134.172B (Forecast -, Previous -159.17B)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9875899,
-   "ts": "2026-12-02T07:30:32+00:00",
-   "ingested": "2026-12-02T08:32:42.489274+00:00",
-   "headline": "Swiss CPI YoY Actual 1.4% (Forecast 1.4%, Previous 1.5%)",
    "channel": "rss",
    "source": "financialjuice"
   }
