@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-04T19:42:31.610255+00:00",
+ "updated": "2026-12-04T19:48:21.596682+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9880734,
+   "ts": "2026-12-04T19:47:35+00:00",
+   "ingested": "2026-12-04T19:48:21.596193+00:00",
+   "headline": "Brent crude futures settle at $91.63/bbl, down $1.31, 1.41%",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9880710,
    "ts": "2026-12-04T19:31:43+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-02T10:40:30+00:00",
    "ingested": "2026-12-02T10:41:02.444243+00:00",
    "headline": "US Secretary of State Rubio: Nvidia told the US government they will be 'fully cooperative'. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876111,
-   "ts": "2026-12-02T10:39:58+00:00",
-   "ingested": "2026-12-02T10:41:02.444255+00:00",
-   "headline": "US Secretary of State Rubio: Core issue on Nvidia is national security & chip exports $NVDA",
    "channel": "rss",
    "source": "financialjuice"
   }
