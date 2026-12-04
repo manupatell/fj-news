@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-04T17:49:01.564174+00:00",
+ "updated": "2026-12-04T17:50:41.593345+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9880583,
+   "ts": "2026-12-04T17:50:03+00:00",
+   "ingested": "2026-12-04T17:50:41.592806+00:00",
+   "headline": "NYT cites Dept of Energy official on Huang clearance revocation. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9880582,
    "ts": "2026-12-04T17:48:08+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-02T06:03:46+00:00",
    "ingested": "2026-12-02T08:32:42.489383+00:00",
    "headline": "Three killed in Ukraine strike on Russia's Bryansk region: governor",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9875806,
-   "ts": "2026-12-02T06:00:04+00:00",
-   "ingested": "2026-12-02T08:32:42.489394+00:00",
-   "headline": "European Investment Bank to deploy new ClimateSet risk tool across nearly all direct lending, EIB executive says",
    "channel": "rss",
    "source": "financialjuice"
   }
