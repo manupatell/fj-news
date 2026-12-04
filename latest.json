@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-04T19:24:21.581941+00:00",
+ "updated": "2026-12-04T19:27:01.574052+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9880700,
+   "ts": "2026-12-04T19:25:59+00:00",
+   "ingested": "2026-12-04T19:27:01.573566+00:00",
+   "headline": "The US preparing initiative to support Lebanese armed forces - Axios",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9880699,
+   "ts": "2026-12-04T19:25:45+00:00",
+   "ingested": "2026-12-04T19:27:01.573585+00:00",
+   "headline": "US preparing initiative to support Lebanese government - Axios",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9880698,
    "ts": "2026-12-04T19:23:25+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-02T10:00:01+00:00",
    "ingested": "2026-12-02T10:01:02.429084+00:00",
    "headline": "Eurozone Unemployment Rate Actual 6.6% (Forecast 6.5%, Previous 6.5%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876056,
-   "ts": "2026-12-02T09:52:26+00:00",
-   "ingested": "2026-12-02T09:52:42.433334+00:00",
-   "headline": "ING: Oil - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876041,
-   "ts": "2026-12-02T09:45:47+00:00",
-   "ingested": "2026-12-02T09:46:02.443860+00:00",
-   "headline": "JPMorgan: Energy - FJElite",
    "channel": "rss",
    "source": "financialjuice"
   }
