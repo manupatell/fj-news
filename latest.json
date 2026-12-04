@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-04T12:24:42.263688+00:00",
+ "updated": "2026-12-04T12:34:42.276786+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9880070,
+   "ts": "2026-12-04T12:33:30+00:00",
+   "ingested": "2026-12-04T12:34:42.276214+00:00",
+   "headline": "Morgan Stanley cuts US large-cap banks' industry view to in-line from attractive",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9880027,
    "ts": "2026-12-04T12:03:53+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-01T15:08:13+00:00",
    "ingested": "2026-12-01T15:10:03.159309+00:00",
    "headline": "Poll: US dollar more likely to trade stronger than expectations in three months, according to 44 of 57 FX strategists",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9874767,
-   "ts": "2026-12-01T15:05:43+00:00",
-   "ingested": "2026-12-01T15:06:43.148357+00:00",
-   "headline": "NVIDIA CFO reaffirms commitment to open AI models: They are \u2018completely important\u2019 for enterprises. $NVDA",
    "channel": "rss",
    "source": "financialjuice"
   }
