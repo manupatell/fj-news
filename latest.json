@@ -1,7 +1,119 @@
 {
- "updated": "2026-12-04T21:56:01.623150+00:00",
+ "updated": "2026-12-04T23:26:23.876717+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9880969,
+   "ts": "2026-12-04T23:19:19+00:00",
+   "ingested": "2026-12-04T23:26:23.875850+00:00",
+   "headline": "Cuban armed forces: incident happened simultaneously with authorized US cargo plane declaring in-flight emergency",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9880968,
+   "ts": "2026-12-04T23:18:56+00:00",
+   "ingested": "2026-12-04T23:26:23.875867+00:00",
+   "headline": "Cuban armed forces: pilot failed to contact Havana air traffic control and hid identity",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9880967,
+   "ts": "2026-12-04T23:18:40+00:00",
+   "ingested": "2026-12-04T23:26:23.875879+00:00",
+   "headline": "Cuban armed forces: light aircraft blatantly breached national airspace on Friday morning",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9880944,
+   "ts": "2026-12-04T23:00:00+00:00",
+   "ingested": "2026-12-04T23:26:23.875889+00:00",
+   "headline": "US still working to determine cause of F-16 crash near Iran: WSJ",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9880943,
+   "ts": "2026-12-04T22:58:35+00:00",
+   "ingested": "2026-12-04T23:26:23.875900+00:00",
+   "headline": "An F-16 jet fighter crashed near the Strait of Hormuz on Friday: pilot rescued by US drone boat - WSJ",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9880928,
+   "ts": "2026-12-04T22:36:05+00:00",
+   "ingested": "2026-12-04T23:26:23.875935+00:00",
+   "headline": "Saudi-led coalition: ballistic missile launched by Yemen's Houthis toward Riyadh region intercepted and destroyed",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9880915,
+   "ts": "2026-12-04T22:23:03+00:00",
+   "ingested": "2026-12-04T23:26:23.875945+00:00",
+   "headline": "Life360 enters AWS private pricing addendum with Amazon Web Services: SEC filing",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9880914,
+   "ts": "2026-12-04T22:22:39+00:00",
+   "ingested": "2026-12-04T23:26:23.875955+00:00",
+   "headline": "US lawmakers will soon release transcript of Nvidia CEO Jensen Huang's closed-door testimony on December 1, house panel on China",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9880913,
+   "ts": "2026-12-04T22:18:32+00:00",
+   "ingested": "2026-12-04T23:26:23.875963+00:00",
+   "headline": "Saudi civil defense: danger has passed in Riyadh region",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9880912,
+   "ts": "2026-12-04T22:18:27+00:00",
+   "ingested": "2026-12-04T23:26:23.875973+00:00",
+   "headline": "US lawmakers publish transcript of Nvidia CEO Jensen Huang's closed-door testimony from December 1",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9880901,
+   "ts": "2026-12-04T22:15:04+00:00",
+   "ingested": "2026-12-04T23:26:23.875984+00:00",
+   "headline": "Nvidia: probe includes violations of company policies by Ajay K. Puri linked to relationship with ex-sales leader at Super Micro Computer",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9880900,
+   "ts": "2026-12-04T22:11:51+00:00",
+   "ingested": "2026-12-04T23:26:23.875992+00:00",
+   "headline": "Saudi civil defense issues warning over possible threat in Riyadh region",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9880899,
+   "ts": "2026-12-04T22:11:08+00:00",
+   "ingested": "2026-12-04T23:26:23.876002+00:00",
+   "headline": "Nvidia's Huang to testify before US House Intel panel on December 10: statement",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9880889,
+   "ts": "2026-12-04T21:56:29+00:00",
+   "ingested": "2026-12-04T23:26:23.876012+00:00",
+   "headline": "Nvidia: Former exec Puri part of board investigation $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9880888,
    "ts": "2026-12-04T21:53:44+00:00",
@@ -3887,118 +3999,6 @@
    "ts": "2026-12-02T14:10:14+00:00",
    "ingested": "2026-12-02T14:11:02.511317+00:00",
    "headline": "Canada's chief US trade negotiator: The goal is to have lowest rate of tariffs on narrowest basket of goods",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876443,
-   "ts": "2026-12-02T14:10:12+00:00",
-   "ingested": "2026-12-02T14:11:02.511333+00:00",
-   "headline": "JPMorgan: AI Recovery Pauses as Nvidia Weakens and USD Holds Firm - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876442,
-   "ts": "2026-12-02T14:10:01+00:00",
-   "ingested": "2026-12-02T14:11:02.511345+00:00",
-   "headline": "Google: Achieves approval for NATO restricted workloads across cloud and AI services.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876441,
-   "ts": "2026-12-02T14:09:25+00:00",
-   "ingested": "2026-12-02T14:11:02.511358+00:00",
-   "headline": "Canada's Chief US Trade Negotiator: Have to take seriously whatever Trump says, including possible 50% tariffs on Jan 1.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876440,
-   "ts": "2026-12-02T14:08:04+00:00",
-   "ingested": "2026-12-02T14:09:22.500476+00:00",
-   "headline": "Citi changes Fed forecast, sees hikes in December and January.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876439,
-   "ts": "2026-12-02T14:07:43+00:00",
-   "ingested": "2026-12-02T14:09:22.500493+00:00",
-   "headline": "Goldman Sachs November Review: November Saw AI-Led US Underperformance as Europe Proved More Resilient - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876437,
-   "ts": "2026-12-02T14:05:41+00:00",
-   "ingested": "2026-12-02T14:06:02.507458+00:00",
-   "headline": "Agentic SOC Alliance: NVIDIA joins agentic SOC alliance to help define open architecture for AI-driven security operations.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876435,
-   "ts": "2026-12-02T14:05:01+00:00",
-   "ingested": "2026-12-02T14:06:02.507475+00:00",
-   "headline": "Amazon: Makes Anthropic's Claude models available on-premises in AWS AI factories through Amazon Bedrock.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876434,
-   "ts": "2026-12-02T14:04:58+00:00",
-   "ingested": "2026-12-02T14:06:02.507488+00:00",
-   "headline": "Nvidia's CEO Huang leaves capitol hill after surprise visit - Fox business $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876433,
-   "ts": "2026-12-02T14:04:40+00:00",
-   "ingested": "2026-12-02T14:06:02.507499+00:00",
-   "headline": "Amazon: AWS and Anthropic extend partnership to help even more organizations expand their use of AI.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876432,
-   "ts": "2026-12-02T14:04:12+00:00",
-   "ingested": "2026-12-02T14:06:02.507512+00:00",
-   "headline": "Terafab has held talks with Intel about making Tesla AI chips at intel's foundry if Terafab deadlines slip - The Information $TSLA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876431,
-   "ts": "2026-12-02T14:03:05+00:00",
-   "ingested": "2026-12-02T14:04:22.497153+00:00",
-   "headline": "US Sentiment: Rotation out of AI, but Risk Sentiment is Still Alive - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876428,
-   "ts": "2026-12-02T14:02:43+00:00",
-   "ingested": "2026-12-02T14:04:22.497168+00:00",
-   "headline": "Mast: Teter interview to focus on export control compliance",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876424,
-   "ts": "2026-12-02T14:02:30+00:00",
-   "ingested": "2026-12-02T14:02:42.502713+00:00",
-   "headline": "Terafab faces delays in its aggressive plan to begin chip production by mid-2025 - The Information",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876407,
-   "ts": "2026-12-02T14:02:12+00:00",
-   "ingested": "2026-12-02T14:02:42.502734+00:00",
-   "headline": "Russia urges Libya to end military cooperation with Ukraine.",
    "channel": "rss",
    "source": "financialjuice"
   }
