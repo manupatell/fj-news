@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-04T20:58:51.633232+00:00",
+ "updated": "2026-12-04T21:06:01.613361+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9880818,
+   "ts": "2026-12-04T21:05:49+00:00",
+   "ingested": "2026-12-04T21:06:01.612876+00:00",
+   "headline": "Huang closed-door interview transcript released - Fox News $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9880807,
    "ts": "2026-12-04T20:57:44+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-02T12:16:15+00:00",
    "ingested": "2026-12-02T12:17:42.474465+00:00",
    "headline": "Wells Fargo cuts Marvell Technology's target price to $220 from $285",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876218,
-   "ts": "2026-12-02T12:00:32+00:00",
-   "ingested": "2026-12-02T12:06:02.474004+00:00",
-   "headline": "US MBA 30-Yr Mortgage Rate Actual 7.28% (Forecast -, Previous 7.38%)",
    "channel": "rss",
    "source": "financialjuice"
   }
