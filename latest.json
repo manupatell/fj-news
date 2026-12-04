@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-04T21:26:41.599700+00:00",
+ "updated": "2026-12-04T21:35:01.663581+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9880862,
+   "ts": "2026-12-04T21:34:49+00:00",
+   "ingested": "2026-12-04T21:35:01.663064+00:00",
+   "headline": "Representative Mast: You will read Huang wants to sell Blackwell to China $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9880844,
    "ts": "2026-12-04T21:26:26+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-02T13:53:04+00:00",
    "ingested": "2026-12-02T13:54:22.502732+00:00",
    "headline": "Moolenaar: Nvidia board will have to decide who should lead the company $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876386,
-   "ts": "2026-12-02T13:52:12+00:00",
-   "ingested": "2026-12-02T13:52:42.536443+00:00",
-   "headline": "Fitch Ratings: China real estate sector outlook deteriorating. Office, retail rental market conditions seen challenging in 2027.",
    "channel": "rss",
    "source": "financialjuice"
   }
