@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-04T20:11:41.605359+00:00",
+ "updated": "2026-12-04T20:16:41.672338+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9880755,
+   "ts": "2026-12-04T20:16:28+00:00",
+   "ingested": "2026-12-04T20:16:41.671793+00:00",
+   "headline": "Qatar's Emir and Trump discussed regional de-escalation, maritime security and Gaza in phone call - Emiri Diwan",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9880746,
    "ts": "2026-12-04T20:11:14+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-02T10:45:25+00:00",
    "ingested": "2026-12-02T10:46:02.448427+00:00",
    "headline": "US Secretary of State Rubio: The US are to continue investing time in a negotiated peace agreement",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876115,
-   "ts": "2026-12-02T10:45:08+00:00",
-   "ingested": "2026-12-02T10:46:02.448439+00:00",
-   "headline": "US Secretary of State Rubio: To continue to test Russia and Ukraine on what they agree to",
    "channel": "rss",
    "source": "financialjuice"
   }
