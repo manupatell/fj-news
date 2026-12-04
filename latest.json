@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-04T21:38:21.670999+00:00",
+ "updated": "2026-12-04T21:47:41.616189+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9880871,
+   "ts": "2026-12-04T21:47:29+00:00",
+   "ingested": "2026-12-04T21:47:41.615654+00:00",
+   "headline": "Nvidia reviews Taiwan shipments for export rule compliance",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9880869,
+   "ts": "2026-12-04T21:47:16+00:00",
+   "ingested": "2026-12-04T21:47:41.615677+00:00",
+   "headline": "Nvidia Corporation: Material weaknesses did not result in a misstatement of Nvidia's previously issued historical consolidated financial statements. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9880868,
+   "ts": "2026-12-04T21:46:51+00:00",
+   "ingested": "2026-12-04T21:47:41.615691+00:00",
+   "headline": "Nvidia board probes CEO Huang over conflict of interest",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9880867,
+   "ts": "2026-12-04T21:46:37+00:00",
+   "ingested": "2026-12-04T21:47:41.615707+00:00",
+   "headline": "Nvidia delays 10-Q filing, cites material weaknesses in internal control over financial reporting $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9880865,
    "ts": "2026-12-04T21:37:14+00:00",
@@ -3967,38 +3999,6 @@
    "ts": "2026-12-02T14:00:21+00:00",
    "ingested": "2026-12-02T14:01:02.514338+00:00",
    "headline": "Poll: Canadian Dollar forecast to strengthen 4.2% to C$1.37 per US Dollar in 12 months (vs C$1.37 in November poll)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876395,
-   "ts": "2026-12-02T14:00:05+00:00",
-   "ingested": "2026-12-02T14:01:02.514350+00:00",
-   "headline": "Nvidia CEO Jensen Huang on Capitol Hill again this morning - witness. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876394,
-   "ts": "2026-12-02T13:59:49+00:00",
-   "ingested": "2026-12-02T14:01:02.514361+00:00",
-   "headline": "Effective Fed Funds Rate 3.89% December 1 vs 3.89% November 30.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876392,
-   "ts": "2026-12-02T13:57:40+00:00",
-   "ingested": "2026-12-02T13:59:22.501343+00:00",
-   "headline": "AI Czar Clayton on NVIDIA: We'll let the investigations play out.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876390,
-   "ts": "2026-12-02T13:56:46+00:00",
-   "ingested": "2026-12-02T13:57:42.506623+00:00",
-   "headline": "Moolenaar: Huang said didn't have visibility on where chips go $NVDA",
    "channel": "rss",
    "source": "financialjuice"
   }
