@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-04T21:22:01.668684+00:00",
+ "updated": "2026-12-04T21:26:41.599700+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9880844,
+   "ts": "2026-12-04T21:26:26+00:00",
+   "ingested": "2026-12-04T21:26:41.599166+00:00",
+   "headline": "Full Huang House transcript not yet released - Person familiar. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9880843,
    "ts": "2026-12-04T21:21:47+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-02T13:52:12+00:00",
    "ingested": "2026-12-02T13:52:42.536443+00:00",
    "headline": "Fitch Ratings: China real estate sector outlook deteriorating. Office, retail rental market conditions seen challenging in 2027.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876385,
-   "ts": "2026-12-02T13:51:57+00:00",
-   "ingested": "2026-12-02T13:52:42.536459+00:00",
-   "headline": "US publishes text of proposal in section 301 probe of China.",
    "channel": "rss",
    "source": "financialjuice"
   }
