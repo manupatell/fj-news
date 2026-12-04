@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-04T08:52:42.194285+00:00",
+ "updated": "2026-12-04T08:59:22.190139+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9879763,
+   "ts": "2026-12-04T08:58:39+00:00",
+   "ingested": "2026-12-04T08:59:22.189550+00:00",
+   "headline": "Iran's IRGC claims 3 tankers hit mines since last night - Tasnim",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9879717,
    "ts": "2026-12-04T08:01:12+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-01T14:45:00+00:00",
    "ingested": "2026-12-01T14:46:43.203570+00:00",
    "headline": "US S&P Manufacturing PMI Final Actual 53.8 (Forecast 54.5, Previous 54.5)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9874694,
-   "ts": "2026-12-01T14:44:07+00:00",
-   "ingested": "2026-12-01T14:45:03.144751+00:00",
-   "headline": "Western allies to weigh increasing boardings and inspections of Russian shadow fleet tankers - Concept paper ahead of Ministerial meeting",
    "channel": "rss",
    "source": "financialjuice"
   }
