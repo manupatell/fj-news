@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-04T16:24:21.519002+00:00",
+ "updated": "2026-12-04T16:26:11.577208+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9880471,
+   "ts": "2026-12-04T16:25:26+00:00",
+   "ingested": "2026-12-04T16:26:11.576706+00:00",
+   "headline": "Nvidia filing still not finalized as of late Thursday - Semafor. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9880470,
    "ts": "2026-12-04T16:23:21+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-02T04:52:08+00:00",
    "ingested": "2026-12-02T08:32:42.489520+00:00",
    "headline": "Japan government may review joint statement with BoJ pledging to fight deflation: top economic panel member Nagahama",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9875718,
-   "ts": "2026-12-02T04:52:03+00:00",
-   "ingested": "2026-12-02T08:32:42.489530+00:00",
-   "headline": "South Korea presidential office: North Korea-China talks may aid peace on Korean peninsula - news1",
    "channel": "rss",
    "source": "financialjuice"
   }
