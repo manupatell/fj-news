@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-04T09:29:22.209890+00:00",
+ "updated": "2026-12-04T09:31:02.217292+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9879801,
+   "ts": "2026-12-04T09:30:00+00:00",
+   "ingested": "2026-12-04T09:31:02.216657+00:00",
+   "headline": "UK Construction PMI Actual 43 (Forecast 44.3, Previous 43.6)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9879784,
    "ts": "2026-12-04T09:08:04+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-01T14:49:24+00:00",
    "ingested": "2026-12-01T14:50:03.143557+00:00",
    "headline": "NVIDIA CFO: Our competitive position hasn't weakened.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9874696,
-   "ts": "2026-12-01T14:45:09+00:00",
-   "ingested": "2026-12-01T14:46:43.203547+00:00",
-   "headline": "Nvidia CFO: New US export controls have not changed its growth forecast for next fiscal year, with demand still exceeding supply. $NVDA",
    "channel": "rss",
    "source": "financialjuice"
   }
