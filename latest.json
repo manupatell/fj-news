@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-04T20:30:01.661802+00:00",
+ "updated": "2026-12-04T20:33:21.602622+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9880773,
+   "ts": "2026-12-04T20:31:59+00:00",
+   "ingested": "2026-12-04T20:33:21.602072+00:00",
+   "headline": "CFTC Positions in the Week Ended December 1, 2026",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9880768,
    "ts": "2026-12-04T20:28:58+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-02T10:53:48+00:00",
    "ingested": "2026-12-02T10:54:22.446185+00:00",
    "headline": "US Secretary of State Rubio: NATO should aim to defend vs hybrid attacks",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876135,
-   "ts": "2026-12-02T10:53:32+00:00",
-   "ingested": "2026-12-02T10:54:22.446202+00:00",
-   "headline": "US Secretary of State Rubio: NATO modernization needs to look at increasing the ability to defend against hybrid attacks in every realm",
    "channel": "rss",
    "source": "financialjuice"
   }
