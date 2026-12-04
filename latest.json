@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-04T18:31:41.638795+00:00",
+ "updated": "2026-12-04T18:32:41.564552+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9880635,
+   "ts": "2026-12-04T18:31:46+00:00",
+   "ingested": "2026-12-04T18:32:41.563990+00:00",
+   "headline": "JD Vance meets officials to coordinate Iran outreach - Axios",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9880634,
    "ts": "2026-12-04T18:31:30+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-02T09:11:50+00:00",
    "ingested": "2026-12-02T09:12:42.414309+00:00",
    "headline": "Hungary PM Magyar: Hungarian state should hold majority stake in MBH bank - Forbes interview",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9875999,
-   "ts": "2026-12-02T09:11:42+00:00",
-   "ingested": "2026-12-02T09:12:42.414327+00:00",
-   "headline": "Spain October motor fuel consumption drops 2.8% y/y, down 0.8% from September: cores flash estimate",
    "channel": "rss",
    "source": "financialjuice"
   }
