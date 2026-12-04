@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-04T17:57:21.555624+00:00",
+ "updated": "2026-12-04T18:00:41.596777+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9880586,
+   "ts": "2026-12-04T17:58:59+00:00",
+   "ingested": "2026-12-04T18:00:41.596232+00:00",
+   "headline": "Anthropic and OpenAI face formal EU probes over AI agent escapes. $ANT",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9880585,
    "ts": "2026-12-04T17:56:31+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-02T07:16:29+00:00",
    "ingested": "2026-12-02T08:32:42.489308+00:00",
    "headline": "UK AI Minister: The UK seeks to fill \"unique gap\" on global AI policy",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9875866,
-   "ts": "2026-12-02T06:45:32+00:00",
-   "ingested": "2026-12-02T08:32:42.489328+00:00",
-   "headline": "Iran's Revolutionary Guards Navy: Two tankers struck naval mines last night east of Hormuz Strait and north of Oman's Khasab - State media",
    "channel": "rss",
    "source": "financialjuice"
   }
