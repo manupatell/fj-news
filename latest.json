@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-04T08:59:22.190139+00:00",
+ "updated": "2026-12-04T09:09:22.232380+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9879784,
+   "ts": "2026-12-04T09:08:04+00:00",
+   "ingested": "2026-12-04T09:09:22.231794+00:00",
+   "headline": "Hungary\u2019s Paks nuclear plant reactor 3 to reduce output by 50% on Saturday for unplanned maintenance: operator",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9879763,
    "ts": "2026-12-04T08:58:39+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-01T14:45:09+00:00",
    "ingested": "2026-12-01T14:46:43.203547+00:00",
    "headline": "Nvidia CFO: New US export controls have not changed its growth forecast for next fiscal year, with demand still exceeding supply. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9874695,
-   "ts": "2026-12-01T14:45:00+00:00",
-   "ingested": "2026-12-01T14:46:43.203570+00:00",
-   "headline": "US S&P Manufacturing PMI Final Actual 53.8 (Forecast 54.5, Previous 54.5)",
    "channel": "rss",
    "source": "financialjuice"
   }
