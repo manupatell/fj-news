@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-04T12:44:42.277858+00:00",
+ "updated": "2026-12-04T12:46:22.265963+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9880073,
+   "ts": "2026-12-04T12:46:05+00:00",
+   "ingested": "2026-12-04T12:46:22.265464+00:00",
+   "headline": "Morgan Stanley cuts Citigroup target price to $154 from $164 $C",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9880070,
    "ts": "2026-12-04T12:33:30+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-01T15:08:27+00:00",
    "ingested": "2026-12-01T15:10:03.159285+00:00",
    "headline": "Poll: The euro forecast to trade at $1.10 in three months, $1.11 in six and $1.14 in a year (vs $1.13, $1.14 and $1.16 in November poll).",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9874768,
-   "ts": "2026-12-01T15:08:13+00:00",
-   "ingested": "2026-12-01T15:10:03.159309+00:00",
-   "headline": "Poll: US dollar more likely to trade stronger than expectations in three months, according to 44 of 57 FX strategists",
    "channel": "rss",
    "source": "financialjuice"
   }
