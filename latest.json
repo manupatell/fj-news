@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-04T17:03:51.536183+00:00",
+ "updated": "2026-12-04T17:05:41.572385+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9880525,
+   "ts": "2026-12-04T17:04:45+00:00",
+   "ingested": "2026-12-04T17:05:41.571876+00:00",
+   "headline": "Russia: Received no European proposals on Ukraine - TASS",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9880518,
    "ts": "2026-12-04T17:02:03+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-02T05:27:19+00:00",
    "ingested": "2026-12-02T08:32:42.489447+00:00",
    "headline": "Turkish automotive sales drop 16.91% year-on-year January-November: association",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9875773,
-   "ts": "2026-12-02T05:27:19+00:00",
-   "ingested": "2026-12-02T08:32:42.489456+00:00",
-   "headline": "Turkish automotive sales in November decline 29.3% year-on-year: association",
    "channel": "rss",
    "source": "financialjuice"
   }
