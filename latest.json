@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-04T17:24:01.615534+00:00",
+ "updated": "2026-12-04T17:27:21.540556+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9880551,
+   "ts": "2026-12-04T17:27:08+00:00",
+   "ingested": "2026-12-04T17:27:21.540081+00:00",
+   "headline": "Sen. Cantwell requests joint panel hearing with Lutnick on Dec. 17",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9880550,
    "ts": "2026-12-04T17:23:30+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-02T06:00:04+00:00",
    "ingested": "2026-12-02T08:32:42.489405+00:00",
    "headline": "Climate risks highlighted by EIB tool may result in financing conditions, EIB executive says",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9875804,
-   "ts": "2026-12-02T05:50:34+00:00",
-   "ingested": "2026-12-02T08:32:42.489415+00:00",
-   "headline": "China's Xi met North Korea leader for tea meeting with wives present: Xinhua",
    "channel": "rss",
    "source": "financialjuice"
   }
