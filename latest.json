@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-04T21:19:01.614184+00:00",
+ "updated": "2026-12-04T21:19:11.666295+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9880837,
+   "ts": "2026-12-04T21:18:54+00:00",
+   "ingested": "2026-12-04T21:19:11.665776+00:00",
+   "headline": "CHF CFTC Positions Week of December 1st - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9880836,
    "ts": "2026-12-04T21:18:34+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-02T13:36:06+00:00",
    "ingested": "2026-12-02T13:37:42.513081+00:00",
    "headline": "Jensen Huang seen on capitol hill Wednesday - Fox Business. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876342,
-   "ts": "2026-12-02T13:21:32+00:00",
-   "ingested": "2026-12-02T13:22:42.499521+00:00",
-   "headline": "Japanese Finance Minister Katayama and Bessent to meet today to exchange views on the yen exchange rate - Asahi News",
    "channel": "rss",
    "source": "financialjuice"
   }
