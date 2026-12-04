@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-04T18:02:21.549279+00:00",
+ "updated": "2026-12-04T18:04:01.594392+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9880605,
+   "ts": "2026-12-04T18:03:18+00:00",
+   "ingested": "2026-12-04T18:04:01.593844+00:00",
+   "headline": "US Military: CENTCOM forces struck another Iranian sea drone attempting to lay mines in the Strait of Hormuz, December 3rd",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9880594,
    "ts": "2026-12-04T18:01:24+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-02T07:30:32+00:00",
    "ingested": "2026-12-02T08:32:42.489274+00:00",
    "headline": "Swiss CPI YoY Actual 1.4% (Forecast 1.4%, Previous 1.5%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9875898,
-   "ts": "2026-12-02T07:30:32+00:00",
-   "ingested": "2026-12-02T08:32:42.489285+00:00",
-   "headline": "Swiss CPI MoM Actual -0.3% (Forecast -0.2%, Previous 0.2%)",
    "channel": "rss",
    "source": "financialjuice"
   }
