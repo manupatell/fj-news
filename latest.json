@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-04T21:09:11.672002+00:00",
+ "updated": "2026-12-04T21:09:21.622518+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9880821,
+   "ts": "2026-12-04T21:09:03+00:00",
+   "ingested": "2026-12-04T21:09:21.622010+00:00",
+   "headline": "Copper CFTC Positions Week of December 1st - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9880820,
    "ts": "2026-12-04T21:08:40+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-02T12:22:20+00:00",
    "ingested": "2026-12-02T12:22:42.475127+00:00",
    "headline": "Poll: Risk to Fed funds terminal rate forecast to go higher than expected - 44 of 55 economists",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876257,
-   "ts": "2026-12-02T12:22:03+00:00",
-   "ingested": "2026-12-02T12:22:42.475146+00:00",
-   "headline": "Poll: Fed funds rate will peak at 4.25%-4.50% in current hiking campaign, said 52 of 93 economists (versus 4.00%-4.25% in November poll)",
    "channel": "rss",
    "source": "financialjuice"
   }
