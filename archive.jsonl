@@ -27972,3 +27972,5 @@
 {"guid": 9880709, "ts": "2026-12-04T19:31:03+00:00", "ingested": "2026-12-04T19:32:01.629558+00:00", "headline": "NYMEX diesel Jan. futures settle at $3.4600 a gallon", "channel": "rss", "source": "financialjuice"}
 {"guid": 9880710, "ts": "2026-12-04T19:31:43+00:00", "ingested": "2026-12-04T19:32:01.629538+00:00", "headline": "NYMEX Nat Gas Jan. futures settle at $3.5840/MMBTU", "channel": "rss", "source": "financialjuice"}
 {"guid": 9880734, "ts": "2026-12-04T19:47:35+00:00", "ingested": "2026-12-04T19:48:21.596193+00:00", "headline": "Brent crude futures settle at $91.63/bbl, down $1.31, 1.41%", "channel": "rss", "source": "financialjuice"}
+{"guid": 9880739, "ts": "2026-12-04T20:01:37+00:00", "ingested": "2026-12-04T20:03:21.609504+00:00", "headline": "Anthropic and OpenAI systems vulnerable to Chinese state hackers - FT $ANT", "channel": "rss", "source": "financialjuice"}
+{"guid": 9880741, "ts": "2026-12-04T20:02:20+00:00", "ingested": "2026-12-04T20:03:21.609482+00:00", "headline": "Trump: TSMC investment now $365b", "channel": "rss", "source": "financialjuice"}
