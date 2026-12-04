@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-04T19:02:41.585511+00:00",
+ "updated": "2026-12-04T19:09:21.620651+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9880686,
+   "ts": "2026-12-04T19:09:06+00:00",
+   "ingested": "2026-12-04T19:09:21.620162+00:00",
+   "headline": "OpenAI tells staff to target revenue as \u2018North Star\u2019 before IPO",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9880635,
    "ts": "2026-12-04T18:31:46+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-02T09:25:03+00:00",
    "ingested": "2026-12-02T09:26:02.436827+00:00",
    "headline": "Europe Sentiment: Huang Investigation Continues - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876000,
-   "ts": "2026-12-02T09:11:50+00:00",
-   "ingested": "2026-12-02T09:12:42.414309+00:00",
-   "headline": "Hungary PM Magyar: Hungarian state should hold majority stake in MBH bank - Forbes interview",
    "channel": "rss",
    "source": "financialjuice"
   }
