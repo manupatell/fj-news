@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-04T16:33:01.581027+00:00",
+ "updated": "2026-12-04T16:35:41.543158+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9880498,
+   "ts": "2026-12-04T16:34:08+00:00",
+   "ingested": "2026-12-04T16:35:41.542641+00:00",
+   "headline": "Initial reports of an ASCM (anti-ship cruise missile) from Qeshm Island, southern Iran - BeamTracker Post on X",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9880484,
    "ts": "2026-12-04T16:31:14+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-02T05:00:05+00:00",
    "ingested": "2026-12-02T08:32:42.489499+00:00",
    "headline": "Japanese Consumer Confidence Actual 34.5 (Forecast 34.7, Previous 35.0)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9875720,
-   "ts": "2026-12-02T04:52:09+00:00",
-   "ingested": "2026-12-02T08:32:42.489509+00:00",
-   "headline": "Japan top economic panel member Nagahama: risk of Japan returning to deflation is quite low",
    "channel": "rss",
    "source": "financialjuice"
   }
