@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-04T23:53:03.861888+00:00",
+ "updated": "2026-12-04T23:54:43.884811+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9880996,
+   "ts": "2026-12-04T23:54:15+00:00",
+   "ingested": "2026-12-04T23:54:43.884137+00:00",
+   "headline": "Transcript of Jensen Huang closed-door interview shows he said \u2018I do not recall\u2019 138 times and \u2018I don\u2019t know\u2019 122 times during his testimony",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9880979,
    "ts": "2026-12-04T23:41:23+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-03T01:35:38+00:00",
    "ingested": "2026-12-03T10:41:18.583032+00:00",
    "headline": "Nvidia scandal bigger than CEO Huang's affair, involves Trump administration: US House Foreign Affairs Committee chair Mast - Axios",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9877277,
-   "ts": "2026-12-03T01:35:29+00:00",
-   "ingested": "2026-12-03T10:41:18.583042+00:00",
-   "headline": "US lawmakers release transcript of Nvidia CEO Jensen Huang's closed-door testimony given on Tuesday",
    "channel": "rss",
    "source": "financialjuice"
   }
