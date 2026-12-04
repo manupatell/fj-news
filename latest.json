@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-04T17:50:41.593345+00:00",
+ "updated": "2026-12-04T17:57:21.555624+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9880585,
+   "ts": "2026-12-04T17:56:31+00:00",
+   "ingested": "2026-12-04T17:57:21.555079+00:00",
+   "headline": "Iran\u2019s Foreign Minister Araghchi will travel to Qatar tonight (Friday) to participate in the 24th session of the Doha Forum - ISNA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9880584,
+   "ts": "2026-12-04T17:55:42+00:00",
+   "ingested": "2026-12-04T17:57:21.555120+00:00",
+   "headline": "Hugging Face CEO: Huang turmoil won't affect deal - Semafor. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9880583,
    "ts": "2026-12-04T17:50:03+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-02T06:45:32+00:00",
    "ingested": "2026-12-02T08:32:42.489328+00:00",
    "headline": "Iran's Revolutionary Guards Navy: Two tankers struck naval mines last night east of Hormuz Strait and north of Oman's Khasab - State media",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9875847,
-   "ts": "2026-12-02T06:37:35+00:00",
-   "ingested": "2026-12-02T08:32:42.489364+00:00",
-   "headline": "S&P 500 Stock Names Implied Volatility",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9875813,
-   "ts": "2026-12-02T06:03:46+00:00",
-   "ingested": "2026-12-02T08:32:42.489383+00:00",
-   "headline": "Three killed in Ukraine strike on Russia's Bryansk region: governor",
    "channel": "rss",
    "source": "financialjuice"
   }
