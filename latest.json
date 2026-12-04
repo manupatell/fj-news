@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-04T16:35:41.543158+00:00",
+ "updated": "2026-12-04T16:44:01.559159+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9880499,
+   "ts": "2026-12-04T16:43:13+00:00",
+   "ingested": "2026-12-04T16:44:01.558643+00:00",
+   "headline": "Russia to send Lavrov to G20 summit December 14th-15th in Miami - Ifx",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9880498,
    "ts": "2026-12-04T16:34:08+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-02T05:03:10+00:00",
    "ingested": "2026-12-02T08:32:42.489485+00:00",
    "headline": "Russian Defence Ministry: Struck ship carrying cargo for Ukrainian forces in Black Sea",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9875721,
-   "ts": "2026-12-02T05:00:05+00:00",
-   "ingested": "2026-12-02T08:32:42.489499+00:00",
-   "headline": "Japanese Consumer Confidence Actual 34.5 (Forecast 34.7, Previous 35.0)",
    "channel": "rss",
    "source": "financialjuice"
   }
