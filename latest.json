@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-04T21:36:41.712820+00:00",
+ "updated": "2026-12-04T21:38:21.670999+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9880865,
+   "ts": "2026-12-04T21:37:14+00:00",
+   "ingested": "2026-12-04T21:38:21.670464+00:00",
+   "headline": "House Foreign Affairs Chair Rep. Mast ends remarks on Fox News",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9880864,
    "ts": "2026-12-04T21:35:54+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-02T13:56:46+00:00",
    "ingested": "2026-12-02T13:57:42.506623+00:00",
    "headline": "Moolenaar: Huang said didn't have visibility on where chips go $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876389,
-   "ts": "2026-12-02T13:54:21+00:00",
-   "ingested": "2026-12-02T13:56:02.513204+00:00",
-   "headline": "USTR: Section 301 committee to convene public hearing January 25th",
    "channel": "rss",
    "source": "financialjuice"
   }
