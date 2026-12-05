@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-04T22:47:23.553205+00:00",
- "updated_et": "2026-12-04 17:47 ET",
+ "updated_utc": "2026-12-05T03:53:00.974732+00:00",
+ "updated_et": "2026-12-04 22:53 ET",
  "note": "Yahoo futures are exchange-delayed: ES(CME) ~10 min, CL(NYMEX) and GC(COMEX) ~30 min. bar_age_min fields were measured at BUILD time and this file is only rewritten when the market moves - compute the true age as now minus last.time_utc. A symbol or live_proxy carrying stale:true is retained data from an earlier run kept through a fetch failure. Session = latest available; on weekends that is Friday's. For a real-time price use live_proxy: fetch its quote_url for the ETF's last price and multiply by ratio.",
  "symbols": {
   "ES": {
@@ -10,12 +10,12 @@
     "price": 7300.25,
     "time_utc": "2026-12-04T21:59:59+00:00",
     "time_et": "2026-12-04 16:59 ET",
-    "bar_age_min": 47.4
+    "bar_age_min": 353.1
    },
    "live_proxy": {
     "etf": "SPY",
     "ratio": 10.029971,
-    "etf_bar_age_min": 107.4,
+    "etf_bar_age_min": 413.1,
     "etf_last": 728.08,
     "etf_last_et": "2026-12-04 16:00 ET",
     "quote_url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?interval=1m&range=1d",
@@ -26,12 +26,12 @@
     "alternates": [
      {
       "etf": "IVV",
-      "bar_age_min": 107.5,
+      "bar_age_min": 413.1,
       "fit_err_median": 0.31
      },
      {
       "etf": "VOO",
-      "bar_age_min": 107.5,
+      "bar_age_min": 413.1,
       "fit_err_median": 0.28
      }
     ]
@@ -563,17 +563,17 @@
     {
      "name": "Consumer Price Index",
      "when_et": "2026-12-10 08:30 ET",
-     "minutes_until": 8082
+     "minutes_until": 7776
     },
     {
      "name": "Producer Price Index",
      "when_et": "2026-12-15 08:30 ET",
-     "minutes_until": 15282
+     "minutes_until": 14976
     },
     {
      "name": "Gross Domestic Product",
      "when_et": "2026-12-23 08:30 ET",
-     "minutes_until": 26802
+     "minutes_until": 26496
     }
    ]
   },
@@ -581,15 +581,15 @@
    "name": "WTI Crude Oil",
    "yahoo_symbol": "CL=F",
    "last": {
-    "price": 83.07,
+    "price": 83.15,
     "time_utc": "2026-12-04T21:59:58+00:00",
     "time_et": "2026-12-04 16:59 ET",
-    "bar_age_min": 47.6
+    "bar_age_min": 353.2
    },
    "live_proxy": {
     "etf": "USO",
     "ratio": 0.600607,
-    "etf_bar_age_min": 107.5,
+    "etf_bar_age_min": 413.2,
     "etf_last": 138.58,
     "etf_last_et": "2026-12-04 16:00 ET",
     "quote_url": "https://query1.finance.yahoo.com/v8/finance/chart/USO?interval=1m&range=1d",
@@ -600,7 +600,7 @@
     "alternates": [
      {
       "etf": "DBO",
-      "bar_age_min": 107.6,
+      "bar_age_min": 413.2,
       "fit_err_median": 0.01
      }
     ],
@@ -609,15 +609,15 @@
     ]
    },
    "regime": {
-    "autocorr_1m_30": -0.443,
-    "autocorr_1m_60": -0.216,
-    "autocorr_1m_120": -0.188,
+    "autocorr_1m_30": -0.293,
+    "autocorr_1m_60": -0.163,
+    "autocorr_1m_120": -0.165,
     "autocorr_hint": "positive => momentum (moves continue); negative => mean reversion (fades work); |value| under ~0.05 is noise, treat as neither",
-    "range_position": 0.55,
-    "vwap_dist": 0.33,
-    "vwap_z": 0.57,
+    "range_position": 0.58,
+    "vwap_dist": 0.41,
+    "vwap_z": 0.71,
     "realized_vol_vs_atr14": 0.48,
-    "streak_1m_bars": 0
+    "streak_1m_bars": 2
    },
    "bars_5m": [
     [
@@ -1095,10 +1095,10 @@
     [
      "16:55",
      83.08,
-     83.1,
+     83.15,
      83.04,
-     83.07,
-     334
+     83.15,
+     337
     ]
    ],
    "bars_5m_cols": [
@@ -1116,7 +1116,7 @@
     "low": 81.65,
     "vwap": 82.74,
     "volume_poc": 83.15,
-    "volume": 180242
+    "volume": 180245
    },
    "prior_session": {
     "date_et": "2026-12-03",
@@ -1135,18 +1135,18 @@
     {
      "name": "API Crude Inventories",
      "when_et": "2026-12-08 16:30 ET",
-     "minutes_until": 5682,
+     "minutes_until": 5376,
      "note": "approximate; not holiday-adjusted"
     },
     {
      "name": "EIA Weekly Petroleum Status Report",
      "when_et": "2026-12-09 10:30 ET",
-     "minutes_until": 6762
+     "minutes_until": 6456
     },
     {
      "name": "API Crude Inventories",
      "when_et": "2026-12-15 16:30 ET",
-     "minutes_until": 15762,
+     "minutes_until": 15456,
      "note": "approximate; not holiday-adjusted"
     }
    ]
@@ -1155,15 +1155,15 @@
    "name": "Gold",
    "yahoo_symbol": "GC=F",
    "last": {
-    "price": 3820.1,
+    "price": 3783.3,
     "time_utc": "2026-12-04T21:59:58+00:00",
     "time_et": "2026-12-04 16:59 ET",
-    "bar_age_min": 47.7
+    "bar_age_min": 353.3
    },
    "live_proxy": {
     "etf": "GLDM",
     "ratio": 50.89902,
-    "etf_bar_age_min": 107.7,
+    "etf_bar_age_min": 413.3,
     "etf_last": 74.87,
     "etf_last_et": "2026-12-04 16:00 ET",
     "quote_url": "https://query1.finance.yahoo.com/v8/finance/chart/GLDM?interval=1m&range=1d",
@@ -1174,26 +1174,26 @@
     "alternates": [
      {
       "etf": "GLD",
-      "bar_age_min": 107.7,
+      "bar_age_min": 413.3,
       "fit_err_median": 0.2
      },
      {
       "etf": "IAU",
-      "bar_age_min": 107.7,
+      "bar_age_min": 413.3,
       "fit_err_median": 0.3
      }
     ]
    },
    "regime": {
-    "autocorr_1m_30": -0.313,
-    "autocorr_1m_60": -0.24,
-    "autocorr_1m_120": -0.375,
+    "autocorr_1m_30": -0.004,
+    "autocorr_1m_60": -0.008,
+    "autocorr_1m_120": -0.068,
     "autocorr_hint": "positive => momentum (moves continue); negative => mean reversion (fades work); |value| under ~0.05 is noise, treat as neither",
-    "range_position": 0.99,
-    "vwap_dist": 89.6,
-    "vwap_z": 1.49,
-    "realized_vol_vs_atr14": 0.71,
-    "streak_1m_bars": 0
+    "range_position": 0.77,
+    "vwap_dist": 52.8,
+    "vwap_z": 0.88,
+    "realized_vol_vs_atr14": 0.77,
+    "streak_1m_bars": -1
    },
    "bars_5m": [
     [
@@ -1672,8 +1672,8 @@
      "16:55",
      3819.6,
      3821.8,
-     3818.8,
-     3820.1,
+     3783.3,
+     3783.3,
      440
     ]
    ],
@@ -1711,17 +1711,17 @@
     {
      "name": "Consumer Price Index",
      "when_et": "2026-12-10 08:30 ET",
-     "minutes_until": 8082
+     "minutes_until": 7776
     },
     {
      "name": "Producer Price Index",
      "when_et": "2026-12-15 08:30 ET",
-     "minutes_until": 15282
+     "minutes_until": 14976
     },
     {
      "name": "Gross Domestic Product",
      "when_et": "2026-12-23 08:30 ET",
-     "minutes_until": 26802
+     "minutes_until": 26496
     }
    ]
   }
