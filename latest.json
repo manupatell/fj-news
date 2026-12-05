@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-05T08:45:28.513181+00:00",
+ "updated": "2026-12-05T08:52:08.516146+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9881342,
+   "ts": "2026-12-05T08:50:54+00:00",
+   "ingested": "2026-12-05T08:52:08.515675+00:00",
+   "headline": "Qatar energy minister Kaabi: three new gas trains to start in 2027 as part of North Field expansion",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881341,
+   "ts": "2026-12-05T08:50:29+00:00",
+   "ingested": "2026-12-05T08:52:08.515698+00:00",
+   "headline": "Qatar energy minister Kaabi: Qatar's Pearl gas-to-liquids plant to restart in weeks after repairs from Iranian attacks",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9881333,
    "ts": "2026-12-05T08:45:02+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-03T05:09:36+00:00",
    "ingested": "2026-12-03T10:41:18.582653+00:00",
    "headline": "Russia strikes two ships near Ukraine's Odesa: IFX cites Russian defense ministry",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9877545,
-   "ts": "2026-12-03T05:02:27+00:00",
-   "ingested": "2026-12-03T10:41:18.582664+00:00",
-   "headline": "Arm CEO secures compensation package worth hundreds of millions of dollars after Nvidia approaches: FT",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9877529,
-   "ts": "2026-12-03T05:00:02+00:00",
-   "ingested": "2026-12-03T10:41:18.582675+00:00",
-   "headline": "India HSBC and S&P Global November final services PMI at 56.0 vs flash 55.3",
    "channel": "rss",
    "source": "financialjuice"
   }
