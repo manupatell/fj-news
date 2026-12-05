@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-05T09:45:28.522543+00:00",
+ "updated": "2026-12-05T09:53:48.547701+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9881369,
+   "ts": "2026-12-05T09:53:20+00:00",
+   "ingested": "2026-12-05T09:53:48.547279+00:00",
+   "headline": "UKMTO: military officials report tanker hit by unidentified projectile while at anchor",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881368,
+   "ts": "2026-12-05T09:53:09+00:00",
+   "ingested": "2026-12-05T09:53:48.547300+00:00",
+   "headline": "UKMTO receives delayed report of incident 15nm east of UAE's Dibba",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9881358,
    "ts": "2026-12-05T09:33:41+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-03T06:00:03+00:00",
    "ingested": "2026-12-03T10:41:18.582576+00:00",
    "headline": "Russia S&P Global November services PMI at 49.2 versus 50.1 in October",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9877608,
-   "ts": "2026-12-03T05:50:20+00:00",
-   "ingested": "2026-12-03T10:41:18.582587+00:00",
-   "headline": "Danish government: Prime minister meets France president to sign nuclear deterrence declaration of intent",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9877592,
-   "ts": "2026-12-03T05:35:11+00:00",
-   "ingested": "2026-12-03T10:41:18.582598+00:00",
-   "headline": "Fire erupts at petrochemicals plant in Argentina\u2019s Chubut province: lawmaker",
    "channel": "rss",
    "source": "financialjuice"
   }
