@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-05T17:27:22.832564+00:00",
+ "updated": "2026-12-05T17:29:02.767632+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9881606,
+   "ts": "2026-12-05T17:27:28+00:00",
+   "ingested": "2026-12-05T17:29:02.767244+00:00",
+   "headline": "Anthropic: limited access to findings, enhanced security for top models, withholding methods and precise discovery dates",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9881605,
    "ts": "2026-12-05T17:26:46+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-03T13:42:38+00:00",
    "ingested": "2026-12-03T13:43:08.559493+00:00",
    "headline": "Senator Rounds: Need to ensure China doesn't access the most advanced chips $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878190,
-   "ts": "2026-12-03T13:42:28+00:00",
-   "ingested": "2026-12-03T13:43:08.559510+00:00",
-   "headline": "Senator Warren on Huang hearing: Focusing on national security and corruption.",
    "channel": "rss",
    "source": "financialjuice"
   }
