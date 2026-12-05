@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-05T10:08:48.554279+00:00",
+ "updated": "2026-12-05T10:10:28.530914+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9881377,
+   "ts": "2026-12-05T10:09:11+00:00",
+   "ingested": "2026-12-05T10:10:28.530520+00:00",
+   "headline": "India finance minister: 2026-27 expected to be a strong growth year overall",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9881376,
    "ts": "2026-12-05T10:08:17+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-03T06:07:18+00:00",
    "ingested": "2026-12-03T10:41:18.582520+00:00",
    "headline": "Global oil demand to peak near 4.8 billion metric tons in 2035 under baseline scenario: CNPC economics and technology research institute",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9877632,
-   "ts": "2026-12-03T06:07:18+00:00",
-   "ingested": "2026-12-03T10:41:18.582534+00:00",
-   "headline": "China\u2019s oil demand to peak between 2026-2030 and approach 700 million metric tons before 2030, as population peak and economic restructuring curb consumption",
    "channel": "rss",
    "source": "financialjuice"
   }
