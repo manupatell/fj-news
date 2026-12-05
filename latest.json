@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-05T10:10:28.530914+00:00",
+ "updated": "2026-12-05T10:17:08.541332+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9881378,
+   "ts": "2026-12-05T10:16:06+00:00",
+   "ingested": "2026-12-05T10:17:08.540920+00:00",
+   "headline": "India finance minister: aims for rupee to be more stable",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9881377,
    "ts": "2026-12-05T10:09:11+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-03T06:07:20+00:00",
    "ingested": "2026-12-03T10:41:18.582507+00:00",
    "headline": "Transport sector to represent about 33% of China\u2019s oil use in 2040 and close to 20% in 2060: CNPC research unit",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9877633,
-   "ts": "2026-12-03T06:07:18+00:00",
-   "ingested": "2026-12-03T10:41:18.582520+00:00",
-   "headline": "Global oil demand to peak near 4.8 billion metric tons in 2035 under baseline scenario: CNPC economics and technology research institute",
    "channel": "rss",
    "source": "financialjuice"
   }
