@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-05T09:53:48.547701+00:00",
+ "updated": "2026-12-05T09:55:28.536919+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9881370,
+   "ts": "2026-12-05T09:53:44+00:00",
+   "ingested": "2026-12-05T09:55:28.536497+00:00",
+   "headline": "UKMTO: condition of vessel and crew presently unknown, no environmental impact reported",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9881369,
    "ts": "2026-12-05T09:53:20+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-03T06:01:54+00:00",
    "ingested": "2026-12-03T10:41:18.582566+00:00",
    "headline": "Argentina's Chubut government: staff safely evacuated after fire at Pecom plant in Comodoro Rivadavia - local media",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9877609,
-   "ts": "2026-12-03T06:00:03+00:00",
-   "ingested": "2026-12-03T10:41:18.582576+00:00",
-   "headline": "Russia S&P Global November services PMI at 49.2 versus 50.1 in October",
    "channel": "rss",
    "source": "financialjuice"
   }
