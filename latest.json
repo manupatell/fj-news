@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-05T07:32:08.495755+00:00",
+ "updated": "2026-12-05T07:33:48.493934+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9881300,
+   "ts": "2026-12-05T07:32:53+00:00",
+   "ingested": "2026-12-05T07:33:48.493500+00:00",
+   "headline": "Iran's Revolutionary Guards navy: It seized U.S. unmanned vessel overnight - Iranian state media",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9881290,
    "ts": "2026-12-05T07:01:35+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-03T03:24:29+00:00",
    "ingested": "2026-12-03T10:41:18.582874+00:00",
    "headline": "Joint statement from Anthropic and others: back US government guidance urging organizations to adopt algorithms in NIST post-quantum cryptography standards",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9877432,
-   "ts": "2026-12-03T03:12:18+00:00",
-   "ingested": "2026-12-03T10:41:18.582885+00:00",
-   "headline": "industrial zone in Russia\u2019s Nizhnekamsk struck by drone assault, official says",
    "channel": "rss",
    "source": "financialjuice"
   }
