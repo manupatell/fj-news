@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-05T07:00:28.487687+00:00",
+ "updated": "2026-12-05T07:02:08.471537+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9881290,
+   "ts": "2026-12-05T07:01:35+00:00",
+   "ingested": "2026-12-05T07:02:08.471148+00:00",
+   "headline": "Iran's Khatam al-Anbiya Central Headquarters: US F-16 jet shot down by another US F-16 - spokesperson",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9881285,
    "ts": "2026-12-05T06:39:53+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-03T03:12:18+00:00",
    "ingested": "2026-12-03T10:41:18.582885+00:00",
    "headline": "industrial zone in Russia\u2019s Nizhnekamsk struck by drone assault, official says",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9877431,
-   "ts": "2026-12-03T03:11:30+00:00",
-   "ingested": "2026-12-03T10:41:18.582895+00:00",
-   "headline": "Yield on China 30-year government bonds dips below 2% to lowest point since August 2025",
    "channel": "rss",
    "source": "financialjuice"
   }
