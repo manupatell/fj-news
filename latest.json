@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-05T13:59:42.319638+00:00",
+ "updated": "2026-12-05T14:01:22.313227+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9881525,
+   "ts": "2026-12-05T14:00:17+00:00",
+   "ingested": "2026-12-05T14:01:22.312864+00:00",
+   "headline": "Israel and US send armed militants to Iran: Iraqchi says 200 police killed",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9881524,
    "ts": "2026-12-05T13:58:30+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-03T10:31:27+00:00",
    "ingested": "2026-12-03T10:41:18.582110+00:00",
    "headline": "The US job cuts total 75,321 in November, the highest for the month of November since 2022, up 5.6% YoY - Challenger",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9877938,
-   "ts": "2026-12-03T10:30:33+00:00",
-   "ingested": "2026-12-03T10:41:18.582129+00:00",
-   "headline": "US Challenger Layoffs Actual 75.321k (Forecast -, Previous 43.994k)",
    "channel": "rss",
    "source": "financialjuice"
   }
