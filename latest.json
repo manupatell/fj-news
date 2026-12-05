@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-05T08:37:08.551192+00:00",
+ "updated": "2026-12-05T08:38:48.516608+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9881324,
+   "ts": "2026-12-05T08:37:20+00:00",
+   "ingested": "2026-12-05T08:38:48.516214+00:00",
+   "headline": "China's central bank deputy governor: China will ensure tight integration of investment in physical and human capital",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9881323,
    "ts": "2026-12-05T08:36:56+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-03T04:29:45+00:00",
    "ingested": "2026-12-03T10:41:18.582780+00:00",
    "headline": "China's oil demand to pivot from transport fuels to petrochemical feedstocks as vehicle electrification quickens: cnpc research unit",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9877494,
-   "ts": "2026-12-03T04:29:36+00:00",
-   "ingested": "2026-12-03T10:41:18.582791+00:00",
-   "headline": "China's oil consumption to drop to 290 million metric tons by 2060 as energy shift advances: CNPC research unit",
    "channel": "rss",
    "source": "financialjuice"
   }
