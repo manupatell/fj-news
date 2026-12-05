@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-05T13:47:52.383445+00:00",
+ "updated": "2026-12-05T13:51:22.321479+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9881520,
+   "ts": "2026-12-05T13:50:33+00:00",
+   "ingested": "2026-12-05T13:51:22.321039+00:00",
+   "headline": "Doha \u2013 Iran's Aragchi: Nuclear non-proliferation treaty failed to shield Iran",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881519,
+   "ts": "2026-12-05T13:49:54+00:00",
+   "ingested": "2026-12-05T13:51:22.321060+00:00",
+   "headline": "Doha: Iran's Aragchi says Tehran ready for new war or diplomacy, US can decide",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881518,
+   "ts": "2026-12-05T13:49:32+00:00",
+   "ingested": "2026-12-05T13:51:22.321078+00:00",
+   "headline": "Doha-Iran's foreign minister Araqchi: if US agrees to Iran's conditions, diplomacy can resume",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9881513,
    "ts": "2026-12-05T13:43:13+00:00",
@@ -3975,30 +3999,6 @@
    "ts": "2026-12-03T10:00:01+00:00",
    "ingested": "2026-12-03T10:41:18.582174+00:00",
    "headline": "Eurozone PPI MoM Actual 1.7% (Forecast 1.5%, Previous 2.5%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9877895,
-   "ts": "2026-12-03T09:59:38+00:00",
-   "ingested": "2026-12-03T10:41:18.582183+00:00",
-   "headline": "Goldman Sachs: Eurozone Sovereign Contagion - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9877894,
-   "ts": "2026-12-03T09:50:00+00:00",
-   "ingested": "2026-12-03T10:41:18.582218+00:00",
-   "headline": "Credit \u00c1gricole: US Treasuries and Spreads - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9877877,
-   "ts": "2026-12-03T09:37:49+00:00",
-   "ingested": "2026-12-03T10:41:18.582237+00:00",
-   "headline": "Credit \u00c1gricole: US Nonfarm Payrolls - FJElite",
    "channel": "rss",
    "source": "financialjuice"
   }
