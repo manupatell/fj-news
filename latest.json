@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-05T00:28:03.881268+00:00",
+ "updated": "2026-12-05T00:29:43.875815+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9881021,
+   "ts": "2026-12-05T00:27:55+00:00",
+   "ingested": "2026-12-05T00:29:43.875154+00:00",
+   "headline": "Week Ahead: Central Bank Mania, Bitcoin Tanks, Nvidia Punches Equities in The Gut - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9881018,
    "ts": "2026-12-05T00:17:45+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-03T01:45:03+00:00",
    "ingested": "2026-12-03T10:41:18.583010+00:00",
    "headline": "Ratingdog China general services PMI at 51.4 in November vs 50.8 in October",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9877279,
-   "ts": "2026-12-03T01:45:00+00:00",
-   "ingested": "2026-12-03T10:41:18.583020+00:00",
-   "headline": "Chinese Services PMI Actual 51.4 (Forecast 50.6, Previous 50.8)",
    "channel": "rss",
    "source": "financialjuice"
   }
