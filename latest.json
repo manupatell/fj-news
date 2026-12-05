@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-05T03:31:43.926040+00:00",
+ "updated": "2026-12-05T03:36:43.922780+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9881219,
+   "ts": "2026-12-05T03:36:15+00:00",
+   "ingested": "2026-12-05T03:36:43.922232+00:00",
+   "headline": "US Centcom: exact cause of the incident under investigation, pilot in stable condition",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881218,
+   "ts": "2026-12-05T03:35:55+00:00",
+   "ingested": "2026-12-05T03:36:43.922247+00:00",
+   "headline": "US Centcom: successfully rescued a US Air Force F-16 pilot Dec. 4 after ejection near Oman coast",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9881196,
    "ts": "2026-12-05T03:00:14+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-03T02:42:47+00:00",
    "ingested": "2026-12-03T10:41:18.582939+00:00",
    "headline": "Smartphone shipments in China fall 8.1% y/y to 29.66 million units in October: CAICT",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9877384,
-   "ts": "2026-12-03T02:18:43+00:00",
-   "ingested": "2026-12-03T10:41:18.582950+00:00",
-   "headline": "Japan chief cabinet secretary Kihara: will maintain close communication with US authority on forex",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9877383,
-   "ts": "2026-12-03T02:18:42+00:00",
-   "ingested": "2026-12-03T10:41:18.582960+00:00",
-   "headline": "Australia oct goods imports rise 1.8% m/m, seasonally adjusted",
    "channel": "rss",
    "source": "financialjuice"
   }
