@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-05T08:12:08.502995+00:00",
+ "updated": "2026-12-05T08:13:48.502555+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9881306,
+   "ts": "2026-12-05T08:13:28+00:00",
+   "ingested": "2026-12-05T08:13:48.502168+00:00",
+   "headline": "Binance: will make precautionary tweaks to cold wallets, batch consolidate assets into new addresses with unseen public keys on chain",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9881305,
    "ts": "2026-12-05T08:11:09+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-03T03:27:50+00:00",
    "ingested": "2026-12-03T10:41:18.582852+00:00",
    "headline": "Acting Army Secretary: Hasan's execution set for December 5",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9877444,
-   "ts": "2026-12-03T03:26:51+00:00",
-   "ingested": "2026-12-03T10:41:18.582862+00:00",
-   "headline": "$3.1 Billion chip loan backed by Nvidia faces challenges in lender marketing",
    "channel": "rss",
    "source": "financialjuice"
   }
