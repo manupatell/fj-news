@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-05T14:03:02.310752+00:00",
+ "updated": "2026-12-05T14:04:42.309928+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9881533,
+   "ts": "2026-12-05T14:04:07+00:00",
+   "ingested": "2026-12-05T14:04:42.309544+00:00",
+   "headline": "Yemen's Houthis say they struck financial district in Riyadh - military spokesman",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9881530,
    "ts": "2026-12-05T14:01:27+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-03T11:30:52+00:00",
    "ingested": "2026-12-03T11:31:28.526677+00:00",
    "headline": "Foreigners offloaded net $1.18b in Turkey bonds last week",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9877999,
-   "ts": "2026-12-03T11:17:01+00:00",
-   "ingested": "2026-12-03T11:18:08.503716+00:00",
-   "headline": "Sefe: Storage capacity for 2027/2028, 2028/2029 and 2029/2030 not allocated in UGS Rehden on Prisma platform",
    "channel": "rss",
    "source": "financialjuice"
   }
