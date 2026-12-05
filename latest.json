@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-05T00:14:43.866625+00:00",
+ "updated": "2026-12-05T00:18:03.997584+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9881018,
+   "ts": "2026-12-05T00:17:45+00:00",
+   "ingested": "2026-12-05T00:18:03.996928+00:00",
+   "headline": "US Justice Department appeals decision halting Trump triumphal arch - filing",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9880996,
    "ts": "2026-12-04T23:54:15+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-03T01:45:00+00:00",
    "ingested": "2026-12-03T10:41:18.583020+00:00",
    "headline": "Chinese Services PMI Actual 51.4 (Forecast 50.6, Previous 50.8)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9877278,
-   "ts": "2026-12-03T01:35:38+00:00",
-   "ingested": "2026-12-03T10:41:18.583032+00:00",
-   "headline": "Nvidia scandal bigger than CEO Huang's affair, involves Trump administration: US House Foreign Affairs Committee chair Mast - Axios",
    "channel": "rss",
    "source": "financialjuice"
   }
