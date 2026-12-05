@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-05T08:03:48.505779+00:00",
+ "updated": "2026-12-05T08:12:08.502995+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9881305,
+   "ts": "2026-12-05T08:11:09+00:00",
+   "ingested": "2026-12-05T08:12:08.502553+00:00",
+   "headline": "Binance: no public proof quantum computers can crack signature algorithms used by Bitcoin, Ethereum or other major networks",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9881300,
    "ts": "2026-12-05T07:32:53+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-03T03:26:51+00:00",
    "ingested": "2026-12-03T10:41:18.582862+00:00",
    "headline": "$3.1 Billion chip loan backed by Nvidia faces challenges in lender marketing",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9877443,
-   "ts": "2026-12-03T03:24:29+00:00",
-   "ingested": "2026-12-03T10:41:18.582874+00:00",
-   "headline": "Joint statement from Anthropic and others: back US government guidance urging organizations to adopt algorithms in NIST post-quantum cryptography standards",
    "channel": "rss",
    "source": "financialjuice"
   }
