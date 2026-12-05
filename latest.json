@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-05T14:21:22.322033+00:00",
+ "updated": "2026-12-05T14:24:42.327628+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9881541,
+   "ts": "2026-12-05T14:22:54+00:00",
+   "ingested": "2026-12-05T14:24:42.327059+00:00",
+   "headline": "Yemen's Houthis threaten to strike Riyadh's iconic Al-Faisaliah Tower",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9881540,
    "ts": "2026-12-05T14:21:06+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-03T11:45:31+00:00",
    "ingested": "2026-12-03T11:46:28.520798+00:00",
    "headline": "Scott to say national security is still being jeopardized - Politico",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878019,
-   "ts": "2026-12-03T11:42:06+00:00",
-   "ingested": "2026-12-03T11:43:08.513518+00:00",
-   "headline": "Scott to tell Huang to think carefully before answer - Politico $NVDA",
    "channel": "rss",
    "source": "financialjuice"
   }
