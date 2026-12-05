@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-05T10:23:48.539396+00:00",
+ "updated": "2026-12-05T10:25:28.533806+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9881392,
+   "ts": "2026-12-05T10:24:48+00:00",
+   "ingested": "2026-12-05T10:25:28.533381+00:00",
+   "headline": "Saudi-led coalition: intercepts and neutralizes drone launched by Yemen's Houthis toward southern region",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881391,
+   "ts": "2026-12-05T10:24:43+00:00",
+   "ingested": "2026-12-05T10:25:28.533403+00:00",
+   "headline": "India finance minister: Tata group disputes should be resolved amicably, settled privately",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9881390,
    "ts": "2026-12-05T10:23:17+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-03T07:46:13+00:00",
    "ingested": "2026-12-03T10:41:18.582422+00:00",
    "headline": "Iran and Russia are planning 'passive defense MoU' - IRNA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9877729,
-   "ts": "2026-12-03T07:45:41+00:00",
-   "ingested": "2026-12-03T10:41:18.582431+00:00",
-   "headline": "ECB's Rehn: ECB may conclude December rate hike is warranted",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9877695,
-   "ts": "2026-12-03T07:00:29+00:00",
-   "ingested": "2026-12-03T10:41:18.582441+00:00",
-   "headline": "Turkish CPI MoM Actual 1.11% (Forecast 1.1%, Previous 2.58%)",
    "channel": "rss",
    "source": "financialjuice"
   }
