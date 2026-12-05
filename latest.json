@@ -1,7 +1,55 @@
 {
- "updated": "2026-12-05T08:40:28.511249+00:00",
+ "updated": "2026-12-05T08:45:28.513181+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9881333,
+   "ts": "2026-12-05T08:45:02+00:00",
+   "ingested": "2026-12-05T08:45:28.512663+00:00",
+   "headline": "UK MI6 spy chief Metreweli: we are not on unavoidable path to war",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881332,
+   "ts": "2026-12-05T08:45:02+00:00",
+   "ingested": "2026-12-05T08:45:28.512685+00:00",
+   "headline": "UK MI6 spy chief Metreweli: Iran's aggressive actions could reignite war",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881331,
+   "ts": "2026-12-05T08:45:02+00:00",
+   "ingested": "2026-12-05T08:45:28.512704+00:00",
+   "headline": "UK MI6 spy chief Metreweli: agency tracking emerging \u2018potentially catastrophic\u2019 risks from al",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881330,
+   "ts": "2026-12-05T08:45:02+00:00",
+   "ingested": "2026-12-05T08:45:28.512719+00:00",
+   "headline": "UK MI6 spy chief Metreweli: Expect heightened cognitive warfare from Russia",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881329,
+   "ts": "2026-12-05T08:45:02+00:00",
+   "ingested": "2026-12-05T08:45:28.512735+00:00",
+   "headline": "UK MI6 spy chief Metreweli: Britain has no intent to deliver strategic defeat to Russia",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881328,
+   "ts": "2026-12-05T08:45:02+00:00",
+   "ingested": "2026-12-05T08:45:28.512750+00:00",
+   "headline": "UK MI6 spy chief Metreweli: must collaborate with China to handle AI risks",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9881327,
    "ts": "2026-12-05T08:40:09+00:00",
@@ -3951,54 +3999,6 @@
    "ts": "2026-12-03T05:00:02+00:00",
    "ingested": "2026-12-03T10:41:18.582675+00:00",
    "headline": "India HSBC and S&P Global November final services PMI at 56.0 vs flash 55.3",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9877528,
-   "ts": "2026-12-03T04:56:34+00:00",
-   "ingested": "2026-12-03T10:41:18.582686+00:00",
-   "headline": "RBI: receives bids worth 881.50 billion rupees vs notified 1 trillion rupees at overnight VRR auction",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9877527,
-   "ts": "2026-12-03T04:55:52+00:00",
-   "ingested": "2026-12-03T10:41:18.582696+00:00",
-   "headline": "RBI: weighted average rate at 5.52% in overnight VRR auction",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9877526,
-   "ts": "2026-12-03T04:55:21+00:00",
-   "ingested": "2026-12-03T10:41:18.582705+00:00",
-   "headline": "RBI sets cut-off rate at 5.51% in overnight VRR auction",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9877525,
-   "ts": "2026-12-03T04:54:42+00:00",
-   "ingested": "2026-12-03T10:41:18.582716+00:00",
-   "headline": "India cenbank: allots bids worth 881.50 bln rupees at overnight variable rate repo auction",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9877524,
-   "ts": "2026-12-03T04:50:38+00:00",
-   "ingested": "2026-12-03T10:41:18.582726+00:00",
-   "headline": "Convicted Fort Hood shooter Nidal Hasan asks US Supreme Court to temporarily block military execution",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9877499,
-   "ts": "2026-12-03T04:30:18+00:00",
-   "ingested": "2026-12-03T10:41:18.582738+00:00",
-   "headline": "China\u2019s natural gas demand to top 600-650 billion cubic metres in 2035-2040 under baseline scenario: CNPC research unit",
    "channel": "rss",
    "source": "financialjuice"
   }
