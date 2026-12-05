@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-05T06:37:08.477476+00:00",
+ "updated": "2026-12-05T06:40:28.470129+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9881285,
+   "ts": "2026-12-05T06:39:53+00:00",
+   "ingested": "2026-12-05T06:40:28.469689+00:00",
+   "headline": "Iran's Mehr news agency: US F-16 fighter jet shot down by Iranian air defenses over Strait of Hormuz",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9881236,
    "ts": "2026-12-05T04:18:24+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-03T03:11:30+00:00",
    "ingested": "2026-12-03T10:41:18.582895+00:00",
    "headline": "Yield on China 30-year government bonds dips below 2% to lowest point since August 2025",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9877421,
-   "ts": "2026-12-03T02:55:04+00:00",
-   "ingested": "2026-12-03T10:41:18.582905+00:00",
-   "headline": "South Korea presidential office: hopes North Korea-China summit aids regional peace - Yonhap",
    "channel": "rss",
    "source": "financialjuice"
   }
