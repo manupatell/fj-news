@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-05T08:38:48.516608+00:00",
+ "updated": "2026-12-05T08:40:28.511249+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9881327,
+   "ts": "2026-12-05T08:40:09+00:00",
+   "ingested": "2026-12-05T08:40:28.510792+00:00",
+   "headline": "Saudi-led coalition: to retaliate against Houthi strikes on civilians and infrastructure",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881326,
+   "ts": "2026-12-05T08:39:36+00:00",
+   "ingested": "2026-12-05T08:40:28.510818+00:00",
+   "headline": "Saudi-led coalition: strike inflicted minor material damage, no casualties",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881325,
+   "ts": "2026-12-05T08:39:15+00:00",
+   "ingested": "2026-12-05T08:40:28.510839+00:00",
+   "headline": "Saudi-led coalition: yemen's Houthis launch attack on Farasan port marine pier",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9881324,
    "ts": "2026-12-05T08:37:20+00:00",
@@ -3975,30 +3999,6 @@
    "ts": "2026-12-03T04:30:18+00:00",
    "ingested": "2026-12-03T10:41:18.582738+00:00",
    "headline": "China\u2019s natural gas demand to top 600-650 billion cubic metres in 2035-2040 under baseline scenario: CNPC research unit",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9877498,
-   "ts": "2026-12-03T04:30:12+00:00",
-   "ingested": "2026-12-03T10:41:18.582750+00:00",
-   "headline": "Transport sector to represent about 33% of China\u2019s oil use in 2040 and nearly 20% in 2060: CNPC research unit",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9877497,
-   "ts": "2026-12-03T04:30:06+00:00",
-   "ingested": "2026-12-03T10:41:18.582762+00:00",
-   "headline": "Petrochemical feedstocks to make up over 50% of China\u2019s oil demand at that point: CNPC research unit",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9877495,
-   "ts": "2026-12-03T04:29:45+00:00",
-   "ingested": "2026-12-03T10:41:18.582780+00:00",
-   "headline": "China's oil demand to pivot from transport fuels to petrochemical feedstocks as vehicle electrification quickens: cnpc research unit",
    "channel": "rss",
    "source": "financialjuice"
   }
