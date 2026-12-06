@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-06T15:40:04.004539+00:00",
+ "updated": "2026-12-06T15:43:24.019077+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9881994,
+   "ts": "2026-12-06T15:41:47+00:00",
+   "ingested": "2026-12-06T15:43:24.018585+00:00",
+   "headline": "Senator Mark Warner on Nvidia: Jensen Huang unaware of chip leakage or China shipment is 'completely not credible'",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9881992,
    "ts": "2026-12-06T15:18:57+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-03T14:25:33+00:00",
    "ingested": "2026-12-03T14:26:28.562148+00:00",
    "headline": "BoE\u2019s Greene: Inflation is more likely to shift wages and prices.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878268,
-   "ts": "2026-12-03T14:24:25+00:00",
-   "ingested": "2026-12-03T14:24:48.608746+00:00",
-   "headline": "Rep. Moolenaar: Huang clearly tried to evade any legal liability.",
    "channel": "rss",
    "source": "financialjuice"
   }
