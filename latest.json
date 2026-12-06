@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-06T06:16:40.753169+00:00",
+ "updated": "2026-12-06T06:21:40.680343+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9881856,
+   "ts": "2026-12-06T06:20:08+00:00",
+   "ingested": "2026-12-06T06:21:40.679914+00:00",
+   "headline": "BoJ notifies government of plan to raise policy interest rate to 1.5% from 1.25% at next meeting on Dec. 17-18, Kyodo reports",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9881638,
    "ts": "2026-12-05T18:49:02+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-03T13:49:55+00:00",
    "ingested": "2026-12-03T13:51:28.557323+00:00",
    "headline": "Senator Warren: Deep concerns on China using chips against banks.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878216,
-   "ts": "2026-12-03T13:47:44+00:00",
-   "ingested": "2026-12-03T13:48:08.600609+00:00",
-   "headline": "US Senator Warren: Will seek to tighten up any loopholes on chips to China",
    "channel": "rss",
    "source": "financialjuice"
   }
