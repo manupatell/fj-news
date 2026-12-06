@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-06T12:18:23.951902+00:00",
+ "updated": "2026-12-06T12:26:43.945002+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9881940,
+   "ts": "2026-12-06T12:25:35+00:00",
+   "ingested": "2026-12-06T12:26:43.944331+00:00",
+   "headline": "France, Estonia, Lithuania, Latvia urge Russia for unconditional, immediate ceasefire to begin peace talks on Ukraine: joint statement",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9881863,
    "ts": "2026-12-06T06:48:53+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-03T13:59:34+00:00",
    "ingested": "2026-12-03T13:59:48.560823+00:00",
    "headline": "Effective Fed Funds Rate 3.89% December 2 vs 3.89% December 1",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878220,
-   "ts": "2026-12-03T13:54:08+00:00",
-   "ingested": "2026-12-03T13:54:48.561441+00:00",
-   "headline": "Deepseek releases AI systemic risk management policy summary.",
    "channel": "rss",
    "source": "financialjuice"
   }
