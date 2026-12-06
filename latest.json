@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-06T20:15:24.113790+00:00",
+ "updated": "2026-12-06T20:22:04.154423+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9882092,
+   "ts": "2026-12-06T20:21:03+00:00",
+   "ingested": "2026-12-06T20:22:04.154170+00:00",
+   "headline": "Clashes in Somalia's southern city Baidoa early Sunday leave more than 30 dead",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9882079,
    "ts": "2026-12-06T20:15:02+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-03T14:42:28+00:00",
    "ingested": "2026-12-03T14:43:08.580667+00:00",
    "headline": "Japan's Fin. Min. Katayama: There is no discussion with Bessent on defence spending.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878302,
-   "ts": "2026-12-03T14:41:25+00:00",
-   "ingested": "2026-12-03T14:43:08.580685+00:00",
-   "headline": "Japan's Fin. Min. Katayama: We are going to take firm action if FX moves not in line with fundamentals.",
    "channel": "rss",
    "source": "financialjuice"
   }
