@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-06T20:22:04.154423+00:00",
+ "updated": "2026-12-06T20:32:04.119675+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9882094,
+   "ts": "2026-12-06T20:31:45+00:00",
+   "ingested": "2026-12-06T20:32:04.119404+00:00",
+   "headline": "Centcom: incident happened in a volatile environment following multiple IRGC drone and missile threats against commercial ships and US forces",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9882093,
+   "ts": "2026-12-06T20:31:22+00:00",
+   "ingested": "2026-12-06T20:32:04.119418+00:00",
+   "headline": "Centcom: U.S. air force F-16 pilot performed emergency ejection on Dec. 4 after wrong targeting by another U.S. aircraft",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9882092,
    "ts": "2026-12-06T20:21:03+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-03T14:45:00+00:00",
    "ingested": "2026-12-03T14:46:28.612798+00:00",
    "headline": "US S&P Composite PMI Final Actual 53.7 (Forecast 54.7, Previous 54.6)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878304,
-   "ts": "2026-12-03T14:45:00+00:00",
-   "ingested": "2026-12-03T14:46:28.612811+00:00",
-   "headline": "US S&P Services PMI Final Actual 53.8 (Forecast 54.7, Previous 54.7)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878303,
-   "ts": "2026-12-03T14:42:28+00:00",
-   "ingested": "2026-12-03T14:43:08.580667+00:00",
-   "headline": "Japan's Fin. Min. Katayama: There is no discussion with Bessent on defence spending.",
    "channel": "rss",
    "source": "financialjuice"
   }
