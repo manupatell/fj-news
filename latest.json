@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-06T20:53:44.127918+00:00",
+ "updated": "2026-12-06T21:00:24.195486+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9882104,
+   "ts": "2026-12-06T20:59:41+00:00",
+   "ingested": "2026-12-06T21:00:24.195226+00:00",
+   "headline": "Canada's Prime Minister Carney likely to join Indian PM Modi's rally in Toronto on December 11, sources say",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9882095,
    "ts": "2026-12-06T20:32:01+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-03T14:46:52+00:00",
    "ingested": "2026-12-03T14:48:08.594898+00:00",
    "headline": "ECB: By building on existing European standards, the ECB aims to reduce implementation costs, make it easier for businesses to accept digital euro payments.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878309,
-   "ts": "2026-12-03T14:45:35+00:00",
-   "ingested": "2026-12-03T14:46:28.612780+00:00",
-   "headline": "The ECB is going to reuse the European payments council payment standards for digital euro transactions.",
    "channel": "rss",
    "source": "financialjuice"
   }
