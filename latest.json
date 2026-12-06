@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-06T14:18:23.990813+00:00",
+ "updated": "2026-12-06T14:21:43.985936+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9881974,
+   "ts": "2026-12-06T14:20:29+00:00",
+   "ingested": "2026-12-06T14:21:43.985362+00:00",
+   "headline": "Blanche on Nvidia: Nvidia is a responsible corporate citizen, cooperating with us in various cases - ABC",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9881973,
    "ts": "2026-12-06T14:17:51+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-03T14:17:15+00:00",
    "ingested": "2026-12-03T14:18:08.563537+00:00",
    "headline": "Houthi strike responsible for deaths of senior Syrian military officers on mission to Saudi Arabia - Four Syrian Officials.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878251,
-   "ts": "2026-12-03T14:06:05+00:00",
-   "ingested": "2026-12-03T14:06:28.553223+00:00",
-   "headline": "Credit Agricole: November Payrolls Seen Cooling but Remaining Solid - FJElite",
    "channel": "rss",
    "source": "financialjuice"
   }
