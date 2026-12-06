@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-06T19:48:44.137239+00:00",
+ "updated": "2026-12-06T19:53:44.115275+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9882072,
+   "ts": "2026-12-06T19:53:33+00:00",
+   "ingested": "2026-12-06T19:53:44.115004+00:00",
+   "headline": "US military disables commercial tanker in Gulf of Oman, Dec. 6: Centcom",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9882064,
    "ts": "2026-12-06T19:13:20+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-03T14:38:43+00:00",
    "ingested": "2026-12-03T14:39:48.560841+00:00",
    "headline": "Japan's Fin. Min. Katayama: The US and Japan agreed on views about currency moves.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878298,
-   "ts": "2026-12-03T14:37:53+00:00",
-   "ingested": "2026-12-03T14:38:08.573717+00:00",
-   "headline": "Japan's Fin. Min. Katayama: We will take bold action against rapid, one-sided forex moves.",
    "channel": "rss",
    "source": "financialjuice"
   }
