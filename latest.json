@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-06T14:15:03.984215+00:00",
+ "updated": "2026-12-06T14:18:23.990813+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9881973,
+   "ts": "2026-12-06T14:17:51+00:00",
+   "ingested": "2026-12-06T14:18:23.990270+00:00",
+   "headline": "US Attorney General Blanch\u00e9: investigations underway into Nvidia due to its identity and associated companies - ABC",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9881968,
    "ts": "2026-12-06T14:14:33+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-03T14:06:05+00:00",
    "ingested": "2026-12-03T14:06:28.553223+00:00",
    "headline": "Credit Agricole: November Payrolls Seen Cooling but Remaining Solid - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878250,
-   "ts": "2026-12-03T14:04:52+00:00",
-   "ingested": "2026-12-03T14:06:28.553239+00:00",
-   "headline": "Democrats flag changes in Huang Senate, House remarks - Politico",
    "channel": "rss",
    "source": "financialjuice"
   }
