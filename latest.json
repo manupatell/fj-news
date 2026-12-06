@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-06T22:57:04.149392+00:00",
+ "updated": "2026-12-06T23:00:24.149760+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9882140,
+   "ts": "2026-12-06T22:59:18+00:00",
+   "ingested": "2026-12-06T23:00:24.149514+00:00",
+   "headline": "Venezuela deputy finance minister estimates inflation will reach about 80% by end of 2027",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9882134,
    "ts": "2026-12-06T22:35:30+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-03T14:57:56+00:00",
    "ingested": "2026-12-03T14:58:08.572924+00:00",
    "headline": "Nvidia's CEO Huang arrives to hearing room for testimony to the Senate panel. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878322,
-   "ts": "2026-12-03T14:56:48+00:00",
-   "ingested": "2026-12-03T14:58:08.572941+00:00",
-   "headline": "US Treasury Secretary Bessent welcomed Japan engagement on supply chain, minerals.",
    "channel": "rss",
    "source": "financialjuice"
   }
