@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-06T15:45:04.019987+00:00",
+ "updated": "2026-12-06T15:55:04.007002+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9881999,
+   "ts": "2026-12-06T15:53:45+00:00",
+   "ingested": "2026-12-06T15:55:04.006424+00:00",
+   "headline": "US attorney general Todd Blanche on Nvidia: not aware of Jensen Huang or any Nvidia official being offered pardon",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9881995,
    "ts": "2026-12-06T15:44:35+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-03T14:27:46+00:00",
    "ingested": "2026-12-03T14:28:08.588500+00:00",
    "headline": "Meta Spokesperson flat out reject the EU findings. $META",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878270,
-   "ts": "2026-12-03T14:26:17+00:00",
-   "ingested": "2026-12-03T14:26:28.562131+00:00",
-   "headline": "BoE\u2019s Greene: The case for being proactive on CPI expectations.",
    "channel": "rss",
    "source": "financialjuice"
   }
