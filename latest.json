@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-06T20:32:04.119675+00:00",
+ "updated": "2026-12-06T20:33:44.140050+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9882095,
+   "ts": "2026-12-06T20:32:01+00:00",
+   "ingested": "2026-12-06T20:33:44.139802+00:00",
+   "headline": "Centcom: full inquiry underway into incident; pilot in good condition",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9882094,
    "ts": "2026-12-06T20:31:45+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-03T14:45:35+00:00",
    "ingested": "2026-12-03T14:46:28.612780+00:00",
    "headline": "The ECB is going to reuse the European payments council payment standards for digital euro transactions.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878305,
-   "ts": "2026-12-03T14:45:00+00:00",
-   "ingested": "2026-12-03T14:46:28.612798+00:00",
-   "headline": "US S&P Composite PMI Final Actual 53.7 (Forecast 54.7, Previous 54.6)",
    "channel": "rss",
    "source": "financialjuice"
   }
