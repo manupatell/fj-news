@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-06T14:13:23.986684+00:00",
+ "updated": "2026-12-06T14:15:03.984215+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9881968,
+   "ts": "2026-12-06T14:14:33+00:00",
+   "ingested": "2026-12-06T14:15:03.983661+00:00",
+   "headline": "IMF: Pending approval, Ukraine to get about $1.6 billion, total payouts reaching $3.9 billion",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881967,
+   "ts": "2026-12-06T14:14:02+00:00",
+   "ingested": "2026-12-06T14:15:03.983677+00:00",
+   "headline": "IMF: staff and Ukrainian authorities reach staff-level agreement on second and third reviews of Ukraine's $8.1 billion EFF",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9881966,
    "ts": "2026-12-06T14:13:09+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-03T14:04:52+00:00",
    "ingested": "2026-12-03T14:06:28.553239+00:00",
    "headline": "Democrats flag changes in Huang Senate, House remarks - Politico",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878249,
-   "ts": "2026-12-03T14:04:29+00:00",
-   "ingested": "2026-12-03T14:04:48.559440+00:00",
-   "headline": "GS: French Political Risk Eases as OAT Spreads Tighten, but USD Demand Keeps FX Lagging - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878247,
-   "ts": "2026-12-03T14:02:39+00:00",
-   "ingested": "2026-12-03T14:03:08.612358+00:00",
-   "headline": "Goldman Sachs: 2027 Outlook: Solid Global Growth, Lower Inflation and Gradual Policy Normalisation - FJElite",
    "channel": "rss",
    "source": "financialjuice"
   }
