@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-06T21:00:24.195486+00:00",
+ "updated": "2026-12-06T21:08:44.131000+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9882106,
+   "ts": "2026-12-06T21:06:55+00:00",
+   "ingested": "2026-12-06T21:08:44.130752+00:00",
+   "headline": "Saudi-led coalition: Houthis attack power plant on Farasan Island; no casualties reported",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9882104,
    "ts": "2026-12-06T20:59:41+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-03T14:52:35+00:00",
    "ingested": "2026-12-03T14:53:08.569075+00:00",
    "headline": "Nvidia CEO testifies before the Senate - WATCH LIVE $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878311,
-   "ts": "2026-12-03T14:46:52+00:00",
-   "ingested": "2026-12-03T14:48:08.594898+00:00",
-   "headline": "ECB: By building on existing European standards, the ECB aims to reduce implementation costs, make it easier for businesses to accept digital euro payments.",
    "channel": "rss",
    "source": "financialjuice"
   }
