@@ -1,7 +1,71 @@
 {
- "updated": "2026-12-06T17:06:44.026909+00:00",
+ "updated": "2026-12-06T19:28:34.190408+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9882064,
+   "ts": "2026-12-06T19:13:20+00:00",
+   "ingested": "2026-12-06T19:28:34.189998+00:00",
+   "headline": "Israel's Eisenkot: formed new government, poised to oust Netanyahu",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9882063,
+   "ts": "2026-12-06T19:09:27+00:00",
+   "ingested": "2026-12-06T19:28:34.190017+00:00",
+   "headline": "Iran\u2019s Araqchi through translator in interview with Qatar broadcaster Al Araby: Tehran will not quit negotiation table",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9882062,
+   "ts": "2026-12-06T19:04:39+00:00",
+   "ingested": "2026-12-06T19:28:34.190030+00:00",
+   "headline": "Iran\u2019s foreign minister Araqchi through translator in interview with Qatar broadcaster Al Araby: Ball is in Washington's court to reopen Strait of Hormuz",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9882061,
+   "ts": "2026-12-06T19:00:05+00:00",
+   "ingested": "2026-12-06T19:28:34.190039+00:00",
+   "headline": "EU foreign policy chief Kallas: US Ukraine envoy Kushner has embraced all Russian narratives",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9882060,
+   "ts": "2026-12-06T19:00:05+00:00",
+   "ingested": "2026-12-06T19:28:34.190047+00:00",
+   "headline": "EU's Kallas: painful to witness Trump greeting Putin as his ally",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9882059,
+   "ts": "2026-12-06T19:00:02+00:00",
+   "ingested": "2026-12-06T19:28:34.190055+00:00",
+   "headline": "EU's Kallas: We want US to recognize we are its allies",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9882037,
+   "ts": "2026-12-06T17:43:47+00:00",
+   "ingested": "2026-12-06T19:28:34.190066+00:00",
+   "headline": "Gambia's Barrow wins re-election, securing third presidential term: provisional results",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9882036,
+   "ts": "2026-12-06T17:43:20+00:00",
+   "ingested": "2026-12-06T19:28:34.190075+00:00",
+   "headline": "Venezuelan state oil company PDVSA restarts distillation unit at Amuay refinery after brief halt due to fire \u2013 sources, documents",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9882008,
    "ts": "2026-12-06T16:25:58+00:00",
@@ -3935,70 +3999,6 @@
    "ts": "2026-12-03T14:37:53+00:00",
    "ingested": "2026-12-03T14:38:08.573717+00:00",
    "headline": "Japan's Fin. Min. Katayama: We will take bold action against rapid, one-sided forex moves.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878297,
-   "ts": "2026-12-03T14:36:37+00:00",
-   "ingested": "2026-12-03T14:38:08.573735+00:00",
-   "headline": "Japan's Fin. Min. Katayama on Bessent Meeting: I agreed to coordinate closely on forex with a high sense of urgency.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878296,
-   "ts": "2026-12-03T14:35:34+00:00",
-   "ingested": "2026-12-03T14:36:28.567720+00:00",
-   "headline": "BoE's Greene: Letting markets do the work is no strategy.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878295,
-   "ts": "2026-12-03T14:35:23+00:00",
-   "ingested": "2026-12-03T14:36:28.567737+00:00",
-   "headline": "Japan Finance Minister Katayama held an online meeting with US Treasury Secretary Bessent.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878294,
-   "ts": "2026-12-03T14:33:16+00:00",
-   "ingested": "2026-12-03T14:34:48.570882+00:00",
-   "headline": "BoE's Greene: Pay settlements risk on the upside, 3.6% too high.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878280,
-   "ts": "2026-12-03T14:31:14+00:00",
-   "ingested": "2026-12-03T14:31:28.562823+00:00",
-   "headline": "BoE's Greene: Lasting peace agreement needed to change view.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878279,
-   "ts": "2026-12-03T14:30:42+00:00",
-   "ingested": "2026-12-03T14:31:28.562838+00:00",
-   "headline": "BoE's Greene: We are behind the curve, need to be more restrictive.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878274,
-   "ts": "2026-12-03T14:29:45+00:00",
-   "ingested": "2026-12-03T14:31:28.562855+00:00",
-   "headline": "BoE\u2019s Greene: I am still not convinced that policy is meaningfully restrictive.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878273,
-   "ts": "2026-12-03T14:28:23+00:00",
-   "ingested": "2026-12-03T14:29:48.561978+00:00",
-   "headline": "Mexico's President Sheinbaum: No date has been set for the meeting with Trump at the G20.",
    "channel": "rss",
    "source": "financialjuice"
   }
