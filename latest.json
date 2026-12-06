@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-06T13:56:44.005761+00:00",
+ "updated": "2026-12-06T14:01:43.980883+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9881962,
+   "ts": "2026-12-06T14:01:02+00:00",
+   "ingested": "2026-12-06T14:01:43.980317+00:00",
+   "headline": "Qatar PM: a stronger region does not replace partnership with the US",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9881940,
    "ts": "2026-12-06T12:25:35+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-03T14:01:28+00:00",
    "ingested": "2026-12-03T14:03:08.612374+00:00",
    "headline": "Muse charm device now available at $Meta Lab stores for $299.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878221,
-   "ts": "2026-12-03T13:59:34+00:00",
-   "ingested": "2026-12-03T13:59:48.560823+00:00",
-   "headline": "Effective Fed Funds Rate 3.89% December 2 vs 3.89% December 1",
    "channel": "rss",
    "source": "financialjuice"
   }
