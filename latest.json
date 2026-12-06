@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-06T06:41:40.697890+00:00",
+ "updated": "2026-12-06T06:50:00.739204+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9881863,
+   "ts": "2026-12-06T06:48:53+00:00",
+   "ingested": "2026-12-06T06:50:00.738768+00:00",
+   "headline": "Saudi-led coalition: drone launched by Yemen's Houthis towards Riyadh region destroyed",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9881856,
    "ts": "2026-12-06T06:20:08+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-03T13:54:08+00:00",
    "ingested": "2026-12-03T13:54:48.561441+00:00",
    "headline": "Deepseek releases AI systemic risk management policy summary.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878218,
-   "ts": "2026-12-03T13:49:55+00:00",
-   "ingested": "2026-12-03T13:51:28.557323+00:00",
-   "headline": "Senator Warren: Deep concerns on China using chips against banks.",
    "channel": "rss",
    "source": "financialjuice"
   }
