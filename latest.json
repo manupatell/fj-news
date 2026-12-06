@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-06T15:01:44.005905+00:00",
+ "updated": "2026-12-06T15:05:04.009928+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9881985,
+   "ts": "2026-12-06T15:04:23+00:00",
+   "ingested": "2026-12-06T15:05:04.009347+00:00",
+   "headline": "Riyadh's Faisaliah Tower hit by drone: source witness",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9881974,
    "ts": "2026-12-06T14:20:29+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-03T14:20:56+00:00",
    "ingested": "2026-12-03T14:21:28.556267+00:00",
    "headline": "Mexican President Sheinbaum: We are asking for lower tariffs on autos, aluminum, steel.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878259,
-   "ts": "2026-12-03T14:17:15+00:00",
-   "ingested": "2026-12-03T14:18:08.563537+00:00",
-   "headline": "Houthi strike responsible for deaths of senior Syrian military officers on mission to Saudi Arabia - Four Syrian Officials.",
    "channel": "rss",
    "source": "financialjuice"
   }
