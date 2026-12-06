@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-06T19:53:44.115275+00:00",
+ "updated": "2026-12-06T19:55:24.140630+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9882074,
+   "ts": "2026-12-06T19:54:13+00:00",
+   "ingested": "2026-12-06T19:55:24.140379+00:00",
+   "headline": "US military aircraft disable Angola-flagged M/T Fogas with precision munitions after warning civilian crew: CENTCOM",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9882073,
+   "ts": "2026-12-06T19:53:53+00:00",
+   "ingested": "2026-12-06T19:55:24.140391+00:00",
+   "headline": "Ship's crew repeatedly ignored orders from U.S. forces while attempting to breach naval blockade against Iran: Centcom",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9882072,
    "ts": "2026-12-06T19:53:33+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-03T14:39:36+00:00",
    "ingested": "2026-12-03T14:39:48.560812+00:00",
    "headline": "Japan's Fin. Min. Katayama: Bessent hasn't criticized Japan on fiscal issues.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878300,
-   "ts": "2026-12-03T14:39:15+00:00",
-   "ingested": "2026-12-03T14:39:48.560829+00:00",
-   "headline": "Japan's Fin. Min. Katayama plans to attend the Davos meeting if the Diet schedule allows.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878299,
-   "ts": "2026-12-03T14:38:43+00:00",
-   "ingested": "2026-12-03T14:39:48.560841+00:00",
-   "headline": "Japan's Fin. Min. Katayama: The US and Japan agreed on views about currency moves.",
    "channel": "rss",
    "source": "financialjuice"
   }
