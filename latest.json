@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-07T02:17:00.624481+00:00",
+ "updated": "2026-12-07T02:22:00.608766+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9882276,
+   "ts": "2026-12-07T02:21:30+00:00",
+   "ingested": "2026-12-07T02:22:00.608337+00:00",
+   "headline": "Zhuhai air show: Chinese air force commander Wang Gang says equipment system has become more abundant and complete over past 10 years",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9882275,
    "ts": "2026-12-07T02:15:10+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-03T15:03:00+00:00",
    "ingested": "2026-12-03T15:04:48.584022+00:00",
    "headline": "Russia summons ambassadors of France and Britain - Interfax.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878340,
-   "ts": "2026-12-03T15:01:42+00:00",
-   "ingested": "2026-12-03T15:03:08.579938+00:00",
-   "headline": "NVIDIA-backed BaseTen raises $3 billion to help firms run AI. $NVDA",
    "channel": "rss",
    "source": "financialjuice"
   }
