@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-07T06:38:40.686961+00:00",
+ "updated": "2026-12-07T06:45:20.729211+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9882526,
+   "ts": "2026-12-07T06:44:55+00:00",
+   "ingested": "2026-12-07T06:45:20.728840+00:00",
+   "headline": "Samsung: No decision yet on US data center cooling.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9882525,
    "ts": "2026-12-07T06:37:47+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-03T15:28:33+00:00",
    "ingested": "2026-12-03T15:29:48.609693+00:00",
    "headline": "Nvidia's CEO Huang: Alice Huang called me after being detained.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878396,
-   "ts": "2026-12-03T15:27:08+00:00",
-   "ingested": "2026-12-03T15:28:08.583271+00:00",
-   "headline": "Nvidia's CEO Huang: Revenue reporting change was to be helpful to shareholders.",
    "channel": "rss",
    "source": "financialjuice"
   }
