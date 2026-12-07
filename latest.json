@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-07T13:02:08.150575+00:00",
+ "updated": "2026-12-07T13:12:08.115006+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9882976,
+   "ts": "2026-12-07T13:11:42+00:00",
+   "ingested": "2026-12-07T13:12:08.114523+00:00",
+   "headline": "CoreWeave files 50 mln warrants and 43 mln pre-funded warrants to buy 43 mln shares $CRWV",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9882974,
+   "ts": "2026-12-07T13:10:59+00:00",
+   "ingested": "2026-12-07T13:12:08.114544+00:00",
+   "headline": "CoreWeave files for offering of 7 mln shares of Class A common stock $CRWV",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9882964,
    "ts": "2026-12-07T13:01:40+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-04T04:37:06+00:00",
    "ingested": "2026-12-04T07:15:52.202593+00:00",
    "headline": "RBI chief: domestic economic activity stays robust",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879422,
-   "ts": "2026-12-04T04:36:53+00:00",
-   "ingested": "2026-12-04T07:15:52.202602+00:00",
-   "headline": "RBI chief: MPC noted that extent and length of tightening unclear at this juncture",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879421,
-   "ts": "2026-12-04T04:36:49+00:00",
-   "ingested": "2026-12-04T07:15:52.202610+00:00",
-   "headline": "Rbi chief: extent and length of tightening unknown at this juncture",
    "channel": "rss",
    "source": "financialjuice"
   }
