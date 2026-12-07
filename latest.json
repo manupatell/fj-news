@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-07T15:32:08.154783+00:00",
+ "updated": "2026-12-07T15:33:48.202784+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9883207,
+   "ts": "2026-12-07T15:32:46+00:00",
+   "ingested": "2026-12-07T15:33:48.202353+00:00",
+   "headline": "US Treasury: Removed defunct firms, dead people from sanctions. Lifted sanctions on some inoperative vessels.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9883192,
    "ts": "2026-12-07T15:31:07+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-04T04:52:24+00:00",
    "ingested": "2026-12-04T07:15:52.201922+00:00",
    "headline": "RBI chief concludes monetary policy statement",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879505,
-   "ts": "2026-12-04T04:52:17+00:00",
-   "ingested": "2026-12-04T07:15:52.201929+00:00",
-   "headline": "RBI chief: inflation outlook requires vigilance",
    "channel": "rss",
    "source": "financialjuice"
   }
