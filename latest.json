@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-07T13:50:28.152812+00:00",
+ "updated": "2026-12-07T13:52:08.118005+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9883043,
+   "ts": "2026-12-07T13:51:41+00:00",
+   "ingested": "2026-12-07T13:52:08.117470+00:00",
+   "headline": "ECB President nominee De Cos: I will be ready to act to defend price stability",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883042,
+   "ts": "2026-12-07T13:50:46+00:00",
+   "ingested": "2026-12-07T13:52:08.117492+00:00",
+   "headline": "ECB President nominee De Cos: Central bank money should stay the anchor of the system",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883041,
+   "ts": "2026-12-07T13:50:36+00:00",
+   "ingested": "2026-12-07T13:52:08.117509+00:00",
+   "headline": "ECB President nominee De Cos: Monetary policy is also about who controls the payment structure",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883040,
+   "ts": "2026-12-07T13:50:22+00:00",
+   "ingested": "2026-12-07T13:52:08.117527+00:00",
+   "headline": "ECB President nominee De Cos: Part of the ECB's role is to make the euro an attractive currency",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9883039,
    "ts": "2026-12-07T13:50:08+00:00",
@@ -3967,38 +3999,6 @@
    "ts": "2026-12-04T04:41:42+00:00",
    "ingested": "2026-12-04T07:15:52.202358+00:00",
    "headline": "Resilient nonfarm activity could partly counterbalance some effects",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879446,
-   "ts": "2026-12-04T04:41:39+00:00",
-   "ingested": "2026-12-04T07:15:52.202366+00:00",
-   "headline": "Lower reservoir levels, strong El Nino to pressure rural demand",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879445,
-   "ts": "2026-12-04T04:41:37+00:00",
-   "ingested": "2026-12-04T07:15:52.202374+00:00",
-   "headline": "RBI chief: broad-based rise in food inflation",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879444,
-   "ts": "2026-12-04T04:41:24+00:00",
-   "ingested": "2026-12-04T07:15:52.202382+00:00",
-   "headline": "RBI chief: private sector capital expenditure cycle continues recovery path",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879443,
-   "ts": "2026-12-04T04:41:24+00:00",
-   "ingested": "2026-12-04T07:15:52.202391+00:00",
-   "headline": "RBI chief: rise in inflation fueled by food prices, but core inflation also climbs",
    "channel": "rss",
    "source": "financialjuice"
   }
