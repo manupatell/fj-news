@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-07T13:43:48.140256+00:00",
+ "updated": "2026-12-07T13:45:28.133869+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9883031,
+   "ts": "2026-12-07T13:44:51+00:00",
+   "ingested": "2026-12-07T13:45:28.133279+00:00",
+   "headline": "ECB President nominee De Cos: ECB must maintain price stability",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883030,
+   "ts": "2026-12-07T13:44:39+00:00",
+   "ingested": "2026-12-07T13:45:28.133317+00:00",
+   "headline": "ECB President nominee De Cos: AI could deliver the largest boost to productivity",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883029,
+   "ts": "2026-12-07T13:44:24+00:00",
+   "ingested": "2026-12-07T13:45:28.133338+00:00",
+   "headline": "ECB's De Cos: Other forces such as competition, AI push in the opposite direction",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883028,
+   "ts": "2026-12-07T13:43:46+00:00",
+   "ingested": "2026-12-07T13:45:28.133354+00:00",
+   "headline": "ECB's De Cos: Supply shocks becoming larger, more frequent",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9883027,
    "ts": "2026-12-07T13:43:34+00:00",
@@ -3967,38 +3999,6 @@
    "ts": "2026-12-04T04:40:26+00:00",
    "ingested": "2026-12-04T07:15:52.202478+00:00",
    "headline": "MPC noted quantum, duration of tightening uncertain at this juncture",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879435,
-   "ts": "2026-12-04T04:40:26+00:00",
-   "ingested": "2026-12-04T07:15:52.202491+00:00",
-   "headline": "Lower reservoir levels, strong El Ni\u00f1o conditions to pressure rural demand",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879434,
-   "ts": "2026-12-04T04:40:26+00:00",
-   "ingested": "2026-12-04T07:15:52.202499+00:00",
-   "headline": "Despite rising inflation, private spending stays resilient",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879433,
-   "ts": "2026-12-04T04:40:07+00:00",
-   "ingested": "2026-12-04T07:15:52.202508+00:00",
-   "headline": "RBI chief: services exports to remain steady, merchandise exports to gain from trade partnerships",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879432,
-   "ts": "2026-12-04T04:39:40+00:00",
-   "ingested": "2026-12-04T07:15:52.202516+00:00",
-   "headline": "High-frequency indicators suggest economic activity broadly steady",
    "channel": "rss",
    "source": "financialjuice"
   }
