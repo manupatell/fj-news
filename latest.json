@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-07T13:47:08.120004+00:00",
+ "updated": "2026-12-07T13:48:48.124468+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9883036,
+   "ts": "2026-12-07T13:47:42+00:00",
+   "ingested": "2026-12-07T13:48:48.123902+00:00",
+   "headline": "ECB President nominee De Cos: Must safeguard financial stability",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883035,
+   "ts": "2026-12-07T13:47:30+00:00",
+   "ingested": "2026-12-07T13:48:48.123926+00:00",
+   "headline": "ECB President nominee De Cos: Where debt is high, a steady adjustment is the best protection against market swings",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883033,
+   "ts": "2026-12-07T13:47:02+00:00",
+   "ingested": "2026-12-07T13:48:48.123943+00:00",
+   "headline": "ECB President nominee De Cos: Sound public finances are essential",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9883032,
    "ts": "2026-12-07T13:46:11+00:00",
@@ -3975,30 +3999,6 @@
    "ts": "2026-12-04T04:40:46+00:00",
    "ingested": "2026-12-04T07:15:52.202406+00:00",
    "headline": "High-frequency indicators point to broadly resilient economic activity",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879440,
-   "ts": "2026-12-04T04:40:41+00:00",
-   "ingested": "2026-12-04T07:15:52.202415+00:00",
-   "headline": "RBI chief: Q3 FY27 real GDP growth estimated at 7.5%, up from 6.9% previously",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879439,
-   "ts": "2026-12-04T04:40:39+00:00",
-   "ingested": "2026-12-04T07:15:52.202424+00:00",
-   "headline": "FY27 real GDP expansion projected at 7.5% (previously 6.9%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879437,
-   "ts": "2026-12-04T04:40:26+00:00",
-   "ingested": "2026-12-04T07:15:52.202460+00:00",
-   "headline": "RBI chief: geopolitical tensions, volatile oil prices present downside risks to near-term growth outlook",
    "channel": "rss",
    "source": "financialjuice"
   }
