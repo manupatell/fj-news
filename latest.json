@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-07T16:03:08.261231+00:00",
+ "updated": "2026-12-07T16:04:48.197273+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9883252,
+   "ts": "2026-12-07T16:04:12+00:00",
+   "ingested": "2026-12-07T16:04:48.196765+00:00",
+   "headline": "NATO's Rutte: NATO's posture is not under consideration in Ukraine peace talks",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9883233,
    "ts": "2026-12-07T16:01:47+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-04T08:01:12+00:00",
    "ingested": "2026-12-04T08:02:42.180243+00:00",
    "headline": "\t\nCurrency Strength Chart: Strongest: USD, JPY, CHF, CAD, EUR, GBP, NZD, AUD - Weakest",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879710,
-   "ts": "2026-12-04T07:53:57+00:00",
-   "ingested": "2026-12-04T07:54:22.176405+00:00",
-   "headline": "Deutsche Bank cuts ASML target price to \u20ac1750 from \u20ac2150 $ASML",
    "channel": "rss",
    "source": "financialjuice"
   }
