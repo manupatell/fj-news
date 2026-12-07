@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-07T14:23:48.126614+00:00",
+ "updated": "2026-12-07T14:27:08.138914+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9883098,
+   "ts": "2026-12-07T14:26:22+00:00",
+   "ingested": "2026-12-07T14:27:08.138471+00:00",
+   "headline": "ECB President nominee De Cos: Objective of remuneration of reserves is transmission of monetary policy.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9883097,
    "ts": "2026-12-07T14:22:02+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-04T04:46:30+00:00",
    "ingested": "2026-12-04T07:15:52.202189+00:00",
    "headline": "Moderation in crude prices, India-US trade deal finalization to support current account",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879471,
-   "ts": "2026-12-04T04:46:28+00:00",
-   "ingested": "2026-12-04T07:15:52.202197+00:00",
-   "headline": "RBI chief: exchange rate shifts can cushion or amplify macroeconomic shocks",
    "channel": "rss",
    "source": "financialjuice"
   }
