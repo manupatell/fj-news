@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-07T05:12:00.657178+00:00",
+ "updated": "2026-12-07T05:20:20.668986+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9882434,
+   "ts": "2026-12-07T05:20:08+00:00",
+   "ingested": "2026-12-07T05:20:20.668644+00:00",
+   "headline": "Anthropic shares fall over 2% as US stocks start 23-hour session",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9882426,
    "ts": "2026-12-07T05:11:43+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-03T15:19:10+00:00",
    "ingested": "2026-12-03T15:19:48.587819+00:00",
    "headline": "MP Materials: China export controls prove rare earths will be a \u2018bifurcated market' - Deutsche Bank Conference.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878384,
-   "ts": "2026-12-03T15:18:37+00:00",
-   "ingested": "2026-12-03T15:19:48.587836+00:00",
-   "headline": "Nvidia's CEO Huang: Didn't believe Megaspeed was diverting to China.",
    "channel": "rss",
    "source": "financialjuice"
   }
