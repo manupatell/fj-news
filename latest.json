@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-07T01:08:04.235031+00:00",
+ "updated": "2026-12-07T01:27:00.672894+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9882202,
+   "ts": "2026-12-07T01:21:25+00:00",
+   "ingested": "2026-12-07T01:27:00.672461+00:00",
+   "headline": "China central bank injects 304.5 billion yuan via overnight reverse repos at 1.25%: statement",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9882187,
    "ts": "2026-12-07T01:01:52+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-03T15:00:03+00:00",
    "ingested": "2026-12-03T15:01:28.582437+00:00",
    "headline": "US Core Durable Goods Revised Actual 0.5% (Forecast 0.5%, Previous 0.5%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878329,
-   "ts": "2026-12-03T15:00:02+00:00",
-   "ingested": "2026-12-03T15:01:28.582454+00:00",
-   "headline": "US ISM Services New Orders Actual 61.9 (Forecast 56.1, Previous 55.9)",
    "channel": "rss",
    "source": "financialjuice"
   }
