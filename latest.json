@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-07T13:13:48.136141+00:00",
+ "updated": "2026-12-07T13:17:08.112562+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9882982,
+   "ts": "2026-12-07T13:16:40+00:00",
+   "ingested": "2026-12-07T13:17:08.112075+00:00",
+   "headline": "Jane Street invests an additional $3 billion in CoreWeave $CRWV",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9882981,
+   "ts": "2026-12-07T13:15:55+00:00",
+   "ingested": "2026-12-07T13:17:08.112096+00:00",
+   "headline": "JP Morgan cuts Tesla target price to $380 from $430. $TSLA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9882977,
    "ts": "2026-12-07T13:13:32+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-04T04:37:46+00:00",
    "ingested": "2026-12-04T07:15:52.202567+00:00",
    "headline": "RBI chief: private sector investment cycle continues recovery path",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879425,
-   "ts": "2026-12-04T04:37:36+00:00",
-   "ingested": "2026-12-04T07:15:52.202576+00:00",
-   "headline": "RBI chief: private spending stays resilient despite rising inflation",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879424,
-   "ts": "2026-12-04T04:37:06+00:00",
-   "ingested": "2026-12-04T07:15:52.202585+00:00",
-   "headline": "RBI chief: headline inflation to stay near or above 6% for next three quarters",
    "channel": "rss",
    "source": "financialjuice"
   }
