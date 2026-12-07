@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-07T15:38:48.164531+00:00",
+ "updated": "2026-12-07T15:40:28.158467+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9883211,
+   "ts": "2026-12-07T15:39:12+00:00",
+   "ingested": "2026-12-07T15:40:28.158004+00:00",
+   "headline": "Iran Nuclear Chief: IAEA withdrew its inspectors during war, Iran did not expel them.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9883210,
    "ts": "2026-12-07T15:36:59+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-04T04:55:51+00:00",
    "ingested": "2026-12-04T07:15:52.201907+00:00",
    "headline": "RBI chief: Nagesh Kumar, Saugata Bhattacharya, Shri Indranil Bhattacharyya, Poonam Gupta and Sanjay Malhotra favored calibrated tightening stance",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879507,
-   "ts": "2026-12-04T04:52:24+00:00",
-   "ingested": "2026-12-04T07:15:52.201915+00:00",
-   "headline": "RBI chief: committed to maintaining price stability mandate",
    "channel": "rss",
    "source": "financialjuice"
   }
