@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-07T15:15:28.154587+00:00",
+ "updated": "2026-12-07T15:18:48.143261+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9883182,
+   "ts": "2026-12-07T15:18:33+00:00",
+   "ingested": "2026-12-07T15:18:48.142844+00:00",
+   "headline": "Fear & Greed Index: 34/100 - Fear",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9883166,
    "ts": "2026-12-07T15:14:57+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-04T04:52:10+00:00",
    "ingested": "2026-12-04T07:15:52.201955+00:00",
    "headline": "RBI chief: Indian economy shows resilience",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879501,
-   "ts": "2026-12-04T04:51:53+00:00",
-   "ingested": "2026-12-04T07:15:52.201964+00:00",
-   "headline": "RBI chief proposes letting banks raise funds through general purpose bonds",
    "channel": "rss",
    "source": "financialjuice"
   }
