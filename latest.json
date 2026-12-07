@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-07T13:52:08.118005+00:00",
+ "updated": "2026-12-07T13:57:08.137928+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9883048,
+   "ts": "2026-12-07T13:56:50+00:00",
+   "ingested": "2026-12-07T13:57:08.137417+00:00",
+   "headline": "ECB President nominee De Cos: TPI has eligibility criteria, should alleviate concerns about moral hazard",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883047,
+   "ts": "2026-12-07T13:56:30+00:00",
+   "ingested": "2026-12-07T13:57:08.137440+00:00",
+   "headline": "ECB President nominee De Cos: ECB can only act under price stability mandate",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883046,
+   "ts": "2026-12-07T13:56:08+00:00",
+   "ingested": "2026-12-07T13:57:08.137457+00:00",
+   "headline": "ECB President nominee De Cos: Critical that European countries meet fiscal rules",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883045,
+   "ts": "2026-12-07T13:55:16+00:00",
+   "ingested": "2026-12-07T13:57:08.137472+00:00",
+   "headline": "ECB President nominee De Cos: fiscal soundness is key to any economy",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9883043,
    "ts": "2026-12-07T13:51:41+00:00",
@@ -3967,38 +3999,6 @@
    "ts": "2026-12-04T04:42:25+00:00",
    "ingested": "2026-12-04T07:15:52.202322+00:00",
    "headline": "FY27 CPI inflation forecast at 6.3%, up from 6.0% previously",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879450,
-   "ts": "2026-12-04T04:42:23+00:00",
-   "ingested": "2026-12-04T07:15:52.202332+00:00",
-   "headline": "RBI chief: FY27 CPI inflation outlook rises to 5.3% from 5.2%",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879449,
-   "ts": "2026-12-04T04:42:20+00:00",
-   "ingested": "2026-12-04T07:15:52.202341+00:00",
-   "headline": "RBI chief: real GDP expansion for Q1 and Q2 projected at 7.2% and 7.3%, respectively",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879448,
-   "ts": "2026-12-04T04:41:59+00:00",
-   "ingested": "2026-12-04T07:15:52.202349+00:00",
-   "headline": "RBI chief: ongoing El Nino conditions persistently affect farm sector",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879447,
-   "ts": "2026-12-04T04:41:42+00:00",
-   "ingested": "2026-12-04T07:15:52.202358+00:00",
-   "headline": "Resilient nonfarm activity could partly counterbalance some effects",
    "channel": "rss",
    "source": "financialjuice"
   }
