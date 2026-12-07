@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-07T14:27:08.138914+00:00",
+ "updated": "2026-12-07T14:28:48.190890+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9883100,
+   "ts": "2026-12-07T14:28:34+00:00",
+   "ingested": "2026-12-07T14:28:48.190397+00:00",
+   "headline": "Goldman Sachs on Fed - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883099,
+   "ts": "2026-12-07T14:28:04+00:00",
+   "ingested": "2026-12-07T14:28:48.190419+00:00",
+   "headline": "ECB's De Cos: Priority on reserves must be steering money market rate.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9883098,
    "ts": "2026-12-07T14:26:22+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-04T04:46:46+00:00",
    "ingested": "2026-12-04T07:15:52.202172+00:00",
    "headline": "Moderation in global crude prices, finalizing India-US trade deal: positive for CAD",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879473,
-   "ts": "2026-12-04T04:46:46+00:00",
-   "ingested": "2026-12-04T07:15:52.202180+00:00",
-   "headline": "RBI chief: exchange rates show interaction of fundamentals, financial elements",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879472,
-   "ts": "2026-12-04T04:46:30+00:00",
-   "ingested": "2026-12-04T07:15:52.202189+00:00",
-   "headline": "Moderation in crude prices, India-US trade deal finalization to support current account",
    "channel": "rss",
    "source": "financialjuice"
   }
