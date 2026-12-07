@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-07T13:00:28.115163+00:00",
+ "updated": "2026-12-07T13:02:08.150575+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9882964,
+   "ts": "2026-12-07T13:01:40+00:00",
+   "ingested": "2026-12-07T13:02:08.150082+00:00",
+   "headline": "Strategy buys 500 bitcoin for an avg. purchase price $48,270, aggregate purchase price $24.1m, Nov. 30 to Dec. 6",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9882914,
    "ts": "2026-12-07T12:30:03+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-04T04:36:49+00:00",
    "ingested": "2026-12-04T07:15:52.202610+00:00",
    "headline": "Rbi chief: extent and length of tightening unknown at this juncture",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879420,
-   "ts": "2026-12-04T04:36:21+00:00",
-   "ingested": "2026-12-04T07:15:52.202618+00:00",
-   "headline": "RBI chief: MPC must take decisive action",
    "channel": "rss",
    "source": "financialjuice"
   }
