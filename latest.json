@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-07T14:48:48.142200+00:00",
+ "updated": "2026-12-07T14:52:08.145479+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9883137,
+   "ts": "2026-12-07T14:51:48+00:00",
+   "ingested": "2026-12-07T14:52:08.144961+00:00",
+   "headline": "ECB President nominee De Cos: Indirect, second round effects muted, but will depend on persistence.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883136,
+   "ts": "2026-12-07T14:51:31+00:00",
+   "ingested": "2026-12-07T14:52:08.144982+00:00",
+   "headline": "ECB President nominee De Cos: Must monitor inflation situation very closely.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883135,
+   "ts": "2026-12-07T14:51:13+00:00",
+   "ingested": "2026-12-07T14:52:08.144999+00:00",
+   "headline": "ECB President nominee De Cos: I'm fully happy with the measured approach and confident with it.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9883133,
    "ts": "2026-12-07T14:47:34+00:00",
@@ -3975,30 +3999,6 @@
    "ts": "2026-12-04T04:48:53+00:00",
    "ingested": "2026-12-04T07:15:52.202055+00:00",
    "headline": "RBI chief: will ensure ample liquidity in banking system",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879489,
-   "ts": "2026-12-04T04:48:42+00:00",
-   "ingested": "2026-12-04T07:15:52.202064+00:00",
-   "headline": "RBI chief: transmission to credit market adequate",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879488,
-   "ts": "2026-12-04T04:48:42+00:00",
-   "ingested": "2026-12-04T07:15:52.202073+00:00",
-   "headline": "Balance of payments to show robust surplus in fy27",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879487,
-   "ts": "2026-12-04T04:48:42+00:00",
-   "ingested": "2026-12-04T07:15:52.202081+00:00",
-   "headline": "Change rates reflect interaction of fundamentals, financial factors",
    "channel": "rss",
    "source": "financialjuice"
   }
