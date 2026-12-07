@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-07T14:58:48.151781+00:00",
+ "updated": "2026-12-07T15:00:28.137242+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9883142,
+   "ts": "2026-12-07T14:59:19+00:00",
+   "ingested": "2026-12-07T15:00:28.136783+00:00",
+   "headline": "China, Russia and Mongolia to hold security affairs meeting - Chinese state media.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9883141,
    "ts": "2026-12-07T14:58:10+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-04T04:49:35+00:00",
    "ingested": "2026-12-04T07:15:52.202014+00:00",
    "headline": "RBI chief: exchange rate shifts can absorb or amplify shocks",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879494,
-   "ts": "2026-12-04T04:49:29+00:00",
-   "ingested": "2026-12-04T07:15:52.202023+00:00",
-   "headline": "RBI chief: system-wide indicators of banks, non-banks remain healthy",
    "channel": "rss",
    "source": "financialjuice"
   }
