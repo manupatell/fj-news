@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-07T14:35:28.133516+00:00",
+ "updated": "2026-12-07T14:42:08.143791+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9883122,
+   "ts": "2026-12-07T14:41:04+00:00",
+   "ingested": "2026-12-07T14:42:08.143095+00:00",
+   "headline": "ECB President nominee De Cos: There's a risk AI may be negative for employment",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9883121,
    "ts": "2026-12-07T14:35:10+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-04T04:48:08+00:00",
    "ingested": "2026-12-04T07:15:52.202113+00:00",
    "headline": "Balance of payments expected to post solid surplus this fiscal year",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879477,
-   "ts": "2026-12-04T04:47:16+00:00",
-   "ingested": "2026-12-04T07:15:52.202121+00:00",
-   "headline": "RBI chief: committed to ensuring orderly adjustment in exchange rate",
    "channel": "rss",
    "source": "financialjuice"
   }
