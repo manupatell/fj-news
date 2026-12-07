@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-07T14:52:08.145479+00:00",
+ "updated": "2026-12-07T14:57:08.142030+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9883139,
+   "ts": "2026-12-07T14:55:38+00:00",
+   "ingested": "2026-12-07T14:57:08.141500+00:00",
+   "headline": "ECB President nominee De Cos: All ECB decisions have to be justified via the mandate.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883138,
+   "ts": "2026-12-07T14:55:21+00:00",
+   "ingested": "2026-12-07T14:57:08.141521+00:00",
+   "headline": "ECB President nominee De Cos: Fiscal dominance is not an option in Europe",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9883137,
    "ts": "2026-12-07T14:51:48+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-04T04:48:55+00:00",
    "ingested": "2026-12-04T07:15:52.202039+00:00",
    "headline": "RBI chief: Exchange rates mirror interplay of fundamentals, financial elements",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879491,
-   "ts": "2026-12-04T04:48:53+00:00",
-   "ingested": "2026-12-04T07:15:52.202047+00:00",
-   "headline": "Exchange rate adjustments: absorbers and amplifiers of macroeconomic shocks",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879490,
-   "ts": "2026-12-04T04:48:53+00:00",
-   "ingested": "2026-12-04T07:15:52.202055+00:00",
-   "headline": "RBI chief: will ensure ample liquidity in banking system",
    "channel": "rss",
    "source": "financialjuice"
   }
