@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-07T15:18:48.143261+00:00",
+ "updated": "2026-12-07T15:27:08.154043+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9883183,
+   "ts": "2026-12-07T15:26:47+00:00",
+   "ingested": "2026-12-07T15:27:08.153594+00:00",
+   "headline": "UKMTO: Received a report of an incident within the Strait of Hormuz",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9883182,
    "ts": "2026-12-07T15:18:33+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-04T04:52:13+00:00",
    "ingested": "2026-12-04T07:15:52.201948+00:00",
    "headline": "Despite uncertain environment, Indian economy resilient, set for strong growth",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879502,
-   "ts": "2026-12-04T04:52:10+00:00",
-   "ingested": "2026-12-04T07:15:52.201955+00:00",
-   "headline": "RBI chief: Indian economy shows resilience",
    "channel": "rss",
    "source": "financialjuice"
   }
