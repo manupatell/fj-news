@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-07T14:00:28.138695+00:00",
+ "updated": "2026-12-07T14:03:48.144938+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9883072,
+   "ts": "2026-12-07T14:03:35+00:00",
+   "ingested": "2026-12-07T14:03:48.144399+00:00",
+   "headline": "ECB President nominee De Cos: Hard to anticipate the impact of AI on the economy",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883071,
+   "ts": "2026-12-07T14:03:19+00:00",
+   "ingested": "2026-12-07T14:03:48.144420+00:00",
+   "headline": "ECB President nominee De Cos: AI is making our life more difficult",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883057,
+   "ts": "2026-12-07T14:02:13+00:00",
+   "ingested": "2026-12-07T14:03:48.144440+00:00",
+   "headline": "Meta launches Muse personal AI agent in the EU with free and subscription options $META",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883056,
+   "ts": "2026-12-07T14:02:00+00:00",
+   "ingested": "2026-12-07T14:03:48.144458+00:00",
+   "headline": "ECB President nominee De Cos: Can't compare 2022 shock to current shock",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9883051,
    "ts": "2026-12-07T13:59:52+00:00",
@@ -3967,38 +3999,6 @@
    "ts": "2026-12-04T04:42:56+00:00",
    "ingested": "2026-12-04T07:15:52.202264+00:00",
    "headline": "RBI chief: core inflation forecasted at 4.3% for FY27",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879457,
-   "ts": "2026-12-04T04:42:53+00:00",
-   "ingested": "2026-12-04T07:15:52.202272+00:00",
-   "headline": "Food inflation sees broad-based rise",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879456,
-   "ts": "2026-12-04T04:42:53+00:00",
-   "ingested": "2026-12-04T07:15:52.202281+00:00",
-   "headline": "Real GDP expansion for Q1 and Q2 projected at 7.2% and 7.3%, respectively",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879455,
-   "ts": "2026-12-04T04:42:53+00:00",
-   "ingested": "2026-12-04T07:15:52.202289+00:00",
-   "headline": "RBI chief: FY27 core inflation forecast seen at 4.3%, down from 4.4%",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879454,
-   "ts": "2026-12-04T04:42:53+00:00",
-   "ingested": "2026-12-04T07:15:52.202297+00:00",
-   "headline": "inflation rise driven by food prices, core inflation also climbs",
    "channel": "rss",
    "source": "financialjuice"
   }
