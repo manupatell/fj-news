@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-07T15:33:48.202784+00:00",
+ "updated": "2026-12-07T15:38:48.164531+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9883210,
+   "ts": "2026-12-07T15:36:59+00:00",
+   "ingested": "2026-12-07T15:38:48.164080+00:00",
+   "headline": "Iran's nuclear chief Eslami: Supreme Leader has not issued any permission for nuclear negotiations - Iranian Media",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9883207,
    "ts": "2026-12-07T15:32:46+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-04T04:52:24+00:00",
    "ingested": "2026-12-04T07:15:52.201915+00:00",
    "headline": "RBI chief: committed to maintaining price stability mandate",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879506,
-   "ts": "2026-12-04T04:52:24+00:00",
-   "ingested": "2026-12-04T07:15:52.201922+00:00",
-   "headline": "RBI chief concludes monetary policy statement",
    "channel": "rss",
    "source": "financialjuice"
   }
