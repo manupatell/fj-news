@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-07T16:01:28.231045+00:00",
+ "updated": "2026-12-07T16:03:08.261231+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9883233,
+   "ts": "2026-12-07T16:01:47+00:00",
+   "ingested": "2026-12-07T16:03:08.260681+00:00",
+   "headline": "NY Fed: November expectation of future job loss highest since March 2025",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883231,
+   "ts": "2026-12-07T16:01:36+00:00",
+   "ingested": "2026-12-07T16:03:08.260702+00:00",
+   "headline": "NY Fed: November survey finds mixed views on current, future financial situations.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883230,
+   "ts": "2026-12-07T16:01:27+00:00",
+   "ingested": "2026-12-07T16:03:08.260720+00:00",
+   "headline": "NY Fed: In November, survey finds more pessimism about current, future credit access.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9883229,
    "ts": "2026-12-07T16:01:17+00:00",
@@ -3975,30 +3999,6 @@
    "ts": "2026-12-04T07:53:57+00:00",
    "ingested": "2026-12-04T07:54:22.176405+00:00",
    "headline": "Deutsche Bank cuts ASML target price to \u20ac1750 from \u20ac2150 $ASML",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879693,
-   "ts": "2026-12-04T07:45:00+00:00",
-   "ingested": "2026-12-04T07:46:02.164547+00:00",
-   "headline": "French Industrial Production MoM Actual 1.7% (Forecast 0.4%, Previous -0.5%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879685,
-   "ts": "2026-12-04T07:20:17+00:00",
-   "ingested": "2026-12-04T07:21:02.191067+00:00",
-   "headline": "Outlook 2027: Barclays forecasts US real GDP growth to slow from 2.7% on a Q4/Q4 basis in 2026 to 2.0% in 2027 and 1.8% in 2028",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879625,
-   "ts": "2026-12-04T06:29:02+00:00",
-   "ingested": "2026-12-04T07:15:52.201832+00:00",
-   "headline": "120-Day Correlaion Matrix",
    "channel": "rss",
    "source": "financialjuice"
   }
