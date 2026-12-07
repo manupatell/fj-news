@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-07T16:00:28.185044+00:00",
+ "updated": "2026-12-07T16:01:28.231045+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9883229,
+   "ts": "2026-12-07T16:01:17+00:00",
+   "ingested": "2026-12-07T16:01:28.230471+00:00",
+   "headline": "NY Fed: In November, household expectations the jobless rate would be higher a year from now eased from October.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883228,
+   "ts": "2026-12-07T16:00:57+00:00",
+   "ingested": "2026-12-07T16:01:28.230492+00:00",
+   "headline": "NY Fed: Perceived chance of job loss rises, expected quits drop.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883227,
+   "ts": "2026-12-07T16:00:48+00:00",
+   "ingested": "2026-12-07T16:01:28.230507+00:00",
+   "headline": "NY Fed: Households say finances deteriorated in last year.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883226,
+   "ts": "2026-12-07T16:00:40+00:00",
+   "ingested": "2026-12-07T16:01:28.230523+00:00",
+   "headline": "NY Fed: US 3-Yr infl. expectations 3.2% in Nov., down from 3.3%.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9883221,
    "ts": "2026-12-07T16:00:00+00:00",
@@ -3967,38 +3999,6 @@
    "ts": "2026-12-04T06:29:02+00:00",
    "ingested": "2026-12-04T07:15:52.201832+00:00",
    "headline": "120-Day Correlaion Matrix",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879513,
-   "ts": "2026-12-04T04:57:50+00:00",
-   "ingested": "2026-12-04T07:15:52.201852+00:00",
-   "headline": "RBI: Nagesh Kumar voted to increase repo rate by 25 basis points",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879512,
-   "ts": "2026-12-04T04:57:16+00:00",
-   "ingested": "2026-12-04T07:15:52.201864+00:00",
-   "headline": "Russia strikes power substations in Kyiv region and Dnipro in Ukraine: Russian newswires cite defence ministry",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879511,
-   "ts": "2026-12-04T04:56:24+00:00",
-   "ingested": "2026-12-04T07:15:52.201874+00:00",
-   "headline": "RBI chief: 5 of 6 MPC members back repo rate move",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879510,
-   "ts": "2026-12-04T04:56:14+00:00",
-   "ingested": "2026-12-04T07:15:52.201884+00:00",
-   "headline": "Russia strikes cargo ship carrying military gear in Black Sea: Russian defense ministry",
    "channel": "rss",
    "source": "financialjuice"
   }
