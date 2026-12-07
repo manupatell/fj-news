@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-07T15:02:08.152183+00:00",
+ "updated": "2026-12-07T15:03:48.141357+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9883164,
+   "ts": "2026-12-07T15:03:26+00:00",
+   "ingested": "2026-12-07T15:03:48.140840+00:00",
+   "headline": "Iran's Navy: Oil tanker catches fire after hitting mine in eastern Strait of Hormuz - Fars News Agency",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883159,
+   "ts": "2026-12-07T15:02:14+00:00",
+   "ingested": "2026-12-07T15:03:48.140867+00:00",
+   "headline": "IIF: Year-To-Date equity outflows hit $165.8 bln, more than double any prior Jan-Nov period since 2005; debt pulls in $266.9 bln.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9883158,
    "ts": "2026-12-07T15:01:01+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-04T04:51:40+00:00",
    "ingested": "2026-12-04T07:15:52.201981+00:00",
    "headline": "RBI chief: starting in the new year, to make foreign direct investment records accessible electronically",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879498,
-   "ts": "2026-12-04T04:51:11+00:00",
-   "ingested": "2026-12-04T07:15:52.201990+00:00",
-   "headline": "RBI chief: allowing NRIs, OCIs to invest in all corporate debt securities eligible for FPIs without investment limit",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879497,
-   "ts": "2026-12-04T04:50:44+00:00",
-   "ingested": "2026-12-04T07:15:52.201999+00:00",
-   "headline": "RBI chief: to launch single entry point for new foreign portfolio investments in corporate debt securities",
    "channel": "rss",
    "source": "financialjuice"
   }
