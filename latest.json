@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-07T15:28:48.154959+00:00",
+ "updated": "2026-12-07T15:32:08.154783+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9883192,
+   "ts": "2026-12-07T15:31:07+00:00",
+   "ingested": "2026-12-07T15:32:08.154379+00:00",
+   "headline": "Iran's Foreign Minister Araghchi to Tucker Carlson: If the US adheres to the agreement in Islamabad, Iran will be ready to cancel all restrictions on shipping in the Strait of Hormuz.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9883184,
    "ts": "2026-12-07T15:27:08+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-04T04:52:17+00:00",
    "ingested": "2026-12-04T07:15:52.201929+00:00",
    "headline": "RBI chief: inflation outlook requires vigilance",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879504,
-   "ts": "2026-12-04T04:52:17+00:00",
-   "ingested": "2026-12-04T07:15:52.201939+00:00",
-   "headline": "RBI chief: despite uncertain environment, Indian economy resilient and set to achieve strong growth",
    "channel": "rss",
    "source": "financialjuice"
   }
