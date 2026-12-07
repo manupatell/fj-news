@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-07T13:40:28.124903+00:00",
+ "updated": "2026-12-07T13:42:08.124901+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9883026,
+   "ts": "2026-12-07T13:41:10+00:00",
+   "ingested": "2026-12-07T13:42:08.124452+00:00",
+   "headline": "CoreWeave expects over $1.50 bln in additional customer prepayment from new customer; still sees FY capex $37B to $39B, est. $33.13B $CRWV",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9883025,
    "ts": "2026-12-07T13:40:10+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-04T04:39:40+00:00",
    "ingested": "2026-12-04T07:15:52.202525+00:00",
    "headline": "Rbi chief: inflationary pressures may curb private consumption",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879430,
-   "ts": "2026-12-04T04:39:40+00:00",
-   "ingested": "2026-12-04T07:15:52.202533+00:00",
-   "headline": "Private sector investment cycle continued on recovery trajectory",
    "channel": "rss",
    "source": "financialjuice"
   }
