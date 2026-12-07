@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-07T05:30:20.681186+00:00",
+ "updated": "2026-12-07T05:35:20.688226+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9882451,
+   "ts": "2026-12-07T05:34:05+00:00",
+   "ingested": "2026-12-07T05:35:20.687890+00:00",
+   "headline": "Iran foreign minister Araqchi to visit Iraq on Tuesday: ISNA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9882434,
    "ts": "2026-12-07T05:20:08+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-03T15:19:44+00:00",
    "ingested": "2026-12-03T15:21:28.573359+00:00",
    "headline": "Nvidia's CEO Huang: Nvidia will cooperate on Megaspeed probes. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878387,
-   "ts": "2026-12-03T15:19:10+00:00",
-   "ingested": "2026-12-03T15:19:48.587819+00:00",
-   "headline": "MP Materials: China export controls prove rare earths will be a \u2018bifurcated market' - Deutsche Bank Conference.",
    "channel": "rss",
    "source": "financialjuice"
   }
