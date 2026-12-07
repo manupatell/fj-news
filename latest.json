@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-07T05:37:00.662771+00:00",
+ "updated": "2026-12-07T05:38:40.680513+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9882453,
+   "ts": "2026-12-07T05:37:38+00:00",
+   "ingested": "2026-12-07T05:38:40.680164+00:00",
+   "headline": "Russia strikes site fixing military boats in Ukraine's Kryvyi Rih: ifx cites Russian defence ministry",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9882452,
    "ts": "2026-12-07T05:36:24+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-03T15:22:52+00:00",
    "ingested": "2026-12-03T15:23:08.569466+00:00",
    "headline": "US Sen. Scott: Lutnick has agreed to testify in open session.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878389,
-   "ts": "2026-12-03T15:22:30+00:00",
-   "ingested": "2026-12-03T15:23:08.569482+00:00",
-   "headline": "Senator Tillis requests to subpoena Commerce Secretary Lutnick ahead of the December 17th hearing.",
    "channel": "rss",
    "source": "financialjuice"
   }
