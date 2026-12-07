@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-07T10:52:08.074971+00:00",
+ "updated": "2026-12-07T10:53:48.071752+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9882803,
+   "ts": "2026-12-07T10:52:41+00:00",
+   "ingested": "2026-12-07T10:53:48.071264+00:00",
+   "headline": "ECB's Nagel: German economy is developing more robustly than expected.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9882802,
+   "ts": "2026-12-07T10:52:17+00:00",
+   "ingested": "2026-12-07T10:53:48.071285+00:00",
+   "headline": "ECB's Nagel: Data since September don't indicate any price improvement.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9882801,
    "ts": "2026-12-07T10:50:42+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-03T16:03:38+00:00",
    "ingested": "2026-12-03T16:04:48.589279+00:00",
    "headline": "Nvidia CEO Huang: Do not believe Trump expects anything in return for getting me reinstated. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878470,
-   "ts": "2026-12-03T16:02:00+00:00",
-   "ingested": "2026-12-03T16:03:08.586301+00:00",
-   "headline": "Nvidia CEO Huang: To my knowledge, there are no ongoing DOJ investigations into Alice Huang and Megaspeed. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878469,
-   "ts": "2026-12-03T16:00:48+00:00",
-   "ingested": "2026-12-03T16:01:28.588946+00:00",
-   "headline": "US Treasury Auction Schedule",
    "channel": "rss",
    "source": "financialjuice"
   }
