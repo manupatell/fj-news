@@ -1,7 +1,119 @@
 {
- "updated": "2026-12-07T07:05:20.708712+00:00",
+ "updated": "2026-12-07T10:25:18.136622+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9882732,
+   "ts": "2026-12-07T10:00:42+00:00",
+   "ingested": "2026-12-07T10:25:18.135761+00:00",
+   "headline": "Eurozone GDP QoQ Revised Actual 0.4% (Forecast 0.4%, Previous 0.4%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9882731,
+   "ts": "2026-12-07T10:00:42+00:00",
+   "ingested": "2026-12-07T10:25:18.135786+00:00",
+   "headline": "Eurozone GDP YoY Revised Actual 1.3% (Forecast 1.3%, Previous 1.3%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9882733,
+   "ts": "2026-12-07T10:00:03+00:00",
+   "ingested": "2026-12-07T10:25:18.135804+00:00",
+   "headline": "Eurozone Employment Change QoQ Flash Actual 0 (Forecast -, Previous -)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9882693,
+   "ts": "2026-12-07T09:30:42+00:00",
+   "ingested": "2026-12-07T10:25:18.135820+00:00",
+   "headline": "Eurozone Sentix Investor Confidence Index Actual 0.7 (Forecast 1.9, Previous 2.4)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9882622,
+   "ts": "2026-12-07T08:26:46+00:00",
+   "ingested": "2026-12-07T10:25:18.135835+00:00",
+   "headline": "Iran: Pakistan, Qatar remain active in mediation with the US.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9882596,
+   "ts": "2026-12-07T08:01:14+00:00",
+   "ingested": "2026-12-07T10:25:18.135857+00:00",
+   "headline": "Currency Strength Chart: Strongest: NZD, AUD, GBP, CAD, JPY, EUR, USD, CHF - Weakest",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9882591,
+   "ts": "2026-12-07T08:00:01+00:00",
+   "ingested": "2026-12-07T10:25:18.135872+00:00",
+   "headline": "Swiss Unemployment Rate Unadjusted Actual 3.1% (Forecast 3.1%, Previous 3.0%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9882590,
+   "ts": "2026-12-07T08:00:00+00:00",
+   "ingested": "2026-12-07T10:25:18.135885+00:00",
+   "headline": "Swiss Unemployment Rate Adjusted Actual 3.1% (Forecast 3.1%, Previous 3.1%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9882589,
+   "ts": "2026-12-07T07:51:05+00:00",
+   "ingested": "2026-12-07T10:25:18.135900+00:00",
+   "headline": "BoJ likely cautious of back-to-back rate hike, bigger-than-usual 50-basis-point rate increases - Sources.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9882588,
+   "ts": "2026-12-07T07:50:45+00:00",
+   "ingested": "2026-12-07T10:25:18.135915+00:00",
+   "headline": "BoJ expected to raise policy rate to 1.5% from 1.25% in December, government on board with hike - Sources",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9882566,
+   "ts": "2026-12-07T07:26:42+00:00",
+   "ingested": "2026-12-07T10:25:18.135935+00:00",
+   "headline": "UK house prices fell 0.6% on quarter and 0.7% on year in November - Lloyds",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9882551,
+   "ts": "2026-12-07T07:10:51+00:00",
+   "ingested": "2026-12-07T10:25:18.135953+00:00",
+   "headline": "Japan's Dep. Chief Cabinet Sec. Kihara: Expect BoJ to conduct appropriate monetary policy to sustainably, stably hit its price target, working closely with government.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9882550,
+   "ts": "2026-12-07T07:10:15+00:00",
+   "ingested": "2026-12-07T10:25:18.135967+00:00",
+   "headline": "Japan's Dep. Chief Cabinet Sec. Kihara: Monetary policy falls under jurisdiction of BoJ.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9882539,
+   "ts": "2026-12-07T07:00:48+00:00",
+   "ingested": "2026-12-07T10:25:18.135980+00:00",
+   "headline": "German Industrial Orders MoM Actual -3.1% (Forecast 1%, Previous 4.4%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9882526,
    "ts": "2026-12-07T06:44:55+00:00",
@@ -3887,118 +3999,6 @@
    "ts": "2026-12-03T15:52:55+00:00",
    "ingested": "2026-12-03T15:53:08.596460+00:00",
    "headline": "Lutnick and deputies impeded probes into Nvidia chip smuggling - CBS. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878461,
-   "ts": "2026-12-03T15:52:43+00:00",
-   "ingested": "2026-12-03T15:53:08.596477+00:00",
-   "headline": "Nvidia's CEO Huang: I learned Megaspeed was diverting around 2025.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878460,
-   "ts": "2026-12-03T15:50:31+00:00",
-   "ingested": "2026-12-03T15:51:28.618283+00:00",
-   "headline": "Nvidia's CEO Huang, asked if Trump brought up his own gains: No.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878442,
-   "ts": "2026-12-03T15:47:03+00:00",
-   "ingested": "2026-12-03T15:48:08.580679+00:00",
-   "headline": "Nvidia's CEO Huang: Trump never brought up allegations about Alice. I don't believe Alice Huang is a Chinese asset.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878439,
-   "ts": "2026-12-03T15:41:18+00:00",
-   "ingested": "2026-12-03T15:41:28.579946+00:00",
-   "headline": "Huang: Doing our best to impose chip tracking on customers. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878438,
-   "ts": "2026-12-03T15:41:09+00:00",
-   "ingested": "2026-12-03T15:41:28.579961+00:00",
-   "headline": "Fear and Greed Index: 47/100 = Neutral",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878437,
-   "ts": "2026-12-03T15:40:09+00:00",
-   "ingested": "2026-12-03T15:41:28.579974+00:00",
-   "headline": "Nvidia's CEO Huang: We know our customers, we know they comply with controls.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878436,
-   "ts": "2026-12-03T15:39:42+00:00",
-   "ingested": "2026-12-03T15:41:28.579989+00:00",
-   "headline": "Nvidia's CEO Huang: I know of an instance related to system maker whose employees worked to divert to China some computer systems with our chips in it.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878435,
-   "ts": "2026-12-03T15:38:06+00:00",
-   "ingested": "2026-12-03T15:39:48.583975+00:00",
-   "headline": "Nvidia's CEO Huang: Megaspeed affiliates are possibly holding companies.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878434,
-   "ts": "2026-12-03T15:37:45+00:00",
-   "ingested": "2026-12-03T15:38:08.606358+00:00",
-   "headline": "Nvidia's CEO Huang on Megaspeed: We've done site visits, and found no evidence. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878432,
-   "ts": "2026-12-03T15:33:42+00:00",
-   "ingested": "2026-12-03T15:34:48.575609+00:00",
-   "headline": "Meta considers a phone-like device in Muse-driven hardware revamp. $META",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878400,
-   "ts": "2026-12-03T15:30:01+00:00",
-   "ingested": "2026-12-03T15:31:28.576273+00:00",
-   "headline": "EIA Natural Gas Change BCF Actual -24B (Forecast -21B, Previous -24B)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878399,
-   "ts": "2026-12-03T15:29:38+00:00",
-   "ingested": "2026-12-03T15:29:48.609664+00:00",
-   "headline": "Nvidia's CEO Huang: We will get to the bottom of potential chip smuggling.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878398,
-   "ts": "2026-12-03T15:29:10+00:00",
-   "ingested": "2026-12-03T15:29:48.609681+00:00",
-   "headline": "Nvidia's CEO Huang: I don't believe Megaspeed diverted chips to China.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878397,
-   "ts": "2026-12-03T15:28:33+00:00",
-   "ingested": "2026-12-03T15:29:48.609693+00:00",
-   "headline": "Nvidia's CEO Huang: Alice Huang called me after being detained.",
    "channel": "rss",
    "source": "financialjuice"
   }
