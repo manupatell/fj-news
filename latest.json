@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-07T06:07:00.672742+00:00",
+ "updated": "2026-12-07T06:08:40.672054+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9882482,
+   "ts": "2026-12-07T06:07:14+00:00",
+   "ingested": "2026-12-07T06:08:40.671625+00:00",
+   "headline": "China's Politburo convenes meeting on economic plans for 2027: Xinhua",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9882481,
    "ts": "2026-12-07T06:06:47+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-03T15:26:42+00:00",
    "ingested": "2026-12-03T15:28:08.583298+00:00",
    "headline": "US Sen. Scott asks NVIDIA for Singapore and Malaysia accounting.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878392,
-   "ts": "2026-12-03T15:25:03+00:00",
-   "ingested": "2026-12-03T15:26:28.577727+00:00",
-   "headline": "Nvidia's CEO Huang blames leaks on complex supply chains.",
    "channel": "rss",
    "source": "financialjuice"
   }
