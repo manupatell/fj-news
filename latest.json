@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-07T15:00:28.137242+00:00",
+ "updated": "2026-12-07T15:02:08.152183+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9883158,
+   "ts": "2026-12-07T15:01:01+00:00",
+   "ingested": "2026-12-07T15:02:08.151691+00:00",
+   "headline": "IIF: China equities see $6.7 bln foreign inflow in November, first since August",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883157,
+   "ts": "2026-12-07T15:00:40+00:00",
+   "ingested": "2026-12-07T15:02:08.151714+00:00",
+   "headline": "IIF: November marks fourth straight monthly outflow for emerging markets, first such run since 2022.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9883142,
    "ts": "2026-12-07T14:59:19+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-04T04:50:44+00:00",
    "ingested": "2026-12-04T07:15:52.201999+00:00",
    "headline": "RBI chief: to launch single entry point for new foreign portfolio investments in corporate debt securities",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879496,
-   "ts": "2026-12-04T04:49:36+00:00",
-   "ingested": "2026-12-04T07:15:52.202006+00:00",
-   "headline": "RBI chief: to unveil further steps",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879495,
-   "ts": "2026-12-04T04:49:35+00:00",
-   "ingested": "2026-12-04T07:15:52.202014+00:00",
-   "headline": "RBI chief: exchange rate shifts can absorb or amplify shocks",
    "channel": "rss",
    "source": "financialjuice"
   }
