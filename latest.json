@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-07T13:12:08.115006+00:00",
+ "updated": "2026-12-07T13:13:48.136141+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9882977,
+   "ts": "2026-12-07T13:13:32+00:00",
+   "ingested": "2026-12-07T13:13:48.135651+00:00",
+   "headline": "CoreWeave sees delayed draw term loan amount not exceeding $4.3B $CRWV",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9882976,
    "ts": "2026-12-07T13:11:42+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-04T04:37:06+00:00",
    "ingested": "2026-12-04T07:15:52.202585+00:00",
    "headline": "RBI chief: headline inflation to stay near or above 6% for next three quarters",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879423,
-   "ts": "2026-12-04T04:37:06+00:00",
-   "ingested": "2026-12-04T07:15:52.202593+00:00",
-   "headline": "RBI chief: domestic economic activity stays robust",
    "channel": "rss",
    "source": "financialjuice"
   }
