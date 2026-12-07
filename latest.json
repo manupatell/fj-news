@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-07T14:03:48.144938+00:00",
+ "updated": "2026-12-07T14:05:28.131622+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9883074,
+   "ts": "2026-12-07T14:05:13+00:00",
+   "ingested": "2026-12-07T14:05:28.131105+00:00",
+   "headline": "ECB President nominee De Cos: In the short run AI is pushing demand more than supply via exports, investment and even consumption",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883073,
+   "ts": "2026-12-07T14:04:55+00:00",
+   "ingested": "2026-12-07T14:05:28.131131+00:00",
+   "headline": "China's Foreign Minister Wang Yi meets German counterpart in Beijing; encourages Chinese companies to invest in Germany, hopes Germany provides fair, non-discriminatory business environment",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9883072,
    "ts": "2026-12-07T14:03:35+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-04T04:43:30+00:00",
    "ingested": "2026-12-04T07:15:52.202248+00:00",
    "headline": "FY27 CPI inflation outlook revised to 5.3% from 5.2%",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879459,
-   "ts": "2026-12-04T04:43:09+00:00",
-   "ingested": "2026-12-04T07:15:52.202255+00:00",
-   "headline": "RBI chief: external sector holds steady",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879458,
-   "ts": "2026-12-04T04:42:56+00:00",
-   "ingested": "2026-12-04T07:15:52.202264+00:00",
-   "headline": "RBI chief: core inflation forecasted at 4.3% for FY27",
    "channel": "rss",
    "source": "financialjuice"
   }
