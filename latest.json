@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-07T11:52:08.091087+00:00",
+ "updated": "2026-12-07T11:55:28.080641+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9882871,
+   "ts": "2026-12-07T11:54:31+00:00",
+   "ingested": "2026-12-07T11:55:28.080084+00:00",
+   "headline": "Poll: SNB to hold policy rate at 0% on December 10, 28 of 29 economists say; 16 of 28 see hold through 2027, rest see hike.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9882870,
+   "ts": "2026-12-07T11:54:18+00:00",
+   "ingested": "2026-12-07T11:55:28.080106+00:00",
+   "headline": "Poll: SNB to hold policy rate at 0% on December 10, 28 of 29 economists say.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9882838,
    "ts": "2026-12-07T11:31:56+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-03T16:13:57+00:00",
    "ingested": "2026-12-03T16:14:48.588924+00:00",
    "headline": "Nvidia's CEO Huang: It is not true that Alice Huang could always get supplies of NVIDIA chips. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878484,
-   "ts": "2026-12-03T16:13:38+00:00",
-   "ingested": "2026-12-03T16:14:48.588942+00:00",
-   "headline": "Nvidia's CEO Huang: The affair with Alice began in late 2024, ended early 2026. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878483,
-   "ts": "2026-12-03T16:13:13+00:00",
-   "ingested": "2026-12-03T16:14:48.588955+00:00",
-   "headline": "IBM plans to introduce post-quantum key exchange across communication protocols in 2027. $IBM",
    "channel": "rss",
    "source": "financialjuice"
   }
