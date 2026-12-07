@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-07T03:05:20.627204+00:00",
+ "updated": "2026-12-07T03:15:20.664859+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9882319,
+   "ts": "2026-12-07T03:13:57+00:00",
+   "ingested": "2026-12-07T03:15:20.664369+00:00",
+   "headline": "Shares of Nvidia dip more than 1% to $137.02 as US stocks start 23-hour trading",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9882286,
    "ts": "2026-12-07T02:34:06+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-03T15:16:50+00:00",
    "ingested": "2026-12-03T15:18:08.575236+00:00",
    "headline": "Nvidia's CEO Huang: Export compliance is essential to protecting national security. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878364,
-   "ts": "2026-12-03T15:15:50+00:00",
-   "ingested": "2026-12-03T15:16:28.599234+00:00",
-   "headline": "Nvidia's CEO Huang: The US is best served when global AI is built on US tech. $NVDA",
    "channel": "rss",
    "source": "financialjuice"
   }
