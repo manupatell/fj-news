@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-07T02:22:00.608766+00:00",
+ "updated": "2026-12-07T02:27:00.615719+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9882277,
+   "ts": "2026-12-07T02:26:27+00:00",
+   "ingested": "2026-12-07T02:27:00.615254+00:00",
+   "headline": "South Korea\u2019s Blue House: restrictions on intelligence sharing with U.S. eased significantly",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9882276,
    "ts": "2026-12-07T02:21:30+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-03T15:04:36+00:00",
    "ingested": "2026-12-03T15:04:48.584006+00:00",
    "headline": "US Sen. Scott asks NVIDIA to preserve chip records - Fox Business. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878358,
-   "ts": "2026-12-03T15:03:00+00:00",
-   "ingested": "2026-12-03T15:04:48.584022+00:00",
-   "headline": "Russia summons ambassadors of France and Britain - Interfax.",
    "channel": "rss",
    "source": "financialjuice"
   }
