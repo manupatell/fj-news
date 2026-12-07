@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-07T06:02:00.684825+00:00",
+ "updated": "2026-12-07T06:07:00.672742+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9882481,
+   "ts": "2026-12-07T06:06:47+00:00",
+   "ingested": "2026-12-07T06:07:00.672280+00:00",
+   "headline": "China holds economic work meeting for 2027: Xinhua",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9882454,
    "ts": "2026-12-07T05:40:49+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-03T15:25:03+00:00",
    "ingested": "2026-12-03T15:26:28.577727+00:00",
    "headline": "Nvidia's CEO Huang blames leaks on complex supply chains.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878391,
-   "ts": "2026-12-03T15:24:13+00:00",
-   "ingested": "2026-12-03T15:24:48.575518+00:00",
-   "headline": "Nvidia's CEO Huang: I do believe computers are being smuggled with our chips. $NVDA",
    "channel": "rss",
    "source": "financialjuice"
   }
