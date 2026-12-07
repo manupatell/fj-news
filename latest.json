@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-07T14:47:08.132651+00:00",
+ "updated": "2026-12-07T14:48:48.142200+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9883133,
+   "ts": "2026-12-07T14:47:34+00:00",
+   "ingested": "2026-12-07T14:48:48.141759+00:00",
+   "headline": "ECB President nominee De Cos: Supervisors must put cyber as a stability priority",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9883126,
    "ts": "2026-12-07T14:45:36+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-04T04:48:42+00:00",
    "ingested": "2026-12-04T07:15:52.202081+00:00",
    "headline": "Change rates reflect interaction of fundamentals, financial factors",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879486,
-   "ts": "2026-12-04T04:48:42+00:00",
-   "ingested": "2026-12-04T07:15:52.202088+00:00",
-   "headline": "Exchange rate adjustments as buffers, amplifiers of shocks",
    "channel": "rss",
    "source": "financialjuice"
   }
