@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-07T14:07:08.149892+00:00",
+ "updated": "2026-12-07T14:08:48.140588+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9883078,
+   "ts": "2026-12-07T14:07:39+00:00",
+   "ingested": "2026-12-07T14:08:48.140098+00:00",
+   "headline": "ECB President nominee De Cos: We cannot renounce steering the market",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9883077,
    "ts": "2026-12-07T14:06:47+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-04T04:46:04+00:00",
    "ingested": "2026-12-04T07:15:52.202216+00:00",
    "headline": "RBI chief: balance of payments to post robust surplus in FY27",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879467,
-   "ts": "2026-12-04T04:46:03+00:00",
-   "ingested": "2026-12-04T07:15:52.202224+00:00",
-   "headline": "RBI chief: balance of payments forecast to post strong surplus this fiscal year",
    "channel": "rss",
    "source": "financialjuice"
   }
