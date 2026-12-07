@@ -1,7 +1,791 @@
 {
- "updated": "2026-12-07T16:04:48.197273+00:00",
+ "updated": "2026-12-07T23:57:49.152813+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9883851,
+   "ts": "2026-12-07T23:50:48+00:00",
+   "ingested": "2026-12-07T23:57:49.150645+00:00",
+   "headline": "Japanese GDP Revised QoQ Actual -0.2% (Forecast 0%, Previous 0.0%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883859,
+   "ts": "2026-12-07T23:50:29+00:00",
+   "ingested": "2026-12-07T23:57:49.150671+00:00",
+   "headline": "Japan Q3 revised domestic demand contribution +0.5 percentage point preliminary +0.6 percentage point",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883858,
+   "ts": "2026-12-07T23:50:29+00:00",
+   "ingested": "2026-12-07T23:57:49.150689+00:00",
+   "headline": "Japan November outstanding bank loans rise 5.1% year on year: BOJ",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883857,
+   "ts": "2026-12-07T23:50:29+00:00",
+   "ingested": "2026-12-07T23:57:49.150705+00:00",
+   "headline": "Japanese Bank Lending YoY Actual 5.1% (Forecast -, Previous 5.2%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883856,
+   "ts": "2026-12-07T23:50:21+00:00",
+   "ingested": "2026-12-07T23:57:49.150723+00:00",
+   "headline": "Japan Q3 revised external demand contribution to GDP -0.7 percentage point (prelim -0.6 percentage point)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883855,
+   "ts": "2026-12-07T23:50:18+00:00",
+   "ingested": "2026-12-07T23:57:49.150739+00:00",
+   "headline": "Japan Q3 revised private consumption down 0.2% quarter on quarter (prelim -0.3%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883854,
+   "ts": "2026-12-07T23:50:14+00:00",
+   "ingested": "2026-12-07T23:57:49.150754+00:00",
+   "headline": "Japanese GDP Deflator Final YoY Actual 2.5% (Forecast 2.4%, Previous 2.4%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883853,
+   "ts": "2026-12-07T23:50:13+00:00",
+   "ingested": "2026-12-07T23:57:49.150770+00:00",
+   "headline": "Japan Q3 revised capex rises 1.8% quarter-on-quarter (prelim 1.6%, poll 1.7%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883852,
+   "ts": "2026-12-07T23:50:10+00:00",
+   "ingested": "2026-12-07T23:57:49.150784+00:00",
+   "headline": "Japan Q3 revised real GDP contracts 0.2% qtr/qtr (prelim 0.0%, poll 0.0%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883850,
+   "ts": "2026-12-07T23:50:08+00:00",
+   "ingested": "2026-12-07T23:57:49.150799+00:00",
+   "headline": "Japan Q3 revised real GDP annualized declines 0.8% (preliminary -0.1%, poll 0.0%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883849,
+   "ts": "2026-12-07T23:50:05+00:00",
+   "ingested": "2026-12-07T23:57:49.150814+00:00",
+   "headline": "Japan Oct unadjusted current account surplus 1.9 trillion yen: MOF (poll +2.77 trillion yen)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883848,
+   "ts": "2026-12-07T23:50:04+00:00",
+   "ingested": "2026-12-07T23:57:49.150829+00:00",
+   "headline": "Japanese GDP Rev QoQ Annualised Actual -0.8% (Forecast -0.1%, Previous -0.1%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883847,
+   "ts": "2026-12-07T23:50:01+00:00",
+   "ingested": "2026-12-07T23:57:49.150843+00:00",
+   "headline": "Japanese Current Account NSA Yen Actual 1903.4B (Forecast 2762.7B, Previous 2,372.3B)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883830,
+   "ts": "2026-12-07T23:40:23+00:00",
+   "ingested": "2026-12-07T23:57:49.150860+00:00",
+   "headline": "Mexico's avocado producers association: measures taken earlier today are purely preventive, not a halt of operations",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883829,
+   "ts": "2026-12-07T23:40:02+00:00",
+   "ingested": "2026-12-07T23:57:49.150875+00:00",
+   "headline": "Mexico's avocado producers association: US Department of Agriculture operations continue as usual in Michoacan",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883828,
+   "ts": "2026-12-07T23:33:06+00:00",
+   "ingested": "2026-12-07T23:57:49.150890+00:00",
+   "headline": "Japan Oct household spending falls 1.4% year/year, government says vs poll of -2.1%",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883808,
+   "ts": "2026-12-07T23:30:48+00:00",
+   "ingested": "2026-12-07T23:57:49.150904+00:00",
+   "headline": "Japanese All Household Spending MoM Actual 1.9% (Forecast -, Previous -2.8%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883802,
+   "ts": "2026-12-07T23:30:42+00:00",
+   "ingested": "2026-12-07T23:57:49.150917+00:00",
+   "headline": "Japanese All Household Spending YoY Actual -1.5% (Forecast -2.2%, Previous -6.8%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883801,
+   "ts": "2026-12-07T23:30:42+00:00",
+   "ingested": "2026-12-07T23:57:49.150931+00:00",
+   "headline": "Japanese Overtime Pay Actual 4.0% (Forecast -, Previous 3.6% ,Revision 5.0%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883809,
+   "ts": "2026-12-07T23:30:14+00:00",
+   "ingested": "2026-12-07T23:57:49.150945+00:00",
+   "headline": "Japan October household spending rises 1.9% month-on-month: government (Poll: +0.5%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883807,
+   "ts": "2026-12-07T23:30:07+00:00",
+   "ingested": "2026-12-07T23:57:49.150958+00:00",
+   "headline": "Japan October household spending down 1.4% year/year: govt (poll -2.1%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883806,
+   "ts": "2026-12-07T23:30:04+00:00",
+   "ingested": "2026-12-07T23:57:49.150971+00:00",
+   "headline": "Japan Oct household spending falls 1.5% year/year: govt",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883805,
+   "ts": "2026-12-07T23:30:04+00:00",
+   "ingested": "2026-12-07T23:57:49.150984+00:00",
+   "headline": "Japan October inflation-adjusted real wages rise 0.9% yr/yr: govt",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883804,
+   "ts": "2026-12-07T23:30:04+00:00",
+   "ingested": "2026-12-07T23:57:49.150996+00:00",
+   "headline": "Japan October total cash earnings rise 3.6% year-on-year: govt",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883803,
+   "ts": "2026-12-07T23:30:04+00:00",
+   "ingested": "2026-12-07T23:57:49.151010+00:00",
+   "headline": "Japan October overtime pay rises 4% yr/yr: govt",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883800,
+   "ts": "2026-12-07T23:30:00+00:00",
+   "ingested": "2026-12-07T23:57:49.151025+00:00",
+   "headline": "Japanese Average Cash Earnings YoY Actual 3.6% (Forecast 3.8%, Previous 4.6%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883799,
+   "ts": "2026-12-07T23:24:30+00:00",
+   "ingested": "2026-12-07T23:57:49.151040+00:00",
+   "headline": "US defense secretary Pete Hegseth: military support for Ukraine to stop if Congress fails budget deal - WSJ",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883785,
+   "ts": "2026-12-07T23:02:52+00:00",
+   "ingested": "2026-12-07T23:57:49.151056+00:00",
+   "headline": "Colombia annual inflation stood at 6.62% through last month: government statistics agency",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883784,
+   "ts": "2026-12-07T23:02:52+00:00",
+   "ingested": "2026-12-07T23:57:49.151069+00:00",
+   "headline": "Colombia inflation stood at 0.37% last month: government statistics agency",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883780,
+   "ts": "2026-12-07T23:00:03+00:00",
+   "ingested": "2026-12-07T23:57:49.151085+00:00",
+   "headline": "S.Korea October current account surplus provisional $50.36 billion vs $61.46 billion in September: central bank",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883779,
+   "ts": "2026-12-07T23:00:03+00:00",
+   "ingested": "2026-12-07T23:57:49.151101+00:00",
+   "headline": "S. Korea jan-oct current account surplus at provisional $391.02 billion vs $91.45 billion year earlier: c.bank",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883778,
+   "ts": "2026-12-07T23:00:00+00:00",
+   "ingested": "2026-12-07T23:57:49.151115+00:00",
+   "headline": "S. Korean Current Account Bal NSA Actual 50.359B (Forecast -, Previous 61.46B)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883777,
+   "ts": "2026-12-07T22:56:39+00:00",
+   "ingested": "2026-12-07T23:57:49.151133+00:00",
+   "headline": "Amazon set to develop UK\u2019s largest data center on former Redcar steelworks site - ITV News",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883763,
+   "ts": "2026-12-07T22:42:25+00:00",
+   "ingested": "2026-12-07T23:57:49.151147+00:00",
+   "headline": "Neso issues electricity margin alert from 07:00 to 12:00, December 8",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883737,
+   "ts": "2026-12-07T22:15:59+00:00",
+   "ingested": "2026-12-07T23:57:49.151161+00:00",
+   "headline": "US State Department payment tool shuts down after hack - NBC News",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883735,
+   "ts": "2026-12-07T22:05:39+00:00",
+   "ingested": "2026-12-07T23:57:49.151175+00:00",
+   "headline": "JPJ (TCM): number of offer shares under global offering 145 million H-shares",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883722,
+   "ts": "2026-12-07T21:52:31+00:00",
+   "ingested": "2026-12-07T23:57:49.151188+00:00",
+   "headline": "SK Hynix Considers In-Memory Computing for Next-Gen HBM - Chosun news",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883721,
+   "ts": "2026-12-07T21:49:49+00:00",
+   "ingested": "2026-12-07T23:57:49.151205+00:00",
+   "headline": "Senate Democrat Blumenthal: Nvidia upped donation for Trump ballroom from $5 million to $25 million around time of H200 China authorization $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883719,
+   "ts": "2026-12-07T21:47:46+00:00",
+   "ingested": "2026-12-07T23:57:49.151221+00:00",
+   "headline": "Top US commander asks what 'victory' in Iran looks like, underscoring confusion over Trump's strategy - CNN",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883703,
+   "ts": "2026-12-07T21:46:03+00:00",
+   "ingested": "2026-12-07T23:57:49.151234+00:00",
+   "headline": "Nvidia's Teter surprised when Huang doesn't remember something. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883702,
+   "ts": "2026-12-07T21:45:00+00:00",
+   "ingested": "2026-12-07T23:57:49.151247+00:00",
+   "headline": "New Zealand Manufacturing Sales Actual 0% (Forecast -, Previous 0.8%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883701,
+   "ts": "2026-12-07T21:38:58+00:00",
+   "ingested": "2026-12-07T23:57:49.151262+00:00",
+   "headline": "Nvidia's Teter: Nvidia employees have flagged chip diversion concerns $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883700,
+   "ts": "2026-12-07T21:35:08+00:00",
+   "ingested": "2026-12-07T23:57:49.151276+00:00",
+   "headline": "Nvidia's Teter: I don't have security clearance $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883699,
+   "ts": "2026-12-07T21:34:45+00:00",
+   "ingested": "2026-12-07T23:57:49.151290+00:00",
+   "headline": "Nvidia's Teter: US didn't raise national security concerns to him $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883684,
+   "ts": "2026-12-07T21:30:38+00:00",
+   "ingested": "2026-12-07T23:57:49.151304+00:00",
+   "headline": "Nvidia's Teter: Megaspeed told Nvidia it was under Malaysia probe $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883680,
+   "ts": "2026-12-07T21:27:49+00:00",
+   "ingested": "2026-12-07T23:57:49.151317+00:00",
+   "headline": "Nvidia's Teter: Jensen didn't support Alice getting Nvidia job $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883679,
+   "ts": "2026-12-07T21:27:32+00:00",
+   "ingested": "2026-12-07T23:57:49.151330+00:00",
+   "headline": "Nvidia has sold \"a tiny bit\" of H20 chips to China $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883678,
+   "ts": "2026-12-07T21:26:04+00:00",
+   "ingested": "2026-12-07T23:57:49.151346+00:00",
+   "headline": "Nvidia's Teter: I've spoken with FBI agents on a number of occasions, conversations were related to other things $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883677,
+   "ts": "2026-12-07T21:25:34+00:00",
+   "ingested": "2026-12-07T23:57:49.151360+00:00",
+   "headline": "Stifel initiates Amazon at Buy, top pick; PT $325 $AMZN",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883676,
+   "ts": "2026-12-07T21:25:17+00:00",
+   "ingested": "2026-12-07T23:57:49.151373+00:00",
+   "headline": "Stifel initiates Meta at Buy, top pick; PT $765 $META",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883675,
+   "ts": "2026-12-07T21:24:11+00:00",
+   "ingested": "2026-12-07T23:57:49.151387+00:00",
+   "headline": "AT&T \u2013 Updated 2026 Outlook",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883674,
+   "ts": "2026-12-07T21:21:10+00:00",
+   "ingested": "2026-12-07T23:57:49.151401+00:00",
+   "headline": "Nvidia's Teter: I've spoken to Lutnick a few times - Transcript. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883660,
+   "ts": "2026-12-07T21:17:26+00:00",
+   "ingested": "2026-12-07T23:57:49.151419+00:00",
+   "headline": "Nvidia General Counsel: Raised concerns with Commerce Department that Chinese companies might object to extensive licensing conditions for Nvidia's H200 chips - Transcript. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883657,
+   "ts": "2026-12-07T21:14:49+00:00",
+   "ingested": "2026-12-07T23:57:49.151438+00:00",
+   "headline": "Nvidia General Counsel: Learned of Alice Huang in spring or summer 2025 when notified of meeting involving CEO Jensen Huang and Megaspeed lawyer about Singaporean investigation into her - Transcript. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883656,
+   "ts": "2026-12-07T21:13:54+00:00",
+   "ingested": "2026-12-07T23:57:49.151454+00:00",
+   "headline": "Nvidia General Counsel: Megaspeed ownership structure and lack of revenue did not raise red flags while being onboarded as Nvidia customer - Transcript. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883655,
+   "ts": "2026-12-07T21:13:25+00:00",
+   "ingested": "2026-12-07T23:57:49.151470+00:00",
+   "headline": "Nvidia General Counsel: Megaspeed ownership structure and lack of revenue did not raise red flags while being onboarded as Nvidia customer $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883654,
+   "ts": "2026-12-07T21:12:15+00:00",
+   "ingested": "2026-12-07T23:57:49.151484+00:00",
+   "headline": "Nvidia's Teter: Block of Megaspeed might not block affiliates $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883653,
+   "ts": "2026-12-07T21:12:03+00:00",
+   "ingested": "2026-12-07T23:57:49.151531+00:00",
+   "headline": "Nvidia's Teter: Nvidia gave Megaspeed shipping records to US agency $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883651,
+   "ts": "2026-12-07T21:11:17+00:00",
+   "ingested": "2026-12-07T23:57:49.151550+00:00",
+   "headline": "Nvidia: Did not try to prevent US Govt Megaspeed blacklisting $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883650,
+   "ts": "2026-12-07T21:10:55+00:00",
+   "ingested": "2026-12-07T23:57:49.151567+00:00",
+   "headline": "Nvidia's Teter: US requested records on Megaspeed in late 2024, was doing post-shipment verification on Megaspeed $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883649,
+   "ts": "2026-12-07T21:10:41+00:00",
+   "ingested": "2026-12-07T23:57:49.151582+00:00",
+   "headline": "Nvidia's Teter: Singapore Government unhappy with Nvidia SEC filings $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883648,
+   "ts": "2026-12-07T21:05:41+00:00",
+   "ingested": "2026-12-07T23:57:49.151599+00:00",
+   "headline": "Nvidia General Counsel Teter: Company added Megaspeed to its no sell list after Megaspeed denied Nvidia access to its Malaysian facilities for compliance checks $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883647,
+   "ts": "2026-12-07T21:03:13+00:00",
+   "ingested": "2026-12-07T23:57:49.151615+00:00",
+   "headline": "Nvidia General Counsel Teter: Company did not inform us govt Megaspeed was placed on its no sell list in June 2025 $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883643,
+   "ts": "2026-12-07T21:02:41+00:00",
+   "ingested": "2026-12-07T23:57:49.151628+00:00",
+   "headline": "Nvidia's Teter: Found Alice Huang had Hong Kong residence in 2025 $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883638,
+   "ts": "2026-12-07T21:02:18+00:00",
+   "ingested": "2026-12-07T23:57:49.151642+00:00",
+   "headline": "Nvidia's Teter: Nvidia has rejected firms wanting to do military work $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883637,
+   "ts": "2026-12-07T21:01:05+00:00",
+   "ingested": "2026-12-07T23:57:49.151655+00:00",
+   "headline": "Nvidia's Teter: I'd heard Jensen had clearance $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883636,
+   "ts": "2026-12-07T21:00:39+00:00",
+   "ingested": "2026-12-07T23:57:49.151668+00:00",
+   "headline": "Nvidia's Teter: Employees usually take loaners to China trips $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883628,
+   "ts": "2026-12-07T20:59:24+00:00",
+   "ingested": "2026-12-07T23:57:49.151682+00:00",
+   "headline": "Nvidia's Teter: Little surprised Jensen took devices to China",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883627,
+   "ts": "2026-12-07T20:59:00+00:00",
+   "ingested": "2026-12-07T23:57:49.151695+00:00",
+   "headline": "Nvidia's Teter: Employees get training on device security",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883626,
+   "ts": "2026-12-07T20:57:56+00:00",
+   "ingested": "2026-12-07T23:57:49.151708+00:00",
+   "headline": "Nvidia's Teter refers to Jensen taking personal devices to China $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883625,
+   "ts": "2026-12-07T20:57:34+00:00",
+   "ingested": "2026-12-07T23:57:49.151722+00:00",
+   "headline": "Nvidia's Teter confirmed Megaspeed cut off to Huang immediately $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883624,
+   "ts": "2026-12-07T20:57:18+00:00",
+   "ingested": "2026-12-07T23:57:49.151735+00:00",
+   "headline": "Nvidia's Teter: I don't know what Jensen was thinking on devices $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883623,
+   "ts": "2026-12-07T20:56:10+00:00",
+   "ingested": "2026-12-07T23:57:49.151749+00:00",
+   "headline": "Nvidia's Teter December 2nd house interview transcript is released $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883621,
+   "ts": "2026-12-07T20:49:18+00:00",
+   "ingested": "2026-12-07T23:57:49.151766+00:00",
+   "headline": "US Senate Minority Leader Schumer: Democrats to write a new tax code",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883598,
+   "ts": "2026-12-07T20:30:16+00:00",
+   "ingested": "2026-12-07T23:57:49.151781+00:00",
+   "headline": "Iran's Foreign Minister Araghchi: A fair and equitable plan is on the table, it is time for a decision",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883597,
+   "ts": "2026-12-07T20:30:08+00:00",
+   "ingested": "2026-12-07T23:57:49.151798+00:00",
+   "headline": "Iran's Foreign Minister Araghchi: Iran does not want war, seeks a deal ensuring real peace, but is more prepared than ever to fight back hard",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883593,
+   "ts": "2026-12-07T20:17:43+00:00",
+   "ingested": "2026-12-07T23:57:49.151817+00:00",
+   "headline": "Canada's PM Carney: More steps may be needed to support the domestic auto industry",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883583,
+   "ts": "2026-12-07T20:14:02+00:00",
+   "ingested": "2026-12-07T23:57:49.151830+00:00",
+   "headline": "Putin allows ING Bank to sell stake in Russian unit",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883582,
+   "ts": "2026-12-07T20:08:05+00:00",
+   "ingested": "2026-12-07T23:57:49.151848+00:00",
+   "headline": "UKMTO: Received a report of an incident 9 nm northeast of Oman's Khasab; LNG tanker struck by an unknown projectile while transiting the Strait of Hormuz outbound",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883578,
+   "ts": "2026-12-07T20:01:23+00:00",
+   "ingested": "2026-12-07T23:57:49.151861+00:00",
+   "headline": "US Treasury Latest Biweekly Purchases",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883572,
+   "ts": "2026-12-07T20:00:06+00:00",
+   "ingested": "2026-12-07T23:57:49.151875+00:00",
+   "headline": "US Consumer Credit Actual 6.154B (Forecast 13.1B, Previous 27.84B)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883570,
+   "ts": "2026-12-07T19:50:30+00:00",
+   "ingested": "2026-12-07T23:57:49.151889+00:00",
+   "headline": "Brent crude futures settle at $89.89/bbl, down $1.74, 1.9%",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883560,
+   "ts": "2026-12-07T19:33:42+00:00",
+   "ingested": "2026-12-07T23:57:49.151902+00:00",
+   "headline": "NYMEX Nat Gas Jan. futures settle at $3.4770/MMBtu",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883545,
+   "ts": "2026-12-07T19:32:12+00:00",
+   "ingested": "2026-12-07T23:57:49.151915+00:00",
+   "headline": "NYMEX Gasoline Jan futures settle at $2.4385 a gallon",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883543,
+   "ts": "2026-12-07T19:31:28+00:00",
+   "ingested": "2026-12-07T23:57:49.151928+00:00",
+   "headline": "NYMEX diesel Jan. futures settle at $3.3659 a gallon",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883541,
+   "ts": "2026-12-07T19:30:55+00:00",
+   "ingested": "2026-12-07T23:57:49.151942+00:00",
+   "headline": "NYMEX WTI crude Jan. futures settle at $81.59 a barrel, down $1.56, 1.88%",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883505,
+   "ts": "2026-12-07T19:01:47+00:00",
+   "ingested": "2026-12-07T23:57:49.151956+00:00",
+   "headline": "Iran's Foreign Minister Araghchi: Iran ready for IAEA steps if US nuclear talks resume",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883499,
+   "ts": "2026-12-07T18:46:07+00:00",
+   "ingested": "2026-12-07T23:57:49.151970+00:00",
+   "headline": "JD Vance on Iran: Not in stage of major combat operations",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883498,
+   "ts": "2026-12-07T18:45:53+00:00",
+   "ingested": "2026-12-07T23:57:49.151985+00:00",
+   "headline": "JD Vance on downed F-16: Sometimes there is acceleration of activity there that does increase danger",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883497,
+   "ts": "2026-12-07T18:45:25+00:00",
+   "ingested": "2026-12-07T23:57:49.152000+00:00",
+   "headline": "Vance: We don't feel the risk to troops meets the level where major combat operations are justified",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883486,
+   "ts": "2026-12-07T18:39:30+00:00",
+   "ingested": "2026-12-07T23:57:49.152014+00:00",
+   "headline": "Iran's Foreign Minister Araghchi: Iran and the US now in touch only through mediators",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883485,
+   "ts": "2026-12-07T18:39:22+00:00",
+   "ingested": "2026-12-07T23:57:49.152026+00:00",
+   "headline": "JD Vance: Would encourage Congress to strengthen export controls",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883484,
+   "ts": "2026-12-07T18:38:54+00:00",
+   "ingested": "2026-12-07T23:57:49.152040+00:00",
+   "headline": "JD Vance: Huang isn't, and hasn't been, under investigation $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883467,
+   "ts": "2026-12-07T18:27:27+00:00",
+   "ingested": "2026-12-07T23:57:49.152054+00:00",
+   "headline": "Iran foreign minister Araghchi: Possible to reach peaceful settlement on nuclear issue - Tucker Carlson Interview",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883466,
+   "ts": "2026-12-07T18:26:47+00:00",
+   "ingested": "2026-12-07T23:57:49.152068+00:00",
+   "headline": "ECB's De Cos backed by EU Economic Committee to become ECB president",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883465,
+   "ts": "2026-12-07T18:25:33+00:00",
+   "ingested": "2026-12-07T23:57:49.152082+00:00",
+   "headline": "Trump: If there is a shutdown, we won't be able to aid Ukraine - Truth Social",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883464,
+   "ts": "2026-12-07T18:24:45+00:00",
+   "ingested": "2026-12-07T23:57:49.152095+00:00",
+   "headline": "Trump: If shutdown we move troops from Asia, Europe and Africa",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883463,
+   "ts": "2026-12-07T18:24:19+00:00",
+   "ingested": "2026-12-07T23:57:49.152108+00:00",
+   "headline": "Trump: If Democrats force shutdown, troops will be removed - Truth Social",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9883252,
    "ts": "2026-12-07T16:04:12+00:00",
@@ -3215,790 +3999,6 @@
    "ts": "2026-12-04T15:23:59+00:00",
    "ingested": "2026-12-04T16:17:01.303936+00:00",
    "headline": "Yield on Oracle's 2031 maturity dollar bond rises to record high of 8.47% - Tradeweb. $ORCL",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880391,
-   "ts": "2026-12-04T15:19:18+00:00",
-   "ingested": "2026-12-04T16:17:01.303948+00:00",
-   "headline": "WH Sr. Adviser Hassett: IF AI slows down GDP would be slightly negative",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880390,
-   "ts": "2026-12-04T15:19:01+00:00",
-   "ingested": "2026-12-04T16:17:01.303960+00:00",
-   "headline": "National Economic Council's Hassett ends remarks on CNBC",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880389,
-   "ts": "2026-12-04T15:18:36+00:00",
-   "ingested": "2026-12-04T16:17:01.303972+00:00",
-   "headline": "Crypto Fear & Greed Index: 6/100 - Extreme Fear",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880367,
-   "ts": "2026-12-04T15:17:07+00:00",
-   "ingested": "2026-12-04T16:17:01.303988+00:00",
-   "headline": "WH Sr. Adviser Hassett: Capital spending is booming.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880352,
-   "ts": "2026-12-04T15:14:11+00:00",
-   "ingested": "2026-12-04T16:17:01.304004+00:00",
-   "headline": "Oracle's 5-year credit default swaps widen to new peak, up 21.27 bps at 384.87 - Markit Data. $ORCL",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880351,
-   "ts": "2026-12-04T15:13:55+00:00",
-   "ingested": "2026-12-04T16:17:01.304020+00:00",
-   "headline": "US to allow China critical minerals and magnets despite Trump ban. Pentagon tells contractors it will offer waivers on Jan. 1 ban.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880350,
-   "ts": "2026-12-04T15:12:56+00:00",
-   "ingested": "2026-12-04T16:17:01.304033+00:00",
-   "headline": "WH Economic Adviser Hassett: We need to continue to take the lead on AI.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880349,
-   "ts": "2026-12-04T15:12:40+00:00",
-   "ingested": "2026-12-04T16:17:01.304045+00:00",
-   "headline": "WH Sr. Adviser Hassett: Next generation chip is faster than Blackwells. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880348,
-   "ts": "2026-12-04T15:12:17+00:00",
-   "ingested": "2026-12-04T16:17:01.304059+00:00",
-   "headline": "WH Economic Adviser Hassett: Blackwell chips are already yesterday's news. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880347,
-   "ts": "2026-12-04T15:12:07+00:00",
-   "ingested": "2026-12-04T16:17:01.304073+00:00",
-   "headline": "White House Economic Adviser Hassett on Nvidia: Congressional work will help board make the right decision.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880346,
-   "ts": "2026-12-04T15:11:43+00:00",
-   "ingested": "2026-12-04T16:17:01.304086+00:00",
-   "headline": "AltaGas CEO: Canadian propane exports cut in half by strike",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880345,
-   "ts": "2026-12-04T15:11:33+00:00",
-   "ingested": "2026-12-04T16:17:01.304123+00:00",
-   "headline": "WH Economic Adviser Hassett on Nvidia: In the end, the buck stops with the board - CNBC. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880344,
-   "ts": "2026-12-04T15:10:33+00:00",
-   "ingested": "2026-12-04T16:17:01.304141+00:00",
-   "headline": "WH Sr. Adviser Hassett: Headline is we've got high GDP growth.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880343,
-   "ts": "2026-12-04T15:09:42+00:00",
-   "ingested": "2026-12-04T16:17:01.304155+00:00",
-   "headline": "WH Sr. Adviser Hassett: Productivity may be growing faster than even 2.5",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880342,
-   "ts": "2026-12-04T15:09:03+00:00",
-   "ingested": "2026-12-04T16:17:01.304168+00:00",
-   "headline": "WH Sr. Adviser Hassett: Lower Payroll numbers happen even in strong economy.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880341,
-   "ts": "2026-12-04T15:08:07+00:00",
-   "ingested": "2026-12-04T16:17:01.304183+00:00",
-   "headline": "Pakistan PM Office: Pakistan invites both Iran and us to come to Islamabad and is ready to host these talks.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880340,
-   "ts": "2026-12-04T15:07:43+00:00",
-   "ingested": "2026-12-04T16:17:01.304195+00:00",
-   "headline": "WH Sr. Adviser Hassett: This number surprised on the downside.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880339,
-   "ts": "2026-12-04T15:07:22+00:00",
-   "ingested": "2026-12-04T16:17:01.304207+00:00",
-   "headline": "WH Sr. Adviser Hassett: Job openings number surprised on the upside.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880338,
-   "ts": "2026-12-04T15:06:55+00:00",
-   "ingested": "2026-12-04T16:17:01.304223+00:00",
-   "headline": "Pakistan PM Office: PM Shehbaz Sharif reaffirms resolve to continue diplomatic efforts for resolving regional disputes, invites Iran and US for talks",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880320,
-   "ts": "2026-12-04T15:00:36+00:00",
-   "ingested": "2026-12-04T16:17:01.304236+00:00",
-   "headline": "Canadian Ivey PMI Actual 55.8 (Forecast -, Previous 58.3)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880319,
-   "ts": "2026-12-04T15:00:35+00:00",
-   "ingested": "2026-12-04T16:17:01.304250+00:00",
-   "headline": "University Michigan Condition Prelim Actual 50.8 (Forecast 53.1, Previous 49.4)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880321,
-   "ts": "2026-12-04T15:00:05+00:00",
-   "ingested": "2026-12-04T16:17:01.304263+00:00",
-   "headline": "University Michigan 1 Yr Inflation Prelim Actual 3.5% (Forecast 3.5%, Previous 3.7%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880318,
-   "ts": "2026-12-04T15:00:02+00:00",
-   "ingested": "2026-12-04T16:17:01.304276+00:00",
-   "headline": "University Michigan Expectations Prelim Actual 58.8 (Forecast 53.6, Previous 52.9)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880317,
-   "ts": "2026-12-04T15:00:01+00:00",
-   "ingested": "2026-12-04T16:17:01.304288+00:00",
-   "headline": "University Michigan Sentiment Prelim Actual 55.7 (Forecast 53.2, Previous 51.5)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880316,
-   "ts": "2026-12-04T15:00:00+00:00",
-   "ingested": "2026-12-04T16:17:01.304300+00:00",
-   "headline": "University Michigan 5 Yr Inflation Prelim Actual 3.2% (Forecast 3.3%, Previous 3.3%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880314,
-   "ts": "2026-12-04T14:54:37+00:00",
-   "ingested": "2026-12-04T16:17:01.304320+00:00",
-   "headline": "Russian Foreign Ministry: If the British and French sides continue along their current path of escalation, Russia reserves the right to take retaliatory measures.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880313,
-   "ts": "2026-12-04T14:51:57+00:00",
-   "ingested": "2026-12-04T16:17:01.304331+00:00",
-   "headline": "Deutsche Bank's View on USD - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880292,
-   "ts": "2026-12-04T14:45:08+00:00",
-   "ingested": "2026-12-04T16:17:01.304344+00:00",
-   "headline": "US Sentiment: Weak NFP Crushes DXY, Nvidia Delayed Filing Creates Doubts - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880266,
-   "ts": "2026-12-04T14:28:46+00:00",
-   "ingested": "2026-12-04T16:17:01.304362+00:00",
-   "headline": "ECB's Nagel: Our role is fighting inflation and I believe we are following a rather balanced approach; we are doing what is necessary",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880265,
-   "ts": "2026-12-04T14:26:44+00:00",
-   "ingested": "2026-12-04T16:17:01.304374+00:00",
-   "headline": "ECB's Nagel: The ECB is following a rather balanced approach.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880246,
-   "ts": "2026-12-04T14:16:04+00:00",
-   "ingested": "2026-12-04T16:17:01.304386+00:00",
-   "headline": "ECB's Nagel: Optimistic ECB can return inflation to 2% by end-2027",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880242,
-   "ts": "2026-12-04T14:14:46+00:00",
-   "ingested": "2026-12-04T16:17:01.304398+00:00",
-   "headline": "ECB's Nagel: We may get into slightly restrictive territory.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880241,
-   "ts": "2026-12-04T14:14:30+00:00",
-   "ingested": "2026-12-04T16:17:01.304410+00:00",
-   "headline": "ECB's Nagel: It might be necessary to add to tightening",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880213,
-   "ts": "2026-12-04T14:00:11+00:00",
-   "ingested": "2026-12-04T16:17:01.304425+00:00",
-   "headline": "Reason for Nvidia delay is not known - Semafor $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880212,
-   "ts": "2026-12-04T14:00:01+00:00",
-   "ingested": "2026-12-04T16:17:01.304438+00:00",
-   "headline": "Effective Fed Funds Rate 3.89% December 3 vs 3.89% December 2",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880211,
-   "ts": "2026-12-04T13:58:35+00:00",
-   "ingested": "2026-12-04T16:17:01.304449+00:00",
-   "headline": "Nvidia expected to delay its 10-Q filing - Semafor",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880193,
-   "ts": "2026-12-04T13:46:50+00:00",
-   "ingested": "2026-12-04T16:17:01.304464+00:00",
-   "headline": "Poll: BoC to hike overnight rate to at least 3.00% in 2027 - 15 of 28 economists",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880192,
-   "ts": "2026-12-04T13:46:38+00:00",
-   "ingested": "2026-12-04T16:17:01.304478+00:00",
-   "headline": "Poll: Bank of Canada to hike overnight rate to at least 3.00% in 2027, said 15 of 28 economists",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880190,
-   "ts": "2026-12-04T13:46:06+00:00",
-   "ingested": "2026-12-04T16:17:01.304491+00:00",
-   "headline": "Israeli Military: struck six armed suspects near security zone in southern Syria - Statement",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880185,
-   "ts": "2026-12-04T13:43:09+00:00",
-   "ingested": "2026-12-04T16:17:01.304506+00:00",
-   "headline": "Poll: UK home prices to rise 1.0% in 2027 and 3.0% in 2028 (2.0%, 3.3% in Q3 poll)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880184,
-   "ts": "2026-12-04T13:41:29+00:00",
-   "ingested": "2026-12-04T16:17:01.304518+00:00",
-   "headline": "Trump: Nvidia next chip is far better than Blackwell $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880183,
-   "ts": "2026-12-04T13:40:26+00:00",
-   "ingested": "2026-12-04T16:17:01.304531+00:00",
-   "headline": "Trump asked about China, North Korean leaders summit: We'll be meeting.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880182,
-   "ts": "2026-12-04T13:34:47+00:00",
-   "ingested": "2026-12-04T16:17:01.304542+00:00",
-   "headline": "Traders maintain bets on fed rate hike next week.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880181,
-   "ts": "2026-12-04T13:34:28+00:00",
-   "ingested": "2026-12-04T16:17:01.304554+00:00",
-   "headline": "Traders pare bets on additional Fed rate hikes in 2027.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880180,
-   "ts": "2026-12-04T13:33:58+00:00",
-   "ingested": "2026-12-04T16:17:01.304565+00:00",
-   "headline": "Trump: I don't believe Putin will be at G20.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880177,
-   "ts": "2026-12-04T13:32:38+00:00",
-   "ingested": "2026-12-04T16:17:01.304577+00:00",
-   "headline": "US short-term interest-rate futures jump after Jobs data",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880160,
-   "ts": "2026-12-04T13:32:16+00:00",
-   "ingested": "2026-12-04T16:17:01.304588+00:00",
-   "headline": "Traders trim bets on Fed rate hikes after Jobs data",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880150,
-   "ts": "2026-12-04T13:30:39+00:00",
-   "ingested": "2026-12-04T16:17:01.304602+00:00",
-   "headline": "US Average Earnings YoY Actual 3.0% (Forecast 3%, Previous 3.1%, Revised 3.2%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880149,
-   "ts": "2026-12-04T13:30:39+00:00",
-   "ingested": "2026-12-04T16:17:01.304614+00:00",
-   "headline": "US Unemployment Rate Actual 4.0% (Forecast 4.1%, Previous 4.1%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880148,
-   "ts": "2026-12-04T13:30:38+00:00",
-   "ingested": "2026-12-04T16:17:01.304626+00:00",
-   "headline": "US Average Workweek Hrs Actual 34.4 (Forecast 34.4, Previous 34.4)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880147,
-   "ts": "2026-12-04T13:30:38+00:00",
-   "ingested": "2026-12-04T16:17:01.304639+00:00",
-   "headline": "US Labor Force Participation  Actual 61.8% (Forecast 61.9%, Previous 61.9%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880146,
-   "ts": "2026-12-04T13:30:38+00:00",
-   "ingested": "2026-12-04T16:17:01.304651+00:00",
-   "headline": "US Average Earnings MoM Actual 0.2% (Forecast 0.3%, Previous 0.4%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880145,
-   "ts": "2026-12-04T13:30:38+00:00",
-   "ingested": "2026-12-04T16:17:01.304664+00:00",
-   "headline": "US Private Payrolls Actual 6k (Forecast 89k, Previous 159k ,Revision 141k)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880144,
-   "ts": "2026-12-04T13:30:38+00:00",
-   "ingested": "2026-12-04T16:17:01.304675+00:00",
-   "headline": "US Government Payrolls Actual -12k (Forecast -, Previous 6k)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880143,
-   "ts": "2026-12-04T13:30:38+00:00",
-   "ingested": "2026-12-04T16:17:01.304688+00:00",
-   "headline": "US Manufacturing Payrolls Actual 13k (Forecast 15k, Previous 19k ,Revision 20k)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880142,
-   "ts": "2026-12-04T13:30:38+00:00",
-   "ingested": "2026-12-04T16:17:01.304700+00:00",
-   "headline": "US Nonfarm Payrolls Actual -6k (Forecast 90k, Previous 165k ,Revision 144k)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880141,
-   "ts": "2026-12-04T13:30:37+00:00",
-   "ingested": "2026-12-04T16:17:01.304713+00:00",
-   "headline": "Canadian Employment Change Actual 23.9k (Forecast 18k, Previous -4.7k)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880140,
-   "ts": "2026-12-04T13:30:02+00:00",
-   "ingested": "2026-12-04T16:17:01.304725+00:00",
-   "headline": "Canadian Average Hourly Earnings YoY Actual 2.3% (Forecast 2.2%, Previous 2.00%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880139,
-   "ts": "2026-12-04T13:30:01+00:00",
-   "ingested": "2026-12-04T16:17:01.304737+00:00",
-   "headline": "Canadian Participation Rate Actual 64.7% (Forecast 64.8%, Previous 64.8%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880138,
-   "ts": "2026-12-04T13:30:01+00:00",
-   "ingested": "2026-12-04T16:17:01.304749+00:00",
-   "headline": "Canadian Unemployment Rate Actual 6.4% (Forecast 6.7%, Previous 6.7%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880137,
-   "ts": "2026-12-04T13:29:47+00:00",
-   "ingested": "2026-12-04T16:17:01.304762+00:00",
-   "headline": "trump on Nvidia: Told Republicans to do what you want to do. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880136,
-   "ts": "2026-12-04T13:29:35+00:00",
-   "ingested": "2026-12-04T16:17:01.304773+00:00",
-   "headline": "Trump: Personally don't want to lose Huang.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880135,
-   "ts": "2026-12-04T13:29:28+00:00",
-   "ingested": "2026-12-04T16:17:01.304788+00:00",
-   "headline": "Trump on Nvidia's Huang: Would say he should still be running the company. Personally, don't want to lose him. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880134,
-   "ts": "2026-12-04T13:28:01+00:00",
-   "ingested": "2026-12-04T16:17:01.304800+00:00",
-   "headline": "Trump: TSMC probably will do something in Texas.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880133,
-   "ts": "2026-12-04T13:27:45+00:00",
-   "ingested": "2026-12-04T16:17:01.304810+00:00",
-   "headline": "Trump: Meeting TSMC today. $TSM",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880112,
-   "ts": "2026-12-04T13:11:25+00:00",
-   "ingested": "2026-12-04T16:17:01.304822+00:00",
-   "headline": "SK Hynix drops $45b NAND factory plan in upstate New York.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880111,
-   "ts": "2026-12-04T13:10:50+00:00",
-   "ingested": "2026-12-04T16:17:01.304835+00:00",
-   "headline": "Nakamoto expands Bitcoin downside hedges to mitigate price decline impact.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880110,
-   "ts": "2026-12-04T13:07:37+00:00",
-   "ingested": "2026-12-04T16:17:01.304847+00:00",
-   "headline": "Canadian Employment Change Past Market Reactions & Deviations - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880099,
-   "ts": "2026-12-04T13:01:43+00:00",
-   "ingested": "2026-12-04T16:17:01.304863+00:00",
-   "headline": "US November Employment Situation Crib Sheet - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880098,
-   "ts": "2026-12-04T13:01:01+00:00",
-   "ingested": "2026-12-04T16:17:01.304876+00:00",
-   "headline": "US NFP Prep: Wages In Focus, Watch Out for Bonds & USD - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880092,
-   "ts": "2026-12-04T12:59:38+00:00",
-   "ingested": "2026-12-04T16:17:01.304889+00:00",
-   "headline": "Secured Overnight Financing Rate 3.93% December 3 vs 3.99% December 2",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880091,
-   "ts": "2026-12-04T12:55:59+00:00",
-   "ingested": "2026-12-04T16:17:01.304901+00:00",
-   "headline": "UKMTO: Tanker experiencing fire in engine room, cause unconfirmed.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880090,
-   "ts": "2026-12-04T12:47:55+00:00",
-   "ingested": "2026-12-04T12:49:42.304242+00:00",
-   "headline": "Iranian president Pezeshkian tells eco summit Iran insists on peaceful resolution of conflict to end war - State TV",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880073,
-   "ts": "2026-12-04T12:46:05+00:00",
-   "ingested": "2026-12-04T12:46:22.265464+00:00",
-   "headline": "Morgan Stanley cuts Citigroup target price to $154 from $164 $C",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880070,
-   "ts": "2026-12-04T12:33:30+00:00",
-   "ingested": "2026-12-04T12:34:42.276214+00:00",
-   "headline": "Morgan Stanley cuts US large-cap banks' industry view to in-line from attractive",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880027,
-   "ts": "2026-12-04T12:03:53+00:00",
-   "ingested": "2026-12-04T12:04:42.257121+00:00",
-   "headline": "German interior minister Dobrindt: The threat situation in Germany is still high; we are not in a war, but there is a shadow front here",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879959,
-   "ts": "2026-12-04T11:26:54+00:00",
-   "ingested": "2026-12-04T11:28:02.266317+00:00",
-   "headline": "Ukraine foreign minister: Russian companies have been forced to shut 20,000 oil wells this year",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879958,
-   "ts": "2026-12-04T11:26:34+00:00",
-   "ingested": "2026-12-04T11:28:02.266332+00:00",
-   "headline": "French transport minister: France to support approval of Tesla's self-driving technology at EU meeting December 15th $TSLA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879895,
-   "ts": "2026-12-04T10:22:57+00:00",
-   "ingested": "2026-12-04T10:24:22.241389+00:00",
-   "headline": "Pakistan: PM to discuss US-Iran negotiations with Pezeshkian",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879859,
-   "ts": "2026-12-04T10:01:55+00:00",
-   "ingested": "2026-12-04T10:02:42.229071+00:00",
-   "headline": "OECD forecasts Eurozone GDP growth of 1.0% in 2026 (unchanged vs September), 1.1% in 2027 (vs 1.0%), 1.3% in 2028",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879858,
-   "ts": "2026-12-04T10:01:42+00:00",
-   "ingested": "2026-12-04T10:02:42.229086+00:00",
-   "headline": "OECD forecasts UK growth of 1.6% in 2026 (vs 1.1% in September), 1.2% in 2027 (vs 1.0%), 1.3% in 2028",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879857,
-   "ts": "2026-12-04T10:01:31+00:00",
-   "ingested": "2026-12-04T10:02:42.229099+00:00",
-   "headline": "OECD forecasts Japan's GDP growth of 0.9% in 2026 (vs 0.8% in September), 0.8% in 2027 (vs 0.7%), 0.7% in 2028",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879856,
-   "ts": "2026-12-04T10:01:17+00:00",
-   "ingested": "2026-12-04T10:02:42.229111+00:00",
-   "headline": "OECD forecasts US GDP growth of 2.5% in 2026 (vs 2.2% in September), 2.4% in 2027 (vs 2.1%), 2.2% in 2028",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879853,
-   "ts": "2026-12-04T10:01:11+00:00",
-   "ingested": "2026-12-04T10:02:42.229121+00:00",
-   "headline": "Italian Retail Sales NSA YoY Actual 0.90% (Forecast -, Previous 1.60%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879855,
-   "ts": "2026-12-04T10:01:05+00:00",
-   "ingested": "2026-12-04T10:02:42.229132+00:00",
-   "headline": "OECD forecasts China's GDP growth of 4.6% in 2026 (vs 4.5% in September), 4.3% in 2027 (vs 4.2%), 4.1% in 2028",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879851,
-   "ts": "2026-12-04T10:01:05+00:00",
-   "ingested": "2026-12-04T10:02:42.229141+00:00",
-   "headline": "Italian Retail Sales MoM Actual -0.20% (Forecast -, Previous 0.10%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879854,
-   "ts": "2026-12-04T10:00:47+00:00",
-   "ingested": "2026-12-04T10:01:02.259281+00:00",
-   "headline": "OECD: Risks to global economy tilted to the downside",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879852,
-   "ts": "2026-12-04T10:00:35+00:00",
-   "ingested": "2026-12-04T10:01:02.259295+00:00",
-   "headline": "OECD raises 2026 UK growth forecast to 1.6% from 1.1%",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879844,
-   "ts": "2026-12-04T10:00:01+00:00",
-   "ingested": "2026-12-04T10:01:02.259305+00:00",
-   "headline": "Eurozone Retail Sales YoY Actual 0.1% (Forecast 0.3%, Previous 0.4%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879843,
-   "ts": "2026-12-04T10:00:01+00:00",
-   "ingested": "2026-12-04T10:01:02.259314+00:00",
-   "headline": "Eurozone Retail Sales MoM Actual 0.4% (Forecast 0.3%, Previous -0.7%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879842,
-   "ts": "2026-12-04T09:57:17+00:00",
-   "ingested": "2026-12-04T09:57:42.231929+00:00",
-   "headline": "ING: The EUR - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879841,
-   "ts": "2026-12-04T09:56:46+00:00",
-   "ingested": "2026-12-04T09:57:42.231942+00:00",
-   "headline": "ING: The USD - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879840,
-   "ts": "2026-12-04T09:47:32+00:00",
-   "ingested": "2026-12-04T09:49:22.225803+00:00",
-   "headline": "Credit \u00c1gricole: FX Weekly - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879813,
-   "ts": "2026-12-04T09:31:10+00:00",
-   "ingested": "2026-12-04T09:32:42.205426+00:00",
-   "headline": "Europe Sentiment: Stocks Drop As OpenAI Shows Low Revenue - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879801,
-   "ts": "2026-12-04T09:30:00+00:00",
-   "ingested": "2026-12-04T09:31:02.216657+00:00",
-   "headline": "UK Construction PMI Actual 43 (Forecast 44.3, Previous 43.6)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879784,
-   "ts": "2026-12-04T09:08:04+00:00",
-   "ingested": "2026-12-04T09:09:22.231794+00:00",
-   "headline": "Hungary\u2019s Paks nuclear plant reactor 3 to reduce output by 50% on Saturday for unplanned maintenance: operator",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879763,
-   "ts": "2026-12-04T08:58:39+00:00",
-   "ingested": "2026-12-04T08:59:22.189550+00:00",
-   "headline": "Iran's IRGC claims 3 tankers hit mines since last night - Tasnim",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879717,
-   "ts": "2026-12-04T08:01:12+00:00",
-   "ingested": "2026-12-04T08:02:42.180243+00:00",
-   "headline": "\t\nCurrency Strength Chart: Strongest: USD, JPY, CHF, CAD, EUR, GBP, NZD, AUD - Weakest",
    "channel": "rss",
    "source": "financialjuice"
   }
