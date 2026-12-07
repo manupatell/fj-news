@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-07T15:40:28.158467+00:00",
+ "updated": "2026-12-07T15:50:28.165463+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9883219,
+   "ts": "2026-12-07T15:49:08+00:00",
+   "ingested": "2026-12-07T15:50:28.164966+00:00",
+   "headline": "US Ambassador to Israel: Eisenkot to be invited to the White House after the government is sworn in - Israel Hayom",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9883211,
    "ts": "2026-12-07T15:39:12+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-04T04:55:58+00:00",
    "ingested": "2026-12-04T07:15:52.201892+00:00",
    "headline": "RBI chief: Ram Singh maintains neutral policy stance",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9879508,
-   "ts": "2026-12-04T04:55:51+00:00",
-   "ingested": "2026-12-04T07:15:52.201907+00:00",
-   "headline": "RBI chief: Nagesh Kumar, Saugata Bhattacharya, Shri Indranil Bhattacharyya, Poonam Gupta and Sanjay Malhotra favored calibrated tightening stance",
    "channel": "rss",
    "source": "financialjuice"
   }
