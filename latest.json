@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-07T02:27:00.615719+00:00",
+ "updated": "2026-12-07T02:33:40.676615+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9882285,
+   "ts": "2026-12-07T02:32:42+00:00",
+   "ingested": "2026-12-07T02:33:40.676131+00:00",
+   "headline": "Senate and House Ag Committee leaders unveil negotiated farm bill, urge Congress to act: statement",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9882277,
    "ts": "2026-12-07T02:26:27+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-03T15:07:38+00:00",
    "ingested": "2026-12-03T15:08:08.609952+00:00",
    "headline": "UK Police: Three men charged under National Security Act following activity at Ministry of Defence site.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878359,
-   "ts": "2026-12-03T15:04:36+00:00",
-   "ingested": "2026-12-03T15:04:48.584006+00:00",
-   "headline": "US Sen. Scott asks NVIDIA to preserve chip records - Fox Business. $NVDA",
    "channel": "rss",
    "source": "financialjuice"
   }
