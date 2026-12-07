@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-07T10:35:28.058085+00:00",
+ "updated": "2026-12-07T10:45:28.073649+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9882789,
+   "ts": "2026-12-07T10:43:50+00:00",
+   "ingested": "2026-12-07T10:45:28.073180+00:00",
+   "headline": "Credit \u00c1gricole: FX Positions - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9882732,
    "ts": "2026-12-07T10:00:42+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-03T15:54:15+00:00",
    "ingested": "2026-12-03T15:54:48.596921+00:00",
    "headline": "Nvidia CEO Huang: Megaspeed didn't want us looking at some of its boxes. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878462,
-   "ts": "2026-12-03T15:52:55+00:00",
-   "ingested": "2026-12-03T15:53:08.596460+00:00",
-   "headline": "Lutnick and deputies impeded probes into Nvidia chip smuggling - CBS. $NVDA",
    "channel": "rss",
    "source": "financialjuice"
   }
