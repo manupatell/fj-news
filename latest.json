@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-07T02:02:00.603404+00:00",
+ "updated": "2026-12-07T02:03:40.619466+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9882274,
+   "ts": "2026-12-07T02:03:25+00:00",
+   "ingested": "2026-12-07T02:03:40.619015+00:00",
+   "headline": "Nvidia shares dip as May 23 US stock trading begins",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9882203,
    "ts": "2026-12-07T01:30:12+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-03T15:00:33+00:00",
    "ingested": "2026-12-03T15:03:08.579954+00:00",
    "headline": "US Durable Goods Revised Actual 0.2% (Forecast 0.2%, Previous 0.2%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9878330,
-   "ts": "2026-12-03T15:00:33+00:00",
-   "ingested": "2026-12-03T15:03:08.579967+00:00",
-   "headline": "US Factory Orders MoM Actual 1.0% (Forecast 0.4%, Previous 1.8%, Revised 2%)",
    "channel": "rss",
    "source": "financialjuice"
   }
