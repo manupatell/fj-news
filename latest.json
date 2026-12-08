@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-08T03:32:09.150859+00:00",
+ "updated": "2026-12-08T03:33:49.165246+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9884167,
+   "ts": "2026-12-08T03:33:32+00:00",
+   "ingested": "2026-12-08T03:33:49.164788+00:00",
+   "headline": "Australia treasurer: mid-year budget update on Friday to include multiple savings exceeding a billion Australian dollars each",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884166,
+   "ts": "2026-12-08T03:32:42+00:00",
+   "ingested": "2026-12-08T03:33:49.164811+00:00",
+   "headline": "Australia treasurer: new treasury forecasts this week will show full impact of RBA rate increases will unfold over next year or two",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9884155,
    "ts": "2026-12-08T03:31:53+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-04T20:16:28+00:00",
    "ingested": "2026-12-04T20:16:41.671793+00:00",
    "headline": "Qatar's Emir and Trump discussed regional de-escalation, maritime security and Gaza in phone call - Emiri Diwan",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880746,
-   "ts": "2026-12-04T20:11:14+00:00",
-   "ingested": "2026-12-04T20:11:41.604802+00:00",
-   "headline": "Trump: Have to be careful super intelligence not 'too' super",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880741,
-   "ts": "2026-12-04T20:02:20+00:00",
-   "ingested": "2026-12-04T20:03:21.609482+00:00",
-   "headline": "Trump: TSMC investment now $365b",
    "channel": "rss",
    "source": "financialjuice"
   }
