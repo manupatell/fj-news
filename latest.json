@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-08T22:18:21.737989+00:00",
+ "updated": "2026-12-08T22:23:21.729404+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9885622,
+   "ts": "2026-12-08T22:22:13+00:00",
+   "ingested": "2026-12-08T22:23:21.728944+00:00",
+   "headline": "Saudi civil defense issues warning of possible hazard in Eastern Province",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9885611,
    "ts": "2026-12-08T22:17:28+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-07T07:10:15+00:00",
    "ingested": "2026-12-07T10:25:18.135967+00:00",
    "headline": "Japan's Dep. Chief Cabinet Sec. Kihara: Monetary policy falls under jurisdiction of BoJ.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882539,
-   "ts": "2026-12-07T07:00:48+00:00",
-   "ingested": "2026-12-07T10:25:18.135980+00:00",
-   "headline": "German Industrial Orders MoM Actual -3.1% (Forecast 1%, Previous 4.4%)",
    "channel": "rss",
    "source": "financialjuice"
   }
