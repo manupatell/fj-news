@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-08T22:30:01.745338+00:00",
+ "updated": "2026-12-08T22:31:41.744249+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9885634,
+   "ts": "2026-12-08T22:31:08+00:00",
+   "ingested": "2026-12-08T22:31:41.743795+00:00",
+   "headline": "Saudi civil defense: danger subsided in Riyadh and Eastern Province",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9885627,
    "ts": "2026-12-08T22:29:19+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-07T08:00:01+00:00",
    "ingested": "2026-12-07T10:25:18.135872+00:00",
    "headline": "Swiss Unemployment Rate Unadjusted Actual 3.1% (Forecast 3.1%, Previous 3.0%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882590,
-   "ts": "2026-12-07T08:00:00+00:00",
-   "ingested": "2026-12-07T10:25:18.135885+00:00",
-   "headline": "Swiss Unemployment Rate Adjusted Actual 3.1% (Forecast 3.1%, Previous 3.1%)",
    "channel": "rss",
    "source": "financialjuice"
   }
