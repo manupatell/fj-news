@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-08T13:57:26.190532+00:00",
+ "updated": "2026-12-08T14:00:46.198677+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9884956,
+   "ts": "2026-12-08T13:59:56+00:00",
+   "ingested": "2026-12-08T14:00:46.198288+00:00",
+   "headline": "Effective Fed funds rate 3.89% Dec. 7 vs 3.89% Dec. 4.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9884955,
    "ts": "2026-12-08T13:55:58+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-05T10:22:21+00:00",
    "ingested": "2026-12-05T10:23:48.538979+00:00",
    "headline": "India finance minister: decline in gold prices not a worry",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881378,
-   "ts": "2026-12-05T10:16:06+00:00",
-   "ingested": "2026-12-05T10:17:08.540920+00:00",
-   "headline": "India finance minister: aims for rupee to be more stable",
    "channel": "rss",
    "source": "financialjuice"
   }
