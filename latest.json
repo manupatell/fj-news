@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-08T15:03:56.343592+00:00",
+ "updated": "2026-12-08T15:05:46.231482+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9885075,
+   "ts": "2026-12-08T15:05:32+00:00",
+   "ingested": "2026-12-08T15:05:46.231084+00:00",
+   "headline": "US Treasury Secretary Bessent: Iran is blind, we destroyed their radar.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885074,
+   "ts": "2026-12-08T15:04:31+00:00",
+   "ingested": "2026-12-08T15:05:46.231097+00:00",
+   "headline": "Goldman CFO Coleman: Outlook for 2027 is very constructive. $GS",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9885072,
    "ts": "2026-12-08T15:03:00+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-05T13:49:32+00:00",
    "ingested": "2026-12-05T13:51:22.321078+00:00",
    "headline": "Doha-Iran's foreign minister Araqchi: if US agrees to Iran's conditions, diplomacy can resume",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881513,
-   "ts": "2026-12-05T13:43:13+00:00",
-   "ingested": "2026-12-05T13:47:52.382581+00:00",
-   "headline": "Saudi-led coalition: has launched decisive military response against Yemen's Houthis - statement",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881502,
-   "ts": "2026-12-05T13:17:38+00:00",
-   "ingested": "2026-12-05T13:47:52.382606+00:00",
-   "headline": "Hezbollah chief Naim: move to defend existence, will confront authority of guardianship with protests",
    "channel": "rss",
    "source": "financialjuice"
   }
