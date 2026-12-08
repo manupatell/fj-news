@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-08T16:10:26.249199+00:00",
+ "updated": "2026-12-08T16:16:26.224345+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9885175,
+   "ts": "2026-12-08T16:15:54+00:00",
+   "ingested": "2026-12-08T16:16:26.224025+00:00",
+   "headline": "Japan plans 80% tax deferral on business divestments to spur restructuring - Nikkei.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9885173,
    "ts": "2026-12-08T16:09:51+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-06T06:48:53+00:00",
    "ingested": "2026-12-06T06:50:00.738768+00:00",
    "headline": "Saudi-led coalition: drone launched by Yemen's Houthis towards Riyadh region destroyed",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881856,
-   "ts": "2026-12-06T06:20:08+00:00",
-   "ingested": "2026-12-06T06:21:40.679914+00:00",
-   "headline": "BoJ notifies government of plan to raise policy interest rate to 1.5% from 1.25% at next meeting on Dec. 17-18, Kyodo reports",
    "channel": "rss",
    "source": "financialjuice"
   }
