@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-08T22:25:01.735932+00:00",
+ "updated": "2026-12-08T22:26:41.735289+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9885626,
+   "ts": "2026-12-08T22:26:22+00:00",
+   "ingested": "2026-12-08T22:26:41.734807+00:00",
+   "headline": "Altagas CEO: Ridley Island energy export terminal may reach full 500,000 bpd capacity by late 2030s",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885625,
+   "ts": "2026-12-08T22:24:57+00:00",
+   "ingested": "2026-12-08T22:26:41.734822+00:00",
+   "headline": "Reporter observes missile descending over central Riyadh",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9885624,
    "ts": "2026-12-08T22:23:50+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-07T07:51:05+00:00",
    "ingested": "2026-12-07T10:25:18.135900+00:00",
    "headline": "BoJ likely cautious of back-to-back rate hike, bigger-than-usual 50-basis-point rate increases - Sources.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882588,
-   "ts": "2026-12-07T07:50:45+00:00",
-   "ingested": "2026-12-07T10:25:18.135915+00:00",
-   "headline": "BoJ expected to raise policy rate to 1.5% from 1.25% in December, government on board with hike - Sources",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882566,
-   "ts": "2026-12-07T07:26:42+00:00",
-   "ingested": "2026-12-07T10:25:18.135935+00:00",
-   "headline": "UK house prices fell 0.6% on quarter and 0.7% on year in November - Lloyds",
    "channel": "rss",
    "source": "financialjuice"
   }
