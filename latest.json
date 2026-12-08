@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-08T05:08:49.211819+00:00",
+ "updated": "2026-12-08T05:10:29.212135+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9884332,
+   "ts": "2026-12-08T05:09:21+00:00",
+   "ingested": "2026-12-08T05:10:29.211710+00:00",
+   "headline": "RBA Governor Bullock: economy\u2019s pace capped by productivity",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9884331,
    "ts": "2026-12-08T05:07:20+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-05T00:27:55+00:00",
    "ingested": "2026-12-05T00:29:43.875154+00:00",
    "headline": "Week Ahead: Central Bank Mania, Bitcoin Tanks, Nvidia Punches Equities in The Gut - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881018,
-   "ts": "2026-12-05T00:17:45+00:00",
-   "ingested": "2026-12-05T00:18:03.996928+00:00",
-   "headline": "US Justice Department appeals decision halting Trump triumphal arch - filing",
    "channel": "rss",
    "source": "financialjuice"
   }
