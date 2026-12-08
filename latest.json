@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-08T15:28:06.228583+00:00",
+ "updated": "2026-12-08T15:29:46.248728+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9885104,
+   "ts": "2026-12-08T15:29:19+00:00",
+   "ingested": "2026-12-08T15:29:46.248382+00:00",
+   "headline": "SEC: Rule to determine which crypto assets eligible for haircut.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885103,
+   "ts": "2026-12-08T15:28:45+00:00",
+   "ingested": "2026-12-08T15:29:46.248394+00:00",
+   "headline": "SEC to set criteria for 20% non-security crypto asset haircut",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885102,
+   "ts": "2026-12-08T15:28:04+00:00",
+   "ingested": "2026-12-08T15:29:46.248403+00:00",
+   "headline": "SEC proposes rules for broker-dealer crypto custody.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9885100,
    "ts": "2026-12-08T15:18:25+00:00",
@@ -3975,30 +3999,6 @@
    "ts": "2026-12-05T14:01:27+00:00",
    "ingested": "2026-12-05T14:03:02.310302+00:00",
    "headline": "Doha: Iran's Aragchi says Tehran seeks end to Lebanon conflict in interim accord with US",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881525,
-   "ts": "2026-12-05T14:00:17+00:00",
-   "ingested": "2026-12-05T14:01:22.312864+00:00",
-   "headline": "Israel and US send armed militants to Iran: Iraqchi says 200 police killed",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881524,
-   "ts": "2026-12-05T13:58:30+00:00",
-   "ingested": "2026-12-05T13:59:42.319205+00:00",
-   "headline": "Saudi-led coalition: to issue evacuation alert to civilians in Yemen's Sanaa ahead of military operation",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881523,
-   "ts": "2026-12-05T13:58:27+00:00",
-   "ingested": "2026-12-05T13:59:42.319229+00:00",
-   "headline": "Yemen\u2019s Houthis: Farasan attack retaliates against Saudi strikes on Yemeni islands in Red Sea",
    "channel": "rss",
    "source": "financialjuice"
   }
