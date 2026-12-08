@@ -1,7 +1,111 @@
 {
- "updated": "2026-12-08T02:32:49.148901+00:00",
+ "updated": "2026-12-08T02:35:19.140987+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9884104,
+   "ts": "2026-12-08T02:33:10+00:00",
+   "ingested": "2026-12-08T02:35:19.140288+00:00",
+   "headline": "China Jan-Nov rare earth shipments 53,226.6 tonnes vs 58,193.0 tonnes year earlier: customs",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884103,
+   "ts": "2026-12-08T02:33:10+00:00",
+   "ingested": "2026-12-08T02:35:19.140311+00:00",
+   "headline": "China jan-nov oil product exports 52.35 million tonnes vs 52.65 million tonnes year earlier: customs",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884102,
+   "ts": "2026-12-08T02:33:10+00:00",
+   "ingested": "2026-12-08T02:35:19.140329+00:00",
+   "headline": "China Jan-Nov unwrought aluminium and aluminium products exports 6,524,000 tonnes vs 5,590,000 tonnes year earlier: customs",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884101,
+   "ts": "2026-12-08T02:33:10+00:00",
+   "ingested": "2026-12-08T02:35:19.140346+00:00",
+   "headline": "China November unwrought copper and copper products imports 503,000 tonnes, up from 453,000 tonnes in October: customs",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884100,
+   "ts": "2026-12-08T02:33:10+00:00",
+   "ingested": "2026-12-08T02:35:19.140362+00:00",
+   "headline": "China November rare earth shipments climb to 5,129.4 tonnes from 4,386.0 tonnes in October - customs",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884099,
+   "ts": "2026-12-08T02:33:10+00:00",
+   "ingested": "2026-12-08T02:35:19.140377+00:00",
+   "headline": "China November copper concentrate imports 2.25 mln tonnes, vs 2.17 mln tonnes in October: customs",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884098,
+   "ts": "2026-12-08T02:33:10+00:00",
+   "ingested": "2026-12-08T02:35:19.140393+00:00",
+   "headline": "China November unwrought aluminium and aluminium products exports 609,000 tonnes vs 594,000 tonnes in October: Customs",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884097,
+   "ts": "2026-12-08T02:33:10+00:00",
+   "ingested": "2026-12-08T02:35:19.140408+00:00",
+   "headline": "China November oil product shipments 5.76 mln tonnes vs 5.18 mln tonnes in October: customs",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884096,
+   "ts": "2026-12-08T02:33:10+00:00",
+   "ingested": "2026-12-08T02:35:19.140425+00:00",
+   "headline": "China jan-nov unwrought copper and copper products imports 4,714,000 tonnes vs 4,883,000 tonnes a year earlier: customs",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884095,
+   "ts": "2026-12-08T02:33:10+00:00",
+   "ingested": "2026-12-08T02:35:19.140440+00:00",
+   "headline": "China jan-nov natural gas imports 109.91 million tonnes vs 113.25 million tonnes year earlier: customs",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884094,
+   "ts": "2026-12-08T02:33:10+00:00",
+   "ingested": "2026-12-08T02:35:19.140456+00:00",
+   "headline": "China jan-nov copper concentrate imports total 26.39 mln tonnes, down from 27.62 mln tonnes a year earlier - customs",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884093,
+   "ts": "2026-12-08T02:33:10+00:00",
+   "ingested": "2026-12-08T02:35:19.140471+00:00",
+   "headline": "China November natural gas imports 10.98 mln tonnes vs 10.01 mln tonnes in October: customs",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884092,
+   "ts": "2026-12-08T02:33:07+00:00",
+   "ingested": "2026-12-08T02:35:19.140485+00:00",
+   "headline": "China november trade surplus with United States $33.0 billion, customs data show",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9884076,
    "ts": "2026-12-08T02:32:06+00:00",
@@ -3895,110 +3999,6 @@
    "ts": "2026-12-04T18:20:17+00:00",
    "ingested": "2026-12-04T18:20:31.558861+00:00",
    "headline": "Apple's Cook, Broadcom's Tan, Qualcomm's Amon, AMD's Su attending trump event at TSMC Arizona facility -TSMC $AAPL $AMD $QCOM $AVGO",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880623,
-   "ts": "2026-12-04T18:18:34+00:00",
-   "ingested": "2026-12-04T18:19:01.589166+00:00",
-   "headline": "US Representative Meeks: Also wants Lutnick, Kessler or Rubio to testify",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880622,
-   "ts": "2026-12-04T18:17:53+00:00",
-   "ingested": "2026-12-04T18:19:01.589188+00:00",
-   "headline": "US Representative Meeks: Will call Huang and Teter back to testify in 2027 $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880605,
-   "ts": "2026-12-04T18:03:18+00:00",
-   "ingested": "2026-12-04T18:04:01.593844+00:00",
-   "headline": "US Military: CENTCOM forces struck another Iranian sea drone attempting to lay mines in the Strait of Hormuz, December 3rd",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880594,
-   "ts": "2026-12-04T18:01:24+00:00",
-   "ingested": "2026-12-04T18:02:21.548708+00:00",
-   "headline": "Bitcoin slides below $50,000 on AI-driven encryption fears",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880593,
-   "ts": "2026-12-04T18:01:09+00:00",
-   "ingested": "2026-12-04T18:02:21.548728+00:00",
-   "headline": "US Baker Hughes Oil Rig Count Actual 470 (Forecast -, Previous 470)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880586,
-   "ts": "2026-12-04T17:58:59+00:00",
-   "ingested": "2026-12-04T18:00:41.596232+00:00",
-   "headline": "Anthropic and OpenAI face formal EU probes over AI agent escapes. $ANT",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880585,
-   "ts": "2026-12-04T17:56:31+00:00",
-   "ingested": "2026-12-04T17:57:21.555079+00:00",
-   "headline": "Iran\u2019s Foreign Minister Araghchi will travel to Qatar tonight (Friday) to participate in the 24th session of the Doha Forum - ISNA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880584,
-   "ts": "2026-12-04T17:55:42+00:00",
-   "ingested": "2026-12-04T17:57:21.555120+00:00",
-   "headline": "Hugging Face CEO: Huang turmoil won't affect deal - Semafor. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880583,
-   "ts": "2026-12-04T17:50:03+00:00",
-   "ingested": "2026-12-04T17:50:41.592806+00:00",
-   "headline": "NYT cites Dept of Energy official on Huang clearance revocation. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880582,
-   "ts": "2026-12-04T17:48:08+00:00",
-   "ingested": "2026-12-04T17:49:01.563627+00:00",
-   "headline": "Nvidia's CEO Huang's security clearance was revoked after he resigned - NYT $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880551,
-   "ts": "2026-12-04T17:27:08+00:00",
-   "ingested": "2026-12-04T17:27:21.540081+00:00",
-   "headline": "Sen. Cantwell requests joint panel hearing with Lutnick on Dec. 17",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880550,
-   "ts": "2026-12-04T17:23:30+00:00",
-   "ingested": "2026-12-04T17:24:01.614985+00:00",
-   "headline": "WEF: World Economic Forum votes to offer position of Chair to Christine Lagarde.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880549,
-   "ts": "2026-12-04T17:18:44+00:00",
-   "ingested": "2026-12-04T17:19:01.543714+00:00",
-   "headline": "IAEA: Sarov incident occurred during \"experimental work involving non-nuclear explosives\"; affected area immediately isolated, resulting fire promptly contained and extinguished",
    "channel": "rss",
    "source": "financialjuice"
   }
