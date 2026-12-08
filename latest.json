@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-08T15:50:06.228193+00:00",
+ "updated": "2026-12-08T15:59:46.289492+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9885150,
+   "ts": "2026-12-08T15:59:18+00:00",
+   "ingested": "2026-12-08T15:59:46.289153+00:00",
+   "headline": "French National Rally Spokesman: No decision on Govt censure.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9885148,
    "ts": "2026-12-08T15:48:45+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-05T17:24:15+00:00",
    "ingested": "2026-12-05T17:25:42.757125+00:00",
    "headline": "Anthropic: promptly notified US government of these vulnerabilities, collaborating closely with them",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881602,
-   "ts": "2026-12-05T17:24:15+00:00",
-   "ingested": "2026-12-05T17:25:42.757145+00:00",
-   "headline": "Anthropic: strongly back accelerating the shift to post-quantum cryptography",
    "channel": "rss",
    "source": "financialjuice"
   }
