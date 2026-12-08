@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-07T23:57:49.152813+00:00",
+ "updated": "2026-12-08T00:02:49.141519+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9883868,
+   "ts": "2026-12-08T00:01:05+00:00",
+   "ingested": "2026-12-08T00:02:49.140891+00:00",
+   "headline": "British Retail Consortium total sales in November rise 0.6% year on year versus 1.5% in October",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883867,
+   "ts": "2026-12-08T00:01:05+00:00",
+   "ingested": "2026-12-08T00:02:49.140915+00:00",
+   "headline": "British Retail Consortium like-for-like sales in November up 0.2% year-on-year vs 1.1% in October",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883866,
+   "ts": "2026-12-08T00:01:04+00:00",
+   "ingested": "2026-12-08T00:02:49.140937+00:00",
+   "headline": "Barclays: UK November consumer spending rises 2.6% yy, fastest since April 2025, up from 2.3% in October",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883865,
+   "ts": "2026-12-08T00:01:04+00:00",
+   "ingested": "2026-12-08T00:02:49.140956+00:00",
+   "headline": "Barclays: Consumer confidence in personal finance drops to lowest since October 2025",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9883864,
+   "ts": "2026-12-08T00:01:00+00:00",
+   "ingested": "2026-12-08T00:02:49.140973+00:00",
+   "headline": "UK BRC Retail Sales YoY Actual 0.2% (Forecast 1.2%, Previous 1.1%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9883851,
    "ts": "2026-12-07T23:50:48+00:00",
@@ -3959,46 +3999,6 @@
    "ts": "2026-12-04T15:47:41+00:00",
    "ingested": "2026-12-04T16:17:01.303871+00:00",
    "headline": "WH Sr. Adviser Hassett flags analysis showing low rates could reduce inflation",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880419,
-   "ts": "2026-12-04T15:46:27+00:00",
-   "ingested": "2026-12-04T16:17:01.303884+00:00",
-   "headline": "WH Sr. Adviser Hassett: Doesn't seem as though there's upward pressure for Fed hikes",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880416,
-   "ts": "2026-12-04T15:43:12+00:00",
-   "ingested": "2026-12-04T16:17:01.303897+00:00",
-   "headline": "WH Sr. Adviser Hassett: This is what full employment looks like;.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880415,
-   "ts": "2026-12-04T15:42:44+00:00",
-   "ingested": "2026-12-04T16:17:01.303910+00:00",
-   "headline": "WH Sr. Adviser Hassett: US Nov. jobs report isn't a confusing number",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880394,
-   "ts": "2026-12-04T15:24:36+00:00",
-   "ingested": "2026-12-04T16:17:01.303922+00:00",
-   "headline": "Nvidia ignored warning signs of smuggling to China - NYT. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880393,
-   "ts": "2026-12-04T15:23:59+00:00",
-   "ingested": "2026-12-04T16:17:01.303936+00:00",
-   "headline": "Yield on Oracle's 2031 maturity dollar bond rises to record high of 8.47% - Tradeweb. $ORCL",
    "channel": "rss",
    "source": "financialjuice"
   }
