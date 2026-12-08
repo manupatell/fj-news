@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-08T04:35:29.214438+00:00",
+ "updated": "2026-12-08T04:37:09.213322+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9884236,
+   "ts": "2026-12-08T04:36:22+00:00",
+   "ingested": "2026-12-08T04:37:09.212867+00:00",
+   "headline": "RBA Governor Bullock: jobless rate will likely have to increase",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884235,
+   "ts": "2026-12-08T04:35:53+00:00",
+   "ingested": "2026-12-08T04:37:09.212887+00:00",
+   "headline": "RBA Governor Bullock: recession not our baseline scenario",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9884234,
    "ts": "2026-12-08T04:35:18+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-04T21:10:20+00:00",
    "ingested": "2026-12-04T21:11:01.657031+00:00",
    "headline": "NQ CFTC Positions Week of December 1st - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880823,
-   "ts": "2026-12-04T21:09:51+00:00",
-   "ingested": "2026-12-04T21:11:01.657045+00:00",
-   "headline": "ES CFTC Positions Week of December 1st - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880822,
-   "ts": "2026-12-04T21:09:26+00:00",
-   "ingested": "2026-12-04T21:11:01.657058+00:00",
-   "headline": "WTI CFTC Positions Week of December 1st - FJElite",
    "channel": "rss",
    "source": "financialjuice"
   }
