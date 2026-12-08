@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-08T05:02:09.238719+00:00",
+ "updated": "2026-12-08T05:03:49.223033+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9884325,
+   "ts": "2026-12-08T05:03:26+00:00",
+   "ingested": "2026-12-08T05:03:49.222209+00:00",
+   "headline": "China auto industry body CPCA: China retail car sales drop 23.1% in November y/y",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884324,
+   "ts": "2026-12-08T05:02:40+00:00",
+   "ingested": "2026-12-08T05:03:49.222230+00:00",
+   "headline": "RBA Governor Bullock: tough period likely over next six months",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9884297,
    "ts": "2026-12-08T05:01:11+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-04T23:18:40+00:00",
    "ingested": "2026-12-04T23:26:23.875879+00:00",
    "headline": "Cuban armed forces: light aircraft blatantly breached national airspace on Friday morning",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880944,
-   "ts": "2026-12-04T23:00:00+00:00",
-   "ingested": "2026-12-04T23:26:23.875889+00:00",
-   "headline": "US still working to determine cause of F-16 crash near Iran: WSJ",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880943,
-   "ts": "2026-12-04T22:58:35+00:00",
-   "ingested": "2026-12-04T23:26:23.875900+00:00",
-   "headline": "An F-16 jet fighter crashed near the Strait of Hormuz on Friday: pilot rescued by US drone boat - WSJ",
    "channel": "rss",
    "source": "financialjuice"
   }
