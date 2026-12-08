@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-08T04:52:09.207658+00:00",
+ "updated": "2026-12-08T04:53:49.199540+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9884267,
+   "ts": "2026-12-08T04:52:03+00:00",
+   "ingested": "2026-12-08T04:53:49.199007+00:00",
+   "headline": "RBA Governor Bullock: offshore events affecting oil prices are a concern",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884266,
+   "ts": "2026-12-08T04:52:03+00:00",
+   "ingested": "2026-12-08T04:53:49.199029+00:00",
+   "headline": "Don\u2019t know what we will be doing with rates going forward",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9884265,
    "ts": "2026-12-08T04:50:50+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-04T21:35:18+00:00",
    "ingested": "2026-12-04T21:36:41.712311+00:00",
    "headline": "Representative Mast: We should be rooting for Nvidia $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880862,
-   "ts": "2026-12-04T21:34:49+00:00",
-   "ingested": "2026-12-04T21:35:01.663064+00:00",
-   "headline": "Representative Mast: You will read Huang wants to sell Blackwell to China $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880844,
-   "ts": "2026-12-04T21:26:26+00:00",
-   "ingested": "2026-12-04T21:26:41.599166+00:00",
-   "headline": "Full Huang House transcript not yet released - Person familiar. $NVDA",
    "channel": "rss",
    "source": "financialjuice"
   }
