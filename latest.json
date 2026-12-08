@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-08T04:23:49.176240+00:00",
+ "updated": "2026-12-08T04:27:09.194557+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9884213,
+   "ts": "2026-12-08T04:26:48+00:00",
+   "ingested": "2026-12-08T04:27:09.194077+00:00",
+   "headline": "India finance ministry: to release bulk scotch shipments of companies by accepting bond for full value of goods without security",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9884212,
    "ts": "2026-12-08T04:23:15+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-04T20:33:23+00:00",
    "ingested": "2026-12-04T20:35:01.647264+00:00",
    "headline": "UKMTO received report of incident 9nm east of Fujairah, UAE",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880773,
-   "ts": "2026-12-04T20:31:59+00:00",
-   "ingested": "2026-12-04T20:33:21.602072+00:00",
-   "headline": "CFTC Positions in the Week Ended December 1, 2026",
    "channel": "rss",
    "source": "financialjuice"
   }
