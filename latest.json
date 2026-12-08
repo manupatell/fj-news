@@ -1,7 +1,103 @@
 {
- "updated": "2026-12-08T04:57:09.240486+00:00",
+ "updated": "2026-12-08T05:00:29.201096+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9884281,
+   "ts": "2026-12-08T05:00:13+00:00",
+   "ingested": "2026-12-08T05:00:29.200417+00:00",
+   "headline": "Japanese Economy Watchers Poll Actual 45.7 (Forecast 45.6, Previous 46.1)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884280,
+   "ts": "2026-12-08T05:00:08+00:00",
+   "ingested": "2026-12-08T05:00:29.200439+00:00",
+   "headline": "Russia strikes plant in Ukraine's Kryvyi Rih: Russian newswires",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884279,
+   "ts": "2026-12-08T05:00:04+00:00",
+   "ingested": "2026-12-08T05:00:29.200457+00:00",
+   "headline": "Swedish single-family home prices rise 4.2% in September-November vs year earlier, Svensk Maklarstatistik data shows",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884278,
+   "ts": "2026-12-08T05:00:03+00:00",
+   "ingested": "2026-12-08T05:00:29.200474+00:00",
+   "headline": "Swedish apartment prices rise 6.0% sept-nov vs year earlier, svensk maklarstatistik data shows",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884277,
+   "ts": "2026-12-08T04:59:25+00:00",
+   "ingested": "2026-12-08T05:00:29.200509+00:00",
+   "headline": "RBA Governor Bullock: board only mulled keeping rates steady today",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884276,
+   "ts": "2026-12-08T04:59:23+00:00",
+   "ingested": "2026-12-08T05:00:29.200535+00:00",
+   "headline": "Emain alert, noting some downside risks to activity",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884275,
+   "ts": "2026-12-08T04:59:22+00:00",
+   "ingested": "2026-12-08T05:00:29.200550+00:00",
+   "headline": "10 says policy is restrictive now, starting to see results of that",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884274,
+   "ts": "2026-12-08T04:59:11+00:00",
+   "ingested": "2026-12-08T05:00:29.200565+00:00",
+   "headline": "Russia strikes cargo vessel in Pivdennyi port in Ukraine: Russian newswires quote defense ministry",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884273,
+   "ts": "2026-12-08T04:59:11+00:00",
+   "ingested": "2026-12-08T05:00:29.200579+00:00",
+   "headline": "RBA Governor Bullock: Not hawkish or dovish hold, just a steady pause",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884272,
+   "ts": "2026-12-08T04:59:11+00:00",
+   "ingested": "2026-12-08T05:00:29.200592+00:00",
+   "headline": "Business liaison: not expecting a sharp decline",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884271,
+   "ts": "2026-12-08T04:58:49+00:00",
+   "ingested": "2026-12-08T05:00:29.200605+00:00",
+   "headline": "RBA Governor Bullock: want to ensure inflation declines sustainably",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884270,
+   "ts": "2026-12-08T04:58:49+00:00",
+   "ingested": "2026-12-08T05:00:29.200617+00:00",
+   "headline": "Joard considers keeping rates steady today",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9884269,
    "ts": "2026-12-08T04:56:05+00:00",
@@ -3903,102 +3999,6 @@
    "ts": "2026-12-04T22:15:04+00:00",
    "ingested": "2026-12-04T23:26:23.875984+00:00",
    "headline": "Nvidia: probe includes violations of company policies by Ajay K. Puri linked to relationship with ex-sales leader at Super Micro Computer",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880900,
-   "ts": "2026-12-04T22:11:51+00:00",
-   "ingested": "2026-12-04T23:26:23.875992+00:00",
-   "headline": "Saudi civil defense issues warning over possible threat in Riyadh region",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880899,
-   "ts": "2026-12-04T22:11:08+00:00",
-   "ingested": "2026-12-04T23:26:23.876002+00:00",
-   "headline": "Nvidia's Huang to testify before US House Intel panel on December 10: statement",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880889,
-   "ts": "2026-12-04T21:56:29+00:00",
-   "ingested": "2026-12-04T23:26:23.876012+00:00",
-   "headline": "Nvidia: Former exec Puri part of board investigation $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880888,
-   "ts": "2026-12-04T21:53:44+00:00",
-   "ingested": "2026-12-04T21:54:21.610361+00:00",
-   "headline": "Nvidia: Hotline reports on former executive not escalated",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880887,
-   "ts": "2026-12-04T21:53:08+00:00",
-   "ingested": "2026-12-04T21:54:21.610385+00:00",
-   "headline": "Nvidia: Material weaknesses could result in material misstatement to co's financial statements not prevented/detected on timely basis $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880882,
-   "ts": "2026-12-04T21:47:48+00:00",
-   "ingested": "2026-12-04T21:49:21.655627+00:00",
-   "headline": "Nvidia: Re-evaluating and reviewing its disclosures following recent hearings before US congressional committees $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880886,
-   "ts": "2026-12-04T21:46:19+00:00",
-   "ingested": "2026-12-04T21:49:21.655653+00:00",
-   "headline": "Nvidia: Files non-timely 10-Q with US SEC",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880871,
-   "ts": "2026-12-04T21:47:29+00:00",
-   "ingested": "2026-12-04T21:47:41.615654+00:00",
-   "headline": "Nvidia reviews Taiwan shipments for export rule compliance",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880869,
-   "ts": "2026-12-04T21:47:16+00:00",
-   "ingested": "2026-12-04T21:47:41.615677+00:00",
-   "headline": "Nvidia Corporation: Material weaknesses did not result in a misstatement of Nvidia's previously issued historical consolidated financial statements. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880868,
-   "ts": "2026-12-04T21:46:51+00:00",
-   "ingested": "2026-12-04T21:47:41.615691+00:00",
-   "headline": "Nvidia board probes CEO Huang over conflict of interest",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880867,
-   "ts": "2026-12-04T21:46:37+00:00",
-   "ingested": "2026-12-04T21:47:41.615707+00:00",
-   "headline": "Nvidia delays 10-Q filing, cites material weaknesses in internal control over financial reporting $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880865,
-   "ts": "2026-12-04T21:37:14+00:00",
-   "ingested": "2026-12-04T21:38:21.670464+00:00",
-   "headline": "House Foreign Affairs Chair Rep. Mast ends remarks on Fox News",
    "channel": "rss",
    "source": "financialjuice"
   }
