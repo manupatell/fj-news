@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-08T14:50:26.220765+00:00",
+ "updated": "2026-12-08T14:52:06.210385+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9885039,
+   "ts": "2026-12-08T14:50:33+00:00",
+   "ingested": "2026-12-08T14:52:06.210019+00:00",
+   "headline": "Megaspeed executives were in contact with a Chinese spy agency - NYT. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9885038,
    "ts": "2026-12-08T14:49:48+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-05T12:08:11+00:00",
    "ingested": "2026-12-05T13:47:52.382749+00:00",
    "headline": "India finance minister: govt implementing supply-side measures",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881449,
-   "ts": "2026-12-05T12:08:00+00:00",
-   "ingested": "2026-12-05T13:47:52.382763+00:00",
-   "headline": "India finance minister: inflation requires attention",
    "channel": "rss",
    "source": "financialjuice"
   }
