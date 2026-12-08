@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-08T14:10:46.210265+00:00",
+ "updated": "2026-12-08T14:14:06.249517+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9884977,
+   "ts": "2026-12-08T14:13:38+00:00",
+   "ingested": "2026-12-08T14:14:06.249111+00:00",
+   "headline": "US Sentiment: Markets Calm Day Before FOMC - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9884956,
    "ts": "2026-12-08T13:59:56+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-05T10:23:17+00:00",
    "ingested": "2026-12-05T10:23:48.538956+00:00",
    "headline": "India finance minister: we don't want tata brand to be impacted at all",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881389,
-   "ts": "2026-12-05T10:22:21+00:00",
-   "ingested": "2026-12-05T10:23:48.538979+00:00",
-   "headline": "India finance minister: decline in gold prices not a worry",
    "channel": "rss",
    "source": "financialjuice"
   }
