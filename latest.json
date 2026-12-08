@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-08T15:11:26.213008+00:00",
+ "updated": "2026-12-08T15:14:46.209371+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9885079,
+   "ts": "2026-12-08T15:14:21+00:00",
+   "ingested": "2026-12-08T15:14:46.208979+00:00",
+   "headline": "Some operations temporarily halted in gas facility after attack - Saudi State News Agency.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885078,
+   "ts": "2026-12-08T15:14:03+00:00",
+   "ingested": "2026-12-08T15:14:46.208993+00:00",
+   "headline": "Saudi Energy Ministry official source: Gas facility in Khamis Mushait targeted, fire erupted and brought under control - SPA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9885077,
    "ts": "2026-12-08T15:11:06+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-05T13:57:43+00:00",
    "ingested": "2026-12-05T13:58:02.318949+00:00",
    "headline": "Yemen's Houthis: multiple targets hit on Saudi Arabia\u2019s Farasan Island, military spokesman",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881521,
-   "ts": "2026-12-05T13:53:26+00:00",
-   "ingested": "2026-12-05T13:54:42.324632+00:00",
-   "headline": "Doha: Aragchi says local debate over nuclear non-proliferation treaty stems from attacks on Iranian nuclear sites",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881520,
-   "ts": "2026-12-05T13:50:33+00:00",
-   "ingested": "2026-12-05T13:51:22.321039+00:00",
-   "headline": "Doha \u2013 Iran's Aragchi: Nuclear non-proliferation treaty failed to shield Iran",
    "channel": "rss",
    "source": "financialjuice"
   }
