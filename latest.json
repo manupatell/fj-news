@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-08T15:44:06.292510+00:00",
+ "updated": "2026-12-08T15:48:26.253302+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9885132,
+   "ts": "2026-12-08T15:47:06+00:00",
+   "ingested": "2026-12-08T15:48:26.252954+00:00",
+   "headline": "French PM Lecornu speaks to lawmakers in National Assembly.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9885130,
    "ts": "2026-12-08T15:42:44+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-05T17:23:48+00:00",
    "ingested": "2026-12-05T17:24:02.391865+00:00",
    "headline": "Anthropic: promptly notified US government of these vulnerabilities",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881600,
-   "ts": "2026-12-05T17:23:19+00:00",
-   "ingested": "2026-12-05T17:24:02.391887+00:00",
-   "headline": "Anthropic: recent tests on unreleased models reveal vulnerabilities in internet cryptography, researchers at Anthropic and OpenAI say",
    "channel": "rss",
    "source": "financialjuice"
   }
