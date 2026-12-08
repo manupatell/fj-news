@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-08T22:26:41.735289+00:00",
+ "updated": "2026-12-08T22:30:01.745338+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9885627,
+   "ts": "2026-12-08T22:29:19+00:00",
+   "ingested": "2026-12-08T22:30:01.744884+00:00",
+   "headline": "Smoke rises above central Riyadh Olaya neighborhood: witness source",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9885626,
    "ts": "2026-12-08T22:26:22+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-07T08:00:00+00:00",
    "ingested": "2026-12-07T10:25:18.135885+00:00",
    "headline": "Swiss Unemployment Rate Adjusted Actual 3.1% (Forecast 3.1%, Previous 3.1%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882589,
-   "ts": "2026-12-07T07:51:05+00:00",
-   "ingested": "2026-12-07T10:25:18.135900+00:00",
-   "headline": "BoJ likely cautious of back-to-back rate hike, bigger-than-usual 50-basis-point rate increases - Sources.",
    "channel": "rss",
    "source": "financialjuice"
   }
