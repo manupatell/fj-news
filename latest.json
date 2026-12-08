@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-08T14:24:46.244589+00:00",
+ "updated": "2026-12-08T14:28:06.205825+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9885001,
+   "ts": "2026-12-08T14:27:52+00:00",
+   "ingested": "2026-12-08T14:28:06.205450+00:00",
+   "headline": "Chinese experts installed machinery at an Iranian factory run by an aerospace firm subject to US sanctions - Sources.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885000,
+   "ts": "2026-12-08T14:26:18+00:00",
+   "ingested": "2026-12-08T14:28:06.205463+00:00",
+   "headline": "US Treasury Secretary Scott Bessent holds news conference on Iran war - WATCH LIVE",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9884999,
    "ts": "2026-12-08T14:24:28+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-05T11:05:51+00:00",
    "ingested": "2026-12-05T13:47:52.382848+00:00",
    "headline": "Kremlin: Russia's proposal for Europeans to visit Moscow remains valid - Ifax",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881413,
-   "ts": "2026-12-05T11:05:11+00:00",
-   "ingested": "2026-12-05T13:47:52.382863+00:00",
-   "headline": "Kremlin: Need to clarify Europeans' stance on Ukraine before adjusting negotiation format - RIA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881392,
-   "ts": "2026-12-05T10:24:48+00:00",
-   "ingested": "2026-12-05T10:25:28.533381+00:00",
-   "headline": "Saudi-led coalition: intercepts and neutralizes drone launched by Yemen's Houthis toward southern region",
    "channel": "rss",
    "source": "financialjuice"
   }
