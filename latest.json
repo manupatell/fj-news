@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-08T22:06:31.834442+00:00",
+ "updated": "2026-12-08T22:08:11.745248+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9885603,
+   "ts": "2026-12-08T22:07:25+00:00",
+   "ingested": "2026-12-08T22:08:11.744810+00:00",
+   "headline": "Meta spokesperson: board reviews section 16 officer designations annually, determines specific designation no longer needed",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9885602,
    "ts": "2026-12-08T22:06:01+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-07T06:44:55+00:00",
    "ingested": "2026-12-07T06:45:20.728840+00:00",
    "headline": "Samsung: No decision yet on US data center cooling.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882525,
-   "ts": "2026-12-07T06:37:47+00:00",
-   "ingested": "2026-12-07T06:38:40.686488+00:00",
-   "headline": "China's Xi: Economy to meet 2026 main goals - Xinhua",
    "channel": "rss",
    "source": "financialjuice"
   }
