@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-08T16:16:26.224345+00:00",
+ "updated": "2026-12-08T16:21:46.351596+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9885183,
+   "ts": "2026-12-08T16:21:14+00:00",
+   "ingested": "2026-12-08T16:21:46.351207+00:00",
+   "headline": "Traders no longer fully price in 50bps of ECB hikes by the end of 2027.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9885175,
    "ts": "2026-12-08T16:15:54+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-06T12:25:35+00:00",
    "ingested": "2026-12-06T12:26:43.944331+00:00",
    "headline": "France, Estonia, Lithuania, Latvia urge Russia for unconditional, immediate ceasefire to begin peace talks on Ukraine: joint statement",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881863,
-   "ts": "2026-12-06T06:48:53+00:00",
-   "ingested": "2026-12-06T06:50:00.738768+00:00",
-   "headline": "Saudi-led coalition: drone launched by Yemen's Houthis towards Riyadh region destroyed",
    "channel": "rss",
    "source": "financialjuice"
   }
