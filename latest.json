@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-08T11:44:06.171112+00:00",
+ "updated": "2026-12-08T11:52:26.143980+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9884776,
+   "ts": "2026-12-08T11:50:51+00:00",
+   "ingested": "2026-12-08T11:52:26.143584+00:00",
+   "headline": "France\u2019s President Macron: To cut French fossil fuel use to 30% from 60% by 2035.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9884722,
    "ts": "2026-12-08T11:13:24+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-05T08:45:02+00:00",
    "ingested": "2026-12-05T08:45:28.512663+00:00",
    "headline": "UK MI6 spy chief Metreweli: we are not on unavoidable path to war",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881332,
-   "ts": "2026-12-05T08:45:02+00:00",
-   "ingested": "2026-12-05T08:45:28.512685+00:00",
-   "headline": "UK MI6 spy chief Metreweli: Iran's aggressive actions could reignite war",
    "channel": "rss",
    "source": "financialjuice"
   }
