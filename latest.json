@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-08T01:22:49.133616+00:00",
+ "updated": "2026-12-08T01:26:09.170536+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9883942,
+   "ts": "2026-12-08T01:24:31+00:00",
+   "ingested": "2026-12-08T01:26:09.170024+00:00",
+   "headline": "Japan finance minister Katayama: Many past instances of full use of surplus in foreign exchange special account",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9883941,
    "ts": "2026-12-08T01:20:59+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-04T16:23:21+00:00",
    "ingested": "2026-12-04T16:24:21.518481+00:00",
    "headline": "Nvidia likely to delay quarterly filing - Semafor. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880469,
-   "ts": "2026-12-04T16:23:01+00:00",
-   "ingested": "2026-12-04T16:24:21.518501+00:00",
-   "headline": "NFP Market Reactions, Deviations & Sentiment - FJElite",
    "channel": "rss",
    "source": "financialjuice"
   }
