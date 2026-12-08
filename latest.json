@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-08T00:21:09.119074+00:00",
+ "updated": "2026-12-08T00:26:09.103150+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9883886,
+   "ts": "2026-12-08T00:25:16+00:00",
+   "ingested": "2026-12-08T00:26:09.102407+00:00",
+   "headline": "China PBOC forecast to fix yuan midpoint at 6.6635 per dollar: estimate",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9883885,
    "ts": "2026-12-08T00:19:34+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-04T15:54:20+00:00",
    "ingested": "2026-12-04T16:17:01.303843+00:00",
    "headline": "WH Sr. Adviser Hassett on Huang & Nvidia: Want all information to come out. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880435,
-   "ts": "2026-12-04T15:48:53+00:00",
-   "ingested": "2026-12-04T16:17:01.303857+00:00",
-   "headline": "WH Sr. Adviser Hassett: Treasury could twist to low rates, reducing deficit.",
    "channel": "rss",
    "source": "financialjuice"
   }
