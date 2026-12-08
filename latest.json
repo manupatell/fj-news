@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-08T16:08:46.249490+00:00",
+ "updated": "2026-12-08T16:10:26.249199+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9885173,
+   "ts": "2026-12-08T16:09:51+00:00",
+   "ingested": "2026-12-08T16:10:26.248831+00:00",
+   "headline": "The US alleges $2.5b in NVIDIA chips diverted to China - AP. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885172,
+   "ts": "2026-12-08T16:09:06+00:00",
+   "ingested": "2026-12-08T16:10:26.248843+00:00",
+   "headline": "US indicts Chinese CEO for diverting Nvidia chips to China - AP News",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9885170,
    "ts": "2026-12-08T16:07:01+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-06T06:20:08+00:00",
    "ingested": "2026-12-06T06:21:40.679914+00:00",
    "headline": "BoJ notifies government of plan to raise policy interest rate to 1.5% from 1.25% at next meeting on Dec. 17-18, Kyodo reports",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881638,
-   "ts": "2026-12-05T18:49:02+00:00",
-   "ingested": "2026-12-05T18:50:02.836508+00:00",
-   "headline": "Iran's Revolutionary Guards: five tankers explode after illicit oil transfers via unauthorized routes near Strait of Hormuz - Mehr",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881623,
-   "ts": "2026-12-05T18:04:41+00:00",
-   "ingested": "2026-12-05T18:05:42.772442+00:00",
-   "headline": "IAEA: essential repairs to power infrastructure near Zaporizhzhia nuclear plant completed",
    "channel": "rss",
    "source": "financialjuice"
   }
