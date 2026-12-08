@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-08T02:35:19.140987+00:00",
+ "updated": "2026-12-08T02:38:49.137900+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9884106,
+   "ts": "2026-12-08T02:38:16+00:00",
+   "ingested": "2026-12-08T02:38:49.137413+00:00",
+   "headline": "China's November crude oil imports reach highest daily rate since February, source records show",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9884104,
    "ts": "2026-12-08T02:33:10+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-04T18:26:17+00:00",
    "ingested": "2026-12-04T18:26:41.604500+00:00",
    "headline": "LIVE: Trump speaks at the inauguration of a new TSMC chip plant in Phoenix",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880624,
-   "ts": "2026-12-04T18:20:17+00:00",
-   "ingested": "2026-12-04T18:20:31.558861+00:00",
-   "headline": "Apple's Cook, Broadcom's Tan, Qualcomm's Amon, AMD's Su attending trump event at TSMC Arizona facility -TSMC $AAPL $AMD $QCOM $AVGO",
    "channel": "rss",
    "source": "financialjuice"
   }
