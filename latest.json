@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-08T04:17:09.162467+00:00",
+ "updated": "2026-12-08T04:18:49.167331+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9884208,
+   "ts": "2026-12-08T04:18:28+00:00",
+   "ingested": "2026-12-08T04:18:49.166891+00:00",
+   "headline": "At least three security staff killed after Pakistan airstrikes on Afghanistan's Nimroz: Nimroz official",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9884173,
    "ts": "2026-12-08T03:56:28+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-04T20:23:57+00:00",
    "ingested": "2026-12-04T20:25:01.634518+00:00",
    "headline": "China likely responsible for recent US government hacks - NYT",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880763,
-   "ts": "2026-12-04T20:23:35+00:00",
-   "ingested": "2026-12-04T20:25:01.634531+00:00",
-   "headline": "Friday FX Options Expiries",
    "channel": "rss",
    "source": "financialjuice"
   }
