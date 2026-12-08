@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-08T14:53:46.205030+00:00",
+ "updated": "2026-12-08T14:55:26.232275+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9885044,
+   "ts": "2026-12-08T14:53:58+00:00",
+   "ingested": "2026-12-08T14:55:26.231860+00:00",
+   "headline": "US Treasury Secretary Bessent: Oil is flowing minus Iranian supplies.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885043,
+   "ts": "2026-12-08T14:53:36+00:00",
+   "ingested": "2026-12-08T14:55:26.231873+00:00",
+   "headline": "BofA Global Research cuts Charles Schwab price objective to $79 from $82. $SCHW",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9885042,
    "ts": "2026-12-08T14:52:59+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-05T12:11:32+00:00",
    "ingested": "2026-12-05T13:47:52.382691+00:00",
    "headline": "India finance minister: to smoothly resolve UK bulk scotch imports challenge",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881453,
-   "ts": "2026-12-05T12:11:04+00:00",
-   "ingested": "2026-12-05T13:47:52.382706+00:00",
-   "headline": "UKMTO: condition of tanker and crew unknown, no environmental impact reported",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881452,
-   "ts": "2026-12-05T12:10:56+00:00",
-   "ingested": "2026-12-05T13:47:52.382722+00:00",
-   "headline": "UKMTO: tanker involved in maritime security incident while anchored 10 nautical miles east of UAE's Fujairah",
    "channel": "rss",
    "source": "financialjuice"
   }
