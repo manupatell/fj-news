@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-08T22:31:41.744249+00:00",
+ "updated": "2026-12-08T22:35:01.734909+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9885637,
+   "ts": "2026-12-08T22:33:57+00:00",
+   "ingested": "2026-12-08T22:35:01.734414+00:00",
+   "headline": "Reserve Bank of NZ: governor attended and led all monetary policy committee meetings",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885636,
+   "ts": "2026-12-08T22:33:27+00:00",
+   "ingested": "2026-12-08T22:35:01.734434+00:00",
+   "headline": "Reserve Bank of Nz: governor Anna Breman to miss today\u2019s MPs media briefing due to illness",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9885634,
    "ts": "2026-12-08T22:31:08+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-07T08:26:46+00:00",
    "ingested": "2026-12-07T10:25:18.135835+00:00",
    "headline": "Iran: Pakistan, Qatar remain active in mediation with the US.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882596,
-   "ts": "2026-12-07T08:01:14+00:00",
-   "ingested": "2026-12-07T10:25:18.135857+00:00",
-   "headline": "Currency Strength Chart: Strongest: NZD, AUD, GBP, CAD, JPY, EUR, USD, CHF - Weakest",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882591,
-   "ts": "2026-12-07T08:00:01+00:00",
-   "ingested": "2026-12-07T10:25:18.135872+00:00",
-   "headline": "Swiss Unemployment Rate Unadjusted Actual 3.1% (Forecast 3.1%, Previous 3.0%)",
    "channel": "rss",
    "source": "financialjuice"
   }
