@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-08T00:12:49.094681+00:00",
+ "updated": "2026-12-08T00:21:09.119074+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9883885,
+   "ts": "2026-12-08T00:19:34+00:00",
+   "ingested": "2026-12-08T00:21:09.118591+00:00",
+   "headline": "Trump administration acts to enhance cyber threat disclosure",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9883868,
    "ts": "2026-12-08T00:01:05+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-04T15:48:53+00:00",
    "ingested": "2026-12-04T16:17:01.303857+00:00",
    "headline": "WH Sr. Adviser Hassett: Treasury could twist to low rates, reducing deficit.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880432,
-   "ts": "2026-12-04T15:47:41+00:00",
-   "ingested": "2026-12-04T16:17:01.303871+00:00",
-   "headline": "WH Sr. Adviser Hassett flags analysis showing low rates could reduce inflation",
    "channel": "rss",
    "source": "financialjuice"
   }
