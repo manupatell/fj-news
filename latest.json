@@ -1,7 +1,79 @@
 {
- "updated": "2026-12-08T02:26:09.138197+00:00",
+ "updated": "2026-12-08T02:32:49.148901+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9884076,
+   "ts": "2026-12-08T02:32:06+00:00",
+   "ingested": "2026-12-08T02:32:49.148285+00:00",
+   "headline": "ary punts been oepeerenne: eee tee mete e eres emt eterna",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884075,
+   "ts": "2026-12-08T02:32:06+00:00",
+   "ingested": "2026-12-08T02:32:49.148306+00:00",
+   "headline": "China November trade surplus 791.03 billion yuan",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884074,
+   "ts": "2026-12-08T02:31:51+00:00",
+   "ingested": "2026-12-08T02:32:49.148322+00:00",
+   "headline": "China November yuan-denominated imports jump 34.3% year-on-year",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884073,
+   "ts": "2026-12-08T02:31:51+00:00",
+   "ingested": "2026-12-08T02:32:49.148338+00:00",
+   "headline": "Cornice index to rise between 40 and 45 in October: Alictdalia Mov Blicinec",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884072,
+   "ts": "2026-12-08T02:31:42+00:00",
+   "ingested": "2026-12-08T02:32:49.148354+00:00",
+   "headline": "Australia November business conditions index falls to 11 from 1 in October, NAB says",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884071,
+   "ts": "2026-12-08T02:31:42+00:00",
+   "ingested": "2026-12-08T02:32:49.148368+00:00",
+   "headline": "China november yuan-denominated exports rise 23.4% y/y",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884070,
+   "ts": "2026-12-08T02:31:27+00:00",
+   "ingested": "2026-12-08T02:32:49.148381+00:00",
+   "headline": "China Nov trade surplus $117.54 billion: poll $122 billion",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884069,
+   "ts": "2026-12-08T02:31:13+00:00",
+   "ingested": "2026-12-08T02:32:49.148396+00:00",
+   "headline": "China November dollar-denominated imports rise 41.8% y/y, exceed poll of 40% y/y",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884068,
+   "ts": "2026-12-08T02:31:06+00:00",
+   "ingested": "2026-12-08T02:32:49.148409+00:00",
+   "headline": "China November dollar-denominated exports rise 30.2% y/y; poll forecast 30.5%",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9884060,
    "ts": "2026-12-08T02:24:26+00:00",
@@ -3927,78 +3999,6 @@
    "ts": "2026-12-04T17:18:44+00:00",
    "ingested": "2026-12-04T17:19:01.543714+00:00",
    "headline": "IAEA: Sarov incident occurred during \"experimental work involving non-nuclear explosives\"; affected area immediately isolated, resulting fire promptly contained and extinguished",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880526,
-   "ts": "2026-12-04T17:11:17+00:00",
-   "ingested": "2026-12-04T17:12:21.535027+00:00",
-   "headline": "Gemini: We're confident that elliptic curve cryptography is not broken - Website.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880525,
-   "ts": "2026-12-04T17:04:45+00:00",
-   "ingested": "2026-12-04T17:05:41.571876+00:00",
-   "headline": "Russia: Received no European proposals on Ukraine - TASS",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880518,
-   "ts": "2026-12-04T17:02:03+00:00",
-   "ingested": "2026-12-04T17:03:51.535662+00:00",
-   "headline": "Russia sees no European readiness on security talks - TASS",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880515,
-   "ts": "2026-12-04T16:58:31+00:00",
-   "ingested": "2026-12-04T16:59:21.558263+00:00",
-   "headline": "Germany's Military Chief describes Russian missile incursions into Poland as an 'attack'.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880514,
-   "ts": "2026-12-04T16:51:51+00:00",
-   "ingested": "2026-12-04T16:52:41.522064+00:00",
-   "headline": "China attempted to shoot down missile launched from Earth with weapon fired from orbiting satellite in first known test of its kind - Sources",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880499,
-   "ts": "2026-12-04T16:43:13+00:00",
-   "ingested": "2026-12-04T16:44:01.558643+00:00",
-   "headline": "Russia to send Lavrov to G20 summit December 14th-15th in Miami - Ifx",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880498,
-   "ts": "2026-12-04T16:34:08+00:00",
-   "ingested": "2026-12-04T16:35:41.542641+00:00",
-   "headline": "Initial reports of an ASCM (anti-ship cruise missile) from Qeshm Island, southern Iran - BeamTracker Post on X",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880484,
-   "ts": "2026-12-04T16:31:14+00:00",
-   "ingested": "2026-12-04T16:33:01.580552+00:00",
-   "headline": "Canadian Employment Change Reactions & Deviations - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880471,
-   "ts": "2026-12-04T16:25:26+00:00",
-   "ingested": "2026-12-04T16:26:11.576706+00:00",
-   "headline": "Nvidia filing still not finalized as of late Thursday - Semafor. $NVDA",
    "channel": "rss",
    "source": "financialjuice"
   }
