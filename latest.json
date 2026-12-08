@@ -1,7 +1,119 @@
 {
- "updated": "2026-12-08T03:30:29.199201+00:00",
+ "updated": "2026-12-08T03:32:09.150859+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9884155,
+   "ts": "2026-12-08T03:31:53+00:00",
+   "ingested": "2026-12-08T03:32:09.150135+00:00",
+   "headline": "RBA: given inflation outlook, board decided financial conditions should stay tight to support inflation return to target",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884154,
+   "ts": "2026-12-08T03:31:17+00:00",
+   "ingested": "2026-12-08T03:32:09.150158+00:00",
+   "headline": "RBA: uncertainties remain elevated over outlook for domestic economic activity and inflation",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884153,
+   "ts": "2026-12-08T03:31:13+00:00",
+   "ingested": "2026-12-08T03:32:09.150174+00:00",
+   "headline": "RBA: Since previous meeting, data confirm inflation remains elevated and widespread",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884152,
+   "ts": "2026-12-08T03:31:07+00:00",
+   "ingested": "2026-12-08T03:32:09.150190+00:00",
+   "headline": "RBA: unemployment rate climbs slightly more than forecast and likely to increase further",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884151,
+   "ts": "2026-12-08T03:30:59+00:00",
+   "ingested": "2026-12-08T03:32:09.150208+00:00",
+   "headline": "RBA: inflation expected to return to target band late next year but stay above 3% for most of 2027",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884150,
+   "ts": "2026-12-08T03:30:59+00:00",
+   "ingested": "2026-12-08T03:32:09.150224+00:00",
+   "headline": "RBA: Financial conditions tight due to cash rate target hikes since start of year, weighing on domestic activity",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884149,
+   "ts": "2026-12-08T03:30:53+00:00",
+   "ingested": "2026-12-08T03:32:09.150240+00:00",
+   "headline": "RBA: board aware inflation has been too high, decides financial conditions should stay restrictive",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884148,
+   "ts": "2026-12-08T03:30:50+00:00",
+   "ingested": "2026-12-08T03:32:09.150254+00:00",
+   "headline": "RBA: Prolonged high inflation poses upside risks to inflation expectations",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884147,
+   "ts": "2026-12-08T03:30:45+00:00",
+   "ingested": "2026-12-08T03:32:09.150268+00:00",
+   "headline": "RBA: board will monitor data and changing outlook risks to steer decisions",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884146,
+   "ts": "2026-12-08T03:30:42+00:00",
+   "ingested": "2026-12-08T03:32:09.150285+00:00",
+   "headline": "RBA: inflation projected to stay high through much of 2027, expected to return to upper end of 2-3% target band in late 2027",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884145,
+   "ts": "2026-12-08T03:30:37+00:00",
+   "ingested": "2026-12-08T03:32:09.150299+00:00",
+   "headline": "RBA: board will keep taking steps needed to bring inflation sustainably back to target",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884144,
+   "ts": "2026-12-08T03:30:35+00:00",
+   "ingested": "2026-12-08T03:32:09.150314+00:00",
+   "headline": "RBA: growth in labor costs stays above levels consistent with inflation target",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884143,
+   "ts": "2026-12-08T03:30:28+00:00",
+   "ingested": "2026-12-08T03:32:09.150330+00:00",
+   "headline": "RBA: monetary policy well placed to respond to developments, board focused on price stability and full employment",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884139,
+   "ts": "2026-12-08T03:30:22+00:00",
+   "ingested": "2026-12-08T03:32:09.150344+00:00",
+   "headline": "RBA: inflation stays high, recent data confirms broad-based increase",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9884136,
    "ts": "2026-12-08T03:30:10+00:00",
@@ -3887,118 +3999,6 @@
    "ts": "2026-12-04T20:02:20+00:00",
    "ingested": "2026-12-04T20:03:21.609482+00:00",
    "headline": "Trump: TSMC investment now $365b",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880739,
-   "ts": "2026-12-04T20:01:37+00:00",
-   "ingested": "2026-12-04T20:03:21.609504+00:00",
-   "headline": "Anthropic and OpenAI systems vulnerable to Chinese state hackers - FT $ANT",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880734,
-   "ts": "2026-12-04T19:47:35+00:00",
-   "ingested": "2026-12-04T19:48:21.596193+00:00",
-   "headline": "Brent crude futures settle at $91.63/bbl, down $1.31, 1.41%",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880710,
-   "ts": "2026-12-04T19:31:43+00:00",
-   "ingested": "2026-12-04T19:32:01.629538+00:00",
-   "headline": "NYMEX Nat Gas Jan. futures settle at $3.5840/MMBTU",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880709,
-   "ts": "2026-12-04T19:31:03+00:00",
-   "ingested": "2026-12-04T19:32:01.629558+00:00",
-   "headline": "NYMEX diesel Jan. futures settle at $3.4600 a gallon",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880708,
-   "ts": "2026-12-04T19:30:55+00:00",
-   "ingested": "2026-12-04T19:32:01.629574+00:00",
-   "headline": "NYMEX gasoline Jan. futures settle at $2.4644 a gallon",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880707,
-   "ts": "2026-12-04T19:30:50+00:00",
-   "ingested": "2026-12-04T19:32:01.629589+00:00",
-   "headline": "NYMEX WTI crude futures settle at $83.15 a barrel, down $1.21, 1.43%",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880703,
-   "ts": "2026-12-04T19:29:28+00:00",
-   "ingested": "2026-12-04T19:30:21.571011+00:00",
-   "headline": "Anthropic's Jared Kaplan: AI can accelerate other areas of research and measures of loss would be a poor gate on other risks, such as misalignment $ANT",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880702,
-   "ts": "2026-12-04T19:28:13+00:00",
-   "ingested": "2026-12-04T19:28:41.606247+00:00",
-   "headline": "Anthropic's Jared Kaplan: I agree with OpenAI's Pachocki that recursive self-improvement could lead to dangerous step change in capabilities progress",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880701,
-   "ts": "2026-12-04T19:27:20+00:00",
-   "ingested": "2026-12-04T19:28:41.606266+00:00",
-   "headline": "Anthropic: Shared ideas on pacing frontier with OpenAI $ANT",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880700,
-   "ts": "2026-12-04T19:25:59+00:00",
-   "ingested": "2026-12-04T19:27:01.573566+00:00",
-   "headline": "The US preparing initiative to support Lebanese armed forces - Axios",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880699,
-   "ts": "2026-12-04T19:25:45+00:00",
-   "ingested": "2026-12-04T19:27:01.573585+00:00",
-   "headline": "US preparing initiative to support Lebanese government - Axios",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880698,
-   "ts": "2026-12-04T19:23:25+00:00",
-   "ingested": "2026-12-04T19:24:21.581472+00:00",
-   "headline": "IRGC: Oil tanker involved in illegal oil transfer explodes in eastern Strait of Hormuz - Fars News",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880686,
-   "ts": "2026-12-04T19:09:06+00:00",
-   "ingested": "2026-12-04T19:09:21.620162+00:00",
-   "headline": "OpenAI tells staff to target revenue as \u2018North Star\u2019 before IPO",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880635,
-   "ts": "2026-12-04T18:31:46+00:00",
-   "ingested": "2026-12-04T18:32:41.563990+00:00",
-   "headline": "JD Vance meets officials to coordinate Iran outreach - Axios",
    "channel": "rss",
    "source": "financialjuice"
   }
