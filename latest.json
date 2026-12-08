@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-08T04:30:29.183425+00:00",
+ "updated": "2026-12-08T04:32:09.180993+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9884225,
+   "ts": "2026-12-08T04:31:42+00:00",
+   "ingested": "2026-12-08T04:32:09.180412+00:00",
+   "headline": "RBA Governor Bullock: 2027 remains a challenging year",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884224,
+   "ts": "2026-12-08T04:31:26+00:00",
+   "ingested": "2026-12-08T04:32:09.180432+00:00",
+   "headline": "RBA Governor Bullock: labour market nearer balance with supply",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884223,
+   "ts": "2026-12-08T04:31:12+00:00",
+   "ingested": "2026-12-08T04:32:09.180449+00:00",
+   "headline": "RBA Governor Bullock: previous rate increases are helping to slow the economy",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884222,
+   "ts": "2026-12-08T04:30:47+00:00",
+   "ingested": "2026-12-08T04:32:09.180464+00:00",
+   "headline": "RBA governor Bullock: our work is not finished yet",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884221,
+   "ts": "2026-12-08T04:30:36+00:00",
+   "ingested": "2026-12-08T04:32:09.180479+00:00",
+   "headline": "RBA Governor Bullock: board considers financial conditions restrictive",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9884214,
    "ts": "2026-12-08T04:29:51+00:00",
@@ -3959,46 +3999,6 @@
    "ts": "2026-12-04T20:57:44+00:00",
    "ingested": "2026-12-04T20:58:51.632520+00:00",
    "headline": "Exxon Mobil executives inspected key heavy oil project in Venezuela in which China's CNPC has a stake - sources $XOM",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880792,
-   "ts": "2026-12-04T20:44:52+00:00",
-   "ingested": "2026-12-04T20:46:41.660000+00:00",
-   "headline": "National Economic Council's Hassett ends remarks on Fox News",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880791,
-   "ts": "2026-12-04T20:42:32+00:00",
-   "ingested": "2026-12-04T20:43:21.618663+00:00",
-   "headline": "WH Sr. Adviser Hassett: There is huge momentum on AI",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880790,
-   "ts": "2026-12-04T20:42:04+00:00",
-   "ingested": "2026-12-04T20:43:21.618683+00:00",
-   "headline": "WH Sr. Adviser Hassett asked on AI market: Companies are making a lot of money",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880789,
-   "ts": "2026-12-04T20:40:43+00:00",
-   "ingested": "2026-12-04T20:41:41.622168+00:00",
-   "headline": "WH Sr. Adviser Hassett: Think the Fed will raise rates, but they shouldn't",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880787,
-   "ts": "2026-12-04T20:35:48+00:00",
-   "ingested": "2026-12-04T20:36:41.593518+00:00",
-   "headline": "UKMTO: Reclassified as attack as fire started by projectile",
    "channel": "rss",
    "source": "financialjuice"
   }
