@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-08T15:31:26.266290+00:00",
+ "updated": "2026-12-08T15:32:26.302960+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9885115,
+   "ts": "2026-12-08T15:31:58+00:00",
+   "ingested": "2026-12-08T15:32:26.302564+00:00",
+   "headline": "IIF: More than $10 trln of long-term govt bonds and loans fall due in 2027, including $3 trln in emerging markets.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9885114,
    "ts": "2026-12-08T15:31:00+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-05T14:25:30+00:00",
    "ingested": "2026-12-05T14:26:22.321915+00:00",
    "headline": "Yemen\u2019s Houthis warn airlines saudi airspace unsafe due to planned military operations: military spokesman",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881541,
-   "ts": "2026-12-05T14:22:54+00:00",
-   "ingested": "2026-12-05T14:24:42.327059+00:00",
-   "headline": "Yemen's Houthis threaten to strike Riyadh's iconic Al-Faisaliah Tower",
    "channel": "rss",
    "source": "financialjuice"
   }
