@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-08T04:32:09.180993+00:00",
+ "updated": "2026-12-08T04:33:49.181173+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9884230,
+   "ts": "2026-12-08T04:32:28+00:00",
+   "ingested": "2026-12-08T04:33:49.180719+00:00",
+   "headline": "RBA Governor Bullock: period of tight policy necessary",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884226,
+   "ts": "2026-12-08T04:32:11+00:00",
+   "ingested": "2026-12-08T04:33:49.180739+00:00",
+   "headline": "RBA Governor Bullock: no easy path to reduce inflation",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9884225,
    "ts": "2026-12-08T04:31:42+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-04T21:07:31+00:00",
    "ingested": "2026-12-04T21:08:11.647377+00:00",
    "headline": "Samsung is said to near $15B Modexus deal in data center push",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880818,
-   "ts": "2026-12-04T21:05:49+00:00",
-   "ingested": "2026-12-04T21:06:01.612876+00:00",
-   "headline": "Huang closed-door interview transcript released - Fox News $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880807,
-   "ts": "2026-12-04T20:57:44+00:00",
-   "ingested": "2026-12-04T20:58:51.632520+00:00",
-   "headline": "Exxon Mobil executives inspected key heavy oil project in Venezuela in which China's CNPC has a stake - sources $XOM",
    "channel": "rss",
    "source": "financialjuice"
   }
