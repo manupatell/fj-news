@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-08T05:03:49.223033+00:00",
+ "updated": "2026-12-08T05:05:29.204825+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9884326,
+   "ts": "2026-12-08T05:03:39+00:00",
+   "ingested": "2026-12-08T05:05:29.204363+00:00",
+   "headline": "China auto industry body CPCA: China car shipments increase 46.7%",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9884325,
    "ts": "2026-12-08T05:03:26+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-04T23:18:56+00:00",
    "ingested": "2026-12-04T23:26:23.875867+00:00",
    "headline": "Cuban armed forces: pilot failed to contact Havana air traffic control and hid identity",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880967,
-   "ts": "2026-12-04T23:18:40+00:00",
-   "ingested": "2026-12-04T23:26:23.875879+00:00",
-   "headline": "Cuban armed forces: light aircraft blatantly breached national airspace on Friday morning",
    "channel": "rss",
    "source": "financialjuice"
   }
