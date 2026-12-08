@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-08T15:14:46.209371+00:00",
+ "updated": "2026-12-08T15:18:46.281428+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9885100,
+   "ts": "2026-12-08T15:18:25+00:00",
+   "ingested": "2026-12-08T15:18:46.281052+00:00",
+   "headline": "Crypto Fear & Greed Index: 7/100 - Extreme Fear",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9885079,
    "ts": "2026-12-08T15:14:21+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-05T13:58:27+00:00",
    "ingested": "2026-12-05T13:59:42.319229+00:00",
    "headline": "Yemen\u2019s Houthis: Farasan attack retaliates against Saudi strikes on Yemeni islands in Red Sea",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881522,
-   "ts": "2026-12-05T13:57:43+00:00",
-   "ingested": "2026-12-05T13:58:02.318949+00:00",
-   "headline": "Yemen's Houthis: multiple targets hit on Saudi Arabia\u2019s Farasan Island, military spokesman",
    "channel": "rss",
    "source": "financialjuice"
   }
