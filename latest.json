@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-08T15:37:26.272431+00:00",
+ "updated": "2026-12-08T15:40:46.343921+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9885129,
+   "ts": "2026-12-08T15:40:10+00:00",
+   "ingested": "2026-12-08T15:40:46.343556+00:00",
+   "headline": "Mexico's President Sheinbaum: Open to continuing tariff talks into next year.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9885128,
    "ts": "2026-12-08T15:36:08+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-05T17:22:28+00:00",
    "ingested": "2026-12-05T17:24:02.391902+00:00",
    "headline": "Anthropic, OpenAI issue joint statement on recent progress in cryptography",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881569,
-   "ts": "2026-12-05T15:35:55+00:00",
-   "ingested": "2026-12-05T15:36:22.337992+00:00",
-   "headline": "Musk: SpaceX sees GPU rental prices rise sharply for large high-quality networked blocks",
    "channel": "rss",
    "source": "financialjuice"
   }
