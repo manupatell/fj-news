@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-08T15:32:26.302960+00:00",
+ "updated": "2026-12-08T15:34:06.301750+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9885127,
+   "ts": "2026-12-08T15:33:54+00:00",
+   "ingested": "2026-12-08T15:34:06.301342+00:00",
+   "headline": "US NSA: It is not slowing down advances in technology, contrary to reports.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885126,
+   "ts": "2026-12-08T15:33:42+00:00",
+   "ingested": "2026-12-08T15:34:06.301359+00:00",
+   "headline": "National Security Agency is collaborating with AI companies to \u2018collectively defend against the threat' of foreign espionage.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885125,
+   "ts": "2026-12-08T15:33:40+00:00",
+   "ingested": "2026-12-08T15:34:06.301368+00:00",
+   "headline": "US NSA: Foreign intelligence agencies are actively targeting AI companies' models, research, and people.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9885115,
    "ts": "2026-12-08T15:31:58+00:00",
@@ -3975,30 +3999,6 @@
    "ts": "2026-12-05T15:18:34+00:00",
    "ingested": "2026-12-05T15:19:42.386471+00:00",
    "headline": "Yemen's Houthi-run Al Masirah TV: Saudi Arabia strikes oil firm in Sanaa",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881544,
-   "ts": "2026-12-05T14:27:03+00:00",
-   "ingested": "2026-12-05T14:28:02.331049+00:00",
-   "headline": "Machado's caravan proceeds, no injuries reported after objects thrown: witness",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881543,
-   "ts": "2026-12-05T14:25:30+00:00",
-   "ingested": "2026-12-05T14:26:22.321891+00:00",
-   "headline": "Venezuela opposition leader Maria Corina Machado's caravan hit by stones, sticks: witness",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881542,
-   "ts": "2026-12-05T14:25:30+00:00",
-   "ingested": "2026-12-05T14:26:22.321915+00:00",
-   "headline": "Yemen\u2019s Houthis warn airlines saudi airspace unsafe due to planned military operations: military spokesman",
    "channel": "rss",
    "source": "financialjuice"
   }
