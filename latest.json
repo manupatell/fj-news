@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-08T15:29:46.248728+00:00",
+ "updated": "2026-12-08T15:31:26.266290+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9885114,
+   "ts": "2026-12-08T15:31:00+00:00",
+   "ingested": "2026-12-08T15:31:26.265858+00:00",
+   "headline": "IIF: AI-related bond sales more than doubled to over $540 bln this year.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885113,
+   "ts": "2026-12-08T15:30:56+00:00",
+   "ingested": "2026-12-08T15:31:26.265873+00:00",
+   "headline": "IIF expects five largest hyperscalers' spending could exceed their operating cash by about $120 bln in 2027; AI-related bond sales more than doubled to over $540 bln this year",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885112,
+   "ts": "2026-12-08T15:30:47+00:00",
+   "ingested": "2026-12-08T15:31:26.265882+00:00",
+   "headline": "IIF: Government deficits now equal about a fifth of the world's savings, more than twice the 2003-07 average.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885111,
+   "ts": "2026-12-08T15:30:36+00:00",
+   "ingested": "2026-12-08T15:31:26.265892+00:00",
+   "headline": "IIF: Global debt rose over $6 trillion in Q3 to record $372 trillion as governments, AI firms compete for capital; government deficits now equal a fifth of world savings",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9885104,
    "ts": "2026-12-08T15:29:19+00:00",
@@ -3967,38 +3999,6 @@
    "ts": "2026-12-05T14:22:54+00:00",
    "ingested": "2026-12-05T14:24:42.327059+00:00",
    "headline": "Yemen's Houthis threaten to strike Riyadh's iconic Al-Faisaliah Tower",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881540,
-   "ts": "2026-12-05T14:21:06+00:00",
-   "ingested": "2026-12-05T14:21:22.321643+00:00",
-   "headline": "Yemen's Houthis threaten to hit Aramco's Riyadh headquarters if Saudi Arabia launches planned strikes in Sanaa: military spokesman",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881534,
-   "ts": "2026-12-05T14:09:37+00:00",
-   "ingested": "2026-12-05T14:11:22.314775+00:00",
-   "headline": "Saudi-led coalition urges civilians to evacuate Yemen oil company\u2019s Al-Sabaha central station in Sanaa for safety: statement",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881533,
-   "ts": "2026-12-05T14:04:07+00:00",
-   "ingested": "2026-12-05T14:04:42.309544+00:00",
-   "headline": "Yemen's Houthis say they struck financial district in Riyadh - military spokesman",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881530,
-   "ts": "2026-12-05T14:01:27+00:00",
-   "ingested": "2026-12-05T14:03:02.310302+00:00",
-   "headline": "Doha: Iran's Aragchi says Tehran seeks end to Lebanon conflict in interim accord with US",
    "channel": "rss",
    "source": "financialjuice"
   }
