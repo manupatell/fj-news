@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-08T14:43:46.189327+00:00",
+ "updated": "2026-12-08T14:50:26.220765+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9885038,
+   "ts": "2026-12-08T14:49:48+00:00",
+   "ingested": "2026-12-08T14:50:26.220376+00:00",
+   "headline": "Megaspeed workers were in contact with China - NYT. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885037,
+   "ts": "2026-12-08T14:49:12+00:00",
+   "ingested": "2026-12-08T14:50:26.220389+00:00",
+   "headline": "US Treasury Secretary Bessent: We are getting info on Iranian investment properties.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9885015,
    "ts": "2026-12-08T14:43:12+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-05T12:08:00+00:00",
    "ingested": "2026-12-05T13:47:52.382763+00:00",
    "headline": "India finance minister: inflation requires attention",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881448,
-   "ts": "2026-12-05T12:07:08+00:00",
-   "ingested": "2026-12-05T13:47:52.382777+00:00",
-   "headline": "India finance minister: aims to achieve revenue goals projected in FY27 budget",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881447,
-   "ts": "2026-12-05T12:06:56+00:00",
-   "ingested": "2026-12-05T13:47:52.382792+00:00",
-   "headline": "India finance minister: confident of achieving fiscal deficit target for fiscal year 2027",
    "channel": "rss",
    "source": "financialjuice"
   }
