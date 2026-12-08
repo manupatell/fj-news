@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-08T14:58:46.246698+00:00",
+ "updated": "2026-12-08T15:00:26.237477+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9885048,
+   "ts": "2026-12-08T14:58:55+00:00",
+   "ingested": "2026-12-08T15:00:26.237116+00:00",
+   "headline": "US Treasury Secretary Bessent: China has been partner on Iran banking system.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9885047,
    "ts": "2026-12-08T14:58:00+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-05T13:07:38+00:00",
    "ingested": "2026-12-05T13:47:52.382626+00:00",
    "headline": "Bitcoin falls 13.8% to $41,399.77; Ether declines 15.07% to $1,275.44",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881457,
-   "ts": "2026-12-05T12:12:31+00:00",
-   "ingested": "2026-12-05T13:47:52.382644+00:00",
-   "headline": "India finance minister: to meet UK chancellor of the exchequer again on Dec. 10",
    "channel": "rss",
    "source": "financialjuice"
   }
