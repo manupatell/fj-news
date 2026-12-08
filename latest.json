@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-08T04:33:49.181173+00:00",
+ "updated": "2026-12-08T04:35:29.214438+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9884234,
+   "ts": "2026-12-08T04:35:18+00:00",
+   "ingested": "2026-12-08T04:35:29.213951+00:00",
+   "headline": "RBA Governor Bullock: by February will monitor if inflation is on track to ease",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884233,
+   "ts": "2026-12-08T04:34:49+00:00",
+   "ingested": "2026-12-08T04:35:29.213974+00:00",
+   "headline": "RBA Governor Bullock: won\u2019t react to single data points",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884232,
+   "ts": "2026-12-08T04:34:13+00:00",
+   "ingested": "2026-12-08T04:35:29.213991+00:00",
+   "headline": "RBA Governor Bullock: fiscal measures also come with costs",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9884230,
    "ts": "2026-12-08T04:32:28+00:00",
@@ -3975,30 +3999,6 @@
    "ts": "2026-12-04T21:09:26+00:00",
    "ingested": "2026-12-04T21:11:01.657058+00:00",
    "headline": "WTI CFTC Positions Week of December 1st - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880821,
-   "ts": "2026-12-04T21:09:03+00:00",
-   "ingested": "2026-12-04T21:09:21.622010+00:00",
-   "headline": "Copper CFTC Positions Week of December 1st - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880820,
-   "ts": "2026-12-04T21:08:40+00:00",
-   "ingested": "2026-12-04T21:09:11.671504+00:00",
-   "headline": "Gold CFTC Positions Week of December 1st - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880819,
-   "ts": "2026-12-04T21:07:31+00:00",
-   "ingested": "2026-12-04T21:08:11.647377+00:00",
-   "headline": "Samsung is said to near $15B Modexus deal in data center push",
    "channel": "rss",
    "source": "financialjuice"
   }
