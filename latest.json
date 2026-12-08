@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-08T00:26:09.103150+00:00",
+ "updated": "2026-12-08T00:29:29.117047+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9883887,
+   "ts": "2026-12-08T00:28:21+00:00",
+   "ingested": "2026-12-08T00:29:29.116451+00:00",
+   "headline": "Pentagon official Brigadier General Tad Clark and Air Force staff officer attend Zhuhai airshow to bolster military communications and strategic stability with China",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9883886,
    "ts": "2026-12-08T00:25:16+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-04T15:54:49+00:00",
    "ingested": "2026-12-04T16:17:01.303829+00:00",
    "headline": "Nvidia \"core\" partner is part-owned by China, has links to its military - CBS News $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880436,
-   "ts": "2026-12-04T15:54:20+00:00",
-   "ingested": "2026-12-04T16:17:01.303843+00:00",
-   "headline": "WH Sr. Adviser Hassett on Huang & Nvidia: Want all information to come out. $NVDA",
    "channel": "rss",
    "source": "financialjuice"
   }
