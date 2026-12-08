@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-08T14:41:56.260268+00:00",
+ "updated": "2026-12-08T14:43:46.189327+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9885015,
+   "ts": "2026-12-08T14:43:12+00:00",
+   "ingested": "2026-12-08T14:43:46.188914+00:00",
+   "headline": "US Treasury Secretary Bessent: Much of the next Iran phase will be beyond public view.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885014,
+   "ts": "2026-12-08T14:42:11+00:00",
+   "ingested": "2026-12-08T14:43:46.188926+00:00",
+   "headline": "US Treasury Secretary Bessent: Iran has no oil on the water.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9885011,
    "ts": "2026-12-08T14:41:29+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-05T12:06:56+00:00",
    "ingested": "2026-12-05T13:47:52.382792+00:00",
    "headline": "India finance minister: confident of achieving fiscal deficit target for fiscal year 2027",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881446,
-   "ts": "2026-12-05T12:03:22+00:00",
-   "ingested": "2026-12-05T13:47:52.382806+00:00",
-   "headline": "Saudi-led coalition: foiled attempted Houthi strike on power station on Farasan Island",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881441,
-   "ts": "2026-12-05T12:00:02+00:00",
-   "ingested": "2026-12-05T13:47:52.382821+00:00",
-   "headline": "World Bank aims for at least $100 billion for poor nations in next funding round, executive says",
    "channel": "rss",
    "source": "financialjuice"
   }
