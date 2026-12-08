@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-08T16:00:46.288360+00:00",
+ "updated": "2026-12-08T16:06:36.317088+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9885169,
+   "ts": "2026-12-08T16:06:12+00:00",
+   "ingested": "2026-12-08T16:06:36.316711+00:00",
+   "headline": "Iran's Navy: Tanker on fire after hitting mine while on unauthorized route east of Hormuz Strait - ISNA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9885156,
    "ts": "2026-12-08T16:00:29+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-05T17:27:28+00:00",
    "ingested": "2026-12-05T17:29:02.767244+00:00",
    "headline": "Anthropic: limited access to findings, enhanced security for top models, withholding methods and precise discovery dates",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881605,
-   "ts": "2026-12-05T17:26:46+00:00",
-   "ingested": "2026-12-05T17:27:22.832086+00:00",
-   "headline": "Anthropic: Both companies are enhancing safeguards around commercial and internal models to stop them from aiding development of new attacks on widely used cryptography",
    "channel": "rss",
    "source": "financialjuice"
   }
