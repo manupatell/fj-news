@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-08T23:48:21.757208+00:00",
+ "updated": "2026-12-08T23:50:01.772162+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9885710,
+   "ts": "2026-12-08T23:48:36+00:00",
+   "ingested": "2026-12-08T23:50:01.771681+00:00",
+   "headline": "Venezuela's interim president Delcy Rodriguez appoints Ricardo Gomez as new electricity minister",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9885709,
    "ts": "2026-12-08T23:47:59+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-07T12:29:49+00:00",
    "ingested": "2026-12-07T12:30:28.089992+00:00",
    "headline": "SpaceX to continue stand-alone strategy and mission - SEC Filing.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882871,
-   "ts": "2026-12-07T11:54:31+00:00",
-   "ingested": "2026-12-07T11:55:28.080084+00:00",
-   "headline": "Poll: SNB to hold policy rate at 0% on December 10, 28 of 29 economists say; 16 of 28 see hold through 2027, rest see hike.",
    "channel": "rss",
    "source": "financialjuice"
   }
