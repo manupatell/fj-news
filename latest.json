@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-08T04:37:09.213322+00:00",
+ "updated": "2026-12-08T04:38:49.192155+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9884238,
+   "ts": "2026-12-08T04:37:53+00:00",
+   "ingested": "2026-12-08T04:38:49.191676+00:00",
+   "headline": "RBA Governor Bullock: unsure if policy is sufficiently restrictive",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884237,
+   "ts": "2026-12-08T04:37:29+00:00",
+   "ingested": "2026-12-08T04:38:49.191696+00:00",
+   "headline": "RBA governor Bullock: uncertain about future rate moves",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9884236,
    "ts": "2026-12-08T04:36:22+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-04T21:11:08+00:00",
    "ingested": "2026-12-04T21:12:51.664825+00:00",
    "headline": "ZT CFTC Positions Week of December 1st - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880825,
-   "ts": "2026-12-04T21:10:45+00:00",
-   "ingested": "2026-12-04T21:11:01.657011+00:00",
-   "headline": "VIX CFTC Positions Week of December 1st - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880824,
-   "ts": "2026-12-04T21:10:20+00:00",
-   "ingested": "2026-12-04T21:11:01.657031+00:00",
-   "headline": "NQ CFTC Positions Week of December 1st - FJElite",
    "channel": "rss",
    "source": "financialjuice"
   }
