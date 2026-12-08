@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-08T22:23:21.729404+00:00",
+ "updated": "2026-12-08T22:25:01.735932+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9885624,
+   "ts": "2026-12-08T22:23:50+00:00",
+   "ingested": "2026-12-08T22:25:01.735442+00:00",
+   "headline": "IDB authorized $2.87 billion loan for Venezuela on December 4, project register shows",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885623,
+   "ts": "2026-12-08T22:23:50+00:00",
+   "ingested": "2026-12-08T22:25:01.735458+00:00",
+   "headline": "IDB approves Venezuela loan under special development finance window, register shows",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9885622,
    "ts": "2026-12-08T22:22:13+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-07T07:26:42+00:00",
    "ingested": "2026-12-07T10:25:18.135935+00:00",
    "headline": "UK house prices fell 0.6% on quarter and 0.7% on year in November - Lloyds",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882551,
-   "ts": "2026-12-07T07:10:51+00:00",
-   "ingested": "2026-12-07T10:25:18.135953+00:00",
-   "headline": "Japan's Dep. Chief Cabinet Sec. Kihara: Expect BoJ to conduct appropriate monetary policy to sustainably, stably hit its price target, working closely with government.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882550,
-   "ts": "2026-12-07T07:10:15+00:00",
-   "ingested": "2026-12-07T10:25:18.135967+00:00",
-   "headline": "Japan's Dep. Chief Cabinet Sec. Kihara: Monetary policy falls under jurisdiction of BoJ.",
    "channel": "rss",
    "source": "financialjuice"
   }
