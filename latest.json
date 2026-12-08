@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-08T15:59:46.289492+00:00",
+ "updated": "2026-12-08T16:00:46.288360+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9885156,
+   "ts": "2026-12-08T16:00:29+00:00",
+   "ingested": "2026-12-08T16:00:46.287980+00:00",
+   "headline": "Meta: Muse Ember is now better at business tasks; Muse Ember 1.1 priced at $0.07 per mln input tokens & $0.35 per mln output tokens. $META",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885154,
+   "ts": "2026-12-08T16:00:27+00:00",
+   "ingested": "2026-12-08T16:00:46.287994+00:00",
+   "headline": "US to sell $100 bln 4-Week bills on Dec 10, to settle on Dec 15th",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9885150,
    "ts": "2026-12-08T15:59:18+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-05T17:26:46+00:00",
    "ingested": "2026-12-05T17:27:22.832086+00:00",
    "headline": "Anthropic: Both companies are enhancing safeguards around commercial and internal models to stop them from aiding development of new attacks on widely used cryptography",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881604,
-   "ts": "2026-12-05T17:25:57+00:00",
-   "ingested": "2026-12-05T17:27:22.832107+00:00",
-   "headline": "Anthropic and OpenAI accelerate migration of own systems to first half of 2027",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881603,
-   "ts": "2026-12-05T17:24:15+00:00",
-   "ingested": "2026-12-05T17:25:42.757125+00:00",
-   "headline": "Anthropic: promptly notified US government of these vulnerabilities, collaborating closely with them",
    "channel": "rss",
    "source": "financialjuice"
   }
