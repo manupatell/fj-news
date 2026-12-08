@@ -1,7 +1,511 @@
 {
- "updated": "2026-12-08T16:23:26.288262+00:00",
+ "updated": "2026-12-08T22:06:31.834442+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9885602,
+   "ts": "2026-12-08T22:06:01+00:00",
+   "ingested": "2026-12-08T22:06:31.833186+00:00",
+   "headline": "Meta: aligned with current practice at most peer firms, which don\u2019t designate their CTOs as section 16 officers",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885600,
+   "ts": "2026-12-08T22:05:25+00:00",
+   "ingested": "2026-12-08T22:06:31.833212+00:00",
+   "headline": "Meta: no changes to Andrew Bosworth\u2019s responsibilities as CTO overseeing AI transformation, Reality Labs, and future bets like robotics",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885572,
+   "ts": "2026-12-08T21:46:05+00:00",
+   "ingested": "2026-12-08T22:06:31.833227+00:00",
+   "headline": "Fitch Ratings North America Technology Outlook: Rising AI capex benefits semiconductors, IT hardware",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885571,
+   "ts": "2026-12-08T21:45:51+00:00",
+   "ingested": "2026-12-08T22:06:31.833239+00:00",
+   "headline": "US API Gasoline Stock Change Actual 5.1M (Forecast -, Previous 2.908M)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885570,
+   "ts": "2026-12-08T21:45:34+00:00",
+   "ingested": "2026-12-08T22:06:31.833250+00:00",
+   "headline": "US API Distillate Stock Change Actual 5.3M (Forecast -, Previous 1.6M)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885567,
+   "ts": "2026-12-08T21:45:20+00:00",
+   "ingested": "2026-12-08T22:06:31.833260+00:00",
+   "headline": "US API Cushing Stock Change Actual -0.4M (Forecast -, Previous -0.8M)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885566,
+   "ts": "2026-12-08T21:45:08+00:00",
+   "ingested": "2026-12-08T22:06:31.833270+00:00",
+   "headline": "US API Crude Stock Change Actual 2.2M (Forecast 1.5M, Previous -1.191M)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885553,
+   "ts": "2026-12-08T21:25:03+00:00",
+   "ingested": "2026-12-08T22:06:31.833280+00:00",
+   "headline": "US Interest Rate Prep: Will the Updated SEP Reflect the Recent Hawkish Repricing? - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885552,
+   "ts": "2026-12-08T21:25:01+00:00",
+   "ingested": "2026-12-08T22:06:31.833291+00:00",
+   "headline": "FOMC December Meeting Crib Sheet - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885551,
+   "ts": "2026-12-08T21:21:57+00:00",
+   "ingested": "2026-12-08T22:06:31.833301+00:00",
+   "headline": "ServiceNow expects post-quantum cryptography product in Q1 2027",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885532,
+   "ts": "2026-12-08T21:03:53+00:00",
+   "ingested": "2026-12-08T22:06:31.833311+00:00",
+   "headline": "Supermicro: 3 individuals charged no longer tied to company $SMCI",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885516,
+   "ts": "2026-12-08T21:02:06+00:00",
+   "ingested": "2026-12-08T22:06:31.833328+00:00",
+   "headline": "Supermicro not charged in US DoJ superseding indictment: Did not sell export-controlled products to restricted parties or locations; blocked Megaspeed in February 2025, never a customer $SMCI",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885515,
+   "ts": "2026-12-08T21:01:27+00:00",
+   "ingested": "2026-12-08T22:06:31.833339+00:00",
+   "headline": "Morgan Stanley cuts Q1 Dated Brent forecast by $5 to $95/barrel $MS",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885497,
+   "ts": "2026-12-08T20:31:06+00:00",
+   "ingested": "2026-12-08T22:06:31.833353+00:00",
+   "headline": "Bill Gates was spotted saying hello to Sen. Bernie Sanders in the Senate subway - Punchbowl Reporter.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885487,
+   "ts": "2026-12-08T20:19:57+00:00",
+   "ingested": "2026-12-08T22:06:31.833366+00:00",
+   "headline": "US Intelligence Chief Clayton: Need to move ASAP to post-quantum encryption",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885483,
+   "ts": "2026-12-08T20:17:50+00:00",
+   "ingested": "2026-12-08T22:06:31.833376+00:00",
+   "headline": "Sen. Warren expects chip measures to make it into defense bill - Politico",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885470,
+   "ts": "2026-12-08T20:13:10+00:00",
+   "ingested": "2026-12-08T22:06:31.833385+00:00",
+   "headline": "Apple pushes to launch its AI-powered tabletop robot next year $AAPL",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885469,
+   "ts": "2026-12-08T20:12:52+00:00",
+   "ingested": "2026-12-08T22:06:31.833395+00:00",
+   "headline": "Apple aims for consumer release of higher-end HomeView in 2027 $AAPL",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885468,
+   "ts": "2026-12-08T20:12:47+00:00",
+   "ingested": "2026-12-08T22:06:31.833404+00:00",
+   "headline": "Apple engineers working to resolve software and hardware snags. $AAPL",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885467,
+   "ts": "2026-12-08T20:05:44+00:00",
+   "ingested": "2026-12-08T22:06:31.833414+00:00",
+   "headline": "Citi: Made significant progress in strengthening our risk management, controls and data capabilities across firm $C",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885455,
+   "ts": "2026-12-08T20:02:09+00:00",
+   "ingested": "2026-12-08T22:06:31.833424+00:00",
+   "headline": "The US invites oil traders to discuss boosting Middle East energy flows.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885450,
+   "ts": "2026-12-08T19:57:03+00:00",
+   "ingested": "2026-12-08T22:06:31.833433+00:00",
+   "headline": "Brent Crude futures settle at $90.75/bbl, up 86 cents, 0.96%.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885449,
+   "ts": "2026-12-08T19:54:27+00:00",
+   "ingested": "2026-12-08T22:06:31.833448+00:00",
+   "headline": "Afghanistan Ministry of Defense: Afghanistan carried out airstrikes in Pakistan\u2019s Balochistan province in retaliation for Pakistani strikes on Monday night.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885431,
+   "ts": "2026-12-08T19:31:57+00:00",
+   "ingested": "2026-12-08T22:06:31.833458+00:00",
+   "headline": "NYMEX Nat Gas Jan. futures settle at $3.6070/MMBtu.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885430,
+   "ts": "2026-12-08T19:31:25+00:00",
+   "ingested": "2026-12-08T22:06:31.833468+00:00",
+   "headline": "NYMEX Diesel Jan. futures settle at $3.4046 a gallon.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885429,
+   "ts": "2026-12-08T19:31:18+00:00",
+   "ingested": "2026-12-08T22:06:31.833477+00:00",
+   "headline": "NYMEX Gasoline Jan. futures settle at $2.4876 a gallon.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885428,
+   "ts": "2026-12-08T19:31:01+00:00",
+   "ingested": "2026-12-08T22:06:31.833490+00:00",
+   "headline": "NYMEX WTI Crude Jan. futures settle at $82.29 a barrel, up 70 cents, 0.86%.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885427,
+   "ts": "2026-12-08T19:28:57+00:00",
+   "ingested": "2026-12-08T22:06:31.833506+00:00",
+   "headline": "US regulators keep Citi under consent orders; watchdogs notified Citi this month it had not made sufficient progress to lift the penalty by year-end - FT. $C",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885407,
+   "ts": "2026-12-08T19:06:18+00:00",
+   "ingested": "2026-12-08T22:06:31.833515+00:00",
+   "headline": "US November budget deficit $184b - CBO Estimate.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885394,
+   "ts": "2026-12-08T19:02:28+00:00",
+   "ingested": "2026-12-08T22:06:31.833524+00:00",
+   "headline": "New Zealand Treasury to offer NZ$700m bonds in January",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885389,
+   "ts": "2026-12-08T18:53:41+00:00",
+   "ingested": "2026-12-08T22:06:31.833533+00:00",
+   "headline": "Nvidia: Cooperating with US government and law enforcement $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885388,
+   "ts": "2026-12-08T18:49:06+00:00",
+   "ingested": "2026-12-08T22:06:31.833545+00:00",
+   "headline": "JD Vance to address business executives ahead of G20 summit with the speech to offer the chance to hone message ahead of possible 2028 run",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885326,
+   "ts": "2026-12-08T18:11:42+00:00",
+   "ingested": "2026-12-08T22:06:31.833556+00:00",
+   "headline": "Anthropic: Expanded safeguards are live on Claude Opus 5.5, Fable 5.2, and Mythos 5.2. $ANT",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885325,
+   "ts": "2026-12-08T18:11:04+00:00",
+   "ingested": "2026-12-08T22:06:31.833567+00:00",
+   "headline": "Anthropic: Starting today, our usage policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography. $ANT",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885324,
+   "ts": "2026-12-08T18:06:45+00:00",
+   "ingested": "2026-12-08T22:06:31.833576+00:00",
+   "headline": "Anthropic to ban Claude from work on breaking cryptography $ANT",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885323,
+   "ts": "2026-12-08T18:04:38+00:00",
+   "ingested": "2026-12-08T22:06:31.833585+00:00",
+   "headline": "Anthropic: Expanded cyber safeguards for cryptanalysis $ANT",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885322,
+   "ts": "2026-12-08T18:03:53+00:00",
+   "ingested": "2026-12-08T22:06:31.833594+00:00",
+   "headline": "Top Democrat on House Appropriations backs GOP funding bill",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885319,
+   "ts": "2026-12-08T18:03:05+00:00",
+   "ingested": "2026-12-08T22:06:31.833603+00:00",
+   "headline": "US 10-Year Note Auction",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885306,
+   "ts": "2026-12-08T18:01:49+00:00",
+   "ingested": "2026-12-08T22:06:31.833613+00:00",
+   "headline": "US 10-Year Note Bid-to-Cover Actual 2.64 (Forecast -, Previous 2.460)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885305,
+   "ts": "2026-12-08T18:01:49+00:00",
+   "ingested": "2026-12-08T22:06:31.833623+00:00",
+   "headline": "US 10-Year Note High Yield Actual 4.977% (Forecast -, Previous 5.020%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885304,
+   "ts": "2026-12-08T18:01:42+00:00",
+   "ingested": "2026-12-08T22:06:31.833631+00:00",
+   "headline": "Anthropic: Expanded cyber safeguards. $ANT",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885303,
+   "ts": "2026-12-08T18:00:55+00:00",
+   "ingested": "2026-12-08T22:06:31.833643+00:00",
+   "headline": "NATO's Rutte on Russian cruise missiles crashing in Poland: We don't know whether it was deliberate, still being assessed.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885299,
+   "ts": "2026-12-08T18:00:18+00:00",
+   "ingested": "2026-12-08T22:06:31.833653+00:00",
+   "headline": "Treasury WI 10y yield 4.986% before the $39 billion auction",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885298,
+   "ts": "2026-12-08T18:00:08+00:00",
+   "ingested": "2026-12-08T22:06:31.833665+00:00",
+   "headline": "NATO's Rutte on Trump's threat to pull troops from Europe, NATO in event of a government shutdown: I have every trust in this administration.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885284,
+   "ts": "2026-12-08T17:46:56+00:00",
+   "ingested": "2026-12-08T22:06:31.833675+00:00",
+   "headline": "EIA December 2026 STEO Report",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885278,
+   "ts": "2026-12-08T17:43:07+00:00",
+   "ingested": "2026-12-08T22:06:31.833685+00:00",
+   "headline": "US CPI Past Market Reactions, Deviations & Sentiment - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885277,
+   "ts": "2026-12-08T17:41:09+00:00",
+   "ingested": "2026-12-08T22:06:31.833700+00:00",
+   "headline": "US House Speaker Johnson: House will vote on 'clean' CR to March 19 with two full-year funding bills attached; open to letting Senate continue to negotiate larger package.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885276,
+   "ts": "2026-12-08T17:38:23+00:00",
+   "ingested": "2026-12-08T22:06:31.833709+00:00",
+   "headline": "FOMC Past Market Reactions, Deviations & Sentiment - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885275,
+   "ts": "2026-12-08T17:35:25+00:00",
+   "ingested": "2026-12-08T22:06:31.833722+00:00",
+   "headline": "Kushner: Over the coming days, military representatives from the US, Ukraine, E5, EU and NATO will convene in Brussels for a series of discussions to plan post-war security arrangements",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885261,
+   "ts": "2026-12-08T17:31:09+00:00",
+   "ingested": "2026-12-08T22:06:31.833734+00:00",
+   "headline": "Citigroup CFO Luchetti: Expecting Q4 markets revenue to be up about 1% to 2% YoY. $C",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885257,
+   "ts": "2026-12-08T17:29:40+00:00",
+   "ingested": "2026-12-08T22:06:31.833743+00:00",
+   "headline": "Citi CFO Luchetti: Citi will be above 11% RoTCE this year. $C",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885256,
+   "ts": "2026-12-08T17:26:46+00:00",
+   "ingested": "2026-12-08T22:06:31.833764+00:00",
+   "headline": "Citi's Luchetti: US consumers continue to spend.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885255,
+   "ts": "2026-12-08T17:25:29+00:00",
+   "ingested": "2026-12-08T22:06:31.833774+00:00",
+   "headline": "House Republicans have yet to agree with Senate on stopgap.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885254,
+   "ts": "2026-12-08T17:24:36+00:00",
+   "ingested": "2026-12-08T22:06:31.833785+00:00",
+   "headline": "House Republicans release text of proposed stopgap funding bill; would fund government through March 19 2027.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885240,
+   "ts": "2026-12-08T17:07:15+00:00",
+   "ingested": "2026-12-08T22:06:31.833796+00:00",
+   "headline": "JPMorgan: Actively investigating claims of a data leak and have found no evidence this is true. $JPM",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885239,
+   "ts": "2026-12-08T17:06:34+00:00",
+   "ingested": "2026-12-08T22:06:31.833808+00:00",
+   "headline": "JPMorgan: We are aware of claims today on X of a data leak of our company information on the dark web. $JPM",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885238,
+   "ts": "2026-12-08T17:02:55+00:00",
+   "ingested": "2026-12-08T22:06:31.833819+00:00",
+   "headline": "Google: Image model Nano banana 3 is rolling out globally in Google search - blog. $GOOGL",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885223,
+   "ts": "2026-12-08T17:00:21+00:00",
+   "ingested": "2026-12-08T22:06:31.833828+00:00",
+   "headline": "Google debuts updated AI model for generating and editing images. $GOOGL",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885220,
+   "ts": "2026-12-08T16:54:14+00:00",
+   "ingested": "2026-12-08T22:06:31.833838+00:00",
+   "headline": "ByteDance CEO takes direct control of AI division - The Information.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885187,
+   "ts": "2026-12-08T16:29:12+00:00",
+   "ingested": "2026-12-08T22:06:31.833852+00:00",
+   "headline": "US AG Blanche: Shao used front firms to obscure buying for Megaspeed. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885186,
+   "ts": "2026-12-08T16:25:42+00:00",
+   "ingested": "2026-12-08T22:06:31.833862+00:00",
+   "headline": "US charges Shuwei \u201cSam\u201d shao in tech diversion case.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885185,
+   "ts": "2026-12-08T16:25:25+00:00",
+   "ingested": "2026-12-08T22:06:31.833872+00:00",
+   "headline": "DoJ: Shao worked for Megaspeed to divert US tech to China. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885184,
+   "ts": "2026-12-08T16:23:40+00:00",
+   "ingested": "2026-12-08T22:06:31.833883+00:00",
+   "headline": "US Justice Department: Three defendants charged in superseding indictment with conspiring to divert US technology to China. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9885183,
    "ts": "2026-12-08T16:21:14+00:00",
@@ -3495,510 +3999,6 @@
    "ts": "2026-12-07T06:37:47+00:00",
    "ingested": "2026-12-07T06:38:40.686488+00:00",
    "headline": "China's Xi: Economy to meet 2026 main goals - Xinhua",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882483,
-   "ts": "2026-12-07T06:11:40+00:00",
-   "ingested": "2026-12-07T06:17:00.680280+00:00",
-   "headline": "Japanese Leading Indicator Change Actual 0.4 (Forecast -, Previous -1.5)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882482,
-   "ts": "2026-12-07T06:07:14+00:00",
-   "ingested": "2026-12-07T06:08:40.671625+00:00",
-   "headline": "China's Politburo convenes meeting on economic plans for 2027: Xinhua",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882481,
-   "ts": "2026-12-07T06:06:47+00:00",
-   "ingested": "2026-12-07T06:07:00.672280+00:00",
-   "headline": "China holds economic work meeting for 2027: Xinhua",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882454,
-   "ts": "2026-12-07T05:40:49+00:00",
-   "ingested": "2026-12-07T05:42:00.681238+00:00",
-   "headline": "South Korean won reaches strongest level since September 2024 vs dollar",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882453,
-   "ts": "2026-12-07T05:37:38+00:00",
-   "ingested": "2026-12-07T05:38:40.680164+00:00",
-   "headline": "Russia strikes site fixing military boats in Ukraine's Kryvyi Rih: ifx cites Russian defence ministry",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882452,
-   "ts": "2026-12-07T05:36:24+00:00",
-   "ingested": "2026-12-07T05:37:00.662410+00:00",
-   "headline": "Russia strikes cargo ship in Ukraine\u2019s Chornomorsk port: IFX",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882451,
-   "ts": "2026-12-07T05:34:05+00:00",
-   "ingested": "2026-12-07T05:35:20.687890+00:00",
-   "headline": "Iran foreign minister Araqchi to visit Iraq on Tuesday: ISNA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882434,
-   "ts": "2026-12-07T05:20:08+00:00",
-   "ingested": "2026-12-07T05:20:20.668644+00:00",
-   "headline": "Anthropic shares fall over 2% as US stocks start 23-hour session",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882426,
-   "ts": "2026-12-07T05:11:43+00:00",
-   "ingested": "2026-12-07T05:12:00.656827+00:00",
-   "headline": "BoJ deputy governor Uchida to give speech, hold news conference on January 12",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882400,
-   "ts": "2026-12-07T05:00:03+00:00",
-   "ingested": "2026-12-07T05:00:20.664596+00:00",
-   "headline": "UN seeks $37 billion to aid 148 million people in 2027 budget: statement",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882353,
-   "ts": "2026-12-07T04:15:03+00:00",
-   "ingested": "2026-12-07T04:15:20.645422+00:00",
-   "headline": "United Arab Emirates S&P Global November composite PMI at 56.0 versus 54.8 in October",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882344,
-   "ts": "2026-12-07T03:48:33+00:00",
-   "ingested": "2026-12-07T03:50:20.634370+00:00",
-   "headline": "China finance ministry: to reopen 110 billion yuan of five-year bonds on Dec 14",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882319,
-   "ts": "2026-12-07T03:13:57+00:00",
-   "ingested": "2026-12-07T03:15:20.664369+00:00",
-   "headline": "Shares of Nvidia dip more than 1% to $137.02 as US stocks start 23-hour trading",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882286,
-   "ts": "2026-12-07T02:34:06+00:00",
-   "ingested": "2026-12-07T02:35:20.628039+00:00",
-   "headline": "Farm bill will back year-round E15, protect state and local budgets by giving states two years to cut error rates to address SNAP cost shift: Klobuchar",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882285,
-   "ts": "2026-12-07T02:32:42+00:00",
-   "ingested": "2026-12-07T02:33:40.676131+00:00",
-   "headline": "Senate and House Ag Committee leaders unveil negotiated farm bill, urge Congress to act: statement",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882277,
-   "ts": "2026-12-07T02:26:27+00:00",
-   "ingested": "2026-12-07T02:27:00.615254+00:00",
-   "headline": "South Korea\u2019s Blue House: restrictions on intelligence sharing with U.S. eased significantly",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882276,
-   "ts": "2026-12-07T02:21:30+00:00",
-   "ingested": "2026-12-07T02:22:00.608337+00:00",
-   "headline": "Zhuhai air show: Chinese air force commander Wang Gang says equipment system has become more abundant and complete over past 10 years",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882275,
-   "ts": "2026-12-07T02:15:10+00:00",
-   "ingested": "2026-12-07T02:17:00.624048+00:00",
-   "headline": "S. Korea central bank says sells 91-day monetary stabilization bonds at 3.280% yield",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882274,
-   "ts": "2026-12-07T02:03:25+00:00",
-   "ingested": "2026-12-07T02:03:40.619015+00:00",
-   "headline": "Nvidia shares dip as May 23 US stock trading begins",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882203,
-   "ts": "2026-12-07T01:30:12+00:00",
-   "ingested": "2026-12-07T01:32:00.604108+00:00",
-   "headline": "China cbank injects 340.5 bln yuan via overnight reverse repos at 1.25%: statement",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882202,
-   "ts": "2026-12-07T01:21:25+00:00",
-   "ingested": "2026-12-07T01:27:00.672461+00:00",
-   "headline": "China central bank injects 304.5 billion yuan via overnight reverse repos at 1.25%: statement",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882187,
-   "ts": "2026-12-07T01:01:52+00:00",
-   "ingested": "2026-12-07T01:02:54.286418+00:00",
-   "headline": "LG Energy Solution to suspend all of its plants in South Korea and globally; suspension due to cyberattacks on December 6",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882186,
-   "ts": "2026-12-07T01:01:44+00:00",
-   "ingested": "2026-12-07T01:02:54.286431+00:00",
-   "headline": "LG Energy Solution to suspend all of its plants in South Korea and globally",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882185,
-   "ts": "2026-12-07T01:01:28+00:00",
-   "ingested": "2026-12-07T01:02:54.286441+00:00",
-   "headline": "Taiwan overnight interbank rate starts at 0.805% vs 0.805% in previous session",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882168,
-   "ts": "2026-12-07T00:23:40+00:00",
-   "ingested": "2026-12-07T00:25:24.240715+00:00",
-   "headline": "China PBOC likely to fix yuan midpoint at 6.6663 per dollar: estimate",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882159,
-   "ts": "2026-12-06T23:50:17+00:00",
-   "ingested": "2026-12-06T23:52:04.167889+00:00",
-   "headline": "US rejects Japan's requests to increase domestic production of Patriot missiles",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882158,
-   "ts": "2026-12-06T23:50:04+00:00",
-   "ingested": "2026-12-06T23:50:24.173055+00:00",
-   "headline": "Japan foreign reserves $1.168 trillion at end-November from $1.179 trillion at end-October: MOF",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882140,
-   "ts": "2026-12-06T22:59:18+00:00",
-   "ingested": "2026-12-06T23:00:24.149514+00:00",
-   "headline": "Venezuela deputy finance minister estimates inflation will reach about 80% by end of 2027",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882134,
-   "ts": "2026-12-06T22:35:30+00:00",
-   "ingested": "2026-12-06T22:37:04.201272+00:00",
-   "headline": "Foresta Group announces torrefied wood pellet production plant at Apple Tree Creek, Queensland",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882123,
-   "ts": "2026-12-06T22:07:20+00:00",
-   "ingested": "2026-12-06T22:08:44.143924+00:00",
-   "headline": "Tanboer Group: number of shares offered under global offering 55.8 million H shares",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882119,
-   "ts": "2026-12-06T21:41:35+00:00",
-   "ingested": "2026-12-06T21:42:04.145739+00:00",
-   "headline": "U.S. forces rescue F-16 pilot off Oman coast after friendly fire near Strait of Hormuz: Fox News",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882106,
-   "ts": "2026-12-06T21:06:55+00:00",
-   "ingested": "2026-12-06T21:08:44.130752+00:00",
-   "headline": "Saudi-led coalition: Houthis attack power plant on Farasan Island; no casualties reported",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882104,
-   "ts": "2026-12-06T20:59:41+00:00",
-   "ingested": "2026-12-06T21:00:24.195226+00:00",
-   "headline": "Canada's Prime Minister Carney likely to join Indian PM Modi's rally in Toronto on December 11, sources say",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882095,
-   "ts": "2026-12-06T20:32:01+00:00",
-   "ingested": "2026-12-06T20:33:44.139802+00:00",
-   "headline": "Centcom: full inquiry underway into incident; pilot in good condition",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882094,
-   "ts": "2026-12-06T20:31:45+00:00",
-   "ingested": "2026-12-06T20:32:04.119404+00:00",
-   "headline": "Centcom: incident happened in a volatile environment following multiple IRGC drone and missile threats against commercial ships and US forces",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882093,
-   "ts": "2026-12-06T20:31:22+00:00",
-   "ingested": "2026-12-06T20:32:04.119418+00:00",
-   "headline": "Centcom: U.S. air force F-16 pilot performed emergency ejection on Dec. 4 after wrong targeting by another U.S. aircraft",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882092,
-   "ts": "2026-12-06T20:21:03+00:00",
-   "ingested": "2026-12-06T20:22:04.154170+00:00",
-   "headline": "Clashes in Somalia's southern city Baidoa early Sunday leave more than 30 dead",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882079,
-   "ts": "2026-12-06T20:15:02+00:00",
-   "ingested": "2026-12-06T20:15:24.113547+00:00",
-   "headline": "US Southern Command: strike on vessel along narco-trafficking routes in Caribbean kills two on Dec 5",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882074,
-   "ts": "2026-12-06T19:54:13+00:00",
-   "ingested": "2026-12-06T19:55:24.140379+00:00",
-   "headline": "US military aircraft disable Angola-flagged M/T Fogas with precision munitions after warning civilian crew: CENTCOM",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882073,
-   "ts": "2026-12-06T19:53:53+00:00",
-   "ingested": "2026-12-06T19:55:24.140391+00:00",
-   "headline": "Ship's crew repeatedly ignored orders from U.S. forces while attempting to breach naval blockade against Iran: Centcom",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882072,
-   "ts": "2026-12-06T19:53:33+00:00",
-   "ingested": "2026-12-06T19:53:44.115004+00:00",
-   "headline": "US military disables commercial tanker in Gulf of Oman, Dec. 6: Centcom",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882064,
-   "ts": "2026-12-06T19:13:20+00:00",
-   "ingested": "2026-12-06T19:28:34.189998+00:00",
-   "headline": "Israel's Eisenkot: formed new government, poised to oust Netanyahu",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882063,
-   "ts": "2026-12-06T19:09:27+00:00",
-   "ingested": "2026-12-06T19:28:34.190017+00:00",
-   "headline": "Iran\u2019s Araqchi through translator in interview with Qatar broadcaster Al Araby: Tehran will not quit negotiation table",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882062,
-   "ts": "2026-12-06T19:04:39+00:00",
-   "ingested": "2026-12-06T19:28:34.190030+00:00",
-   "headline": "Iran\u2019s foreign minister Araqchi through translator in interview with Qatar broadcaster Al Araby: Ball is in Washington's court to reopen Strait of Hormuz",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882061,
-   "ts": "2026-12-06T19:00:05+00:00",
-   "ingested": "2026-12-06T19:28:34.190039+00:00",
-   "headline": "EU foreign policy chief Kallas: US Ukraine envoy Kushner has embraced all Russian narratives",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882060,
-   "ts": "2026-12-06T19:00:05+00:00",
-   "ingested": "2026-12-06T19:28:34.190047+00:00",
-   "headline": "EU's Kallas: painful to witness Trump greeting Putin as his ally",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882059,
-   "ts": "2026-12-06T19:00:02+00:00",
-   "ingested": "2026-12-06T19:28:34.190055+00:00",
-   "headline": "EU's Kallas: We want US to recognize we are its allies",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882037,
-   "ts": "2026-12-06T17:43:47+00:00",
-   "ingested": "2026-12-06T19:28:34.190066+00:00",
-   "headline": "Gambia's Barrow wins re-election, securing third presidential term: provisional results",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882036,
-   "ts": "2026-12-06T17:43:20+00:00",
-   "ingested": "2026-12-06T19:28:34.190075+00:00",
-   "headline": "Venezuelan state oil company PDVSA restarts distillation unit at Amuay refinery after brief halt due to fire \u2013 sources, documents",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882008,
-   "ts": "2026-12-06T16:25:58+00:00",
-   "ingested": "2026-12-06T16:26:44.020588+00:00",
-   "headline": "Yemen's Houthis take responsibility for strike on Riyadh's Faisaliah Tower",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882000,
-   "ts": "2026-12-06T15:56:23+00:00",
-   "ingested": "2026-12-06T15:56:44.006059+00:00",
-   "headline": "Todd Blanche: Nvidia, Up to This Point Today, Is \u2018a Phenomenal American Company Complying With Our Laws\u2019",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881999,
-   "ts": "2026-12-06T15:53:45+00:00",
-   "ingested": "2026-12-06T15:55:04.006424+00:00",
-   "headline": "US attorney general Todd Blanche on Nvidia: not aware of Jensen Huang or any Nvidia official being offered pardon",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881995,
-   "ts": "2026-12-06T15:44:35+00:00",
-   "ingested": "2026-12-06T15:45:04.019497+00:00",
-   "headline": "Saudi-led coalition: Riyadh tower hit, initial reports indicate no injuries",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881994,
-   "ts": "2026-12-06T15:41:47+00:00",
-   "ingested": "2026-12-06T15:43:24.018585+00:00",
-   "headline": "Senator Mark Warner on Nvidia: Jensen Huang unaware of chip leakage or China shipment is 'completely not credible'",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881992,
-   "ts": "2026-12-06T15:18:57+00:00",
-   "ingested": "2026-12-06T15:20:04.004418+00:00",
-   "headline": "Ukraine's Zelenskiy: arrives in Britain for talks with officials, Crimean Platform meeting",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881985,
-   "ts": "2026-12-06T15:04:23+00:00",
-   "ingested": "2026-12-06T15:05:04.009347+00:00",
-   "headline": "Riyadh's Faisaliah Tower hit by drone: source witness",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881974,
-   "ts": "2026-12-06T14:20:29+00:00",
-   "ingested": "2026-12-06T14:21:43.985362+00:00",
-   "headline": "Blanche on Nvidia: Nvidia is a responsible corporate citizen, cooperating with us in various cases - ABC",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881973,
-   "ts": "2026-12-06T14:17:51+00:00",
-   "ingested": "2026-12-06T14:18:23.990270+00:00",
-   "headline": "US Attorney General Blanch\u00e9: investigations underway into Nvidia due to its identity and associated companies - ABC",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881968,
-   "ts": "2026-12-06T14:14:33+00:00",
-   "ingested": "2026-12-06T14:15:03.983661+00:00",
-   "headline": "IMF: Pending approval, Ukraine to get about $1.6 billion, total payouts reaching $3.9 billion",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881967,
-   "ts": "2026-12-06T14:14:02+00:00",
-   "ingested": "2026-12-06T14:15:03.983677+00:00",
-   "headline": "IMF: staff and Ukrainian authorities reach staff-level agreement on second and third reviews of Ukraine's $8.1 billion EFF",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881966,
-   "ts": "2026-12-06T14:13:09+00:00",
-   "ingested": "2026-12-06T14:13:23.986103+00:00",
-   "headline": "IMF: staff reach staff-level agreement on second and third reviews under Ukraine's extended fund facility arrangement",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881962,
-   "ts": "2026-12-06T14:01:02+00:00",
-   "ingested": "2026-12-06T14:01:43.980317+00:00",
-   "headline": "Qatar PM: a stronger region does not replace partnership with the US",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881940,
-   "ts": "2026-12-06T12:25:35+00:00",
-   "ingested": "2026-12-06T12:26:43.944331+00:00",
-   "headline": "France, Estonia, Lithuania, Latvia urge Russia for unconditional, immediate ceasefire to begin peace talks on Ukraine: joint statement",
    "channel": "rss",
    "source": "financialjuice"
   }
