@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-08T15:05:46.231482+00:00",
+ "updated": "2026-12-08T15:07:56.273527+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9885076,
+   "ts": "2026-12-08T15:06:33+00:00",
+   "ingested": "2026-12-08T15:07:56.273161+00:00",
+   "headline": "Goldman CFO Coleman: Risks include energy prices could go up and financial conditions could tighten.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9885075,
    "ts": "2026-12-08T15:05:32+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-05T13:49:54+00:00",
    "ingested": "2026-12-05T13:51:22.321060+00:00",
    "headline": "Doha: Iran's Aragchi says Tehran ready for new war or diplomacy, US can decide",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881518,
-   "ts": "2026-12-05T13:49:32+00:00",
-   "ingested": "2026-12-05T13:51:22.321078+00:00",
-   "headline": "Doha-Iran's foreign minister Araqchi: if US agrees to Iran's conditions, diplomacy can resume",
    "channel": "rss",
    "source": "financialjuice"
   }
