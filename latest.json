@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-08T23:46:41.774019+00:00",
+ "updated": "2026-12-08T23:48:21.757208+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9885709,
+   "ts": "2026-12-08T23:47:59+00:00",
+   "ingested": "2026-12-08T23:48:21.756721+00:00",
+   "headline": "US Senate blocks attempt to halt Trump\u2019s Saudi civilian nuclear deal",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9885679,
    "ts": "2026-12-08T23:26:09+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-07T11:54:31+00:00",
    "ingested": "2026-12-07T11:55:28.080084+00:00",
    "headline": "Poll: SNB to hold policy rate at 0% on December 10, 28 of 29 economists say; 16 of 28 see hold through 2027, rest see hike.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882870,
-   "ts": "2026-12-07T11:54:18+00:00",
-   "ingested": "2026-12-07T11:55:28.080106+00:00",
-   "headline": "Poll: SNB to hold policy rate at 0% on December 10, 28 of 29 economists say.",
    "channel": "rss",
    "source": "financialjuice"
   }
