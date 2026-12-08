@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-08T05:20:29.207379+00:00",
+ "updated": "2026-12-08T05:30:29.239530+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9884342,
+   "ts": "2026-12-08T05:30:03+00:00",
+   "ingested": "2026-12-08T05:30:29.239068+00:00",
+   "headline": "Dutch Nov CPI rises 3.4% y/y after 3.7% in Oct: CBS",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9884341,
+   "ts": "2026-12-08T05:30:00+00:00",
+   "ingested": "2026-12-08T05:30:29.239090+00:00",
+   "headline": "Dutch CPI MoM Actual -1.2% (Forecast -1.1%, Previous 0.7%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9884332,
    "ts": "2026-12-08T05:09:21+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-05T01:07:25+00:00",
    "ingested": "2026-12-05T01:08:03.879312+00:00",
    "headline": "Trump: I would rename Santiago Peak in California to John Wayne Peak",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881031,
-   "ts": "2026-12-05T00:46:01+00:00",
-   "ingested": "2026-12-05T00:46:23.877493+00:00",
-   "headline": "TSMC says its confirmed Arizona investment remains $265 billion",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881021,
-   "ts": "2026-12-05T00:27:55+00:00",
-   "ingested": "2026-12-05T00:29:43.875154+00:00",
-   "headline": "Week Ahead: Central Bank Mania, Bitcoin Tanks, Nvidia Punches Equities in The Gut - FJElite",
    "channel": "rss",
    "source": "financialjuice"
   }
