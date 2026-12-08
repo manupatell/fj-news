@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-08T01:17:49.121312+00:00",
+ "updated": "2026-12-08T01:22:49.133616+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9883941,
+   "ts": "2026-12-08T01:20:59+00:00",
+   "ingested": "2026-12-08T01:22:49.133045+00:00",
+   "headline": "China cbank injects 185.5 billion yuan via overnight reverse repos at 1.25%: statement",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9883930,
    "ts": "2026-12-08T01:16:34+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-04T16:23:01+00:00",
    "ingested": "2026-12-04T16:24:21.518501+00:00",
    "headline": "NFP Market Reactions, Deviations & Sentiment - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880466,
-   "ts": "2026-12-04T16:18:43+00:00",
-   "ingested": "2026-12-04T16:20:21.610019+00:00",
-   "headline": "UK Defence Sec. Streeting: NATO should shoot down Russian missiles over ukraine \u2013 The I Paper",
    "channel": "rss",
    "source": "financialjuice"
   }
