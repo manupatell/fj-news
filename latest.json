@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-08T03:53:49.171144+00:00",
+ "updated": "2026-12-08T03:57:09.161726+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9884173,
+   "ts": "2026-12-08T03:56:28+00:00",
+   "ingested": "2026-12-08T03:57:09.161238+00:00",
+   "headline": "RBI: foreign exchange management regulations for debt instruments (fifth amendment) 2026",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9884167,
    "ts": "2026-12-08T03:33:32+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-04T20:23:35+00:00",
    "ingested": "2026-12-04T20:25:01.634531+00:00",
    "headline": "Friday FX Options Expiries",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880755,
-   "ts": "2026-12-04T20:16:28+00:00",
-   "ingested": "2026-12-04T20:16:41.671793+00:00",
-   "headline": "Qatar's Emir and Trump discussed regional de-escalation, maritime security and Gaza in phone call - Emiri Diwan",
    "channel": "rss",
    "source": "financialjuice"
   }
