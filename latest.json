@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-09T09:11:21.498203+00:00",
+ "updated": "2026-12-09T09:14:41.495166+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9886421,
+   "ts": "2026-12-09T09:13:58+00:00",
+   "ingested": "2026-12-09T09:14:41.494682+00:00",
+   "headline": "RBI: partial allocation of 99.6000% on single bid at 364-day T-bill auction",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9886420,
+   "ts": "2026-12-09T09:13:47+00:00",
+   "ingested": "2026-12-09T09:14:41.494699+00:00",
+   "headline": "RBI announces partial allocation of 40.4333% on single bid in 182-day T-bill auction",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9886419,
+   "ts": "2026-12-09T09:13:40+00:00",
+   "ingested": "2026-12-09T09:14:41.494711+00:00",
+   "headline": "RBI: partial allocation of 48.5357% on 4 bids at 91-day treasury bill auction",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9886401,
    "ts": "2026-12-09T09:00:35+00:00",
@@ -3975,30 +3999,6 @@
    "ts": "2026-12-07T18:45:53+00:00",
    "ingested": "2026-12-07T23:57:49.151985+00:00",
    "headline": "JD Vance on downed F-16: Sometimes there is acceleration of activity there that does increase danger",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883497,
-   "ts": "2026-12-07T18:45:25+00:00",
-   "ingested": "2026-12-07T23:57:49.152000+00:00",
-   "headline": "Vance: We don't feel the risk to troops meets the level where major combat operations are justified",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883486,
-   "ts": "2026-12-07T18:39:30+00:00",
-   "ingested": "2026-12-07T23:57:49.152014+00:00",
-   "headline": "Iran's Foreign Minister Araghchi: Iran and the US now in touch only through mediators",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883485,
-   "ts": "2026-12-07T18:39:22+00:00",
-   "ingested": "2026-12-07T23:57:49.152026+00:00",
-   "headline": "JD Vance: Would encourage Congress to strengthen export controls",
    "channel": "rss",
    "source": "financialjuice"
   }
