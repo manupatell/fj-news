@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-09T22:50:47.129805+00:00",
+ "updated": "2026-12-09T22:54:07.119204+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9887605,
+   "ts": "2026-12-09T22:53:09+00:00",
+   "ingested": "2026-12-09T22:54:07.118747+00:00",
+   "headline": "RBNZ: Kate Le Quesne named acting assistant governor for monetary policy",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887604,
+   "ts": "2026-12-09T22:52:34+00:00",
+   "ingested": "2026-12-09T22:54:07.118765+00:00",
+   "headline": "RBNZ confirms four acting assistant governor appointments",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9887587,
    "ts": "2026-12-09T22:40:00+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-08T02:33:10+00:00",
    "ingested": "2026-12-08T02:35:19.140377+00:00",
    "headline": "China November copper concentrate imports 2.25 mln tonnes, vs 2.17 mln tonnes in October: customs",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884098,
-   "ts": "2026-12-08T02:33:10+00:00",
-   "ingested": "2026-12-08T02:35:19.140393+00:00",
-   "headline": "China November unwrought aluminium and aluminium products exports 609,000 tonnes vs 594,000 tonnes in October: Customs",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884097,
-   "ts": "2026-12-08T02:33:10+00:00",
-   "ingested": "2026-12-08T02:35:19.140408+00:00",
-   "headline": "China November oil product shipments 5.76 mln tonnes vs 5.18 mln tonnes in October: customs",
    "channel": "rss",
    "source": "financialjuice"
   }
