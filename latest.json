@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-09T11:48:01.563141+00:00",
+ "updated": "2026-12-09T11:53:01.541172+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9886593,
+   "ts": "2026-12-09T11:52:09+00:00",
+   "ingested": "2026-12-09T11:53:01.540695+00:00",
+   "headline": "ECB's Nagel: The ECB potentially has to act again in December.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9886592,
+   "ts": "2026-12-09T11:52:01+00:00",
+   "ingested": "2026-12-09T11:53:01.540710+00:00",
+   "headline": "ECB's Nagel: Long-term inflation expectations are strongly anchored",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9886560,
    "ts": "2026-12-09T11:17:18+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-07T20:30:16+00:00",
    "ingested": "2026-12-07T23:57:49.151781+00:00",
    "headline": "Iran's Foreign Minister Araghchi: A fair and equitable plan is on the table, it is time for a decision",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883597,
-   "ts": "2026-12-07T20:30:08+00:00",
-   "ingested": "2026-12-07T23:57:49.151798+00:00",
-   "headline": "Iran's Foreign Minister Araghchi: Iran does not want war, seeks a deal ensuring real peace, but is more prepared than ever to fight back hard",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883593,
-   "ts": "2026-12-07T20:17:43+00:00",
-   "ingested": "2026-12-07T23:57:49.151817+00:00",
-   "headline": "Canada's PM Carney: More steps may be needed to support the domestic auto industry",
    "channel": "rss",
    "source": "financialjuice"
   }
