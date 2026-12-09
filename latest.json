@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-09T22:10:07.113513+00:00",
+ "updated": "2026-12-09T22:11:47.106604+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9887553,
+   "ts": "2026-12-09T22:11:29+00:00",
+   "ingested": "2026-12-09T22:11:47.106146+00:00",
+   "headline": "Nvidia plans to strengthen executive officers and senior management training on code of conduct and conflict of interest policy",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9887551,
    "ts": "2026-12-09T22:08:31+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-08T02:33:10+00:00",
    "ingested": "2026-12-08T02:35:19.140471+00:00",
    "headline": "China November natural gas imports 10.98 mln tonnes vs 10.01 mln tonnes in October: customs",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884092,
-   "ts": "2026-12-08T02:33:07+00:00",
-   "ingested": "2026-12-08T02:35:19.140485+00:00",
-   "headline": "China november trade surplus with United States $33.0 billion, customs data show",
    "channel": "rss",
    "source": "financialjuice"
   }
