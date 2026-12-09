@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-09T02:27:10.728198+00:00",
+ "updated": "2026-12-09T02:28:50.702109+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9885986,
+   "ts": "2026-12-09T02:28:05+00:00",
+   "ingested": "2026-12-09T02:28:50.701601+00:00",
+   "headline": "RBNZ's Conway: Not aiming to suppress demand in economy",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885985,
+   "ts": "2026-12-09T02:27:31+00:00",
+   "ingested": "2026-12-09T02:28:50.701617+00:00",
+   "headline": "RBNZ's Conway: not starting an aggressive rate hike cycle, a measured rise",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9885984,
    "ts": "2026-12-09T02:26:45+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-07T14:55:21+00:00",
    "ingested": "2026-12-07T14:57:08.141521+00:00",
    "headline": "ECB President nominee De Cos: Fiscal dominance is not an option in Europe",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883137,
-   "ts": "2026-12-07T14:51:48+00:00",
-   "ingested": "2026-12-07T14:52:08.144961+00:00",
-   "headline": "ECB President nominee De Cos: Indirect, second round effects muted, but will depend on persistence.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883136,
-   "ts": "2026-12-07T14:51:31+00:00",
-   "ingested": "2026-12-07T14:52:08.144982+00:00",
-   "headline": "ECB President nominee De Cos: Must monitor inflation situation very closely.",
    "channel": "rss",
    "source": "financialjuice"
   }
