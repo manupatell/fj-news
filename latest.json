@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-09T12:01:21.549017+00:00",
+ "updated": "2026-12-09T12:06:21.552923+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9886595,
+   "ts": "2026-12-09T12:00:47+00:00",
+   "ingested": "2026-12-09T12:06:21.552378+00:00",
+   "headline": "US MBA 30-Yr Mortgage Rate Actual 7.35% (Forecast -, Previous 7.28%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9886594,
    "ts": "2026-12-09T12:00:00+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-07T20:56:10+00:00",
    "ingested": "2026-12-07T23:57:49.151749+00:00",
    "headline": "Nvidia's Teter December 2nd house interview transcript is released $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883621,
-   "ts": "2026-12-07T20:49:18+00:00",
-   "ingested": "2026-12-07T23:57:49.151766+00:00",
-   "headline": "US Senate Minority Leader Schumer: Democrats to write a new tax code",
    "channel": "rss",
    "source": "financialjuice"
   }
