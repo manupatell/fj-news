@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-09T02:32:10.713213+00:00",
+ "updated": "2026-12-09T02:35:30.741897+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9885989,
+   "ts": "2026-12-09T02:33:55+00:00",
+   "ingested": "2026-12-09T02:35:30.741420+00:00",
+   "headline": "RBNZ's Conway: Don\u2019t anticipate hikes at each meeting",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9885988,
    "ts": "2026-12-09T02:31:14+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-07T14:58:10+00:00",
    "ingested": "2026-12-07T14:58:48.151295+00:00",
    "headline": "Russia's Shoigu arrives in Beijing Dec 7th night - Chinese state media",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883140,
-   "ts": "2026-12-07T14:57:19+00:00",
-   "ingested": "2026-12-07T14:58:48.151340+00:00",
-   "headline": "China and Russia to hold strategic negotiation in Beijing.",
    "channel": "rss",
    "source": "financialjuice"
   }
