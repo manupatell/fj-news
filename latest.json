@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-09T07:06:21.456346+00:00",
+ "updated": "2026-12-09T07:09:41.459411+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9886288,
+   "ts": "2026-12-09T07:09:08+00:00",
+   "ingested": "2026-12-09T07:09:41.458930+00:00",
+   "headline": "China: Hopeful the EU will refrain from more restrictions on trade",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9886268,
    "ts": "2026-12-09T07:00:50+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-07T18:27:27+00:00",
    "ingested": "2026-12-07T23:57:49.152054+00:00",
    "headline": "Iran foreign minister Araghchi: Possible to reach peaceful settlement on nuclear issue - Tucker Carlson Interview",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883466,
-   "ts": "2026-12-07T18:26:47+00:00",
-   "ingested": "2026-12-07T23:57:49.152068+00:00",
-   "headline": "ECB's De Cos backed by EU Economic Committee to become ECB president",
    "channel": "rss",
    "source": "financialjuice"
   }
