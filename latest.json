@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-09T01:34:30.683185+00:00",
+ "updated": "2026-12-09T01:35:30.686479+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9885850,
+   "ts": "2026-12-09T01:35:05+00:00",
+   "ingested": "2026-12-09T01:35:30.685974+00:00",
+   "headline": "Japan chief cabinet secretary Kihara: expect BoJ to implement suitable monetary policy to sustainably, stably achieve 2% inflation target, collaborating closely with government",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885849,
+   "ts": "2026-12-09T01:34:56+00:00",
+   "ingested": "2026-12-09T01:35:30.685991+00:00",
+   "headline": "Japan chief cabinet secretary Kihara: BoJ monetary policy not aimed at forex market",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885848,
+   "ts": "2026-12-09T01:34:22+00:00",
+   "ingested": "2026-12-09T01:35:30.686002+00:00",
+   "headline": "Japan chief cabinet secretary Kihara: closely monitoring forex moves with heightened urgency",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9885847,
    "ts": "2026-12-09T01:34:09+00:00",
@@ -3975,30 +3999,6 @@
    "ts": "2026-12-07T14:06:47+00:00",
    "ingested": "2026-12-07T14:07:08.149385+00:00",
    "headline": "US Sentiment: SpaceX & Tesla Merger Falls Through - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883076,
-   "ts": "2026-12-07T14:06:21+00:00",
-   "ingested": "2026-12-07T14:07:08.149407+00:00",
-   "headline": "ECB President nominee De Cos: if we use forward guidance again, must have conditions",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883075,
-   "ts": "2026-12-07T14:05:30+00:00",
-   "ingested": "2026-12-07T14:07:08.149424+00:00",
-   "headline": "ECB President nominee De Cos: Forward guidance can be a useful tool, must be state dependent",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883074,
-   "ts": "2026-12-07T14:05:13+00:00",
-   "ingested": "2026-12-07T14:05:28.131105+00:00",
-   "headline": "ECB President nominee De Cos: In the short run AI is pushing demand more than supply via exports, investment and even consumption",
    "channel": "rss",
    "source": "financialjuice"
   }
