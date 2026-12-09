@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-09T06:58:01.462330+00:00",
+ "updated": "2026-12-09T06:59:41.453671+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9886265,
+   "ts": "2026-12-09T06:59:07+00:00",
+   "ingested": "2026-12-09T06:59:41.453215+00:00",
+   "headline": "France Fin. Min. Lescure: Budget deficit in 2026 likely at 5.4% of GDP",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9886264,
+   "ts": "2026-12-09T06:58:21+00:00",
+   "ingested": "2026-12-09T06:59:41.453235+00:00",
+   "headline": "French Finance Minister Lescure: Given slower growth, the government needs \u20ac3 billion-\u20ac4 billion more",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9886263,
    "ts": "2026-12-09T06:57:43+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-07T16:04:12+00:00",
    "ingested": "2026-12-07T16:04:48.196765+00:00",
    "headline": "NATO's Rutte: NATO's posture is not under consideration in Ukraine peace talks",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883233,
-   "ts": "2026-12-07T16:01:47+00:00",
-   "ingested": "2026-12-07T16:03:08.260681+00:00",
-   "headline": "NY Fed: November expectation of future job loss highest since March 2025",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883231,
-   "ts": "2026-12-07T16:01:36+00:00",
-   "ingested": "2026-12-07T16:03:08.260702+00:00",
-   "headline": "NY Fed: November survey finds mixed views on current, future financial situations.",
    "channel": "rss",
    "source": "financialjuice"
   }
