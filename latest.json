@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-09T11:08:01.533205+00:00",
+ "updated": "2026-12-09T11:18:01.529935+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9886560,
+   "ts": "2026-12-09T11:17:18+00:00",
+   "ingested": "2026-12-09T11:18:01.529489+00:00",
+   "headline": "ECB's Nagel: ECB may need another rate hike -Wirtschaftswoche reports",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9886529,
    "ts": "2026-12-09T10:37:34+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-07T20:17:43+00:00",
    "ingested": "2026-12-07T23:57:49.151817+00:00",
    "headline": "Canada's PM Carney: More steps may be needed to support the domestic auto industry",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883583,
-   "ts": "2026-12-07T20:14:02+00:00",
-   "ingested": "2026-12-07T23:57:49.151830+00:00",
-   "headline": "Putin allows ING Bank to sell stake in Russian unit",
    "channel": "rss",
    "source": "financialjuice"
   }
