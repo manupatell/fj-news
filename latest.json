@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-09T00:43:21.828732+00:00",
+ "updated": "2026-12-09T00:45:01.786158+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9885750,
+   "ts": "2026-12-09T00:43:13+00:00",
+   "ingested": "2026-12-09T00:45:01.785674+00:00",
+   "headline": "IMF: board approves $203 million under new extended credit facility for Niger",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9885730,
    "ts": "2026-12-09T00:22:32+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-07T13:01:40+00:00",
    "ingested": "2026-12-07T13:02:08.150082+00:00",
    "headline": "Strategy buys 500 bitcoin for an avg. purchase price $48,270, aggregate purchase price $24.1m, Nov. 30 to Dec. 6",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882914,
-   "ts": "2026-12-07T12:30:03+00:00",
-   "ingested": "2026-12-07T12:30:28.089970+00:00",
-   "headline": "SpaceX discontinues evaluation of potential combination with Tesla - SEC Filing.",
    "channel": "rss",
    "source": "financialjuice"
   }
