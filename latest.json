@@ -1,7 +1,63 @@
 {
- "updated": "2026-12-09T23:40:47.161016+00:00",
+ "updated": "2026-12-09T23:50:47.195916+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9887678,
+   "ts": "2026-12-09T23:50:34+00:00",
+   "ingested": "2026-12-09T23:50:47.195349+00:00",
+   "headline": "nscale halts building of major data center for Anthropic",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887677,
+   "ts": "2026-12-09T23:50:06+00:00",
+   "ingested": "2026-12-09T23:50:47.195365+00:00",
+   "headline": "Japan Nov. domestic corporate goods price index rises 7.7% yr/yr: BOJ (Poll: 7.2%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887676,
+   "ts": "2026-12-09T23:50:06+00:00",
+   "ingested": "2026-12-09T23:50:47.195377+00:00",
+   "headline": "Japan Nov domestic corporate goods price inflation rises 0.6% m/m: BoJ (Poll: +0.4%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887674,
+   "ts": "2026-12-09T23:50:02+00:00",
+   "ingested": "2026-12-09T23:50:47.195388+00:00",
+   "headline": "Japanese PPI MoM Actual 0.6% (Forecast 0.4%, Previous 0.7%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887673,
+   "ts": "2026-12-09T23:50:02+00:00",
+   "ingested": "2026-12-09T23:50:47.195398+00:00",
+   "headline": "Japanese PPI YoY Actual 7.7% (Forecast 7.1%, Previous 7.1%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887671,
+   "ts": "2026-12-09T23:50:01+00:00",
+   "ingested": "2026-12-09T23:50:47.195407+00:00",
+   "headline": "Japanese Business Survey Index Actual 7.5% (Forecast -, Previous 7.6%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887670,
+   "ts": "2026-12-09T23:49:33+00:00",
+   "ingested": "2026-12-09T23:50:47.195418+00:00",
+   "headline": "US Senate fails to pass government funding measure, hampering Republican hopes for year-end megabill",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9887630,
    "ts": "2026-12-09T23:30:29+00:00",
@@ -3943,62 +3999,6 @@
    "ts": "2026-12-08T03:30:10+00:00",
    "ingested": "2026-12-08T03:30:29.198698+00:00",
    "headline": "Reserve Bank of Australia sets cash rate at 4.85%",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884135,
-   "ts": "2026-12-08T03:30:08+00:00",
-   "ingested": "2026-12-08T03:30:29.198721+00:00",
-   "headline": "Reserve Bank of Australia at its meeting today: board opts to keep cash rate target steady at 4.85%",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884134,
-   "ts": "2026-12-08T03:30:04+00:00",
-   "ingested": "2026-12-08T03:30:29.198738+00:00",
-   "headline": "RBA Cash Rate Actual 4.85% (Forecast 4.85%, Previous 4.85%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884106,
-   "ts": "2026-12-08T02:38:16+00:00",
-   "ingested": "2026-12-08T02:38:49.137413+00:00",
-   "headline": "China's November crude oil imports reach highest daily rate since February, source records show",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884104,
-   "ts": "2026-12-08T02:33:10+00:00",
-   "ingested": "2026-12-08T02:35:19.140288+00:00",
-   "headline": "China Jan-Nov rare earth shipments 53,226.6 tonnes vs 58,193.0 tonnes year earlier: customs",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884103,
-   "ts": "2026-12-08T02:33:10+00:00",
-   "ingested": "2026-12-08T02:35:19.140311+00:00",
-   "headline": "China jan-nov oil product exports 52.35 million tonnes vs 52.65 million tonnes year earlier: customs",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884102,
-   "ts": "2026-12-08T02:33:10+00:00",
-   "ingested": "2026-12-08T02:35:19.140329+00:00",
-   "headline": "China Jan-Nov unwrought aluminium and aluminium products exports 6,524,000 tonnes vs 5,590,000 tonnes year earlier: customs",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884101,
-   "ts": "2026-12-08T02:33:10+00:00",
-   "ingested": "2026-12-08T02:35:19.140346+00:00",
-   "headline": "China November unwrought copper and copper products imports 503,000 tonnes, up from 453,000 tonnes in October: customs",
    "channel": "rss",
    "source": "financialjuice"
   }
