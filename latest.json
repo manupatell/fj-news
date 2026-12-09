@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-09T09:24:41.514522+00:00",
+ "updated": "2026-12-09T09:33:01.522755+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9886457,
+   "ts": "2026-12-09T09:32:43+00:00",
+   "ingested": "2026-12-09T09:33:01.522282+00:00",
+   "headline": "Europe Sentiment: FOMC Looms, Renewed Iran Sanctions - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9886421,
    "ts": "2026-12-09T09:13:58+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-07T18:46:07+00:00",
    "ingested": "2026-12-07T23:57:49.151970+00:00",
    "headline": "JD Vance on Iran: Not in stage of major combat operations",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883498,
-   "ts": "2026-12-07T18:45:53+00:00",
-   "ingested": "2026-12-07T23:57:49.151985+00:00",
-   "headline": "JD Vance on downed F-16: Sometimes there is acceleration of activity there that does increase danger",
    "channel": "rss",
    "source": "financialjuice"
   }
