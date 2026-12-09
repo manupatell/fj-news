@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-09T09:33:01.522755+00:00",
+ "updated": "2026-12-09T09:41:21.502755+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9886458,
+   "ts": "2026-12-09T09:40:24+00:00",
+   "ingested": "2026-12-09T09:41:21.502290+00:00",
+   "headline": "Goldman Sachs: The RBA - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9886457,
    "ts": "2026-12-09T09:32:43+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-07T19:01:47+00:00",
    "ingested": "2026-12-07T23:57:49.151956+00:00",
    "headline": "Iran's Foreign Minister Araghchi: Iran ready for IAEA steps if US nuclear talks resume",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883499,
-   "ts": "2026-12-07T18:46:07+00:00",
-   "ingested": "2026-12-07T23:57:49.151970+00:00",
-   "headline": "JD Vance on Iran: Not in stage of major combat operations",
    "channel": "rss",
    "source": "financialjuice"
   }
