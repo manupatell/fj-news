@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-09T01:35:30.686479+00:00",
+ "updated": "2026-12-09T01:37:10.741138+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9885851,
+   "ts": "2026-12-09T01:36:43+00:00",
+   "ingested": "2026-12-09T01:37:10.740642+00:00",
+   "headline": "Japan chief cabinet secretary Kihara: will oversee forex market following Japan-US statement",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9885850,
    "ts": "2026-12-09T01:35:05+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-07T14:07:39+00:00",
    "ingested": "2026-12-07T14:08:48.140098+00:00",
    "headline": "ECB President nominee De Cos: We cannot renounce steering the market",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883077,
-   "ts": "2026-12-07T14:06:47+00:00",
-   "ingested": "2026-12-07T14:07:08.149385+00:00",
-   "headline": "US Sentiment: SpaceX & Tesla Merger Falls Through - FJElite",
    "channel": "rss",
    "source": "financialjuice"
   }
