@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-09T23:52:27.161488+00:00",
+ "updated": "2026-12-09T23:57:27.150841+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9887675,
+   "ts": "2026-12-09T23:50:48+00:00",
+   "ingested": "2026-12-09T23:57:27.150365+00:00",
+   "headline": "Foreign Investment Japanese Stocks Actual -260.8B (Forecast -, Previous -468.4B)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887672,
+   "ts": "2026-12-09T23:50:47+00:00",
+   "ingested": "2026-12-09T23:57:27.150381+00:00",
+   "headline": "Japanese Foreign Bond Investment Actual -789.6B (Forecast -, Previous -37.1B)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9887680,
    "ts": "2026-12-09T23:50:42+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-08T03:30:37+00:00",
    "ingested": "2026-12-08T03:32:09.150299+00:00",
    "headline": "RBA: board will keep taking steps needed to bring inflation sustainably back to target",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884144,
-   "ts": "2026-12-08T03:30:35+00:00",
-   "ingested": "2026-12-08T03:32:09.150314+00:00",
-   "headline": "RBA: growth in labor costs stays above levels consistent with inflation target",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884143,
-   "ts": "2026-12-08T03:30:28+00:00",
-   "ingested": "2026-12-08T03:32:09.150330+00:00",
-   "headline": "RBA: monetary policy well placed to respond to developments, board focused on price stability and full employment",
    "channel": "rss",
    "source": "financialjuice"
   }
