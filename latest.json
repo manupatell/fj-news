@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-09T22:33:27.135878+00:00",
+ "updated": "2026-12-09T22:40:07.135363+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9887586,
+   "ts": "2026-12-09T22:38:31+00:00",
+   "ingested": "2026-12-09T22:40:07.134908+00:00",
+   "headline": "Australia communications minister: eSafety commissioner Julie Inman Grant to leave when term ends",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9887555,
    "ts": "2026-12-09T22:12:59+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-08T02:33:10+00:00",
    "ingested": "2026-12-08T02:35:19.140425+00:00",
    "headline": "China jan-nov unwrought copper and copper products imports 4,714,000 tonnes vs 4,883,000 tonnes a year earlier: customs",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884095,
-   "ts": "2026-12-08T02:33:10+00:00",
-   "ingested": "2026-12-08T02:35:19.140440+00:00",
-   "headline": "China jan-nov natural gas imports 109.91 million tonnes vs 113.25 million tonnes year earlier: customs",
    "channel": "rss",
    "source": "financialjuice"
   }
