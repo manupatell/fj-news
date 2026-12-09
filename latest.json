@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-09T01:31:10.697785+00:00",
+ "updated": "2026-12-09T01:32:50.704336+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9885837,
+   "ts": "2026-12-09T01:31:54+00:00",
+   "ingested": "2026-12-09T01:32:50.703833+00:00",
+   "headline": "Saudi civil defence: 13 injured in projectile strike on Riyadh tower",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885823,
+   "ts": "2026-12-09T01:31:00+00:00",
+   "ingested": "2026-12-09T01:32:50.703850+00:00",
+   "headline": "Chinese CPI MoM Actual -0.2% (Forecast -, Previous 0.0%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885820,
+   "ts": "2026-12-09T01:30:54+00:00",
+   "ingested": "2026-12-09T01:32:50.703863+00:00",
+   "headline": "Chinese PPI YoY Actual 5.3% (Forecast 5.2%, Previous 5.7%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9885825,
    "ts": "2026-12-09T01:30:20+00:00",
@@ -3975,30 +3999,6 @@
    "ts": "2026-12-07T14:03:19+00:00",
    "ingested": "2026-12-07T14:03:48.144420+00:00",
    "headline": "ECB President nominee De Cos: AI is making our life more difficult",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883057,
-   "ts": "2026-12-07T14:02:13+00:00",
-   "ingested": "2026-12-07T14:03:48.144440+00:00",
-   "headline": "Meta launches Muse personal AI agent in the EU with free and subscription options $META",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883056,
-   "ts": "2026-12-07T14:02:00+00:00",
-   "ingested": "2026-12-07T14:03:48.144458+00:00",
-   "headline": "ECB President nominee De Cos: Can't compare 2022 shock to current shock",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883051,
-   "ts": "2026-12-07T13:59:52+00:00",
-   "ingested": "2026-12-07T14:00:28.138143+00:00",
-   "headline": "Effective fed funds rate 3.89% Dec. 4th vs 3.89% Dec. 3rd",
    "channel": "rss",
    "source": "financialjuice"
   }
