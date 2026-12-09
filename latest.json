@@ -1,7 +1,799 @@
 {
- "updated": "2026-12-09T12:24:41.548126+00:00",
+ "updated": "2026-12-09T22:08:27.154193+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9887550,
+   "ts": "2026-12-09T22:07:08+00:00",
+   "ingested": "2026-12-09T22:08:27.152483+00:00",
+   "headline": "Nvidia: failed to uphold effective controls over assessment and escalation of reports through speak up hotline",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887549,
+   "ts": "2026-12-09T22:05:37+00:00",
+   "ingested": "2026-12-09T22:08:27.152504+00:00",
+   "headline": "Nvidia: after end of Q3 2027 through Dec. 7, $11 billion of new marketable and non-marketable investments acquired or pledged",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887548,
+   "ts": "2026-12-09T22:03:08+00:00",
+   "ingested": "2026-12-09T22:08:27.152517+00:00",
+   "headline": "Nvidia: Neocloud partners experienced, may still encounter delays in fundraising and data center build-out",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887542,
+   "ts": "2026-12-09T22:01:43+00:00",
+   "ingested": "2026-12-09T22:08:27.152531+00:00",
+   "headline": "Nvidia: agreements with certain investment-grade clients, including prolonged payment schedules, to keep impacting timing of operating cash flows",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887541,
+   "ts": "2026-12-09T22:01:09+00:00",
+   "ingested": "2026-12-09T22:08:27.152543+00:00",
+   "headline": "Nvidia agrees to buy Neocloud capacity from partners if not sold to third-party customers",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887540,
+   "ts": "2026-12-09T22:00:52+00:00",
+   "ingested": "2026-12-09T22:08:27.152553+00:00",
+   "headline": "Brazil cenbank sees CPI at 3.6% in key period through 2Q 2028",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887539,
+   "ts": "2026-12-09T22:00:29+00:00",
+   "ingested": "2026-12-09T22:08:27.152566+00:00",
+   "headline": "Poll: 55% Say BoJ Rate Hikes Impeded if Successors to Hawkish Board Members Takata, Tamura Are Dovish; 58% See Dovish Picks Most Likely",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887532,
+   "ts": "2026-12-09T22:00:18+00:00",
+   "ingested": "2026-12-09T22:08:27.152578+00:00",
+   "headline": "Poll: Bank of Japan set to lift benchmark interest rate to 1.5% this month, say all 70 economists surveyed",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887531,
+   "ts": "2026-12-09T22:00:17+00:00",
+   "ingested": "2026-12-09T22:08:27.152588+00:00",
+   "headline": "Poll: Bank of Japan set to hike rates to 1.75% by end-March 2027, say 72% of economists",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887530,
+   "ts": "2026-12-09T22:00:16+00:00",
+   "ingested": "2026-12-09T22:08:27.152599+00:00",
+   "headline": "Poll: 55% say BoJ's rate increase hindered if one or both new board members are dovish",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887529,
+   "ts": "2026-12-09T22:00:16+00:00",
+   "ingested": "2026-12-09T22:08:27.152610+00:00",
+   "headline": "Poll: Successors of BoJ hawkish board members Takata, Tamura likely to be dovish, say 58% of economists",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887528,
+   "ts": "2026-12-09T22:00:15+00:00",
+   "ingested": "2026-12-09T22:08:27.152621+00:00",
+   "headline": "Poll: Bank of Japan rates to hit 2% by end-2027, median projection shows (vs 1.75% in November poll)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887527,
+   "ts": "2026-12-09T22:00:11+00:00",
+   "ingested": "2026-12-09T22:08:27.152634+00:00",
+   "headline": "Nvidia: Receiving broad information requests from regulators, including China, on GPU sales, supply allocation, foundation models and partnerships $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887526,
+   "ts": "2026-12-09T21:59:35+00:00",
+   "ingested": "2026-12-09T22:08:27.152643+00:00",
+   "headline": "NVIDIA made $2.4 billion in sales from Hopper exports to China $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887525,
+   "ts": "2026-12-09T21:57:41+00:00",
+   "ingested": "2026-12-09T22:08:27.152658+00:00",
+   "headline": "Nvidia: Annual report for FY25 shouldn't be relied upon. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887524,
+   "ts": "2026-12-09T21:54:55+00:00",
+   "ingested": "2026-12-09T22:08:27.152679+00:00",
+   "headline": "Nvidia reviewing workers' US security clearance requirements $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887523,
+   "ts": "2026-12-09T21:52:39+00:00",
+   "ingested": "2026-12-09T22:08:27.152689+00:00",
+   "headline": "US citing Trump: Innovation must enhance cybersecurity",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887522,
+   "ts": "2026-12-09T21:51:29+00:00",
+   "ingested": "2026-12-09T22:08:27.152700+00:00",
+   "headline": "US On AI Task Force: Vance urged industry leaders to better coordinate efforts",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887521,
+   "ts": "2026-12-09T21:50:42+00:00",
+   "ingested": "2026-12-09T22:08:27.152711+00:00",
+   "headline": "Nvidia Board: The White House said that there is no evidence that Huang broke laws. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887520,
+   "ts": "2026-12-09T21:50:19+00:00",
+   "ingested": "2026-12-09T22:08:27.152720+00:00",
+   "headline": "Nvidia warns AI computing neoclouds are seeing financing delays $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887519,
+   "ts": "2026-12-09T21:49:27+00:00",
+   "ingested": "2026-12-09T22:08:27.152732+00:00",
+   "headline": "Nvidia: Our compliance measures and those of our customers and partners may not prevent or detect all instances of diversion or other noncompliance $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887501,
+   "ts": "2026-12-09T21:46:43+00:00",
+   "ingested": "2026-12-09T22:08:27.152742+00:00",
+   "headline": "Nvidia will self-report if it violated export rules - SEC Filing $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887500,
+   "ts": "2026-12-09T21:46:35+00:00",
+   "ingested": "2026-12-09T22:08:27.152753+00:00",
+   "headline": "Nvidia: SEC, DOJ, Commerce probing matters tied to Megaspeed; received grand jury subpoena on Megaspeed in Dec. 2025 $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887499,
+   "ts": "2026-12-09T21:46:10+00:00",
+   "ingested": "2026-12-09T22:08:27.152762+00:00",
+   "headline": "Nvidia: Disclosure controls were not effective $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887494,
+   "ts": "2026-12-09T21:45:48+00:00",
+   "ingested": "2026-12-09T22:08:27.152772+00:00",
+   "headline": "New Zealand Visitor Arrivals Actual 2,810 (Forecast -, Previous 2,290 ,Revision 2,700)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887493,
+   "ts": "2026-12-09T21:45:47+00:00",
+   "ingested": "2026-12-09T22:08:27.152783+00:00",
+   "headline": "New Zealand External Migration & Visitors Actual 9.7% (Forecast -, Previous 9.8%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887492,
+   "ts": "2026-12-09T21:43:19+00:00",
+   "ingested": "2026-12-09T22:08:27.152793+00:00",
+   "headline": "Trump reiterates Iran pickaxe mountain threat.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887491,
+   "ts": "2026-12-09T21:43:15+00:00",
+   "ingested": "2026-12-09T22:08:27.152803+00:00",
+   "headline": "Trump on Iran strikes: Perhaps have another one to do",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887490,
+   "ts": "2026-12-09T21:42:29+00:00",
+   "ingested": "2026-12-09T22:08:27.152815+00:00",
+   "headline": "Nvidia: Colette M. Kress to receive $250,000 cash stipend and $20 mln RSU grant for interim CEO role - SEC filing $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887489,
+   "ts": "2026-12-09T21:41:48+00:00",
+   "ingested": "2026-12-09T22:08:27.152826+00:00",
+   "headline": "Nvidia: Jensen Huang to receive no cash incentives or new equity awards through FY2028 - SEC filing $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887488,
+   "ts": "2026-12-09T21:41:22+00:00",
+   "ingested": "2026-12-09T22:08:27.152838+00:00",
+   "headline": "Nvidia: Jensen Huang reinstated as president and CEO; annual base salary reduced to $1 through FY2028 - SEC filing $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887487,
+   "ts": "2026-12-09T21:41:00+00:00",
+   "ingested": "2026-12-09T22:08:27.152850+00:00",
+   "headline": "Nvidia - Jensen Huang resigned as president and CEO on November 11, 2026, annual base salary reduced to $1 through FY2028 - SEC Filing.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887485,
+   "ts": "2026-12-09T21:39:32+00:00",
+   "ingested": "2026-12-09T22:08:27.152862+00:00",
+   "headline": "US Intel Chief Clayton: The industry and the government should share information about cyber threats - White House Statement.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887482,
+   "ts": "2026-12-09T21:33:12+00:00",
+   "ingested": "2026-12-09T22:08:27.152873+00:00",
+   "headline": "Trump joined white house al task force meeting to discuss cybersecurity, AI on Wednesday - White House Statement",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887479,
+   "ts": "2026-12-09T21:32:42+00:00",
+   "ingested": "2026-12-09T22:08:27.152884+00:00",
+   "headline": "US CPI Prep: Less than a Day Post-Hike, Focus on Core MoM - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887478,
+   "ts": "2026-12-09T21:32:40+00:00",
+   "ingested": "2026-12-09T22:08:27.152892+00:00",
+   "headline": "US November CPI Crib Sheet - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887460,
+   "ts": "2026-12-09T21:30:17+00:00",
+   "ingested": "2026-12-09T22:08:27.152901+00:00",
+   "headline": "House passes bill to ban Chinese cars from US - House clerk",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887458,
+   "ts": "2026-12-09T21:28:50+00:00",
+   "ingested": "2026-12-09T22:08:27.152913+00:00",
+   "headline": "The Tokyo Stock Exchange is considering extending its trading hours to counter the US move towards 23-hour trading - Nikkei",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887457,
+   "ts": "2026-12-09T21:26:43+00:00",
+   "ingested": "2026-12-09T22:08:27.152924+00:00",
+   "headline": "Trump: With one swipe of my pen, ending their dependency on us, they would be elite no longer - Truth Social",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887456,
+   "ts": "2026-12-09T21:26:32+00:00",
+   "ingested": "2026-12-09T22:08:27.152936+00:00",
+   "headline": "Trump: The US should pay lowest interest rate in world because it keeps many countries solvent and even brings them to elite status - Truth Social",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887443,
+   "ts": "2026-12-09T21:16:22+00:00",
+   "ingested": "2026-12-09T22:08:27.152945+00:00",
+   "headline": "$AVGO Broadcom Q4 Earnings & Q1 Guidance",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887404,
+   "ts": "2026-12-09T20:35:04+00:00",
+   "ingested": "2026-12-09T22:08:27.152958+00:00",
+   "headline": "GM CEO Barra wrote letter in support of China car ban bill $GM",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887379,
+   "ts": "2026-12-09T20:09:47+00:00",
+   "ingested": "2026-12-09T22:08:27.152967+00:00",
+   "headline": "Fed Chair Warsh ends news conference",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887378,
+   "ts": "2026-12-09T20:09:32+00:00",
+   "ingested": "2026-12-09T22:08:27.152977+00:00",
+   "headline": "Fed's Chair Warsh: Likely to have a series of public conferences on task forces",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887377,
+   "ts": "2026-12-09T20:09:07+00:00",
+   "ingested": "2026-12-09T22:08:27.152987+00:00",
+   "headline": "Fed's Chair Warsh: at January FOMC one of task forces will report their findings",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887376,
+   "ts": "2026-12-09T20:08:39+00:00",
+   "ingested": "2026-12-09T22:08:27.153000+00:00",
+   "headline": "Fed Chair Warsh: Expects changes in communications in 2027 when asked about holding news conferences next year; changes won't be done without advance notice",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887375,
+   "ts": "2026-12-09T20:07:33+00:00",
+   "ingested": "2026-12-09T22:08:27.153010+00:00",
+   "headline": "Fed's Chair warns: Monetary policy is helping bring inflation down",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887374,
+   "ts": "2026-12-09T20:06:34+00:00",
+   "ingested": "2026-12-09T22:08:27.153021+00:00",
+   "headline": "Fed Chair Warsh: Feel pretty comfortable about the state of the labor market",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887373,
+   "ts": "2026-12-09T20:05:48+00:00",
+   "ingested": "2026-12-09T22:08:27.153030+00:00",
+   "headline": "Fed Chair Warsh: Rising job postings suggest some churn could be coming",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887372,
+   "ts": "2026-12-09T20:05:36+00:00",
+   "ingested": "2026-12-09T22:08:27.153040+00:00",
+   "headline": "OpenAI & Moonshot partner to introduce earlier interventions",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887371,
+   "ts": "2026-12-09T20:05:09+00:00",
+   "ingested": "2026-12-09T22:08:27.153050+00:00",
+   "headline": "Fed Chair Warsh: Jobless claims are the best indicator of the labor market",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887370,
+   "ts": "2026-12-09T20:03:25+00:00",
+   "ingested": "2026-12-09T22:08:27.153059+00:00",
+   "headline": "Fed's Chair Walsh: Impressed by the deliberation at the FOMC table",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887365,
+   "ts": "2026-12-09T20:03:05+00:00",
+   "ingested": "2026-12-09T22:08:27.153069+00:00",
+   "headline": "Fed Chair Warsh: We just had a good family fight",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887360,
+   "ts": "2026-12-09T20:01:18+00:00",
+   "ingested": "2026-12-09T22:08:27.153079+00:00",
+   "headline": "Fed Chair Warsh: See pretty tight conditions for a subset of data centers",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887354,
+   "ts": "2026-12-09T19:59:24+00:00",
+   "ingested": "2026-12-09T22:08:27.153088+00:00",
+   "headline": "Fed Chair Warsh: Housing market is strained",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887353,
+   "ts": "2026-12-09T19:59:03+00:00",
+   "ingested": "2026-12-09T22:08:27.153097+00:00",
+   "headline": "Fed's Chair Warsh: US economic growth is on a very strong trajectory now",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887352,
+   "ts": "2026-12-09T19:58:39+00:00",
+   "ingested": "2026-12-09T22:08:27.153109+00:00",
+   "headline": "Fed Chair Warsh: Inflation doesn't look as good and that's what we're focused on",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887351,
+   "ts": "2026-12-09T19:57:56+00:00",
+   "ingested": "2026-12-09T22:08:27.153119+00:00",
+   "headline": "Fed Chair Warsh: There is a positive supply shock affecting the US economy",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887350,
+   "ts": "2026-12-09T19:57:32+00:00",
+   "ingested": "2026-12-09T22:08:27.153129+00:00",
+   "headline": "Fed Chair Warsh: Productivity has been moving up, expect that trend to continue",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887349,
+   "ts": "2026-12-09T19:56:41+00:00",
+   "ingested": "2026-12-09T22:08:27.153138+00:00",
+   "headline": "Fed Chair Warsh: Inflation is from a mix of shocks and past policy decisions",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887348,
+   "ts": "2026-12-09T19:56:12+00:00",
+   "ingested": "2026-12-09T22:08:27.153148+00:00",
+   "headline": "Fed's Chair Warsh: Don't think inflation has gotten worse since I arrived",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887347,
+   "ts": "2026-12-09T19:51:32+00:00",
+   "ingested": "2026-12-09T22:08:27.153158+00:00",
+   "headline": "Fed Chair Warsh: A lot of confidence in the judgment of BoJ's Ueda",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887346,
+   "ts": "2026-12-09T19:50:48+00:00",
+   "ingested": "2026-12-09T22:08:27.153168+00:00",
+   "headline": "Fed's Chair Warsh: trend going into today showed further action was needed",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887345,
+   "ts": "2026-12-09T19:49:30+00:00",
+   "ingested": "2026-12-09T22:08:27.153177+00:00",
+   "headline": "Fed Chair Warsh: Last six weeks turned out to be pretty information-rich",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887344,
+   "ts": "2026-12-09T19:48:31+00:00",
+   "ingested": "2026-12-09T22:08:27.153188+00:00",
+   "headline": "Fed's Chair Warsh: But look at financial conditions with a much broader measure than the equity markets,",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887343,
+   "ts": "2026-12-09T19:48:10+00:00",
+   "ingested": "2026-12-09T22:08:27.153200+00:00",
+   "headline": "Fed Chair Warsh: Don't want to say that the equity markets are irrelevant; they affect wealth, confidence and consumption",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887338,
+   "ts": "2026-12-09T19:47:01+00:00",
+   "ingested": "2026-12-09T22:08:27.153209+00:00",
+   "headline": "Brent crude futures settle at $89.70/bbl, down $1.05, 1.16%",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887337,
+   "ts": "2026-12-09T19:46:02+00:00",
+   "ingested": "2026-12-09T22:08:27.153219+00:00",
+   "headline": "Fed's Chair Warsh: I personally am happy to engage with the president",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887336,
+   "ts": "2026-12-09T19:45:42+00:00",
+   "ingested": "2026-12-09T22:08:27.153228+00:00",
+   "headline": "Fed's Chair Warsh: I periodically have discussions with the president",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887334,
+   "ts": "2026-12-09T19:44:27+00:00",
+   "ingested": "2026-12-09T22:08:27.153237+00:00",
+   "headline": "Fed Chair Warsh: Haven't over-read signals from recent labor readings",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887333,
+   "ts": "2026-12-09T19:44:17+00:00",
+   "ingested": "2026-12-09T22:08:27.153247+00:00",
+   "headline": "Fed Chair Warsh: Prepared to do what we have to about inflation",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887332,
+   "ts": "2026-12-09T19:44:08+00:00",
+   "ingested": "2026-12-09T22:08:27.153257+00:00",
+   "headline": "US 2-year yield exceeds 5-year for first time since July 2025",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887331,
+   "ts": "2026-12-09T19:43:57+00:00",
+   "ingested": "2026-12-09T22:08:27.153267+00:00",
+   "headline": "Fed's Chair Warsh: Economy strong, labor markets largely in balance",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887330,
+   "ts": "2026-12-09T19:43:33+00:00",
+   "ingested": "2026-12-09T22:08:27.153277+00:00",
+   "headline": "Fed Chair Warsh: Would say it's wrong that the Fed is behind the curve",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887329,
+   "ts": "2026-12-09T19:43:22+00:00",
+   "ingested": "2026-12-09T22:08:27.153289+00:00",
+   "headline": "Fed Chair Warsh: Will consider more changes to improve conduct of monetary policy with results of task forces in new year",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887328,
+   "ts": "2026-12-09T19:43:02+00:00",
+   "ingested": "2026-12-09T22:08:27.153299+00:00",
+   "headline": "Fed Chair Warsh: Will start receiving task-force findings in coming weeks",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887327,
+   "ts": "2026-12-09T19:42:48+00:00",
+   "ingested": "2026-12-09T22:08:27.153311+00:00",
+   "headline": "Fed Chair Warsh: Other central banks are making similar judgments; inflation is a problem not confined to the US, so synchronous tightening is to be expected",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887326,
+   "ts": "2026-12-09T19:42:37+00:00",
+   "ingested": "2026-12-09T22:08:27.153321+00:00",
+   "headline": "Fed Chair Warsh: Today we removed a second dose of accommodation",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887325,
+   "ts": "2026-12-09T19:42:26+00:00",
+   "ingested": "2026-12-09T22:08:27.153332+00:00",
+   "headline": "Fed Chair Warsh: Our aim is to make the period of expansion longer, durable and far reaching",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887324,
+   "ts": "2026-12-09T19:42:14+00:00",
+   "ingested": "2026-12-09T22:08:27.153342+00:00",
+   "headline": "Fed Chair Warsh: Trends going into today's meeting showed further action was needed",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887323,
+   "ts": "2026-12-09T19:42:02+00:00",
+   "ingested": "2026-12-09T22:08:27.153353+00:00",
+   "headline": "Fed Chair Warsh: Have to be confident that underlying inflation is moving to objective clearly, and at sufficient speed",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887322,
+   "ts": "2026-12-09T19:41:51+00:00",
+   "ingested": "2026-12-09T22:08:27.153363+00:00",
+   "headline": "Fed's Chair Warsh: The fed must be serious, steady, deliberative, decisive",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887321,
+   "ts": "2026-12-09T19:41:30+00:00",
+   "ingested": "2026-12-09T22:08:27.153371+00:00",
+   "headline": "Fed's Chair Warsh: No escaping uncertainties",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887320,
+   "ts": "2026-12-09T19:40:55+00:00",
+   "ingested": "2026-12-09T22:08:27.153382+00:00",
+   "headline": "Fed Chair Warsh: Forward-looking market-based measures of inflation have moved in the right direction",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887319,
+   "ts": "2026-12-09T19:40:42+00:00",
+   "ingested": "2026-12-09T22:08:27.153392+00:00",
+   "headline": "Fed's Chair Warsh: Hard-pressed to characterize overall financial conditions as tight",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887318,
+   "ts": "2026-12-09T19:40:00+00:00",
+   "ingested": "2026-12-09T22:08:27.153402+00:00",
+   "headline": "Fed Chair Warsh: Dollar's appreciation since September rate hike has put downward pressure on inflation",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887317,
+   "ts": "2026-12-09T19:39:13+00:00",
+   "ingested": "2026-12-09T22:08:27.153415+00:00",
+   "headline": "Fed Chair Warsh: Financial conditions have clearly tightened since September for some businesses, households; lowest-rated corporate bond spreads have increased",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887316,
+   "ts": "2026-12-09T19:38:41+00:00",
+   "ingested": "2026-12-09T22:08:27.153425+00:00",
+   "headline": "Fed's Chair Warsh: Should also case higher risk premiums, stricter bank lending standards",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887315,
+   "ts": "2026-12-09T19:37:58+00:00",
+   "ingested": "2026-12-09T22:08:27.153434+00:00",
+   "headline": "Fed Chair Warsh: Tighter monetary policy should temper investor risk-taking",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887314,
+   "ts": "2026-12-09T19:37:39+00:00",
+   "ingested": "2026-12-09T22:08:27.153446+00:00",
+   "headline": "Fed's Chair Warsh: Economy has some supply and demand imbalances, which have affected trends in consumer prices",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887313,
+   "ts": "2026-12-09T19:37:26+00:00",
+   "ingested": "2026-12-09T22:08:27.153456+00:00",
+   "headline": "Fed's Chair Warsh: six-month PCE measure has shown a bit of improvement",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887312,
+   "ts": "2026-12-09T19:37:06+00:00",
+   "ingested": "2026-12-09T22:08:27.153466+00:00",
+   "headline": "Fed's Chair Warsh: 52% of PCE components showed price increases above 3%",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887311,
+   "ts": "2026-12-09T19:36:37+00:00",
+   "ingested": "2026-12-09T22:08:27.153476+00:00",
+   "headline": "Fed's Chair Warsh: we at Fed are working to do something about inflation",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887310,
+   "ts": "2026-12-09T19:36:02+00:00",
+   "ingested": "2026-12-09T22:08:27.153485+00:00",
+   "headline": "Fed's Chair Warsh: Inflation too high",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887309,
+   "ts": "2026-12-09T19:35:52+00:00",
+   "ingested": "2026-12-09T22:08:27.153495+00:00",
+   "headline": "Fed's Chair Warsh: Payroll gains consistent with modest labor force growth",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887308,
+   "ts": "2026-12-09T19:35:36+00:00",
+   "ingested": "2026-12-09T22:08:27.153505+00:00",
+   "headline": "Fed's Chair Warsh: Friday's report shows jobless rate is a testament to economic strength",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887307,
+   "ts": "2026-12-09T19:35:26+00:00",
+   "ingested": "2026-12-09T22:08:27.153515+00:00",
+   "headline": "Fed's Chair Warsh: We're observing a labor market close to full employment",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887306,
+   "ts": "2026-12-09T19:35:11+00:00",
+   "ingested": "2026-12-09T22:08:27.153528+00:00",
+   "headline": "Fed's Chair Warsh: Fed is alert to super intelligence risks, actively engaged in preparedness and resiliency on AI, working with government counterparts to defend against bad actors",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887305,
+   "ts": "2026-12-09T19:34:50+00:00",
+   "ingested": "2026-12-09T22:08:27.153538+00:00",
+   "headline": "Fed's Chair Warsh: Advances in super intelligence having a significant effect",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9886634,
    "ts": "2026-12-09T12:17:44+00:00",
@@ -3207,798 +3999,6 @@
    "ts": "2026-12-08T02:32:06+00:00",
    "ingested": "2026-12-08T02:32:49.148285+00:00",
    "headline": "ary punts been oepeerenne: eee tee mete e eres emt eterna",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884075,
-   "ts": "2026-12-08T02:32:06+00:00",
-   "ingested": "2026-12-08T02:32:49.148306+00:00",
-   "headline": "China November trade surplus 791.03 billion yuan",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884074,
-   "ts": "2026-12-08T02:31:51+00:00",
-   "ingested": "2026-12-08T02:32:49.148322+00:00",
-   "headline": "China November yuan-denominated imports jump 34.3% year-on-year",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884073,
-   "ts": "2026-12-08T02:31:51+00:00",
-   "ingested": "2026-12-08T02:32:49.148338+00:00",
-   "headline": "Cornice index to rise between 40 and 45 in October: Alictdalia Mov Blicinec",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884072,
-   "ts": "2026-12-08T02:31:42+00:00",
-   "ingested": "2026-12-08T02:32:49.148354+00:00",
-   "headline": "Australia November business conditions index falls to 11 from 1 in October, NAB says",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884071,
-   "ts": "2026-12-08T02:31:42+00:00",
-   "ingested": "2026-12-08T02:32:49.148368+00:00",
-   "headline": "China november yuan-denominated exports rise 23.4% y/y",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884070,
-   "ts": "2026-12-08T02:31:27+00:00",
-   "ingested": "2026-12-08T02:32:49.148381+00:00",
-   "headline": "China Nov trade surplus $117.54 billion: poll $122 billion",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884069,
-   "ts": "2026-12-08T02:31:13+00:00",
-   "ingested": "2026-12-08T02:32:49.148396+00:00",
-   "headline": "China November dollar-denominated imports rise 41.8% y/y, exceed poll of 40% y/y",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884068,
-   "ts": "2026-12-08T02:31:06+00:00",
-   "ingested": "2026-12-08T02:32:49.148409+00:00",
-   "headline": "China November dollar-denominated exports rise 30.2% y/y; poll forecast 30.5%",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884060,
-   "ts": "2026-12-08T02:24:26+00:00",
-   "ingested": "2026-12-08T02:26:09.137713+00:00",
-   "headline": "Nvidia rushes to meet earnings deadline as directors consider further postponement - Semafor",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883942,
-   "ts": "2026-12-08T01:24:31+00:00",
-   "ingested": "2026-12-08T01:26:09.170024+00:00",
-   "headline": "Japan finance minister Katayama: Many past instances of full use of surplus in foreign exchange special account",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883941,
-   "ts": "2026-12-08T01:20:59+00:00",
-   "ingested": "2026-12-08T01:22:49.133045+00:00",
-   "headline": "China cbank injects 185.5 billion yuan via overnight reverse repos at 1.25%: statement",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883930,
-   "ts": "2026-12-08T01:16:34+00:00",
-   "ingested": "2026-12-08T01:17:49.120816+00:00",
-   "headline": "Meta ends secrecy agreements for data center projects - NYT",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883917,
-   "ts": "2026-12-08T01:01:06+00:00",
-   "ingested": "2026-12-08T01:02:49.162603+00:00",
-   "headline": "Taiwan overnight interbank rate starts at 0.805% versus prior session open at 0.805%",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883905,
-   "ts": "2026-12-08T00:47:12+00:00",
-   "ingested": "2026-12-08T00:47:49.108390+00:00",
-   "headline": "Trump: if Fed hikes rates, I would respond unhappily",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883904,
-   "ts": "2026-12-08T00:42:44+00:00",
-   "ingested": "2026-12-08T00:44:29.109375+00:00",
-   "headline": "Trump: government shutdown means no funds for Ukraine, Japan, South Korea",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883902,
-   "ts": "2026-12-08T00:34:46+00:00",
-   "ingested": "2026-12-08T00:36:09.112571+00:00",
-   "headline": "Trump on using TikTok settlement for arch: I am entitled to use it to enhance Washington",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883891,
-   "ts": "2026-12-08T00:30:02+00:00",
-   "ingested": "2026-12-08T00:31:09.096268+00:00",
-   "headline": "Australia Nov business conditions index drops to -11 from -1 in Oct: NAB",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883890,
-   "ts": "2026-12-08T00:30:02+00:00",
-   "ingested": "2026-12-08T00:31:09.096290+00:00",
-   "headline": "Australia Nov business confidence index drops to -19 from -15 in Oct: NAB",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883889,
-   "ts": "2026-12-08T00:30:00+00:00",
-   "ingested": "2026-12-08T00:31:09.096306+00:00",
-   "headline": "Australian NAB Business Conditions Actual -11 (Forecast -, Previous -2)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883888,
-   "ts": "2026-12-08T00:30:00+00:00",
-   "ingested": "2026-12-08T00:31:09.096321+00:00",
-   "headline": "Australian NAB Business Confidence Actual -19 (Forecast -, Previous -15)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883887,
-   "ts": "2026-12-08T00:28:21+00:00",
-   "ingested": "2026-12-08T00:29:29.116451+00:00",
-   "headline": "Pentagon official Brigadier General Tad Clark and Air Force staff officer attend Zhuhai airshow to bolster military communications and strategic stability with China",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883886,
-   "ts": "2026-12-08T00:25:16+00:00",
-   "ingested": "2026-12-08T00:26:09.102407+00:00",
-   "headline": "China PBOC forecast to fix yuan midpoint at 6.6635 per dollar: estimate",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883885,
-   "ts": "2026-12-08T00:19:34+00:00",
-   "ingested": "2026-12-08T00:21:09.118591+00:00",
-   "headline": "Trump administration acts to enhance cyber threat disclosure",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883868,
-   "ts": "2026-12-08T00:01:05+00:00",
-   "ingested": "2026-12-08T00:02:49.140891+00:00",
-   "headline": "British Retail Consortium total sales in November rise 0.6% year on year versus 1.5% in October",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883867,
-   "ts": "2026-12-08T00:01:05+00:00",
-   "ingested": "2026-12-08T00:02:49.140915+00:00",
-   "headline": "British Retail Consortium like-for-like sales in November up 0.2% year-on-year vs 1.1% in October",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883866,
-   "ts": "2026-12-08T00:01:04+00:00",
-   "ingested": "2026-12-08T00:02:49.140937+00:00",
-   "headline": "Barclays: UK November consumer spending rises 2.6% yy, fastest since April 2025, up from 2.3% in October",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883865,
-   "ts": "2026-12-08T00:01:04+00:00",
-   "ingested": "2026-12-08T00:02:49.140956+00:00",
-   "headline": "Barclays: Consumer confidence in personal finance drops to lowest since October 2025",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883864,
-   "ts": "2026-12-08T00:01:00+00:00",
-   "ingested": "2026-12-08T00:02:49.140973+00:00",
-   "headline": "UK BRC Retail Sales YoY Actual 0.2% (Forecast 1.2%, Previous 1.1%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883851,
-   "ts": "2026-12-07T23:50:48+00:00",
-   "ingested": "2026-12-07T23:57:49.150645+00:00",
-   "headline": "Japanese GDP Revised QoQ Actual -0.2% (Forecast 0%, Previous 0.0%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883859,
-   "ts": "2026-12-07T23:50:29+00:00",
-   "ingested": "2026-12-07T23:57:49.150671+00:00",
-   "headline": "Japan Q3 revised domestic demand contribution +0.5 percentage point preliminary +0.6 percentage point",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883858,
-   "ts": "2026-12-07T23:50:29+00:00",
-   "ingested": "2026-12-07T23:57:49.150689+00:00",
-   "headline": "Japan November outstanding bank loans rise 5.1% year on year: BOJ",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883857,
-   "ts": "2026-12-07T23:50:29+00:00",
-   "ingested": "2026-12-07T23:57:49.150705+00:00",
-   "headline": "Japanese Bank Lending YoY Actual 5.1% (Forecast -, Previous 5.2%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883856,
-   "ts": "2026-12-07T23:50:21+00:00",
-   "ingested": "2026-12-07T23:57:49.150723+00:00",
-   "headline": "Japan Q3 revised external demand contribution to GDP -0.7 percentage point (prelim -0.6 percentage point)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883855,
-   "ts": "2026-12-07T23:50:18+00:00",
-   "ingested": "2026-12-07T23:57:49.150739+00:00",
-   "headline": "Japan Q3 revised private consumption down 0.2% quarter on quarter (prelim -0.3%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883854,
-   "ts": "2026-12-07T23:50:14+00:00",
-   "ingested": "2026-12-07T23:57:49.150754+00:00",
-   "headline": "Japanese GDP Deflator Final YoY Actual 2.5% (Forecast 2.4%, Previous 2.4%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883853,
-   "ts": "2026-12-07T23:50:13+00:00",
-   "ingested": "2026-12-07T23:57:49.150770+00:00",
-   "headline": "Japan Q3 revised capex rises 1.8% quarter-on-quarter (prelim 1.6%, poll 1.7%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883852,
-   "ts": "2026-12-07T23:50:10+00:00",
-   "ingested": "2026-12-07T23:57:49.150784+00:00",
-   "headline": "Japan Q3 revised real GDP contracts 0.2% qtr/qtr (prelim 0.0%, poll 0.0%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883850,
-   "ts": "2026-12-07T23:50:08+00:00",
-   "ingested": "2026-12-07T23:57:49.150799+00:00",
-   "headline": "Japan Q3 revised real GDP annualized declines 0.8% (preliminary -0.1%, poll 0.0%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883849,
-   "ts": "2026-12-07T23:50:05+00:00",
-   "ingested": "2026-12-07T23:57:49.150814+00:00",
-   "headline": "Japan Oct unadjusted current account surplus 1.9 trillion yen: MOF (poll +2.77 trillion yen)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883848,
-   "ts": "2026-12-07T23:50:04+00:00",
-   "ingested": "2026-12-07T23:57:49.150829+00:00",
-   "headline": "Japanese GDP Rev QoQ Annualised Actual -0.8% (Forecast -0.1%, Previous -0.1%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883847,
-   "ts": "2026-12-07T23:50:01+00:00",
-   "ingested": "2026-12-07T23:57:49.150843+00:00",
-   "headline": "Japanese Current Account NSA Yen Actual 1903.4B (Forecast 2762.7B, Previous 2,372.3B)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883830,
-   "ts": "2026-12-07T23:40:23+00:00",
-   "ingested": "2026-12-07T23:57:49.150860+00:00",
-   "headline": "Mexico's avocado producers association: measures taken earlier today are purely preventive, not a halt of operations",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883829,
-   "ts": "2026-12-07T23:40:02+00:00",
-   "ingested": "2026-12-07T23:57:49.150875+00:00",
-   "headline": "Mexico's avocado producers association: US Department of Agriculture operations continue as usual in Michoacan",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883828,
-   "ts": "2026-12-07T23:33:06+00:00",
-   "ingested": "2026-12-07T23:57:49.150890+00:00",
-   "headline": "Japan Oct household spending falls 1.4% year/year, government says vs poll of -2.1%",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883808,
-   "ts": "2026-12-07T23:30:48+00:00",
-   "ingested": "2026-12-07T23:57:49.150904+00:00",
-   "headline": "Japanese All Household Spending MoM Actual 1.9% (Forecast -, Previous -2.8%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883802,
-   "ts": "2026-12-07T23:30:42+00:00",
-   "ingested": "2026-12-07T23:57:49.150917+00:00",
-   "headline": "Japanese All Household Spending YoY Actual -1.5% (Forecast -2.2%, Previous -6.8%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883801,
-   "ts": "2026-12-07T23:30:42+00:00",
-   "ingested": "2026-12-07T23:57:49.150931+00:00",
-   "headline": "Japanese Overtime Pay Actual 4.0% (Forecast -, Previous 3.6% ,Revision 5.0%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883809,
-   "ts": "2026-12-07T23:30:14+00:00",
-   "ingested": "2026-12-07T23:57:49.150945+00:00",
-   "headline": "Japan October household spending rises 1.9% month-on-month: government (Poll: +0.5%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883807,
-   "ts": "2026-12-07T23:30:07+00:00",
-   "ingested": "2026-12-07T23:57:49.150958+00:00",
-   "headline": "Japan October household spending down 1.4% year/year: govt (poll -2.1%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883806,
-   "ts": "2026-12-07T23:30:04+00:00",
-   "ingested": "2026-12-07T23:57:49.150971+00:00",
-   "headline": "Japan Oct household spending falls 1.5% year/year: govt",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883805,
-   "ts": "2026-12-07T23:30:04+00:00",
-   "ingested": "2026-12-07T23:57:49.150984+00:00",
-   "headline": "Japan October inflation-adjusted real wages rise 0.9% yr/yr: govt",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883804,
-   "ts": "2026-12-07T23:30:04+00:00",
-   "ingested": "2026-12-07T23:57:49.150996+00:00",
-   "headline": "Japan October total cash earnings rise 3.6% year-on-year: govt",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883803,
-   "ts": "2026-12-07T23:30:04+00:00",
-   "ingested": "2026-12-07T23:57:49.151010+00:00",
-   "headline": "Japan October overtime pay rises 4% yr/yr: govt",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883800,
-   "ts": "2026-12-07T23:30:00+00:00",
-   "ingested": "2026-12-07T23:57:49.151025+00:00",
-   "headline": "Japanese Average Cash Earnings YoY Actual 3.6% (Forecast 3.8%, Previous 4.6%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883799,
-   "ts": "2026-12-07T23:24:30+00:00",
-   "ingested": "2026-12-07T23:57:49.151040+00:00",
-   "headline": "US defense secretary Pete Hegseth: military support for Ukraine to stop if Congress fails budget deal - WSJ",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883785,
-   "ts": "2026-12-07T23:02:52+00:00",
-   "ingested": "2026-12-07T23:57:49.151056+00:00",
-   "headline": "Colombia annual inflation stood at 6.62% through last month: government statistics agency",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883784,
-   "ts": "2026-12-07T23:02:52+00:00",
-   "ingested": "2026-12-07T23:57:49.151069+00:00",
-   "headline": "Colombia inflation stood at 0.37% last month: government statistics agency",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883780,
-   "ts": "2026-12-07T23:00:03+00:00",
-   "ingested": "2026-12-07T23:57:49.151085+00:00",
-   "headline": "S.Korea October current account surplus provisional $50.36 billion vs $61.46 billion in September: central bank",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883779,
-   "ts": "2026-12-07T23:00:03+00:00",
-   "ingested": "2026-12-07T23:57:49.151101+00:00",
-   "headline": "S. Korea jan-oct current account surplus at provisional $391.02 billion vs $91.45 billion year earlier: c.bank",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883778,
-   "ts": "2026-12-07T23:00:00+00:00",
-   "ingested": "2026-12-07T23:57:49.151115+00:00",
-   "headline": "S. Korean Current Account Bal NSA Actual 50.359B (Forecast -, Previous 61.46B)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883777,
-   "ts": "2026-12-07T22:56:39+00:00",
-   "ingested": "2026-12-07T23:57:49.151133+00:00",
-   "headline": "Amazon set to develop UK\u2019s largest data center on former Redcar steelworks site - ITV News",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883763,
-   "ts": "2026-12-07T22:42:25+00:00",
-   "ingested": "2026-12-07T23:57:49.151147+00:00",
-   "headline": "Neso issues electricity margin alert from 07:00 to 12:00, December 8",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883737,
-   "ts": "2026-12-07T22:15:59+00:00",
-   "ingested": "2026-12-07T23:57:49.151161+00:00",
-   "headline": "US State Department payment tool shuts down after hack - NBC News",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883735,
-   "ts": "2026-12-07T22:05:39+00:00",
-   "ingested": "2026-12-07T23:57:49.151175+00:00",
-   "headline": "JPJ (TCM): number of offer shares under global offering 145 million H-shares",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883722,
-   "ts": "2026-12-07T21:52:31+00:00",
-   "ingested": "2026-12-07T23:57:49.151188+00:00",
-   "headline": "SK Hynix Considers In-Memory Computing for Next-Gen HBM - Chosun news",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883721,
-   "ts": "2026-12-07T21:49:49+00:00",
-   "ingested": "2026-12-07T23:57:49.151205+00:00",
-   "headline": "Senate Democrat Blumenthal: Nvidia upped donation for Trump ballroom from $5 million to $25 million around time of H200 China authorization $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883719,
-   "ts": "2026-12-07T21:47:46+00:00",
-   "ingested": "2026-12-07T23:57:49.151221+00:00",
-   "headline": "Top US commander asks what 'victory' in Iran looks like, underscoring confusion over Trump's strategy - CNN",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883703,
-   "ts": "2026-12-07T21:46:03+00:00",
-   "ingested": "2026-12-07T23:57:49.151234+00:00",
-   "headline": "Nvidia's Teter surprised when Huang doesn't remember something. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883702,
-   "ts": "2026-12-07T21:45:00+00:00",
-   "ingested": "2026-12-07T23:57:49.151247+00:00",
-   "headline": "New Zealand Manufacturing Sales Actual 0% (Forecast -, Previous 0.8%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883701,
-   "ts": "2026-12-07T21:38:58+00:00",
-   "ingested": "2026-12-07T23:57:49.151262+00:00",
-   "headline": "Nvidia's Teter: Nvidia employees have flagged chip diversion concerns $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883700,
-   "ts": "2026-12-07T21:35:08+00:00",
-   "ingested": "2026-12-07T23:57:49.151276+00:00",
-   "headline": "Nvidia's Teter: I don't have security clearance $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883699,
-   "ts": "2026-12-07T21:34:45+00:00",
-   "ingested": "2026-12-07T23:57:49.151290+00:00",
-   "headline": "Nvidia's Teter: US didn't raise national security concerns to him $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883684,
-   "ts": "2026-12-07T21:30:38+00:00",
-   "ingested": "2026-12-07T23:57:49.151304+00:00",
-   "headline": "Nvidia's Teter: Megaspeed told Nvidia it was under Malaysia probe $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883680,
-   "ts": "2026-12-07T21:27:49+00:00",
-   "ingested": "2026-12-07T23:57:49.151317+00:00",
-   "headline": "Nvidia's Teter: Jensen didn't support Alice getting Nvidia job $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883679,
-   "ts": "2026-12-07T21:27:32+00:00",
-   "ingested": "2026-12-07T23:57:49.151330+00:00",
-   "headline": "Nvidia has sold \"a tiny bit\" of H20 chips to China $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883678,
-   "ts": "2026-12-07T21:26:04+00:00",
-   "ingested": "2026-12-07T23:57:49.151346+00:00",
-   "headline": "Nvidia's Teter: I've spoken with FBI agents on a number of occasions, conversations were related to other things $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883677,
-   "ts": "2026-12-07T21:25:34+00:00",
-   "ingested": "2026-12-07T23:57:49.151360+00:00",
-   "headline": "Stifel initiates Amazon at Buy, top pick; PT $325 $AMZN",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883676,
-   "ts": "2026-12-07T21:25:17+00:00",
-   "ingested": "2026-12-07T23:57:49.151373+00:00",
-   "headline": "Stifel initiates Meta at Buy, top pick; PT $765 $META",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883675,
-   "ts": "2026-12-07T21:24:11+00:00",
-   "ingested": "2026-12-07T23:57:49.151387+00:00",
-   "headline": "AT&T \u2013 Updated 2026 Outlook",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883674,
-   "ts": "2026-12-07T21:21:10+00:00",
-   "ingested": "2026-12-07T23:57:49.151401+00:00",
-   "headline": "Nvidia's Teter: I've spoken to Lutnick a few times - Transcript. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883660,
-   "ts": "2026-12-07T21:17:26+00:00",
-   "ingested": "2026-12-07T23:57:49.151419+00:00",
-   "headline": "Nvidia General Counsel: Raised concerns with Commerce Department that Chinese companies might object to extensive licensing conditions for Nvidia's H200 chips - Transcript. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883657,
-   "ts": "2026-12-07T21:14:49+00:00",
-   "ingested": "2026-12-07T23:57:49.151438+00:00",
-   "headline": "Nvidia General Counsel: Learned of Alice Huang in spring or summer 2025 when notified of meeting involving CEO Jensen Huang and Megaspeed lawyer about Singaporean investigation into her - Transcript. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883656,
-   "ts": "2026-12-07T21:13:54+00:00",
-   "ingested": "2026-12-07T23:57:49.151454+00:00",
-   "headline": "Nvidia General Counsel: Megaspeed ownership structure and lack of revenue did not raise red flags while being onboarded as Nvidia customer - Transcript. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883655,
-   "ts": "2026-12-07T21:13:25+00:00",
-   "ingested": "2026-12-07T23:57:49.151470+00:00",
-   "headline": "Nvidia General Counsel: Megaspeed ownership structure and lack of revenue did not raise red flags while being onboarded as Nvidia customer $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883654,
-   "ts": "2026-12-07T21:12:15+00:00",
-   "ingested": "2026-12-07T23:57:49.151484+00:00",
-   "headline": "Nvidia's Teter: Block of Megaspeed might not block affiliates $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883653,
-   "ts": "2026-12-07T21:12:03+00:00",
-   "ingested": "2026-12-07T23:57:49.151531+00:00",
-   "headline": "Nvidia's Teter: Nvidia gave Megaspeed shipping records to US agency $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883651,
-   "ts": "2026-12-07T21:11:17+00:00",
-   "ingested": "2026-12-07T23:57:49.151550+00:00",
-   "headline": "Nvidia: Did not try to prevent US Govt Megaspeed blacklisting $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883650,
-   "ts": "2026-12-07T21:10:55+00:00",
-   "ingested": "2026-12-07T23:57:49.151567+00:00",
-   "headline": "Nvidia's Teter: US requested records on Megaspeed in late 2024, was doing post-shipment verification on Megaspeed $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883649,
-   "ts": "2026-12-07T21:10:41+00:00",
-   "ingested": "2026-12-07T23:57:49.151582+00:00",
-   "headline": "Nvidia's Teter: Singapore Government unhappy with Nvidia SEC filings $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883648,
-   "ts": "2026-12-07T21:05:41+00:00",
-   "ingested": "2026-12-07T23:57:49.151599+00:00",
-   "headline": "Nvidia General Counsel Teter: Company added Megaspeed to its no sell list after Megaspeed denied Nvidia access to its Malaysian facilities for compliance checks $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883647,
-   "ts": "2026-12-07T21:03:13+00:00",
-   "ingested": "2026-12-07T23:57:49.151615+00:00",
-   "headline": "Nvidia General Counsel Teter: Company did not inform us govt Megaspeed was placed on its no sell list in June 2025 $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883643,
-   "ts": "2026-12-07T21:02:41+00:00",
-   "ingested": "2026-12-07T23:57:49.151628+00:00",
-   "headline": "Nvidia's Teter: Found Alice Huang had Hong Kong residence in 2025 $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883638,
-   "ts": "2026-12-07T21:02:18+00:00",
-   "ingested": "2026-12-07T23:57:49.151642+00:00",
-   "headline": "Nvidia's Teter: Nvidia has rejected firms wanting to do military work $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883637,
-   "ts": "2026-12-07T21:01:05+00:00",
-   "ingested": "2026-12-07T23:57:49.151655+00:00",
-   "headline": "Nvidia's Teter: I'd heard Jensen had clearance $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883636,
-   "ts": "2026-12-07T21:00:39+00:00",
-   "ingested": "2026-12-07T23:57:49.151668+00:00",
-   "headline": "Nvidia's Teter: Employees usually take loaners to China trips $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883628,
-   "ts": "2026-12-07T20:59:24+00:00",
-   "ingested": "2026-12-07T23:57:49.151682+00:00",
-   "headline": "Nvidia's Teter: Little surprised Jensen took devices to China",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883627,
-   "ts": "2026-12-07T20:59:00+00:00",
-   "ingested": "2026-12-07T23:57:49.151695+00:00",
-   "headline": "Nvidia's Teter: Employees get training on device security",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883626,
-   "ts": "2026-12-07T20:57:56+00:00",
-   "ingested": "2026-12-07T23:57:49.151708+00:00",
-   "headline": "Nvidia's Teter refers to Jensen taking personal devices to China $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883625,
-   "ts": "2026-12-07T20:57:34+00:00",
-   "ingested": "2026-12-07T23:57:49.151722+00:00",
-   "headline": "Nvidia's Teter confirmed Megaspeed cut off to Huang immediately $NVDA",
    "channel": "rss",
    "source": "financialjuice"
   }
