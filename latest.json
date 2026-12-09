@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-09T01:22:50.675832+00:00",
+ "updated": "2026-12-09T01:31:10.697785+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9885825,
+   "ts": "2026-12-09T01:30:20+00:00",
+   "ingested": "2026-12-09T01:31:10.697231+00:00",
+   "headline": "China November CPI declines 0.2% from prior month in line with poll",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885824,
+   "ts": "2026-12-09T01:30:19+00:00",
+   "ingested": "2026-12-09T01:31:10.697248+00:00",
+   "headline": "China: November food CPI down 3.7% from a year earlier; non-food CPI up 1.6%",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885822,
+   "ts": "2026-12-09T01:30:15+00:00",
+   "ingested": "2026-12-09T01:31:10.697260+00:00",
+   "headline": "China November producer prices fall 0.3% month-on-month",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885821,
+   "ts": "2026-12-09T01:30:15+00:00",
+   "ingested": "2026-12-09T01:31:10.697272+00:00",
+   "headline": "China November consumer price index rises 0.6% from year ago in line with poll",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885819,
+   "ts": "2026-12-09T01:30:11+00:00",
+   "ingested": "2026-12-09T01:31:10.697283+00:00",
+   "headline": "Chinese CPI YoY Actual 0.6% (Forecast 0.6%, Previous 0.7%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9885818,
    "ts": "2026-12-09T01:21:10+00:00",
@@ -3959,46 +3999,6 @@
    "ts": "2026-12-07T13:59:52+00:00",
    "ingested": "2026-12-07T14:00:28.138143+00:00",
    "headline": "Effective fed funds rate 3.89% Dec. 4th vs 3.89% Dec. 3rd",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883050,
-   "ts": "2026-12-07T13:59:24+00:00",
-   "ingested": "2026-12-07T14:00:28.138165+00:00",
-   "headline": "ECB President nominee De Cos: ECB framework has to be robust to any circumstances",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883049,
-   "ts": "2026-12-07T13:58:51+00:00",
-   "ingested": "2026-12-07T14:00:28.138183+00:00",
-   "headline": "ECB President nominee De Cos: Inflation circumstances can change very quickly",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883048,
-   "ts": "2026-12-07T13:56:50+00:00",
-   "ingested": "2026-12-07T13:57:08.137417+00:00",
-   "headline": "ECB President nominee De Cos: TPI has eligibility criteria, should alleviate concerns about moral hazard",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883047,
-   "ts": "2026-12-07T13:56:30+00:00",
-   "ingested": "2026-12-07T13:57:08.137440+00:00",
-   "headline": "ECB President nominee De Cos: ECB can only act under price stability mandate",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883046,
-   "ts": "2026-12-07T13:56:08+00:00",
-   "ingested": "2026-12-07T13:57:08.137457+00:00",
-   "headline": "ECB President nominee De Cos: Critical that European countries meet fiscal rules",
    "channel": "rss",
    "source": "financialjuice"
   }
