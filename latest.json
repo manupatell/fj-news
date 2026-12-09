@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-09T12:16:21.557142+00:00",
+ "updated": "2026-12-09T12:18:01.561908+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9886634,
+   "ts": "2026-12-09T12:17:44+00:00",
+   "ingested": "2026-12-09T12:18:01.561429+00:00",
+   "headline": "Poll: ECB to raise deposit rate to 2.75% in December, said all 73 economists.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9886633,
+   "ts": "2026-12-09T12:17:26+00:00",
+   "ingested": "2026-12-09T12:18:01.561448+00:00",
+   "headline": "Poll: ECB deposit rate to peak at 3.00%, said 39 of 73 economists (vs 25 of 71 in November poll)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9886595,
    "ts": "2026-12-09T12:00:47+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-07T20:57:34+00:00",
    "ingested": "2026-12-07T23:57:49.151722+00:00",
    "headline": "Nvidia's Teter confirmed Megaspeed cut off to Huang immediately $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883624,
-   "ts": "2026-12-07T20:57:18+00:00",
-   "ingested": "2026-12-07T23:57:49.151735+00:00",
-   "headline": "Nvidia's Teter: I don't know what Jensen was thinking on devices $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883623,
-   "ts": "2026-12-07T20:56:10+00:00",
-   "ingested": "2026-12-07T23:57:49.151749+00:00",
-   "headline": "Nvidia's Teter December 2nd house interview transcript is released $NVDA",
    "channel": "rss",
    "source": "financialjuice"
   }
