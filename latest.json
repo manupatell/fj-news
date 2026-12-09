@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-09T01:37:10.741138+00:00",
+ "updated": "2026-12-09T01:40:30.690702+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9885853,
+   "ts": "2026-12-09T01:40:04+00:00",
+   "ingested": "2026-12-09T01:40:30.690236+00:00",
+   "headline": "S.Korea central bank says sells two-year monetary stabilization bonds at 3.760% yield",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885852,
+   "ts": "2026-12-09T01:38:45+00:00",
+   "ingested": "2026-12-09T01:40:30.690252+00:00",
+   "headline": "Japan chief cabinet secretary Kihara: up to BoJ to determine monetary policy details",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9885851,
    "ts": "2026-12-09T01:36:43+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-07T14:22:02+00:00",
    "ingested": "2026-12-07T14:23:48.126117+00:00",
    "headline": "Verizon sees average revenue per account growing in 2027. $VZ",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883079,
-   "ts": "2026-12-07T14:09:46+00:00",
-   "ingested": "2026-12-07T14:10:28.122972+00:00",
-   "headline": "UK's Trade Secretary Reynolds hints at preparations for China trade talks: Services an 'obvious' area to seek closer China ties",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883078,
-   "ts": "2026-12-07T14:07:39+00:00",
-   "ingested": "2026-12-07T14:08:48.140098+00:00",
-   "headline": "ECB President nominee De Cos: We cannot renounce steering the market",
    "channel": "rss",
    "source": "financialjuice"
   }
