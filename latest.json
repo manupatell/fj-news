@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-09T10:11:21.516681+00:00",
+ "updated": "2026-12-09T10:14:41.514524+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9886500,
+   "ts": "2026-12-09T10:13:54+00:00",
+   "ingested": "2026-12-09T10:14:41.514042+00:00",
+   "headline": "Stryker on 90-day positive catalyst watch at Citi",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9886499,
+   "ts": "2026-12-09T10:13:38+00:00",
+   "ingested": "2026-12-09T10:14:41.514058+00:00",
+   "headline": "Mexico extends tariffs on cold-rolled steel sheets from China",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9886498,
    "ts": "2026-12-09T10:10:40+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-07T20:01:23+00:00",
    "ingested": "2026-12-07T23:57:49.151861+00:00",
    "headline": "US Treasury Latest Biweekly Purchases",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883572,
-   "ts": "2026-12-07T20:00:06+00:00",
-   "ingested": "2026-12-07T23:57:49.151875+00:00",
-   "headline": "US Consumer Credit Actual 6.154B (Forecast 13.1B, Previous 27.84B)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883570,
-   "ts": "2026-12-07T19:50:30+00:00",
-   "ingested": "2026-12-07T23:57:49.151889+00:00",
-   "headline": "Brent crude futures settle at $89.89/bbl, down $1.74, 1.9%",
    "channel": "rss",
    "source": "financialjuice"
   }
