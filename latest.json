@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-09T23:50:47.195916+00:00",
+ "updated": "2026-12-09T23:52:27.161488+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9887680,
+   "ts": "2026-12-09T23:50:42+00:00",
+   "ingested": "2026-12-09T23:52:27.161005+00:00",
+   "headline": "Foreign Investment Japanese Bonds Actual 1940.3B (Forecast -, Previous 128.6B)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887679,
+   "ts": "2026-12-09T23:50:41+00:00",
+   "ingested": "2026-12-09T23:52:27.161021+00:00",
+   "headline": "Japanese Foreign Stock Investment Actual 682.6B (Forecast -, Previous 305.5B)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9887678,
    "ts": "2026-12-09T23:50:34+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-08T03:30:28+00:00",
    "ingested": "2026-12-08T03:32:09.150330+00:00",
    "headline": "RBA: monetary policy well placed to respond to developments, board focused on price stability and full employment",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884139,
-   "ts": "2026-12-08T03:30:22+00:00",
-   "ingested": "2026-12-08T03:32:09.150344+00:00",
-   "headline": "RBA: inflation stays high, recent data confirms broad-based increase",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884136,
-   "ts": "2026-12-08T03:30:10+00:00",
-   "ingested": "2026-12-08T03:30:29.198698+00:00",
-   "headline": "Reserve Bank of Australia sets cash rate at 4.85%",
    "channel": "rss",
    "source": "financialjuice"
   }
