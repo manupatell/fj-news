@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-09T10:34:41.524777+00:00",
+ "updated": "2026-12-09T10:38:01.539509+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9886529,
+   "ts": "2026-12-09T10:37:34+00:00",
+   "ingested": "2026-12-09T10:38:01.538916+00:00",
+   "headline": "Putin: It is necessary to continue attacks on Ukraine's military-industrial complex and logistics facilities",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9886528,
+   "ts": "2026-12-09T10:37:21+00:00",
+   "ingested": "2026-12-09T10:38:01.538932+00:00",
+   "headline": "Putin: Complete russian control over the Donetsk region remains one of the priority tasks",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9886500,
    "ts": "2026-12-09T10:13:54+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-07T20:14:02+00:00",
    "ingested": "2026-12-07T23:57:49.151830+00:00",
    "headline": "Putin allows ING Bank to sell stake in Russian unit",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883582,
-   "ts": "2026-12-07T20:08:05+00:00",
-   "ingested": "2026-12-07T23:57:49.151848+00:00",
-   "headline": "UKMTO: Received a report of an incident 9 nm northeast of Oman's Khasab; LNG tanker struck by an unknown projectile while transiting the Strait of Hormuz outbound",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883578,
-   "ts": "2026-12-07T20:01:23+00:00",
-   "ingested": "2026-12-07T23:57:49.151861+00:00",
-   "headline": "US Treasury Latest Biweekly Purchases",
    "channel": "rss",
    "source": "financialjuice"
   }
