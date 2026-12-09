@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-09T22:11:47.106604+00:00",
+ "updated": "2026-12-09T22:13:27.122120+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9887555,
+   "ts": "2026-12-09T22:12:59+00:00",
+   "ingested": "2026-12-09T22:13:27.121656+00:00",
+   "headline": "Egypt won\u2019t increase subsidised bread prices despite fuel cost rise: supply minister",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887554,
+   "ts": "2026-12-09T22:12:11+00:00",
+   "ingested": "2026-12-09T22:13:27.121705+00:00",
+   "headline": "Nvidia: to review and improve some compliance policies and procedures, including speak up hotline and conflict of interest policy",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9887553,
    "ts": "2026-12-09T22:11:29+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-08T02:33:10+00:00",
    "ingested": "2026-12-08T02:35:19.140440+00:00",
    "headline": "China jan-nov natural gas imports 109.91 million tonnes vs 113.25 million tonnes year earlier: customs",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884094,
-   "ts": "2026-12-08T02:33:10+00:00",
-   "ingested": "2026-12-08T02:35:19.140456+00:00",
-   "headline": "China jan-nov copper concentrate imports total 26.39 mln tonnes, down from 27.62 mln tonnes a year earlier - customs",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884093,
-   "ts": "2026-12-08T02:33:10+00:00",
-   "ingested": "2026-12-08T02:35:19.140471+00:00",
-   "headline": "China November natural gas imports 10.98 mln tonnes vs 10.01 mln tonnes in October: customs",
    "channel": "rss",
    "source": "financialjuice"
   }
