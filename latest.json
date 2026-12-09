@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-09T22:54:07.119204+00:00",
+ "updated": "2026-12-09T23:02:27.135063+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9887609,
+   "ts": "2026-12-09T23:00:58+00:00",
+   "ingested": "2026-12-09T23:02:27.134547+00:00",
+   "headline": "S&P 500 futures gain 0.04%, Nasdaq futures advance 0.6% as Nvidia, Broadcom rise after bell",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9887605,
    "ts": "2026-12-09T22:53:09+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-08T02:33:10+00:00",
    "ingested": "2026-12-08T02:35:19.140362+00:00",
    "headline": "China November rare earth shipments climb to 5,129.4 tonnes from 4,386.0 tonnes in October - customs",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884099,
-   "ts": "2026-12-08T02:33:10+00:00",
-   "ingested": "2026-12-08T02:35:19.140377+00:00",
-   "headline": "China November copper concentrate imports 2.25 mln tonnes, vs 2.17 mln tonnes in October: customs",
    "channel": "rss",
    "source": "financialjuice"
   }
