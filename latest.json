@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-09T10:08:01.540176+00:00",
+ "updated": "2026-12-09T10:11:21.516681+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9886498,
+   "ts": "2026-12-09T10:10:40+00:00",
+   "ingested": "2026-12-09T10:11:21.516183+00:00",
+   "headline": "Austria launches \u20ac920 million of 2.9% 2033 bonds at 3.23% average",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9886497,
+   "ts": "2026-12-09T10:10:39+00:00",
+   "ingested": "2026-12-09T10:11:21.516200+00:00",
+   "headline": "Austria sells EU517.5 million 3.2% 2036 bond at 3.388% average",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9886496,
+   "ts": "2026-12-09T10:10:28+00:00",
+   "ingested": "2026-12-09T10:11:21.516212+00:00",
+   "headline": "Moody's downgrades Dallas County MHMR Center's revenue bonds to caa2 from aa3; outlook negative",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9886495,
    "ts": "2026-12-09T10:07:10+00:00",
@@ -3975,30 +3999,6 @@
    "ts": "2026-12-07T19:50:30+00:00",
    "ingested": "2026-12-07T23:57:49.151889+00:00",
    "headline": "Brent crude futures settle at $89.89/bbl, down $1.74, 1.9%",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883560,
-   "ts": "2026-12-07T19:33:42+00:00",
-   "ingested": "2026-12-07T23:57:49.151902+00:00",
-   "headline": "NYMEX Nat Gas Jan. futures settle at $3.4770/MMBtu",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883545,
-   "ts": "2026-12-07T19:32:12+00:00",
-   "ingested": "2026-12-07T23:57:49.151915+00:00",
-   "headline": "NYMEX Gasoline Jan futures settle at $2.4385 a gallon",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883543,
-   "ts": "2026-12-07T19:31:28+00:00",
-   "ingested": "2026-12-07T23:57:49.151928+00:00",
-   "headline": "NYMEX diesel Jan. futures settle at $3.3659 a gallon",
    "channel": "rss",
    "source": "financialjuice"
   }
