@@ -1,7 +1,103 @@
 {
- "updated": "2026-12-09T00:53:21.768618+00:00",
+ "updated": "2026-12-09T01:01:50.696729+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9885776,
+   "ts": "2026-12-09T01:01:32+00:00",
+   "ingested": "2026-12-09T01:01:50.696103+00:00",
+   "headline": "RBNZ: Risks to global economy remain significant, New Zealand recovery may be stronger or weaker than expected",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885775,
+   "ts": "2026-12-09T01:01:28+00:00",
+   "ingested": "2026-12-09T01:01:50.696120+00:00",
+   "headline": "rbnz: projects OCR at 3.47% in June 2028, 3.49% in December 2028",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885774,
+   "ts": "2026-12-09T01:01:28+00:00",
+   "ingested": "2026-12-09T01:01:50.696134+00:00",
+   "headline": "RBNZ: Committee judges 25 basis point OCR hike at this meeting appropriate to guard against higher near-term inflation risk",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885773,
+   "ts": "2026-12-09T01:01:28+00:00",
+   "ingested": "2026-12-09T01:01:50.696144+00:00",
+   "headline": "RBNZ forecasts OCR at 3.42% in December 2027",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885772,
+   "ts": "2026-12-09T01:01:25+00:00",
+   "ingested": "2026-12-09T01:01:50.696155+00:00",
+   "headline": "RBNZ forecasts OCR at 3.23% in June 2027",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885771,
+   "ts": "2026-12-09T01:01:24+00:00",
+   "ingested": "2026-12-09T01:01:50.696165+00:00",
+   "headline": "rbnz: future hikes depend on medium-term inflation outlook",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885770,
+   "ts": "2026-12-09T01:01:23+00:00",
+   "ingested": "2026-12-09T01:01:50.696174+00:00",
+   "headline": "RBNZ: additional hikes in OCR likely needed",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885769,
+   "ts": "2026-12-09T01:01:20+00:00",
+   "ingested": "2026-12-09T01:01:50.696184+00:00",
+   "headline": "Reserve Bank of New Zealand sets official cash rate at 3.0%",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885768,
+   "ts": "2026-12-09T01:01:19+00:00",
+   "ingested": "2026-12-09T01:01:50.696195+00:00",
+   "headline": "OCR rises 25 basis points to 3%",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885767,
+   "ts": "2026-12-09T01:01:19+00:00",
+   "ingested": "2026-12-09T01:01:50.696204+00:00",
+   "headline": "New Zealand Reserve Bank lifts OCR to 3.00%",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885766,
+   "ts": "2026-12-09T01:01:19+00:00",
+   "ingested": "2026-12-09T01:01:50.696216+00:00",
+   "headline": "monetary policy committee today agrees to lift official cash rate by 25 basis points to 3 percent",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885763,
+   "ts": "2026-12-09T01:00:51+00:00",
+   "ingested": "2026-12-09T01:01:50.696226+00:00",
+   "headline": "New Zealand Cash Rate Actual 3.00% (Forecast 3%, Previous 2.75%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9885762,
    "ts": "2026-12-09T00:52:46+00:00",
@@ -3903,102 +3999,6 @@
    "ts": "2026-12-07T13:44:24+00:00",
    "ingested": "2026-12-07T13:45:28.133338+00:00",
    "headline": "ECB's De Cos: Other forces such as competition, AI push in the opposite direction",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883028,
-   "ts": "2026-12-07T13:43:46+00:00",
-   "ingested": "2026-12-07T13:45:28.133354+00:00",
-   "headline": "ECB's De Cos: Supply shocks becoming larger, more frequent",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883027,
-   "ts": "2026-12-07T13:43:34+00:00",
-   "ingested": "2026-12-07T13:43:48.139788+00:00",
-   "headline": "ECB's De Cos: Monetary policy can't ignore interplay with other policy",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883026,
-   "ts": "2026-12-07T13:41:10+00:00",
-   "ingested": "2026-12-07T13:42:08.124452+00:00",
-   "headline": "CoreWeave expects over $1.50 bln in additional customer prepayment from new customer; still sees FY capex $37B to $39B, est. $33.13B $CRWV",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883025,
-   "ts": "2026-12-07T13:40:10+00:00",
-   "ingested": "2026-12-07T13:40:28.124399+00:00",
-   "headline": "CoreWeave prices $4.30 bln delayed draw term loan facility $CRWV",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883024,
-   "ts": "2026-12-07T13:39:42+00:00",
-   "ingested": "2026-12-07T13:40:28.124418+00:00",
-   "headline": "CoreWeave: On track to deliver FY2026 guidance",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883023,
-   "ts": "2026-12-07T13:39:09+00:00",
-   "ingested": "2026-12-07T13:40:28.124442+00:00",
-   "headline": "CoreWeave prices $3.0 billion equity offering of 7 mln Class A shares and pre-funded warrants for 43 mln shares at $60.00, plus detachable warrants for 50 mln shares at $95.00 $CRWV",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883005,
-   "ts": "2026-12-07T13:31:14+00:00",
-   "ingested": "2026-12-07T13:32:08.119365+00:00",
-   "headline": "Quantum Computing announces agreement to support critical US defense technology program",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882982,
-   "ts": "2026-12-07T13:16:40+00:00",
-   "ingested": "2026-12-07T13:17:08.112075+00:00",
-   "headline": "Jane Street invests an additional $3 billion in CoreWeave $CRWV",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882981,
-   "ts": "2026-12-07T13:15:55+00:00",
-   "ingested": "2026-12-07T13:17:08.112096+00:00",
-   "headline": "JP Morgan cuts Tesla target price to $380 from $430. $TSLA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882977,
-   "ts": "2026-12-07T13:13:32+00:00",
-   "ingested": "2026-12-07T13:13:48.135651+00:00",
-   "headline": "CoreWeave sees delayed draw term loan amount not exceeding $4.3B $CRWV",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882976,
-   "ts": "2026-12-07T13:11:42+00:00",
-   "ingested": "2026-12-07T13:12:08.114523+00:00",
-   "headline": "CoreWeave files 50 mln warrants and 43 mln pre-funded warrants to buy 43 mln shares $CRWV",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882974,
-   "ts": "2026-12-07T13:10:59+00:00",
-   "ingested": "2026-12-07T13:12:08.114544+00:00",
-   "headline": "CoreWeave files for offering of 7 mln shares of Class A common stock $CRWV",
    "channel": "rss",
    "source": "financialjuice"
   }
