@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-09T09:41:21.502755+00:00",
+ "updated": "2026-12-09T09:46:21.503060+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9886459,
+   "ts": "2026-12-09T09:44:40+00:00",
+   "ingested": "2026-12-09T09:46:21.502579+00:00",
+   "headline": "NScale axes $1.65b anyscale deal in deepening cash crunch.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9886458,
    "ts": "2026-12-09T09:40:24+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-07T19:30:55+00:00",
    "ingested": "2026-12-07T23:57:49.151942+00:00",
    "headline": "NYMEX WTI crude Jan. futures settle at $81.59 a barrel, down $1.56, 1.88%",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883505,
-   "ts": "2026-12-07T19:01:47+00:00",
-   "ingested": "2026-12-07T23:57:49.151956+00:00",
-   "headline": "Iran's Foreign Minister Araghchi: Iran ready for IAEA steps if US nuclear talks resume",
    "channel": "rss",
    "source": "financialjuice"
   }
