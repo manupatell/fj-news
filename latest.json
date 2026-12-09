@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-09T08:53:01.499115+00:00",
+ "updated": "2026-12-09T09:01:21.519762+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9886401,
+   "ts": "2026-12-09T09:00:35+00:00",
+   "ingested": "2026-12-09T09:01:21.519244+00:00",
+   "headline": "German economic institute DIW sees German GDP growth at +1.3% in 2026, +0.9% in 2027, +0.4% in 2028.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9886334,
    "ts": "2026-12-09T08:01:25+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-07T18:39:22+00:00",
    "ingested": "2026-12-07T23:57:49.152026+00:00",
    "headline": "JD Vance: Would encourage Congress to strengthen export controls",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883484,
-   "ts": "2026-12-07T18:38:54+00:00",
-   "ingested": "2026-12-07T23:57:49.152040+00:00",
-   "headline": "JD Vance: Huang isn't, and hasn't been, under investigation $NVDA",
    "channel": "rss",
    "source": "financialjuice"
   }
