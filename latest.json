@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-09T00:45:01.786158+00:00",
+ "updated": "2026-12-09T00:53:21.768618+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9885762,
+   "ts": "2026-12-09T00:52:46+00:00",
+   "ingested": "2026-12-09T00:53:21.768173+00:00",
+   "headline": "Taiwan overnight interbank rate starts at 0.814% versus 0.805% in prior session opening",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9885750,
    "ts": "2026-12-09T00:43:13+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-07T13:10:59+00:00",
    "ingested": "2026-12-07T13:12:08.114544+00:00",
    "headline": "CoreWeave files for offering of 7 mln shares of Class A common stock $CRWV",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9882964,
-   "ts": "2026-12-07T13:01:40+00:00",
-   "ingested": "2026-12-07T13:02:08.150082+00:00",
-   "headline": "Strategy buys 500 bitcoin for an avg. purchase price $48,270, aggregate purchase price $24.1m, Nov. 30 to Dec. 6",
    "channel": "rss",
    "source": "financialjuice"
   }
