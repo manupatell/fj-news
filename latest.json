@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-09T08:01:21.473225+00:00",
+ "updated": "2026-12-09T08:03:01.475123+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9886334,
+   "ts": "2026-12-09T08:01:25+00:00",
+   "ingested": "2026-12-09T08:03:01.474546+00:00",
+   "headline": "Currency Strength Chart: Strongest: NZD, AUD, GBP, CHF, CAD, USD, EUR, GBP - Weakest",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9886288,
    "ts": "2026-12-09T07:09:08+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-07T18:38:54+00:00",
    "ingested": "2026-12-07T23:57:49.152040+00:00",
    "headline": "JD Vance: Huang isn't, and hasn't been, under investigation $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9883467,
-   "ts": "2026-12-07T18:27:27+00:00",
-   "ingested": "2026-12-07T23:57:49.152054+00:00",
-   "headline": "Iran foreign minister Araghchi: Possible to reach peaceful settlement on nuclear issue - Tucker Carlson Interview",
    "channel": "rss",
    "source": "financialjuice"
   }
