@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-10T12:11:48.106463+00:00",
+ "updated": "2026-12-10T12:15:08.099581+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9888549,
+   "ts": "2026-12-10T12:13:59+00:00",
+   "ingested": "2026-12-10T12:15:08.099035+00:00",
+   "headline": "Deutsche Bank cuts Micron target price to $1000 from $1550",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9888527,
    "ts": "2026-12-10T12:01:03+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-08T05:01:04+00:00",
    "ingested": "2026-12-08T05:02:09.238197+00:00",
    "headline": "Silicon Labs launches find ecosystem solutions with certification for Apple Find My, plans support for Google's Find Hub",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884295,
-   "ts": "2026-12-08T05:01:04+00:00",
-   "ingested": "2026-12-08T05:02:09.238213+00:00",
-   "headline": "Russia strikes cargo vessel at Pivdennyi port in Ukraine: Russian defense ministry",
    "channel": "rss",
    "source": "financialjuice"
   }
