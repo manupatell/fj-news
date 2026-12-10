@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-10T15:13:38.769573+00:00",
+ "updated": "2026-12-10T15:17:08.694844+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9888845,
+   "ts": "2026-12-10T15:16:57+00:00",
+   "ingested": "2026-12-10T15:17:08.694316+00:00",
+   "headline": "WH Sr. Adviser Hassett: Jones Act, letting Brazilian beef in affected CPI.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888844,
+   "ts": "2026-12-10T15:16:10+00:00",
+   "ingested": "2026-12-10T15:17:08.694330+00:00",
+   "headline": "WH Sr. Adviser Hassett: Fantastic inflation number.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888843,
+   "ts": "2026-12-10T15:15:52+00:00",
+   "ingested": "2026-12-10T15:17:08.694341+00:00",
+   "headline": "JPMorgan CEO Jamie Dimon is seen in the US Senate. $JPM",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9888838,
    "ts": "2026-12-10T15:13:08+00:00",
@@ -3975,30 +3999,6 @@
    "ts": "2026-12-08T14:41:29+00:00",
    "ingested": "2026-12-08T14:41:56.259883+00:00",
    "headline": "US Treasury Secretary Bessent: Iran's revenues have \"collapsed\".",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885002,
-   "ts": "2026-12-08T14:30:18+00:00",
-   "ingested": "2026-12-08T14:31:26.215805+00:00",
-   "headline": "Goldman Sachs: We Expect a 0.16% Increase in Core CPI in November - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885001,
-   "ts": "2026-12-08T14:27:52+00:00",
-   "ingested": "2026-12-08T14:28:06.205450+00:00",
-   "headline": "Chinese experts installed machinery at an Iranian factory run by an aerospace firm subject to US sanctions - Sources.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885000,
-   "ts": "2026-12-08T14:26:18+00:00",
-   "ingested": "2026-12-08T14:28:06.205463+00:00",
-   "headline": "US Treasury Secretary Scott Bessent holds news conference on Iran war - WATCH LIVE",
    "channel": "rss",
    "source": "financialjuice"
   }
