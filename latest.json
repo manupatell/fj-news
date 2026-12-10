@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-10T13:05:08.145065+00:00",
+ "updated": "2026-12-10T13:13:28.123261+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9888631,
+   "ts": "2026-12-10T13:13:11+00:00",
+   "ingested": "2026-12-10T13:13:28.122739+00:00",
+   "headline": "Societe Generale: Three Turning Points in 2027 - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9888630,
    "ts": "2026-12-10T13:04:33+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-08T05:06:54+00:00",
    "ingested": "2026-12-08T05:07:09.194907+00:00",
    "headline": "RBI: receives bids totaling 1.33 trillion rupees versus 1 trillion rupees notified at 14-day VRR auction",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884329,
-   "ts": "2026-12-08T05:06:08+00:00",
-   "ingested": "2026-12-08T05:07:09.194928+00:00",
-   "headline": "RBI: weighted average rate at 6.02% in 14-day VRR auction",
    "channel": "rss",
    "source": "financialjuice"
   }
