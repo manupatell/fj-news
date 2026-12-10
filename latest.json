@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-10T12:31:48.118592+00:00",
+ "updated": "2026-12-10T12:41:48.120587+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9888581,
+   "ts": "2026-12-10T12:40:22+00:00",
+   "ingested": "2026-12-10T12:41:48.120016+00:00",
+   "headline": "China: US tech bills threaten global supply chains.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888580,
+   "ts": "2026-12-10T12:40:18+00:00",
+   "ingested": "2026-12-10T12:41:48.120031+00:00",
+   "headline": "China urges US congress and government to remain calm",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888579,
+   "ts": "2026-12-10T12:40:00+00:00",
+   "ingested": "2026-12-10T12:41:48.120043+00:00",
+   "headline": "China commerce ministry: If the US persists, China will resolutely take countermeasures",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9888570,
    "ts": "2026-12-10T12:31:08+00:00",
@@ -3975,30 +3999,6 @@
    "ts": "2026-12-08T05:03:39+00:00",
    "ingested": "2026-12-08T05:05:29.204363+00:00",
    "headline": "China auto industry body CPCA: China car shipments increase 46.7%",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884325,
-   "ts": "2026-12-08T05:03:26+00:00",
-   "ingested": "2026-12-08T05:03:49.222209+00:00",
-   "headline": "China auto industry body CPCA: China retail car sales drop 23.1% in November y/y",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884324,
-   "ts": "2026-12-08T05:02:40+00:00",
-   "ingested": "2026-12-08T05:03:49.222230+00:00",
-   "headline": "RBA Governor Bullock: tough period likely over next six months",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884297,
-   "ts": "2026-12-08T05:01:11+00:00",
-   "ingested": "2026-12-08T05:02:09.238174+00:00",
-   "headline": "Meta introduces scam alert feature for WhatsApp to warn of potential fraud",
    "channel": "rss",
    "source": "financialjuice"
   }
