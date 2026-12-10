@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-10T12:51:48.126863+00:00",
+ "updated": "2026-12-10T13:01:48.166623+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9888613,
+   "ts": "2026-12-10T13:00:42+00:00",
+   "ingested": "2026-12-10T13:01:48.166049+00:00",
+   "headline": "Germany\u2019s Chancellor Merz on EU Budget: I am confident that we will reach a successful conclusion in the new year.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888601,
+   "ts": "2026-12-10T13:00:13+00:00",
+   "ingested": "2026-12-10T13:01:48.166067+00:00",
+   "headline": "Secured overnight financing rate: 3.91% December 9th vs 3.91% December 8th",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9888581,
    "ts": "2026-12-10T12:40:22+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-08T05:05:49+00:00",
    "ingested": "2026-12-08T05:07:09.194944+00:00",
    "headline": "RBI sets cut-off rate at 6.01% in 14-day VRR auction",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884327,
-   "ts": "2026-12-08T05:05:22+00:00",
-   "ingested": "2026-12-08T05:07:09.194960+00:00",
-   "headline": "India central bank allocates bids worth 1 trillion rupees at 14-day variable rate repo auction",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884326,
-   "ts": "2026-12-08T05:03:39+00:00",
-   "ingested": "2026-12-08T05:05:29.204363+00:00",
-   "headline": "China auto industry body CPCA: China car shipments increase 46.7%",
    "channel": "rss",
    "source": "financialjuice"
   }
