@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-10T13:13:28.123261+00:00",
+ "updated": "2026-12-10T13:15:08.131715+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9888635,
+   "ts": "2026-12-10T13:14:06+00:00",
+   "ingested": "2026-12-10T13:15:08.131158+00:00",
+   "headline": "China's Commerce Ministry: Will resolutely defend its own legitimate rights and interests",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888634,
+   "ts": "2026-12-10T13:13:53+00:00",
+   "ingested": "2026-12-10T13:15:08.131172+00:00",
+   "headline": "China: EU move affects global supply chain stability.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888633,
+   "ts": "2026-12-10T13:13:43+00:00",
+   "ingested": "2026-12-10T13:15:08.131185+00:00",
+   "headline": "China's Commerce Ministry: EU 'diversifying EU' package will disrupt normal trade and investment order",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888632,
+   "ts": "2026-12-10T13:13:34+00:00",
+   "ingested": "2026-12-10T13:15:08.131221+00:00",
+   "headline": "China alleges EU of disturbing normal trade order.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9888631,
    "ts": "2026-12-10T13:13:11+00:00",
@@ -3967,38 +3999,6 @@
    "ts": "2026-12-08T05:30:03+00:00",
    "ingested": "2026-12-08T05:30:29.239068+00:00",
    "headline": "Dutch Nov CPI rises 3.4% y/y after 3.7% in Oct: CBS",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884341,
-   "ts": "2026-12-08T05:30:00+00:00",
-   "ingested": "2026-12-08T05:30:29.239090+00:00",
-   "headline": "Dutch CPI MoM Actual -1.2% (Forecast -1.1%, Previous 0.7%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884332,
-   "ts": "2026-12-08T05:09:21+00:00",
-   "ingested": "2026-12-08T05:10:29.211710+00:00",
-   "headline": "RBA Governor Bullock: economy\u2019s pace capped by productivity",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884331,
-   "ts": "2026-12-08T05:07:20+00:00",
-   "ingested": "2026-12-08T05:08:49.211369+00:00",
-   "headline": "RBI: partial allocation at cut-off rate of 60.82% in 14-day VRR auction",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884330,
-   "ts": "2026-12-08T05:06:54+00:00",
-   "ingested": "2026-12-08T05:07:09.194907+00:00",
-   "headline": "RBI: receives bids totaling 1.33 trillion rupees versus 1 trillion rupees notified at 14-day VRR auction",
    "channel": "rss",
    "source": "financialjuice"
   }
