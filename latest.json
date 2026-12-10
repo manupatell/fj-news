@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-10T10:41:48.075492+00:00",
+ "updated": "2026-12-10T10:43:28.078530+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9888416,
+   "ts": "2026-12-10T10:43:14+00:00",
+   "ingested": "2026-12-10T10:43:28.077927+00:00",
+   "headline": "Putin: Fuel shortage won't become critical",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9888415,
    "ts": "2026-12-10T10:40:53+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-08T04:58:49+00:00",
    "ingested": "2026-12-08T05:00:29.200605+00:00",
    "headline": "RBA Governor Bullock: want to ensure inflation declines sustainably",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884270,
-   "ts": "2026-12-08T04:58:49+00:00",
-   "ingested": "2026-12-08T05:00:29.200617+00:00",
-   "headline": "Joard considers keeping rates steady today",
    "channel": "rss",
    "source": "financialjuice"
   }
