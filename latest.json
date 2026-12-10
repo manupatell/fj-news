@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-10T15:36:28.762427+00:00",
+ "updated": "2026-12-10T15:38:08.737846+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9888887,
+   "ts": "2026-12-10T15:37:56+00:00",
+   "ingested": "2026-12-10T15:38:08.737336+00:00",
+   "headline": "Hassett: Will get briefing on US Labor Dept cyberattack reports. Need to move as fast as possible to post-quantum security.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888886,
+   "ts": "2026-12-10T15:37:33+00:00",
+   "ingested": "2026-12-10T15:38:08.737353+00:00",
+   "headline": "Senate Majority Leader Thune: We're going to keep the government open",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9888885,
    "ts": "2026-12-10T15:36:05+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-08T15:05:32+00:00",
    "ingested": "2026-12-08T15:05:46.231084+00:00",
    "headline": "US Treasury Secretary Bessent: Iran is blind, we destroyed their radar.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885074,
-   "ts": "2026-12-08T15:04:31+00:00",
-   "ingested": "2026-12-08T15:05:46.231097+00:00",
-   "headline": "Goldman CFO Coleman: Outlook for 2027 is very constructive. $GS",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885072,
-   "ts": "2026-12-08T15:03:00+00:00",
-   "ingested": "2026-12-08T15:03:56.343199+00:00",
-   "headline": "Trump and Xi unlikely to announce any breakthroughs on key issues when they meet in Miami next week amid renewed tensions between the two powers - SCMP",
    "channel": "rss",
    "source": "financialjuice"
   }
