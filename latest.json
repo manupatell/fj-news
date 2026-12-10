@@ -1,7 +1,367 @@
 {
- "updated": "2026-12-10T03:47:27.241556+00:00",
+ "updated": "2026-12-10T10:24:58.157471+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9888388,
+   "ts": "2026-12-10T10:03:16+00:00",
+   "ingested": "2026-12-10T10:24:58.156317+00:00",
+   "headline": "UK 3 Yr Gilt Bid-to-Cover Actual 3.24 (Forecast -, Previous 3.42)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888387,
+   "ts": "2026-12-10T10:03:15+00:00",
+   "ingested": "2026-12-10T10:24:58.156336+00:00",
+   "headline": "UK 3 Yr Gilt Yield Actual 4.852% (Forecast -, Previous 4.463%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888363,
+   "ts": "2026-12-10T09:58:49+00:00",
+   "ingested": "2026-12-10T10:24:58.156349+00:00",
+   "headline": "Bank of America: G10 FX - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888347,
+   "ts": "2026-12-10T09:33:04+00:00",
+   "ingested": "2026-12-10T10:24:58.156361+00:00",
+   "headline": "Credit \u00c1gricole: ECB Forecasts - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888328,
+   "ts": "2026-12-10T09:32:17+00:00",
+   "ingested": "2026-12-10T10:24:58.156370+00:00",
+   "headline": "CIBC: FOMC Recap - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888327,
+   "ts": "2026-12-10T09:31:11+00:00",
+   "ingested": "2026-12-10T10:24:58.156388+00:00",
+   "headline": "SNB's Chairman Schlegel: SNB is active in forex market to ensure adequate monetary conditions, not to unfairly support swiss companies.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888319,
+   "ts": "2026-12-10T09:23:44+00:00",
+   "ingested": "2026-12-10T10:24:58.156397+00:00",
+   "headline": "SNB's Chairman Schlegel: SNB rate is currently expansive.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888318,
+   "ts": "2026-12-10T09:23:29+00:00",
+   "ingested": "2026-12-10T10:24:58.156406+00:00",
+   "headline": "SK Hynix plans memory chip packaging plant in Malaysia - Chosun",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888311,
+   "ts": "2026-12-10T09:03:41+00:00",
+   "ingested": "2026-12-10T10:24:58.156416+00:00",
+   "headline": "EU Commission proposes European product act.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888310,
+   "ts": "2026-12-10T09:03:27+00:00",
+   "ingested": "2026-12-10T10:24:58.156428+00:00",
+   "headline": "UBS expects Fed to deliver an additional 25 bp rate hike in March 2027 vs prior forecast of a single hike in January.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888290,
+   "ts": "2026-12-10T09:01:01+00:00",
+   "ingested": "2026-12-10T10:24:58.156438+00:00",
+   "headline": "SNB's Tschudin: Q3 slowdown was due to fluctuations in chemicals and pharma sector",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888289,
+   "ts": "2026-12-10T09:00:40+00:00",
+   "ingested": "2026-12-10T10:24:58.156448+00:00",
+   "headline": "SNB's Tschudin: Growth momentum in Switzerland is currently solid.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888282,
+   "ts": "2026-12-10T09:00:25+00:00",
+   "ingested": "2026-12-10T10:24:58.156457+00:00",
+   "headline": "SNB's Tschudin: Exchange rate developments remain a source of uncertainty.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888274,
+   "ts": "2026-12-10T09:00:17+00:00",
+   "ingested": "2026-12-10T10:24:58.156467+00:00",
+   "headline": "SNB's Tschudin: There has been an improvement in capacity utilisation.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888261,
+   "ts": "2026-12-10T08:34:08+00:00",
+   "ingested": "2026-12-10T10:24:58.156476+00:00",
+   "headline": "SNB: Growth momentum in Switzerland is currently solid.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888260,
+   "ts": "2026-12-10T08:33:10+00:00",
+   "ingested": "2026-12-10T10:24:58.156484+00:00",
+   "headline": "SNB: Baseline scenario remains subject to high uncertainty.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888259,
+   "ts": "2026-12-10T08:32:55+00:00",
+   "ingested": "2026-12-10T10:24:58.156494+00:00",
+   "headline": "SNB: Energy inflation likely to decline in coming quarters.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888257,
+   "ts": "2026-12-10T08:32:27+00:00",
+   "ingested": "2026-12-10T10:24:58.156505+00:00",
+   "headline": "SNB: We will not hesitate to adjust monetary policy if necessary, in order to ensure price stability over the medium term.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888251,
+   "ts": "2026-12-10T08:32:15+00:00",
+   "ingested": "2026-12-10T10:24:58.156516+00:00",
+   "headline": "SNB: Main risk to the economic outlook for Switzerland stems from developments in the global economy.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888249,
+   "ts": "2026-12-10T08:32:02+00:00",
+   "ingested": "2026-12-10T10:24:58.156525+00:00",
+   "headline": "SNB: Won't hesitate to adjust monetary policy if necessary",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888248,
+   "ts": "2026-12-10T08:31:54+00:00",
+   "ingested": "2026-12-10T10:24:58.156534+00:00",
+   "headline": "SNB: Medium-term inflationary pressure has increased only slightly so far",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888247,
+   "ts": "2026-12-10T08:31:53+00:00",
+   "ingested": "2026-12-10T10:24:58.156543+00:00",
+   "headline": "SNB: Closely monitoring developments of inflationary pressure.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888246,
+   "ts": "2026-12-10T08:31:45+00:00",
+   "ingested": "2026-12-10T10:24:58.156551+00:00",
+   "headline": "SNB: Closely monitoring potential second-round effects",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888245,
+   "ts": "2026-12-10T08:31:37+00:00",
+   "ingested": "2026-12-10T10:24:58.156560+00:00",
+   "headline": "SNB sees inflation at 1.1% in Q3/2029",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888244,
+   "ts": "2026-12-10T08:31:32+00:00",
+   "ingested": "2026-12-10T10:24:58.156571+00:00",
+   "headline": "SNB: Swiss economy is likely to move largely in step with the global economy over the coming quarters.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888243,
+   "ts": "2026-12-10T08:31:16+00:00",
+   "ingested": "2026-12-10T10:24:58.156580+00:00",
+   "headline": "SNB: Seeing initial signs of broader inflation dynamics",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888242,
+   "ts": "2026-12-10T08:31:14+00:00",
+   "ingested": "2026-12-10T10:24:58.156590+00:00",
+   "headline": "SNB sees 2027 Swiss GDP growth at 1.5% (previously 1.5%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888241,
+   "ts": "2026-12-10T08:31:08+00:00",
+   "ingested": "2026-12-10T10:24:58.156599+00:00",
+   "headline": "SNB sees 2026 Swiss GDP growth at 1.7% (previously 1.5-2.0%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888240,
+   "ts": "2026-12-10T08:31:00+00:00",
+   "ingested": "2026-12-10T10:24:58.156609+00:00",
+   "headline": "SNB sees 2026 inflation at 0.7%; 2027 at 0.9%; 2028 at 0.9%.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888239,
+   "ts": "2026-12-10T08:31:00+00:00",
+   "ingested": "2026-12-10T10:24:58.156618+00:00",
+   "headline": "SNB sees Q3 2029 inflation at +1.1%",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888238,
+   "ts": "2026-12-10T08:30:52+00:00",
+   "ingested": "2026-12-10T10:24:58.156627+00:00",
+   "headline": "SNB: Willing to be active in the foreign exchange market as necessary",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888236,
+   "ts": "2026-12-10T08:30:46+00:00",
+   "ingested": "2026-12-10T10:24:58.156636+00:00",
+   "headline": "SNB: Prepared to intervene in currency markets if needed",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888235,
+   "ts": "2026-12-10T08:30:35+00:00",
+   "ingested": "2026-12-10T10:24:58.156647+00:00",
+   "headline": "SNB sees 2026 inflation at 0.7% (previous forecast was for 0.7%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888229,
+   "ts": "2026-12-10T08:30:25+00:00",
+   "ingested": "2026-12-10T10:24:58.156658+00:00",
+   "headline": "SNB: Sight deposits will be remunerated at the policy rate up to a certain threshold",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888228,
+   "ts": "2026-12-10T08:30:01+00:00",
+   "ingested": "2026-12-10T10:24:58.156668+00:00",
+   "headline": "Swiss Interest Rate Actual 0% (Forecast 0%, Previous 0.00%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888213,
+   "ts": "2026-12-10T08:10:14+00:00",
+   "ingested": "2026-12-10T10:24:58.156679+00:00",
+   "headline": "Italy's PM Meloni: I see the possibility of an agreement on the EU budget as still far off",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888195,
+   "ts": "2026-12-10T08:00:52+00:00",
+   "ingested": "2026-12-10T10:24:58.156689+00:00",
+   "headline": "Currency Strength Chart: Strongest: CHF, JPY, USD, CAD, GBP, EUR, AUD, NZD - Weakest",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888172,
+   "ts": "2026-12-10T07:42:27+00:00",
+   "ingested": "2026-12-10T10:24:58.156700+00:00",
+   "headline": "China's Li: China is ready to talk with parties on industry subsidies",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888125,
+   "ts": "2026-12-10T07:00:07+00:00",
+   "ingested": "2026-12-10T10:24:58.156709+00:00",
+   "headline": "Norwegian CPI YoY Actual 3.3% (Forecast 3.3%, Previous 3.6%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888124,
+   "ts": "2026-12-10T07:00:07+00:00",
+   "ingested": "2026-12-10T10:24:58.156719+00:00",
+   "headline": "Norwegian CPI MoM Actual -0.1% (Forecast -0.1%, Previous 0.3%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888123,
+   "ts": "2026-12-10T07:00:05+00:00",
+   "ingested": "2026-12-10T10:24:58.156728+00:00",
+   "headline": "German HICP Final MoM Actual -0.6% (Forecast -0.6%, Previous -0.6%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888122,
+   "ts": "2026-12-10T07:00:05+00:00",
+   "ingested": "2026-12-10T10:24:58.156738+00:00",
+   "headline": "German HICP Final YoY Actual 2.7% (Forecast 2.7%, Previous 2.7%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888121,
+   "ts": "2026-12-10T07:00:05+00:00",
+   "ingested": "2026-12-10T10:24:58.156747+00:00",
+   "headline": "German CPI Final YoY Actual 2.6% (Forecast 2.6%, Previous 2.6%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888120,
+   "ts": "2026-12-10T07:00:05+00:00",
+   "ingested": "2026-12-10T10:24:58.156756+00:00",
+   "headline": "German CPI Final MoM Actual -0.5% (Forecast -0.5%, Previous -0.5%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888110,
+   "ts": "2026-12-10T06:40:14+00:00",
+   "ingested": "2026-12-10T10:24:58.156765+00:00",
+   "headline": "Broadcom: RBC cuts target price to $350 from $400.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9887741,
    "ts": "2026-12-10T00:58:29+00:00",
@@ -3639,366 +3999,6 @@
    "ts": "2026-12-08T04:56:05+00:00",
    "ingested": "2026-12-08T04:57:09.240016+00:00",
    "headline": "RBA Governor Bullock: question is are we tight enough, may take time to assess",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884268,
-   "ts": "2026-12-08T04:54:17+00:00",
-   "ingested": "2026-12-08T04:55:29.206047+00:00",
-   "headline": "RBA Governor Bullock: current inflation isn't driven by margins or wages",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884267,
-   "ts": "2026-12-08T04:52:03+00:00",
-   "ingested": "2026-12-08T04:53:49.199007+00:00",
-   "headline": "RBA Governor Bullock: offshore events affecting oil prices are a concern",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884266,
-   "ts": "2026-12-08T04:52:03+00:00",
-   "ingested": "2026-12-08T04:53:49.199029+00:00",
-   "headline": "Don\u2019t know what we will be doing with rates going forward",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884265,
-   "ts": "2026-12-08T04:50:50+00:00",
-   "ingested": "2026-12-08T04:52:09.207048+00:00",
-   "headline": "RBA Governor Bullock: 4.9% unemployment remains historically low",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884264,
-   "ts": "2026-12-08T04:50:50+00:00",
-   "ingested": "2026-12-08T04:52:09.207069+00:00",
-   "headline": "Unemployment will probably have to increase",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884263,
-   "ts": "2026-12-08T04:50:50+00:00",
-   "ingested": "2026-12-08T04:52:09.207084+00:00",
-   "headline": "Recession is not our base scenario:",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884262,
-   "ts": "2026-12-08T04:49:52+00:00",
-   "ingested": "2026-12-08T04:50:29.221438+00:00",
-   "headline": "RBA Governor Bullock: stay vigilant, noting some downside risks to activity",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884261,
-   "ts": "2026-12-08T04:49:22+00:00",
-   "ingested": "2026-12-08T04:50:29.221458+00:00",
-   "headline": "RBA Governor Bullock: policy is restrictive now, starting to show results",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884260,
-   "ts": "2026-12-08T04:48:44+00:00",
-   "ingested": "2026-12-08T04:50:29.221474+00:00",
-   "headline": "RBA Governor Bullock: business liaison not observing a sudden downturn",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884243,
-   "ts": "2026-12-08T04:43:31+00:00",
-   "ingested": "2026-12-08T04:43:49.186397+00:00",
-   "headline": "Fiscal tools come with their own challenges",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884242,
-   "ts": "2026-12-08T04:42:46+00:00",
-   "ingested": "2026-12-08T04:43:49.186419+00:00",
-   "headline": "RBA Governor Bullock: board only considered keeping rates unchanged today",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884241,
-   "ts": "2026-12-08T04:42:46+00:00",
-   "ingested": "2026-12-08T04:43:49.186435+00:00",
-   "headline": "RBA Governor Bullock: confident inflation will be reduced",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884240,
-   "ts": "2026-12-08T04:40:11+00:00",
-   "ingested": "2026-12-08T04:40:29.281729+00:00",
-   "headline": "No easy way to reduce inflation",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884239,
-   "ts": "2026-12-08T04:40:11+00:00",
-   "ingested": "2026-12-08T04:40:29.281748+00:00",
-   "headline": "2027 likely to remain a challenging year",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884238,
-   "ts": "2026-12-08T04:37:53+00:00",
-   "ingested": "2026-12-08T04:38:49.191676+00:00",
-   "headline": "RBA Governor Bullock: unsure if policy is sufficiently restrictive",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884237,
-   "ts": "2026-12-08T04:37:29+00:00",
-   "ingested": "2026-12-08T04:38:49.191696+00:00",
-   "headline": "RBA governor Bullock: uncertain about future rate moves",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884236,
-   "ts": "2026-12-08T04:36:22+00:00",
-   "ingested": "2026-12-08T04:37:09.212867+00:00",
-   "headline": "RBA Governor Bullock: jobless rate will likely have to increase",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884235,
-   "ts": "2026-12-08T04:35:53+00:00",
-   "ingested": "2026-12-08T04:37:09.212887+00:00",
-   "headline": "RBA Governor Bullock: recession not our baseline scenario",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884234,
-   "ts": "2026-12-08T04:35:18+00:00",
-   "ingested": "2026-12-08T04:35:29.213951+00:00",
-   "headline": "RBA Governor Bullock: by February will monitor if inflation is on track to ease",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884233,
-   "ts": "2026-12-08T04:34:49+00:00",
-   "ingested": "2026-12-08T04:35:29.213974+00:00",
-   "headline": "RBA Governor Bullock: won\u2019t react to single data points",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884232,
-   "ts": "2026-12-08T04:34:13+00:00",
-   "ingested": "2026-12-08T04:35:29.213991+00:00",
-   "headline": "RBA Governor Bullock: fiscal measures also come with costs",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884230,
-   "ts": "2026-12-08T04:32:28+00:00",
-   "ingested": "2026-12-08T04:33:49.180719+00:00",
-   "headline": "RBA Governor Bullock: period of tight policy necessary",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884226,
-   "ts": "2026-12-08T04:32:11+00:00",
-   "ingested": "2026-12-08T04:33:49.180739+00:00",
-   "headline": "RBA Governor Bullock: no easy path to reduce inflation",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884225,
-   "ts": "2026-12-08T04:31:42+00:00",
-   "ingested": "2026-12-08T04:32:09.180412+00:00",
-   "headline": "RBA Governor Bullock: 2027 remains a challenging year",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884224,
-   "ts": "2026-12-08T04:31:26+00:00",
-   "ingested": "2026-12-08T04:32:09.180432+00:00",
-   "headline": "RBA Governor Bullock: labour market nearer balance with supply",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884223,
-   "ts": "2026-12-08T04:31:12+00:00",
-   "ingested": "2026-12-08T04:32:09.180449+00:00",
-   "headline": "RBA Governor Bullock: previous rate increases are helping to slow the economy",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884222,
-   "ts": "2026-12-08T04:30:47+00:00",
-   "ingested": "2026-12-08T04:32:09.180464+00:00",
-   "headline": "RBA governor Bullock: our work is not finished yet",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884221,
-   "ts": "2026-12-08T04:30:36+00:00",
-   "ingested": "2026-12-08T04:32:09.180479+00:00",
-   "headline": "RBA Governor Bullock: board considers financial conditions restrictive",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884214,
-   "ts": "2026-12-08T04:29:51+00:00",
-   "ingested": "2026-12-08T04:30:29.182991+00:00",
-   "headline": "India finance ministry: will return bank guarantees when bond for securities executed for bulk scotch consignments",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884213,
-   "ts": "2026-12-08T04:26:48+00:00",
-   "ingested": "2026-12-08T04:27:09.194077+00:00",
-   "headline": "India finance ministry: to release bulk scotch shipments of companies by accepting bond for full value of goods without security",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884212,
-   "ts": "2026-12-08T04:23:15+00:00",
-   "ingested": "2026-12-08T04:23:49.175808+00:00",
-   "headline": "China industry ministry: to back dairy leaders in M&A, alliances and brand integration to create national champions",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884211,
-   "ts": "2026-12-08T04:20:27+00:00",
-   "ingested": "2026-12-08T04:22:09.169893+00:00",
-   "headline": "China industry ministry: may support dairy leaders in m&a, strategic partnerships and brand integration to build national champions",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884210,
-   "ts": "2026-12-08T04:19:09+00:00",
-   "ingested": "2026-12-08T04:20:29.182927+00:00",
-   "headline": "China industry ministry: to curb reckless growth of dairy processing capacity, guide firms toward prudent investment",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884209,
-   "ts": "2026-12-08T04:18:58+00:00",
-   "ingested": "2026-12-08T04:20:29.182949+00:00",
-   "headline": "China industry ministry: China targets dairy self-sufficiency rate exceeding 70% by 2030",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884208,
-   "ts": "2026-12-08T04:18:28+00:00",
-   "ingested": "2026-12-08T04:18:49.166891+00:00",
-   "headline": "At least three security staff killed after Pakistan airstrikes on Afghanistan's Nimroz: Nimroz official",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884173,
-   "ts": "2026-12-08T03:56:28+00:00",
-   "ingested": "2026-12-08T03:57:09.161238+00:00",
-   "headline": "RBI: foreign exchange management regulations for debt instruments (fifth amendment) 2026",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884167,
-   "ts": "2026-12-08T03:33:32+00:00",
-   "ingested": "2026-12-08T03:33:49.164788+00:00",
-   "headline": "Australia treasurer: mid-year budget update on Friday to include multiple savings exceeding a billion Australian dollars each",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884166,
-   "ts": "2026-12-08T03:32:42+00:00",
-   "ingested": "2026-12-08T03:33:49.164811+00:00",
-   "headline": "Australia treasurer: new treasury forecasts this week will show full impact of RBA rate increases will unfold over next year or two",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884155,
-   "ts": "2026-12-08T03:31:53+00:00",
-   "ingested": "2026-12-08T03:32:09.150135+00:00",
-   "headline": "RBA: given inflation outlook, board decided financial conditions should stay tight to support inflation return to target",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884154,
-   "ts": "2026-12-08T03:31:17+00:00",
-   "ingested": "2026-12-08T03:32:09.150158+00:00",
-   "headline": "RBA: uncertainties remain elevated over outlook for domestic economic activity and inflation",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884153,
-   "ts": "2026-12-08T03:31:13+00:00",
-   "ingested": "2026-12-08T03:32:09.150174+00:00",
-   "headline": "RBA: Since previous meeting, data confirm inflation remains elevated and widespread",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884152,
-   "ts": "2026-12-08T03:31:07+00:00",
-   "ingested": "2026-12-08T03:32:09.150190+00:00",
-   "headline": "RBA: unemployment rate climbs slightly more than forecast and likely to increase further",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884151,
-   "ts": "2026-12-08T03:30:59+00:00",
-   "ingested": "2026-12-08T03:32:09.150208+00:00",
-   "headline": "RBA: inflation expected to return to target band late next year but stay above 3% for most of 2027",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884150,
-   "ts": "2026-12-08T03:30:59+00:00",
-   "ingested": "2026-12-08T03:32:09.150224+00:00",
-   "headline": "RBA: Financial conditions tight due to cash rate target hikes since start of year, weighing on domestic activity",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884149,
-   "ts": "2026-12-08T03:30:53+00:00",
-   "ingested": "2026-12-08T03:32:09.150240+00:00",
-   "headline": "RBA: board aware inflation has been too high, decides financial conditions should stay restrictive",
    "channel": "rss",
    "source": "financialjuice"
   }
