@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-10T11:33:28.102748+00:00",
+ "updated": "2026-12-10T11:43:28.102360+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9888501,
+   "ts": "2026-12-10T11:43:14+00:00",
+   "ingested": "2026-12-10T11:43:28.101752+00:00",
+   "headline": "US House Speaker Johnson eyes leaving Congress during next session - MS Now",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888500,
+   "ts": "2026-12-10T11:42:53+00:00",
+   "ingested": "2026-12-10T11:43:28.101766+00:00",
+   "headline": "Citigroup cuts Intel target price to $90 from $100",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9888487,
    "ts": "2026-12-10T11:22:44+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-08T05:00:13+00:00",
    "ingested": "2026-12-08T05:00:29.200417+00:00",
    "headline": "Japanese Economy Watchers Poll Actual 45.7 (Forecast 45.6, Previous 46.1)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884280,
-   "ts": "2026-12-08T05:00:08+00:00",
-   "ingested": "2026-12-08T05:00:29.200439+00:00",
-   "headline": "Russia strikes plant in Ukraine's Kryvyi Rih: Russian newswires",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884279,
-   "ts": "2026-12-08T05:00:04+00:00",
-   "ingested": "2026-12-08T05:00:29.200457+00:00",
-   "headline": "Swedish single-family home prices rise 4.2% in September-November vs year earlier, Svensk Maklarstatistik data shows",
    "channel": "rss",
    "source": "financialjuice"
   }
