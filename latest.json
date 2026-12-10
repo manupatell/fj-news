@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-10T14:01:48.716982+00:00",
+ "updated": "2026-12-10T14:05:08.722087+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9888730,
+   "ts": "2026-12-10T14:04:55+00:00",
+   "ingested": "2026-12-10T14:05:08.721589+00:00",
+   "headline": "Google launches intelligent eyewear; for sale now.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9888711,
    "ts": "2026-12-10T14:01:05+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-08T08:06:56+00:00",
    "ingested": "2026-12-08T10:44:16.232240+00:00",
    "headline": "EU designates Amazon's and Microsoft's cloud services under DMA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884507,
-   "ts": "2026-12-08T08:00:50+00:00",
-   "ingested": "2026-12-08T10:44:16.232248+00:00",
-   "headline": "Currency Strength Chart: Strongest: NZD, CAD, USD, GBP, AUD, EUR, JPY, CHF - Weakest",
    "channel": "rss",
    "source": "financialjuice"
   }
