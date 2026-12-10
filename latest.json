@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-10T15:19:48.731502+00:00",
+ "updated": "2026-12-10T15:21:28.730070+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9888866,
+   "ts": "2026-12-10T15:21:06+00:00",
+   "ingested": "2026-12-10T15:21:28.729551+00:00",
+   "headline": "WH Sr. Adviser Hassett on CPI report: We'll see more months like this.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888865,
+   "ts": "2026-12-10T15:19:51+00:00",
+   "ingested": "2026-12-10T15:21:28.729567+00:00",
+   "headline": "WH Sr. Adviser Hassett: Inflation story much better than it's being covered.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9888864,
    "ts": "2026-12-10T15:18:52+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-08T14:49:48+00:00",
    "ingested": "2026-12-08T14:50:26.220376+00:00",
    "headline": "Megaspeed workers were in contact with China - NYT. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885037,
-   "ts": "2026-12-08T14:49:12+00:00",
-   "ingested": "2026-12-08T14:50:26.220389+00:00",
-   "headline": "US Treasury Secretary Bessent: We are getting info on Iranian investment properties.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885015,
-   "ts": "2026-12-08T14:43:12+00:00",
-   "ingested": "2026-12-08T14:43:46.188914+00:00",
-   "headline": "US Treasury Secretary Bessent: Much of the next Iran phase will be beyond public view.",
    "channel": "rss",
    "source": "financialjuice"
   }
