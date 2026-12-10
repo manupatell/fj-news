@@ -1,7 +1,63 @@
 {
- "updated": "2026-12-10T13:30:10.460271+00:00",
+ "updated": "2026-12-10T13:31:48.170422+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9888668,
+   "ts": "2026-12-10T13:30:59+00:00",
+   "ingested": "2026-12-10T13:31:48.169792+00:00",
+   "headline": "US short-term interest-rate futures drop after inflation data.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888661,
+   "ts": "2026-12-10T13:30:06+00:00",
+   "ingested": "2026-12-10T13:31:48.169808+00:00",
+   "headline": "US Core CPI MoM Actual 0.2% (Forecast 0.2%, Previous 0.3%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888660,
+   "ts": "2026-12-10T13:30:04+00:00",
+   "ingested": "2026-12-10T13:31:48.169821+00:00",
+   "headline": "US Core CPI YoY Actual 2.9% (Forecast 2.9%, Previous -)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888659,
+   "ts": "2026-12-10T13:30:04+00:00",
+   "ingested": "2026-12-10T13:31:48.169832+00:00",
+   "headline": "US CPI MoM Actual -0.1% (Forecast -0.1%, Previous 0.4%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888658,
+   "ts": "2026-12-10T13:30:03+00:00",
+   "ingested": "2026-12-10T13:31:48.169841+00:00",
+   "headline": "US CPI YoY Actual 3.7% (Forecast 3.7%, Previous -)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888657,
+   "ts": "2026-12-10T13:30:01+00:00",
+   "ingested": "2026-12-10T13:31:48.169851+00:00",
+   "headline": "US Initial Jobless Claims Actual 193k (Forecast 193.5k, Previous 181k)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888656,
+   "ts": "2026-12-10T13:30:00+00:00",
+   "ingested": "2026-12-10T13:31:48.169862+00:00",
+   "headline": "US Continued Jobless Claims Actual 1.661M (Forecast 1.71M, Previous 1.730M, Revised 1.712M)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9888655,
    "ts": "2026-12-10T13:28:52+00:00",
@@ -3943,62 +3999,6 @@
    "ts": "2026-12-08T07:32:55+00:00",
    "ingested": "2026-12-08T10:44:16.232298+00:00",
    "headline": "ECB's Lane: Political, budget uncertainties weigh on France economy.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884476,
-   "ts": "2026-12-08T07:32:40+00:00",
-   "ingested": "2026-12-08T10:44:16.232305+00:00",
-   "headline": "ECB's Lane: Inflation is likely to spread to other categories.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884438,
-   "ts": "2026-12-08T07:00:03+00:00",
-   "ingested": "2026-12-08T10:44:16.232312+00:00",
-   "headline": "German Industrial Production MoM Actual -2.8% (Forecast 0%, Previous 0.7%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884437,
-   "ts": "2026-12-08T07:00:02+00:00",
-   "ingested": "2026-12-08T10:44:16.232320+00:00",
-   "headline": "German Industrial Production YoY SA Actual -2.4% (Forecast 0.2%, Previous 0.55%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884391,
-   "ts": "2026-12-08T06:10:52+00:00",
-   "ingested": "2026-12-08T10:44:16.232355+00:00",
-   "headline": "Dutch CPI YoY Actual 3.4% (Forecast 3.4%, Previous 3.7%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884355,
-   "ts": "2026-12-08T05:37:57+00:00",
-   "ingested": "2026-12-08T10:44:16.232364+00:00",
-   "headline": "cpca secretary general cui dongshu: tesla's fsd launch in china will create catfish effect, push industry to focus on real customer experience",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884354,
-   "ts": "2026-12-08T05:37:35+00:00",
-   "ingested": "2026-12-08T10:44:16.232373+00:00",
-   "headline": "Tesla's rollout of full self-driving in China will create a catfish effect, pushing industry to compete on genuine customer experience",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884353,
-   "ts": "2026-12-08T05:37:34+00:00",
-   "ingested": "2026-12-08T10:44:16.232382+00:00",
-   "headline": "Cpca's Secretary General Cui Dongshu: Tesla's Fsd launch in China will trigger catfish effect, pushing industry to compete on genuine customer experience",
    "channel": "rss",
    "source": "financialjuice"
   }
