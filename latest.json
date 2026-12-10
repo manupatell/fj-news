@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-10T14:21:08.673445+00:00",
+ "updated": "2026-12-10T14:22:08.742505+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9888751,
+   "ts": "2026-12-10T14:21:49+00:00",
+   "ingested": "2026-12-10T14:22:08.742011+00:00",
+   "headline": "Trump: We're all working to have no shutdown.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9888750,
    "ts": "2026-12-10T14:20:45+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-08T10:31:12+00:00",
    "ingested": "2026-12-08T10:44:16.232160+00:00",
    "headline": "German 2 Yr Schatz Yield Actual 3.03% (Forecast -, Previous 3.1%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884683,
-   "ts": "2026-12-08T10:31:12+00:00",
-   "ingested": "2026-12-08T10:44:16.232176+00:00",
-   "headline": "German 2 Yr Schatz Bid-to-Cover Actual 2 (Forecast -, Previous 3.1)",
    "channel": "rss",
    "source": "financialjuice"
   }
