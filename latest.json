@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-10T13:53:28.657307+00:00",
+ "updated": "2026-12-10T14:01:48.716982+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9888711,
+   "ts": "2026-12-10T14:01:05+00:00",
+   "ingested": "2026-12-10T14:01:48.716429+00:00",
+   "headline": "IIF expects two more Fed hikes in 2027 to 4.75% upper end of range; sees 10-year Treasury yield averaging 5.2%.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888710,
+   "ts": "2026-12-10T14:00:43+00:00",
+   "ingested": "2026-12-10T14:01:48.716446+00:00",
+   "headline": "Coreweave to build 192.5mw AI data center in Indiantown, FL",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888703,
+   "ts": "2026-12-10T14:00:22+00:00",
+   "ingested": "2026-12-10T14:01:48.716457+00:00",
+   "headline": "Effective fed funds rate: 3.89% December 9th vs 3.89% December 8th",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9888702,
    "ts": "2026-12-10T13:52:35+00:00",
@@ -3975,30 +3999,6 @@
    "ts": "2026-12-08T08:00:50+00:00",
    "ingested": "2026-12-08T10:44:16.232248+00:00",
    "headline": "Currency Strength Chart: Strongest: NZD, CAD, USD, GBP, AUD, EUR, JPY, CHF - Weakest",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884483,
-   "ts": "2026-12-08T07:45:46+00:00",
-   "ingested": "2026-12-08T10:44:16.232255+00:00",
-   "headline": "French Current Account Actual -3.4B (Forecast -, Previous -2.7B)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884482,
-   "ts": "2026-12-08T07:45:45+00:00",
-   "ingested": "2026-12-08T10:44:16.232262+00:00",
-   "headline": "French Trade Balance SA Actual -7.70B (Forecast -, Previous -7.31B)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884481,
-   "ts": "2026-12-08T07:42:52+00:00",
-   "ingested": "2026-12-08T10:44:16.232269+00:00",
-   "headline": "Qatar condemns Iran's attack on Qatari LNG tanker Umm Slal - Foreign Ministry",
    "channel": "rss",
    "source": "financialjuice"
   }
