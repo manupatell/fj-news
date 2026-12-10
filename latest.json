@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-10T15:21:28.730070+00:00",
+ "updated": "2026-12-10T15:29:48.749828+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9888869,
+   "ts": "2026-12-10T15:28:10+00:00",
+   "ingested": "2026-12-10T15:29:48.749325+00:00",
+   "headline": "Senator Murray: Iran war funding talks have stalled.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9888866,
    "ts": "2026-12-10T15:21:06+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-08T14:50:33+00:00",
    "ingested": "2026-12-08T14:52:06.210019+00:00",
    "headline": "Megaspeed executives were in contact with a Chinese spy agency - NYT. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885038,
-   "ts": "2026-12-08T14:49:48+00:00",
-   "ingested": "2026-12-08T14:50:26.220376+00:00",
-   "headline": "Megaspeed workers were in contact with China - NYT. $NVDA",
    "channel": "rss",
    "source": "financialjuice"
   }
