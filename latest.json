@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-10T13:25:08.124663+00:00",
+ "updated": "2026-12-10T13:30:10.460271+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9888655,
+   "ts": "2026-12-10T13:28:52+00:00",
+   "ingested": "2026-12-10T13:30:10.459737+00:00",
+   "headline": "MUFG: Fed signals plans to hike rates at least two more times in 2027 - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9888635,
    "ts": "2026-12-10T13:14:06+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-08T05:37:34+00:00",
    "ingested": "2026-12-08T10:44:16.232382+00:00",
    "headline": "Cpca's Secretary General Cui Dongshu: Tesla's Fsd launch in China will trigger catfish effect, pushing industry to compete on genuine customer experience",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884342,
-   "ts": "2026-12-08T05:30:03+00:00",
-   "ingested": "2026-12-08T05:30:29.239068+00:00",
-   "headline": "Dutch Nov CPI rises 3.4% y/y after 3.7% in Oct: CBS",
    "channel": "rss",
    "source": "financialjuice"
   }
