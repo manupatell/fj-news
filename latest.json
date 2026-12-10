@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-10T15:29:48.749828+00:00",
+ "updated": "2026-12-10T15:31:28.737489+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9888875,
+   "ts": "2026-12-10T15:31:02+00:00",
+   "ingested": "2026-12-10T15:31:28.736940+00:00",
+   "headline": "IBM projects delivering ~$5 bln annual book of business by 2030. $IBM",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888874,
+   "ts": "2026-12-10T15:30:37+00:00",
+   "ingested": "2026-12-10T15:31:28.736957+00:00",
+   "headline": "IBM showcases scale of its quantum business, projects annual revenue potential of $30 billion within a decade. $IBM",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888871,
+   "ts": "2026-12-10T15:30:01+00:00",
+   "ingested": "2026-12-10T15:31:28.736969+00:00",
+   "headline": "EIA Natural Gas Change BCF Actual -23B (Forecast -28B, Previous -24B)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9888869,
    "ts": "2026-12-10T15:28:10+00:00",
@@ -3975,30 +3999,6 @@
    "ts": "2026-12-08T14:53:36+00:00",
    "ingested": "2026-12-08T14:55:26.231873+00:00",
    "headline": "BofA Global Research cuts Charles Schwab price objective to $79 from $82. $SCHW",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885042,
-   "ts": "2026-12-08T14:52:59+00:00",
-   "ingested": "2026-12-08T14:53:46.204631+00:00",
-   "headline": "US Treasury Secretary Bessent: In year to March, Iran economy to shrink 25%",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885041,
-   "ts": "2026-12-08T14:52:51+00:00",
-   "ingested": "2026-12-08T14:53:46.204644+00:00",
-   "headline": "US Treasury Secretary Bessent: Iran now in acceleration phase of bankruptcy.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885039,
-   "ts": "2026-12-08T14:50:33+00:00",
-   "ingested": "2026-12-08T14:52:06.210019+00:00",
-   "headline": "Megaspeed executives were in contact with a Chinese spy agency - NYT. $NVDA",
    "channel": "rss",
    "source": "financialjuice"
   }
