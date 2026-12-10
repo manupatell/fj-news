@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-10T12:00:08.128658+00:00",
+ "updated": "2026-12-10T12:01:48.131643+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9888527,
+   "ts": "2026-12-10T12:01:03+00:00",
+   "ingested": "2026-12-10T12:01:48.131072+00:00",
+   "headline": "Palantir Technologies: Co and Thinking Machines lab announce partnership for AI model training platform",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9888519,
    "ts": "2026-12-10T11:59:19+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-08T05:01:04+00:00",
    "ingested": "2026-12-08T05:02:09.238213+00:00",
    "headline": "Russia strikes cargo vessel at Pivdennyi port in Ukraine: Russian defense ministry",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884294,
-   "ts": "2026-12-08T05:01:01+00:00",
-   "ingested": "2026-12-08T05:02:09.238229+00:00",
-   "headline": "Question is: Are we restrictive enough? It may take some time to assess",
    "channel": "rss",
    "source": "financialjuice"
   }
