@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-10T11:53:28.100268+00:00",
+ "updated": "2026-12-10T11:55:08.095561+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9888517,
+   "ts": "2026-12-10T11:54:44+00:00",
+   "ingested": "2026-12-10T11:55:08.094984+00:00",
+   "headline": "Wells Fargo cuts Broadcom target price to $475 from $545",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9888501,
    "ts": "2026-12-10T11:43:14+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-08T05:01:01+00:00",
    "ingested": "2026-12-08T05:02:09.238257+00:00",
    "headline": "RBA Governor Bullock: now have clearer insight into data centre expansion",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884281,
-   "ts": "2026-12-08T05:00:13+00:00",
-   "ingested": "2026-12-08T05:00:29.200417+00:00",
-   "headline": "Japanese Economy Watchers Poll Actual 45.7 (Forecast 45.6, Previous 46.1)",
    "channel": "rss",
    "source": "financialjuice"
   }
