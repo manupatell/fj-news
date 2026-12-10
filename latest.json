@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-10T10:43:28.078530+00:00",
+ "updated": "2026-12-10T10:45:08.073301+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9888418,
+   "ts": "2026-12-10T10:43:36+00:00",
+   "ingested": "2026-12-10T10:45:08.072695+00:00",
+   "headline": "Putin: Russia will strengthen air defense of oil refineries",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888417,
+   "ts": "2026-12-10T10:43:25+00:00",
+   "ingested": "2026-12-10T10:45:08.072709+00:00",
+   "headline": "Putin: Russia will increase defence of energy facilities",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9888416,
    "ts": "2026-12-10T10:43:14+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-08T04:59:11+00:00",
    "ingested": "2026-12-08T05:00:29.200579+00:00",
    "headline": "RBA Governor Bullock: Not hawkish or dovish hold, just a steady pause",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884272,
-   "ts": "2026-12-08T04:59:11+00:00",
-   "ingested": "2026-12-08T05:00:29.200592+00:00",
-   "headline": "Business liaison: not expecting a sharp decline",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884271,
-   "ts": "2026-12-08T04:58:49+00:00",
-   "ingested": "2026-12-08T05:00:29.200605+00:00",
-   "headline": "RBA Governor Bullock: want to ensure inflation declines sustainably",
    "channel": "rss",
    "source": "financialjuice"
   }
