@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-10T13:50:08.691899+00:00",
+ "updated": "2026-12-10T13:53:28.657307+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9888702,
+   "ts": "2026-12-10T13:52:35+00:00",
+   "ingested": "2026-12-10T13:53:28.656658+00:00",
+   "headline": "Russia\u2019s Deputy PM Novak: Russia sees itself in OPEC+ in future - Tass",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9888681,
    "ts": "2026-12-10T13:38:49+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-08T07:42:52+00:00",
    "ingested": "2026-12-08T10:44:16.232269+00:00",
    "headline": "Qatar condemns Iran's attack on Qatari LNG tanker Umm Slal - Foreign Ministry",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884480,
-   "ts": "2026-12-08T07:42:35+00:00",
-   "ingested": "2026-12-08T10:44:16.232277+00:00",
-   "headline": "Iranian Navy: One tanker hit a sea mine and caught fire this morning East of Strait of Hormuz - SNN",
    "channel": "rss",
    "source": "financialjuice"
   }
