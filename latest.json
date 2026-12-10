@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-10T13:36:48.651501+00:00",
+ "updated": "2026-12-10T13:40:08.648414+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9888681,
+   "ts": "2026-12-10T13:38:49+00:00",
+   "ingested": "2026-12-10T13:40:08.647910+00:00",
+   "headline": "Deutsche Bank's View on FOMC Rate Decision - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9888680,
    "ts": "2026-12-10T13:36:23+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-08T07:42:35+00:00",
    "ingested": "2026-12-08T10:44:16.232277+00:00",
    "headline": "Iranian Navy: One tanker hit a sea mine and caught fire this morning East of Strait of Hormuz - SNN",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884479,
-   "ts": "2026-12-08T07:33:28+00:00",
-   "ingested": "2026-12-08T10:44:16.232284+00:00",
-   "headline": "ECB's Lane: An ECB December hike would be proportionate response.",
    "channel": "rss",
    "source": "financialjuice"
   }
