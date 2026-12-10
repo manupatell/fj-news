@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-10T11:21:48.093050+00:00",
+ "updated": "2026-12-10T11:23:28.122792+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9888487,
+   "ts": "2026-12-10T11:22:44+00:00",
+   "ingested": "2026-12-10T11:23:28.122184+00:00",
+   "headline": "Putin: Russia could bring an LNG plant to Alaska",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888486,
+   "ts": "2026-12-10T11:22:35+00:00",
+   "ingested": "2026-12-10T11:23:28.122232+00:00",
+   "headline": "Putin: We could jointly use data centres with the US",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9888465,
    "ts": "2026-12-10T11:11:02+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-08T05:00:04+00:00",
    "ingested": "2026-12-08T05:00:29.200457+00:00",
    "headline": "Swedish single-family home prices rise 4.2% in September-November vs year earlier, Svensk Maklarstatistik data shows",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884278,
-   "ts": "2026-12-08T05:00:03+00:00",
-   "ingested": "2026-12-08T05:00:29.200474+00:00",
-   "headline": "Swedish apartment prices rise 6.0% sept-nov vs year earlier, svensk maklarstatistik data shows",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884277,
-   "ts": "2026-12-08T04:59:25+00:00",
-   "ingested": "2026-12-08T05:00:29.200509+00:00",
-   "headline": "RBA Governor Bullock: board only mulled keeping rates steady today",
    "channel": "rss",
    "source": "financialjuice"
   }
