@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-09T23:57:27.150841+00:00",
+ "updated": "2026-12-10T00:02:27.137983+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9887687,
+   "ts": "2026-12-10T00:01:02+00:00",
+   "ingested": "2026-12-10T00:02:27.137446+00:00",
+   "headline": "UK November Rics house price balance at -41, lowest since October 2023, vs October revised -37 (Poll: -38)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9887686,
+   "ts": "2026-12-10T00:01:00+00:00",
+   "ingested": "2026-12-10T00:02:27.137462+00:00",
+   "headline": "UK RICS Housing Survey Actual -41 (Forecast -38, Previous -36)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9887675,
    "ts": "2026-12-09T23:50:48+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-08T03:30:45+00:00",
    "ingested": "2026-12-08T03:32:09.150268+00:00",
    "headline": "RBA: board will monitor data and changing outlook risks to steer decisions",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884146,
-   "ts": "2026-12-08T03:30:42+00:00",
-   "ingested": "2026-12-08T03:32:09.150285+00:00",
-   "headline": "RBA: inflation projected to stay high through much of 2027, expected to return to upper end of 2-3% target band in late 2027",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884145,
-   "ts": "2026-12-08T03:30:37+00:00",
-   "ingested": "2026-12-08T03:32:09.150299+00:00",
-   "headline": "RBA: board will keep taking steps needed to bring inflation sustainably back to target",
    "channel": "rss",
    "source": "financialjuice"
   }
