@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-10T15:08:28.726638+00:00",
+ "updated": "2026-12-10T15:11:58.703374+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9888837,
+   "ts": "2026-12-10T15:11:18+00:00",
+   "ingested": "2026-12-10T15:11:58.702845+00:00",
+   "headline": "HSBC expects US Fed to deliver a 25 BPS rate hike in March 2027 vs prior forecast of no change.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888836,
+   "ts": "2026-12-10T15:10:59+00:00",
+   "ingested": "2026-12-10T15:11:58.702861+00:00",
+   "headline": "Hugging Face: Training next Olmo with Google cloud TPUs. $GOOGL",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9888835,
+   "ts": "2026-12-10T15:10:22+00:00",
+   "ingested": "2026-12-10T15:11:58.702872+00:00",
+   "headline": "China seeks to handle trade conflicts with Europe via dialogue.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9888834,
    "ts": "2026-12-10T15:08:16+00:00",
@@ -3975,30 +3999,6 @@
    "ts": "2026-12-08T14:24:28+00:00",
    "ingested": "2026-12-08T14:24:46.244186+00:00",
    "headline": "Goldman Sachs Analysts on RBNZ & AUDNZD - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884998,
-   "ts": "2026-12-08T14:19:16+00:00",
-   "ingested": "2026-12-08T14:20:46.345853+00:00",
-   "headline": "BofA: Hawkish RBNZ and falling energy prices under-priced - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884977,
-   "ts": "2026-12-08T14:13:38+00:00",
-   "ingested": "2026-12-08T14:14:06.249111+00:00",
-   "headline": "US Sentiment: Markets Calm Day Before FOMC - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9884956,
-   "ts": "2026-12-08T13:59:56+00:00",
-   "ingested": "2026-12-08T14:00:46.198288+00:00",
-   "headline": "Effective Fed funds rate 3.89% Dec. 7 vs 3.89% Dec. 4.",
    "channel": "rss",
    "source": "financialjuice"
   }
