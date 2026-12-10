@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-10T15:51:28.934330+00:00",
+ "updated": "2026-12-10T15:59:08.730173+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9888913,
+   "ts": "2026-12-10T15:58:20+00:00",
+   "ingested": "2026-12-10T15:59:08.729686+00:00",
+   "headline": "Meta adds 7 connectors for Muse for small business. $META",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9888912,
    "ts": "2026-12-10T15:50:41+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-08T15:28:04+00:00",
    "ingested": "2026-12-08T15:29:46.248403+00:00",
    "headline": "SEC proposes rules for broker-dealer crypto custody.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885100,
-   "ts": "2026-12-08T15:18:25+00:00",
-   "ingested": "2026-12-08T15:18:46.281052+00:00",
-   "headline": "Crypto Fear & Greed Index: 7/100 - Extreme Fear",
    "channel": "rss",
    "source": "financialjuice"
   }
