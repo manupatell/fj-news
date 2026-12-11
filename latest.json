@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-11T20:45:49.030569+00:00",
+ "updated": "2026-12-11T20:47:29.040774+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9891020,
+   "ts": "2026-12-11T20:47:01+00:00",
+   "ingested": "2026-12-11T20:47:29.040019+00:00",
+   "headline": "EUR CFTC Positions Week of December 8th - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9891019,
+   "ts": "2026-12-11T20:46:31+00:00",
+   "ingested": "2026-12-11T20:47:29.040031+00:00",
+   "headline": "AUD CFTC Positions Week of December 8th - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9891018,
+   "ts": "2026-12-11T20:46:05+00:00",
+   "ingested": "2026-12-11T20:47:29.040041+00:00",
+   "headline": "JPY CFTC Positions Week of December 8th - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9891017,
+   "ts": "2026-12-11T20:45:44+00:00",
+   "ingested": "2026-12-11T20:47:29.040049+00:00",
+   "headline": "GBP CFTC Positions Week of December 8th - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9891014,
    "ts": "2026-12-11T20:45:20+00:00",
@@ -3967,38 +3999,6 @@
    "ts": "2026-12-09T19:35:36+00:00",
    "ingested": "2026-12-09T22:08:27.153505+00:00",
    "headline": "Fed's Chair Warsh: Friday's report shows jobless rate is a testament to economic strength",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887307,
-   "ts": "2026-12-09T19:35:26+00:00",
-   "ingested": "2026-12-09T22:08:27.153515+00:00",
-   "headline": "Fed's Chair Warsh: We're observing a labor market close to full employment",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887306,
-   "ts": "2026-12-09T19:35:11+00:00",
-   "ingested": "2026-12-09T22:08:27.153528+00:00",
-   "headline": "Fed's Chair Warsh: Fed is alert to super intelligence risks, actively engaged in preparedness and resiliency on AI, working with government counterparts to defend against bad actors",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887305,
-   "ts": "2026-12-09T19:34:50+00:00",
-   "ingested": "2026-12-09T22:08:27.153538+00:00",
-   "headline": "Fed's Chair Warsh: Advances in super intelligence having a significant effect",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9886634,
-   "ts": "2026-12-09T12:17:44+00:00",
-   "ingested": "2026-12-09T12:18:01.561429+00:00",
-   "headline": "Poll: ECB to raise deposit rate to 2.75% in December, said all 73 economists.",
    "channel": "rss",
    "source": "financialjuice"
   }
