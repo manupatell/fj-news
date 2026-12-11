@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-11T20:47:29.040774+00:00",
+ "updated": "2026-12-11T20:49:09.027954+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9891033,
+   "ts": "2026-12-11T20:48:31+00:00",
+   "ingested": "2026-12-11T20:49:09.027286+00:00",
+   "headline": "White House weighs new industry-backed AI safety group - Politico",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9891030,
+   "ts": "2026-12-11T20:47:37+00:00",
+   "ingested": "2026-12-11T20:49:09.027300+00:00",
+   "headline": "DXY CFTC Positions Week of December 8th - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9891020,
    "ts": "2026-12-11T20:47:01+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-09T19:36:02+00:00",
    "ingested": "2026-12-09T22:08:27.153485+00:00",
    "headline": "Fed's Chair Warsh: Inflation too high",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887309,
-   "ts": "2026-12-09T19:35:52+00:00",
-   "ingested": "2026-12-09T22:08:27.153495+00:00",
-   "headline": "Fed's Chair Warsh: Payroll gains consistent with modest labor force growth",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887308,
-   "ts": "2026-12-09T19:35:36+00:00",
-   "ingested": "2026-12-09T22:08:27.153505+00:00",
-   "headline": "Fed's Chair Warsh: Friday's report shows jobless rate is a testament to economic strength",
    "channel": "rss",
    "source": "financialjuice"
   }

@@ -29345,3 +29345,5 @@
 {"guid": 9891018, "ts": "2026-12-11T20:46:05+00:00", "ingested": "2026-12-11T20:47:29.040041+00:00", "headline": "JPY CFTC Positions Week of December 8th - FJElite", "channel": "rss", "source": "financialjuice"}
 {"guid": 9891019, "ts": "2026-12-11T20:46:31+00:00", "ingested": "2026-12-11T20:47:29.040031+00:00", "headline": "AUD CFTC Positions Week of December 8th - FJElite", "channel": "rss", "source": "financialjuice"}
 {"guid": 9891020, "ts": "2026-12-11T20:47:01+00:00", "ingested": "2026-12-11T20:47:29.040019+00:00", "headline": "EUR CFTC Positions Week of December 8th - FJElite", "channel": "rss", "source": "financialjuice"}
+{"guid": 9891030, "ts": "2026-12-11T20:47:37+00:00", "ingested": "2026-12-11T20:49:09.027300+00:00", "headline": "DXY CFTC Positions Week of December 8th - FJElite", "channel": "rss", "source": "financialjuice"}
+{"guid": 9891033, "ts": "2026-12-11T20:48:31+00:00", "ingested": "2026-12-11T20:49:09.027286+00:00", "headline": "White House weighs new industry-backed AI safety group - Politico", "channel": "rss", "source": "financialjuice"}
