@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-11T22:07:29.062144+00:00",
+ "updated": "2026-12-11T22:15:49.050746+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9891109,
+   "ts": "2026-12-11T22:14:42+00:00",
+   "ingested": "2026-12-11T22:15:49.050128+00:00",
+   "headline": "US Commerce department launches trade probe into imports of batteries and derivatives",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9891108,
    "ts": "2026-12-11T22:07:04+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-09T19:41:30+00:00",
    "ingested": "2026-12-09T22:08:27.153371+00:00",
    "headline": "Fed's Chair Warsh: No escaping uncertainties",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887320,
-   "ts": "2026-12-09T19:40:55+00:00",
-   "ingested": "2026-12-09T22:08:27.153382+00:00",
-   "headline": "Fed Chair Warsh: Forward-looking market-based measures of inflation have moved in the right direction",
    "channel": "rss",
    "source": "financialjuice"
   }
