@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-11T08:12:26.691013+00:00",
+ "updated": "2026-12-11T08:20:46.701499+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9890043,
+   "ts": "2026-12-11T08:19:25+00:00",
+   "ingested": "2026-12-11T08:20:46.700988+00:00",
+   "headline": "UBS Global Wealth Management expects the US Fed to deliver two 25 bps rate hikes each in January and March 2027 vs. the prior forecast of a single rate hike in March",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9890012,
    "ts": "2026-12-11T08:01:15+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-08T23:00:03+00:00",
    "ingested": "2026-12-08T23:01:41.757304+00:00",
    "headline": "S.Korea revises Q3 facilities investment to +4.6% q/q versus earlier 4.1% estimate: central bank",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885655,
-   "ts": "2026-12-08T23:00:03+00:00",
-   "ingested": "2026-12-08T23:01:41.757322+00:00",
-   "headline": "Tankan: Japan manufacturers index rises 23 in December vs 27 in November",
    "channel": "rss",
    "source": "financialjuice"
   }
