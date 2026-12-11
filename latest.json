@@ -1,7 +1,799 @@
 {
- "updated": "2026-12-11T09:22:26.715616+00:00",
+ "updated": "2026-12-11T20:11:27.006134+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9890975,
+   "ts": "2026-12-11T20:03:02+00:00",
+   "ingested": "2026-12-11T20:11:27.004232+00:00",
+   "headline": "Fed to buy $10 billion of bills for reserve management.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890972,
+   "ts": "2026-12-11T20:02:53+00:00",
+   "ingested": "2026-12-11T20:11:27.004252+00:00",
+   "headline": "New York Fed: Plans $12.4 bln of reinvestment purchases and $10 bln of reserve management purchases between Dec 14 and Jan 14.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890966,
+   "ts": "2026-12-11T20:02:03+00:00",
+   "ingested": "2026-12-11T20:11:27.004264+00:00",
+   "headline": "Fed's Cook: At least two or three more hikes are in order.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890965,
+   "ts": "2026-12-11T20:01:51+00:00",
+   "ingested": "2026-12-11T20:11:27.004274+00:00",
+   "headline": "Fed's Cook: Fed rate hikes so far have not been 'enough'.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890958,
+   "ts": "2026-12-11T19:59:07+00:00",
+   "ingested": "2026-12-11T20:11:27.004283+00:00",
+   "headline": "Fed's Cook: Having regular conversations about AI-related cyber risk.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890955,
+   "ts": "2026-12-11T19:54:48+00:00",
+   "ingested": "2026-12-11T20:11:27.004298+00:00",
+   "headline": "Fed's Cook: Does not see inflation expectations becoming unanchored in the US so far.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890954,
+   "ts": "2026-12-11T19:54:01+00:00",
+   "ingested": "2026-12-11T20:11:27.004307+00:00",
+   "headline": "Fed's Cook: My biggest fear is inflation expectations becoming unanchored",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890953,
+   "ts": "2026-12-11T19:52:44+00:00",
+   "ingested": "2026-12-11T20:11:27.004316+00:00",
+   "headline": "Brent crude futures settle at $84.77/bbl, down $5.41, 6%.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890942,
+   "ts": "2026-12-11T19:46:00+00:00",
+   "ingested": "2026-12-11T20:11:27.004326+00:00",
+   "headline": "Fed's Cook: Markets are functioning based on a broad range of indicators",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890941,
+   "ts": "2026-12-11T19:43:33+00:00",
+   "ingested": "2026-12-11T20:11:27.004335+00:00",
+   "headline": "Fed's Cook: It seems as if the labor market is 'fairly stable'.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890940,
+   "ts": "2026-12-11T19:43:22+00:00",
+   "ingested": "2026-12-11T20:11:27.004344+00:00",
+   "headline": "Fed's Cook: Payroll signal has been hard to read, mainly watching the jobless rate right now.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890939,
+   "ts": "2026-12-11T19:41:31+00:00",
+   "ingested": "2026-12-11T20:11:27.004354+00:00",
+   "headline": "Fed's Cook: Fed's main focus is on inflation, that drove decision on rates",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890938,
+   "ts": "2026-12-11T19:41:23+00:00",
+   "ingested": "2026-12-11T20:11:27.004362+00:00",
+   "headline": "Fed's Cook: Job market is broadly balanced",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890937,
+   "ts": "2026-12-11T19:41:18+00:00",
+   "ingested": "2026-12-11T20:11:27.004370+00:00",
+   "headline": "Fed's Cook: Inflation has become more broad-based",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890936,
+   "ts": "2026-12-11T19:41:12+00:00",
+   "ingested": "2026-12-11T20:11:27.004379+00:00",
+   "headline": "Fed's Waller: US must rely on productivity gains for growth",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890935,
+   "ts": "2026-12-11T19:40:56+00:00",
+   "ingested": "2026-12-11T20:11:27.004386+00:00",
+   "headline": "Fed's Cook: Fed has to get inflation under control.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890934,
+   "ts": "2026-12-11T19:39:52+00:00",
+   "ingested": "2026-12-11T20:11:27.004396+00:00",
+   "headline": "Fed's Waller: Monthly job growth of zero to 50k may be the \"new normal\"",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890933,
+   "ts": "2026-12-11T19:39:46+00:00",
+   "ingested": "2026-12-11T20:11:27.004406+00:00",
+   "headline": "Fed's Waller: Concerned there is not enough churn in the labor market, but that is not a problem monetary policy can address.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890932,
+   "ts": "2026-12-11T19:39:02+00:00",
+   "ingested": "2026-12-11T20:11:27.004414+00:00",
+   "headline": "Fed's Waller: Q4 growth may be around 2.5% range",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890917,
+   "ts": "2026-12-11T19:32:18+00:00",
+   "ingested": "2026-12-11T20:11:27.004423+00:00",
+   "headline": "NYMEX Nat Gas Jan. futures settle at $3.9710/MMBTU",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890915,
+   "ts": "2026-12-11T19:31:12+00:00",
+   "ingested": "2026-12-11T20:11:27.004431+00:00",
+   "headline": "NYMEX diesel Jan. futures settle at $3.2193 a gallon",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890914,
+   "ts": "2026-12-11T19:31:06+00:00",
+   "ingested": "2026-12-11T20:11:27.004439+00:00",
+   "headline": "NYMEX gasoline Jan. futures settle at $2.3563 a gallon",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890913,
+   "ts": "2026-12-11T19:30:58+00:00",
+   "ingested": "2026-12-11T20:11:27.004448+00:00",
+   "headline": "NYMEX WTI crude futures settle at $77.20 a barrel, down $4.71, 5.75%",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890910,
+   "ts": "2026-12-11T19:29:49+00:00",
+   "ingested": "2026-12-11T20:11:27.004460+00:00",
+   "headline": "Fed's Waller: US households are facing a very high price-to-income ratio when it comes to buying a house; cutting interest rates won't automatically improve affordability",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890909,
+   "ts": "2026-12-11T19:27:38+00:00",
+   "ingested": "2026-12-11T20:11:27.004469+00:00",
+   "headline": "Fed's Waller: On communications, don't see the need to throw out what is a useful tool.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890908,
+   "ts": "2026-12-11T19:26:36+00:00",
+   "ingested": "2026-12-11T20:11:27.004479+00:00",
+   "headline": "Fed's Waller: Biggest concern is how regulated banks are exposed to the AI boom and financing",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890907,
+   "ts": "2026-12-11T19:25:56+00:00",
+   "ingested": "2026-12-11T20:11:27.004490+00:00",
+   "headline": "Fed's Waller: If there is a correction in AI through equities or corporate bonds that is fine, and involves losses that are part of capitalism",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890906,
+   "ts": "2026-12-11T19:23:06+00:00",
+   "ingested": "2026-12-11T20:11:27.004500+00:00",
+   "headline": "Fed's Waller: Interest in CBDCs has waned; many countries are no longer seriously exploring the idea",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890905,
+   "ts": "2026-12-11T19:21:23+00:00",
+   "ingested": "2026-12-11T20:11:27.004508+00:00",
+   "headline": "Fed's Waller: The Fed is 'on it' when it comes to cyber risk.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890904,
+   "ts": "2026-12-11T19:20:17+00:00",
+   "ingested": "2026-12-11T20:11:27.004516+00:00",
+   "headline": "Fed's Waller: CPI report was softer but not where it needs to be",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890903,
+   "ts": "2026-12-11T19:20:12+00:00",
+   "ingested": "2026-12-11T20:11:27.004528+00:00",
+   "headline": "Fed's Waller: As long as the Fed is signalling to markets it is leaning towards higher rates, it will have the impact the Fed needs; shows communications helps.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890902,
+   "ts": "2026-12-11T19:19:29+00:00",
+   "ingested": "2026-12-11T20:11:27.004540+00:00",
+   "headline": "Fed's Waller: The Fed can 'do a few' rate hikes and see if inflation falls; if it does not, the Fed may have to do more.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890901,
+   "ts": "2026-12-11T19:18:56+00:00",
+   "ingested": "2026-12-11T20:11:27.004550+00:00",
+   "headline": "Fed's Waller: Core inflation has not changed much and is still not getting where the Fed needs it to be.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890896,
+   "ts": "2026-12-11T19:16:15+00:00",
+   "ingested": "2026-12-11T20:11:27.004562+00:00",
+   "headline": "Fed's Waller: Can't assume more supply shocks won't emerge; 'looking through' individual supply shocks assumes no further shocks will arrive, could put inflation expectations at risk.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890895,
+   "ts": "2026-12-11T19:15:45+00:00",
+   "ingested": "2026-12-11T20:11:27.004573+00:00",
+   "headline": "Fed's Cook: Markets are more volatile but the financial system 'remains resilient'; resilience tied to strong household and business balance sheets.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890894,
+   "ts": "2026-12-11T19:15:31+00:00",
+   "ingested": "2026-12-11T20:11:27.004581+00:00",
+   "headline": "Fed's Cook does not comment on monetary policy outlook",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890892,
+   "ts": "2026-12-11T19:15:23+00:00",
+   "ingested": "2026-12-11T20:11:27.004611+00:00",
+   "headline": "Fed's Cook: AI stability considerations include buildout, cyber risks.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890891,
+   "ts": "2026-12-11T19:14:43+00:00",
+   "ingested": "2026-12-11T20:11:27.004621+00:00",
+   "headline": "Fed's Waller: Need to see inflation declines sticking before cuts.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890890,
+   "ts": "2026-12-11T19:13:39+00:00",
+   "ingested": "2026-12-11T20:11:27.004633+00:00",
+   "headline": "Fed's Waller: Fed has been waiting for several years for price shocks to subside; that could still happen but Fed needs to make sure it would stick",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890889,
+   "ts": "2026-12-11T19:13:20+00:00",
+   "ingested": "2026-12-11T20:11:27.004642+00:00",
+   "headline": "Fed's Waller: I won't say whether I expect two or three hikes in 2027.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890888,
+   "ts": "2026-12-11T19:13:03+00:00",
+   "ingested": "2026-12-11T20:11:27.004652+00:00",
+   "headline": "Fed's Waller: A quarter point in December and a quarter point in January was equivalent to a larger hike in December.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890887,
+   "ts": "2026-12-11T19:12:14+00:00",
+   "ingested": "2026-12-11T20:11:27.004661+00:00",
+   "headline": "Fed's Waller: I supported a 25 bps hike without dissent because the dot plot showed an appropriately hawkish signal.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890886,
+   "ts": "2026-12-11T19:03:20+00:00",
+   "ingested": "2026-12-11T20:11:27.004673+00:00",
+   "headline": "US: Implementing licensing requirement on certain critical quantum and semiconductor commodities, software and technologies essential to US national security - Federal Register.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890870,
+   "ts": "2026-12-11T19:01:09+00:00",
+   "ingested": "2026-12-11T20:11:27.004685+00:00",
+   "headline": "OpenAI debuts new Astra AI model after backlash to prior update; GPT-6.3 Astra rolling out in API starting today, prices per mln tokens unchanged from GPT-6.2 Astra",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890868,
+   "ts": "2026-12-11T19:00:21+00:00",
+   "ingested": "2026-12-11T20:11:27.004693+00:00",
+   "headline": "OpenAI debuts new Astra AI model after backlash to prior update",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890866,
+   "ts": "2026-12-11T18:51:46+00:00",
+   "ingested": "2026-12-11T20:11:27.004701+00:00",
+   "headline": "WATCH LIVE: Fed's Waller Speaks 2 PM ET",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890852,
+   "ts": "2026-12-11T18:42:47+00:00",
+   "ingested": "2026-12-11T20:11:27.004709+00:00",
+   "headline": "Senator seeks Nvidia answer on preservation hold by Dec. 18. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890851,
+   "ts": "2026-12-11T18:37:29+00:00",
+   "ingested": "2026-12-11T20:11:27.004718+00:00",
+   "headline": "Fitch Ratings: Global oil & gas prices will ease but support solid credit profiles",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890845,
+   "ts": "2026-12-11T18:27:24+00:00",
+   "ingested": "2026-12-11T20:11:27.004727+00:00",
+   "headline": "US Energy Secretary Wright: The US asked for more ships in meeting with oil traders.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890844,
+   "ts": "2026-12-11T18:25:47+00:00",
+   "ingested": "2026-12-11T20:11:27.004737+00:00",
+   "headline": "US Energy Secretary Wright: US wants more oil tankers in the Strait of Hormuz.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890843,
+   "ts": "2026-12-11T18:25:01+00:00",
+   "ingested": "2026-12-11T20:11:27.004746+00:00",
+   "headline": "US Energy Secretary Wright: There is 'room' for US fuel prices to decrease further",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890841,
+   "ts": "2026-12-11T18:23:15+00:00",
+   "ingested": "2026-12-11T20:11:27.004755+00:00",
+   "headline": "US Energy Secretary Wright: Mines are not a 'zero' issue in the Strait of Hormuz",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890825,
+   "ts": "2026-12-11T18:15:51+00:00",
+   "ingested": "2026-12-11T20:11:27.004764+00:00",
+   "headline": "US Energy Secretary Wright sees permitting law speeding mines, pipes and transmission.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890821,
+   "ts": "2026-12-11T18:12:33+00:00",
+   "ingested": "2026-12-11T20:11:27.004772+00:00",
+   "headline": "TikTok no longer banned on Senate devices or network - Punchbowl",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890820,
+   "ts": "2026-12-11T18:11:57+00:00",
+   "ingested": "2026-12-11T20:11:27.004780+00:00",
+   "headline": "US backs LATAM tech fund with up to $400 mln to counter China.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890819,
+   "ts": "2026-12-11T18:10:46+00:00",
+   "ingested": "2026-12-11T20:11:27.004789+00:00",
+   "headline": "France's Lescure: French government faces six no-confidence votes, two on Monday.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890818,
+   "ts": "2026-12-11T18:09:53+00:00",
+   "ingested": "2026-12-11T20:11:27.004797+00:00",
+   "headline": "WATCH LIVE: US Energy Secretary Wright Speaks",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890817,
+   "ts": "2026-12-11T18:04:02+00:00",
+   "ingested": "2026-12-11T20:11:27.004806+00:00",
+   "headline": "Senate Appropriations Committee to hold Dec. 17 hearing on AI",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890804,
+   "ts": "2026-12-11T18:01:33+00:00",
+   "ingested": "2026-12-11T20:11:27.004814+00:00",
+   "headline": "US Baker Hughes Oil Rig Count Actual 472 (Forecast -, Previous 470)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890803,
+   "ts": "2026-12-11T18:01:05+00:00",
+   "ingested": "2026-12-11T20:11:27.004822+00:00",
+   "headline": "US Baker Hughes Total Rig Count Actual 608 (Forecast -, Previous 607)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890796,
+   "ts": "2026-12-11T17:53:28+00:00",
+   "ingested": "2026-12-11T20:11:27.004832+00:00",
+   "headline": "Cloudflare CEO Matthew Prince: Added a Cloudflare WAF rule to protect customers against Microsoft's IIS flaw. $MSFT $NET",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890732,
+   "ts": "2026-12-11T17:31:11+00:00",
+   "ingested": "2026-12-11T20:11:27.004841+00:00",
+   "headline": "US Senate advances funding bill to avert shutdown, passage expected later on Friday.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890731,
+   "ts": "2026-12-11T17:30:56+00:00",
+   "ingested": "2026-12-11T20:11:27.004853+00:00",
+   "headline": "France\u2019s President Macron: Confirms March EU summit cannot be used for budget.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890711,
+   "ts": "2026-12-11T17:10:22+00:00",
+   "ingested": "2026-12-11T20:11:27.004863+00:00",
+   "headline": "Senate is poised to take key procedural step to fund the government; senate procedural vote on stopgap funding bill is ongoing. Voting continues",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890710,
+   "ts": "2026-12-11T17:06:59+00:00",
+   "ingested": "2026-12-11T20:11:27.004873+00:00",
+   "headline": "Trump: We have additionally asked for ceasefires on December 24th, 25th, and 26th, and that is being considered by both sides.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890709,
+   "ts": "2026-12-11T17:05:46+00:00",
+   "ingested": "2026-12-11T20:11:27.004884+00:00",
+   "headline": "Trump: Putin agreed to a holiday ceasefire Dec 31-Jan 2, and again from January 6th through January 8th - Truth Social.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890689,
+   "ts": "2026-12-11T16:52:12+00:00",
+   "ingested": "2026-12-11T20:11:27.004892+00:00",
+   "headline": "French PM Lecornu: We have avoided, for now, risk of a financial crisis.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890663,
+   "ts": "2026-12-11T16:29:09+00:00",
+   "ingested": "2026-12-11T20:11:27.004901+00:00",
+   "headline": "JPMorgan cuts target price of SK Hynix to $175 from $260",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890662,
+   "ts": "2026-12-11T16:26:10+00:00",
+   "ingested": "2026-12-11T20:11:27.004909+00:00",
+   "headline": "CENTCOM: US forces continue to enforce blockade against Iran.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890643,
+   "ts": "2026-12-11T16:14:15+00:00",
+   "ingested": "2026-12-11T20:11:27.004918+00:00",
+   "headline": "Traders mostly erase wagers on more than two Fed hikes in 2027.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890626,
+   "ts": "2026-12-11T16:02:00+00:00",
+   "ingested": "2026-12-11T20:11:27.004929+00:00",
+   "headline": "Fed's Barkin: Fed must take a big picture view of market conditions, not focus on day-to-day changes.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890625,
+   "ts": "2026-12-11T16:01:47+00:00",
+   "ingested": "2026-12-11T20:11:27.004939+00:00",
+   "headline": "Fed's Barkin: Key question about any equity decline is how it effects real variables like consumer spending and investment.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890624,
+   "ts": "2026-12-11T16:01:37+00:00",
+   "ingested": "2026-12-11T20:11:27.004948+00:00",
+   "headline": "Fed's Barkin: I did not get an email from Trump aide about monetary policy.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890623,
+   "ts": "2026-12-11T16:01:21+00:00",
+   "ingested": "2026-12-11T20:11:27.004960+00:00",
+   "headline": "Fed's Barkin: Fed has to be attentive to broad-based financial conditions, but nothing yet in stock or other market action to argue against Wednesday's rate hike.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890622,
+   "ts": "2026-12-11T16:01:08+00:00",
+   "ingested": "2026-12-11T20:11:27.004971+00:00",
+   "headline": "Fed's Barkin: I do not see broad overheating in the economy right now, but demand and consumption are strong on a broad basis.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890621,
+   "ts": "2026-12-11T16:00:55+00:00",
+   "ingested": "2026-12-11T20:11:27.004981+00:00",
+   "headline": "Fed's Barkin: The degree of further tightening remains a judgment call as officials assess sources of inflation, impact of demand.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890620,
+   "ts": "2026-12-11T16:00:46+00:00",
+   "ingested": "2026-12-11T20:11:27.004991+00:00",
+   "headline": "Fed's Barkin: I expect that trend to have a significant impact on prices in the first quarter of the year.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890619,
+   "ts": "2026-12-11T16:00:35+00:00",
+   "ingested": "2026-12-11T20:11:27.005002+00:00",
+   "headline": "Fed's Barkin: I do not feel inflation expectations have been moving higher, and hopefully Fed actions will prevent that from happening.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890617,
+   "ts": "2026-12-11T16:00:21+00:00",
+   "ingested": "2026-12-11T20:11:27.005012+00:00",
+   "headline": "Fed's Barkin: Businesses are experiencing broad-based price pressures and are determined to pass them along.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890616,
+   "ts": "2026-12-11T15:58:38+00:00",
+   "ingested": "2026-12-11T20:11:27.005022+00:00",
+   "headline": "French National Rally's (RN) Tanguy: No reason to back no-confidence motion against government",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890615,
+   "ts": "2026-12-11T15:54:40+00:00",
+   "ingested": "2026-12-11T20:11:27.005030+00:00",
+   "headline": "US House passes five-year farm bill, sends it to the Senate for a vote",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890598,
+   "ts": "2026-12-11T15:41:51+00:00",
+   "ingested": "2026-12-11T20:11:27.005039+00:00",
+   "headline": "France Unbowed to call new no-confidence motion in Govt.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890597,
+   "ts": "2026-12-11T15:40:43+00:00",
+   "ingested": "2026-12-11T20:11:27.005047+00:00",
+   "headline": "Israel's Ambassador to US to step down in coming weeks.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890596,
+   "ts": "2026-12-11T15:39:01+00:00",
+   "ingested": "2026-12-11T20:11:27.005056+00:00",
+   "headline": "US House has enough votes to pass five-year farm bill; voting continues",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890595,
+   "ts": "2026-12-11T15:34:19+00:00",
+   "ingested": "2026-12-11T20:11:27.005064+00:00",
+   "headline": "Russia's Novak: Russia to expand gas export capacity to Central Asia to 11 BCM.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890591,
+   "ts": "2026-12-11T15:32:30+00:00",
+   "ingested": "2026-12-11T20:11:27.005075+00:00",
+   "headline": "French PM forces part of state budget bill through parliament without a vote, invoking Article 49.3 of the Constitution",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890577,
+   "ts": "2026-12-11T15:31:23+00:00",
+   "ingested": "2026-12-11T20:11:27.005083+00:00",
+   "headline": "Russia's Novak: Russia to expand gas export capacity to Central Asia",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890575,
+   "ts": "2026-12-11T15:27:28+00:00",
+   "ingested": "2026-12-11T20:11:27.005093+00:00",
+   "headline": "Fed's Barkin: As long as the job market stays healthy, it is hard to see what would make people pull back",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890574,
+   "ts": "2026-12-11T15:24:54+00:00",
+   "ingested": "2026-12-11T20:11:27.005102+00:00",
+   "headline": "White House: Anthropic's Brown donating stock to Trump Accounts. $ANT",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890573,
+   "ts": "2026-12-11T15:22:03+00:00",
+   "ingested": "2026-12-11T20:11:27.005112+00:00",
+   "headline": "Fed's Barkin: The key issue for the AI workforce transition is how fast it happens and how much job-to-skills mismatch there is.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890572,
+   "ts": "2026-12-11T15:21:05+00:00",
+   "ingested": "2026-12-11T20:11:27.005122+00:00",
+   "headline": "Fed's Barkin: AI will be transformative to the labor market, but so far has had a narrow impact in particular occupations",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890571,
+   "ts": "2026-12-11T15:20:44+00:00",
+   "ingested": "2026-12-11T20:11:27.005131+00:00",
+   "headline": "Fed's Barkin: Employers today regard the labor market as balanced.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890570,
+   "ts": "2026-12-11T15:20:37+00:00",
+   "ingested": "2026-12-11T20:11:27.005139+00:00",
+   "headline": "Fed's Goolsbee: I still think the job market is pretty strong",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890569,
+   "ts": "2026-12-11T15:19:40+00:00",
+   "ingested": "2026-12-11T20:11:27.005148+00:00",
+   "headline": "Fear & Greed Index: 24/100 - Extreme Fear",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890568,
+   "ts": "2026-12-11T15:19:40+00:00",
+   "ingested": "2026-12-11T20:11:27.005156+00:00",
+   "headline": "Fed's Barkin: In an \"odd\" labor market with the workforce not growing",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890566,
+   "ts": "2026-12-11T15:18:46+00:00",
+   "ingested": "2026-12-11T20:11:27.005164+00:00",
+   "headline": "House Minority Leader Jeffries: New Congress will move to raise minimum wage.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890564,
+   "ts": "2026-12-11T15:17:59+00:00",
+   "ingested": "2026-12-11T20:11:27.005178+00:00",
+   "headline": "House Minority Leader Jeffries: Will move to end Iran war and also end tariffs in new Congress.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890544,
+   "ts": "2026-12-11T15:14:49+00:00",
+   "ingested": "2026-12-11T20:11:27.005186+00:00",
+   "headline": "Fed's Barkin: Consumption and AI investment boom has kept the economy growing",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890543,
+   "ts": "2026-12-11T15:14:39+00:00",
+   "ingested": "2026-12-11T20:11:27.005196+00:00",
+   "headline": "Fed's Barkin: Consumer spending has remained vibrant, people have jobs and wages are flat to up",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9890086,
    "ts": "2026-12-11T09:01:31+00:00",
@@ -3207,798 +3999,6 @@
    "ts": "2026-12-09T10:07:10+00:00",
    "ingested": "2026-12-09T10:08:01.539721+00:00",
    "headline": "Trump administration is looking to hire cybersecurity software engineers who can use AI to protect critical federal systems - Axios",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9886459,
-   "ts": "2026-12-09T09:44:40+00:00",
-   "ingested": "2026-12-09T09:46:21.502579+00:00",
-   "headline": "NScale axes $1.65b anyscale deal in deepening cash crunch.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9886458,
-   "ts": "2026-12-09T09:40:24+00:00",
-   "ingested": "2026-12-09T09:41:21.502290+00:00",
-   "headline": "Goldman Sachs: The RBA - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9886457,
-   "ts": "2026-12-09T09:32:43+00:00",
-   "ingested": "2026-12-09T09:33:01.522282+00:00",
-   "headline": "Europe Sentiment: FOMC Looms, Renewed Iran Sanctions - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9886421,
-   "ts": "2026-12-09T09:13:58+00:00",
-   "ingested": "2026-12-09T09:14:41.494682+00:00",
-   "headline": "RBI: partial allocation of 99.6000% on single bid at 364-day T-bill auction",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9886420,
-   "ts": "2026-12-09T09:13:47+00:00",
-   "ingested": "2026-12-09T09:14:41.494699+00:00",
-   "headline": "RBI announces partial allocation of 40.4333% on single bid in 182-day T-bill auction",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9886419,
-   "ts": "2026-12-09T09:13:40+00:00",
-   "ingested": "2026-12-09T09:14:41.494711+00:00",
-   "headline": "RBI: partial allocation of 48.5357% on 4 bids at 91-day treasury bill auction",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9886401,
-   "ts": "2026-12-09T09:00:35+00:00",
-   "ingested": "2026-12-09T09:01:21.519244+00:00",
-   "headline": "German economic institute DIW sees German GDP growth at +1.3% in 2026, +0.9% in 2027, +0.4% in 2028.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9886334,
-   "ts": "2026-12-09T08:01:25+00:00",
-   "ingested": "2026-12-09T08:03:01.474546+00:00",
-   "headline": "Currency Strength Chart: Strongest: NZD, AUD, GBP, CHF, CAD, USD, EUR, GBP - Weakest",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9886288,
-   "ts": "2026-12-09T07:09:08+00:00",
-   "ingested": "2026-12-09T07:09:41.458930+00:00",
-   "headline": "China: Hopeful the EU will refrain from more restrictions on trade",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9886268,
-   "ts": "2026-12-09T07:00:50+00:00",
-   "ingested": "2026-12-09T07:06:21.455851+00:00",
-   "headline": "German Trade Balance SA Actual 11.9B (Forecast 17B, Previous 15.6B)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9886269,
-   "ts": "2026-12-09T07:00:49+00:00",
-   "ingested": "2026-12-09T07:06:21.455867+00:00",
-   "headline": "German Exports MoM SA Actual -2.1% (Forecast 0.3%, Previous 2.0%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9886267,
-   "ts": "2026-12-09T07:00:49+00:00",
-   "ingested": "2026-12-09T07:06:21.455878+00:00",
-   "headline": "German Imports MoM SA Actual 0.4% (Forecast 0.3%, Previous 4.2%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9886266,
-   "ts": "2026-12-09T06:59:35+00:00",
-   "ingested": "2026-12-09T07:01:21.455591+00:00",
-   "headline": "France Fin. Min. Lescure: More savings needed to meet 2027 5% deficit target",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9886265,
-   "ts": "2026-12-09T06:59:07+00:00",
-   "ingested": "2026-12-09T06:59:41.453215+00:00",
-   "headline": "France Fin. Min. Lescure: Budget deficit in 2026 likely at 5.4% of GDP",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9886264,
-   "ts": "2026-12-09T06:58:21+00:00",
-   "ingested": "2026-12-09T06:59:41.453235+00:00",
-   "headline": "French Finance Minister Lescure: Given slower growth, the government needs \u20ac3 billion-\u20ac4 billion more",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9886263,
-   "ts": "2026-12-09T06:57:43+00:00",
-   "ingested": "2026-12-09T06:58:01.461873+00:00",
-   "headline": "France Fin. Min. Lescure: GDP growth in 2027 will likely be 0.5%",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9886262,
-   "ts": "2026-12-09T06:57:11+00:00",
-   "ingested": "2026-12-09T06:58:01.461890+00:00",
-   "headline": "French finance minister Lescure: 2026 GDP growth will be close to 0.2%",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9886254,
-   "ts": "2026-12-09T06:45:12+00:00",
-   "ingested": "2026-12-09T06:46:11.511866+00:00",
-   "headline": "RBC cuts Micron's target price to $1000 from $1500",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9886230,
-   "ts": "2026-12-09T06:25:49+00:00",
-   "ingested": "2026-12-09T06:46:11.511916+00:00",
-   "headline": "BoJ Gov Ueda: Raising rates will contribute to stably achieving 2% inflation",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9886226,
-   "ts": "2026-12-09T06:24:28+00:00",
-   "ingested": "2026-12-09T06:46:11.511950+00:00",
-   "headline": "BoJ Gov Ueda: Japan needs to boost supply capacity to achieve sustained growth",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9886216,
-   "ts": "2026-12-09T06:19:59+00:00",
-   "ingested": "2026-12-09T06:46:11.512015+00:00",
-   "headline": "BoJ's Ueda: A 25 bps rate hike will increase the interest the BoJ pays on reserves piled with the central bank by 1 trillion Yen per year",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9886215,
-   "ts": "2026-12-09T06:19:27+00:00",
-   "ingested": "2026-12-09T06:46:11.512035+00:00",
-   "headline": "BoJ's Governor Ueda: I can't say in advance what treasury payments will be",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9886186,
-   "ts": "2026-12-09T05:49:24+00:00",
-   "ingested": "2026-12-09T06:46:11.512057+00:00",
-   "headline": "Iran's foreign minister Aragchi: we won't meddle in Iraqi affairs but ready to assist unity between Baghdad and Kurdistan region if requested - SNN",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9886185,
-   "ts": "2026-12-09T05:49:09+00:00",
-   "ingested": "2026-12-09T06:46:11.512081+00:00",
-   "headline": "Iran\u2019s foreign minister Aragchi: confident Iraqi allies won\u2019t permit US sanctions or blockade on Iran - SNN",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9886148,
-   "ts": "2026-12-09T05:09:33+00:00",
-   "ingested": "2026-12-09T06:46:11.512098+00:00",
-   "headline": "Alchera lands 898 mln won contract",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9886147,
-   "ts": "2026-12-09T05:05:40+00:00",
-   "ingested": "2026-12-09T06:46:11.512118+00:00",
-   "headline": "Russia hits defence industry, metallurgical and transport infrastructure in Ukraine's Zaporizhzhia and Kyiv region overnight: RIA cites Russian defence ministry",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9886146,
-   "ts": "2026-12-09T05:04:28+00:00",
-   "ingested": "2026-12-09T06:46:11.512139+00:00",
-   "headline": "Japanese trade minister Ryosei Akazawa sends US commerce secretary Howard Lutnick two letters urging withdrawal of funding request - FT",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9886145,
-   "ts": "2026-12-09T05:03:24+00:00",
-   "ingested": "2026-12-09T06:46:11.512161+00:00",
-   "headline": "Japan lodges formal protest against U.S. demands for funding nuclear small modular reactors and critical mineral projects - FT",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9886114,
-   "ts": "2026-12-09T04:58:09+00:00",
-   "ingested": "2026-12-09T06:46:11.512181+00:00",
-   "headline": "China to restart issuing electronic border area permits for Tibet's Shigatse from Dec. 10",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9886098,
-   "ts": "2026-12-09T04:33:16+00:00",
-   "ingested": "2026-12-09T06:46:11.512202+00:00",
-   "headline": "China finance ministry issues extra 2-year treasury bonds tendered in Hong Kong with minimum acceptance price of RMB 100.23: statement",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9886077,
-   "ts": "2026-12-09T04:07:57+00:00",
-   "ingested": "2026-12-09T06:46:11.512222+00:00",
-   "headline": "Kazakhstan's net gold and foreign currency reserves $60.01 billion in November, down 3.2% month on month: Crank",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9886053,
-   "ts": "2026-12-09T03:37:50+00:00",
-   "ingested": "2026-12-09T03:38:40.726975+00:00",
-   "headline": "China finance ministry offers 3-month bills at 1.0980% yield: traders",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9886052,
-   "ts": "2026-12-09T03:37:01+00:00",
-   "ingested": "2026-12-09T03:38:40.726991+00:00",
-   "headline": "China finance ministry offers 7-year bonds at 1.3281% yield: traders",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9886038,
-   "ts": "2026-12-09T03:03:10+00:00",
-   "ingested": "2026-12-09T03:03:40.717914+00:00",
-   "headline": "Saudi-led coalition: intercepts and destroys two Houthi drones aimed at Riyadh",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9886025,
-   "ts": "2026-12-09T03:01:44+00:00",
-   "ingested": "2026-12-09T03:02:00.739319+00:00",
-   "headline": "Saudi-led coalition: air defences intercept and destroy Houthi cruise missile targeting western Saudi Arabia",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9886020,
-   "ts": "2026-12-09T02:58:03+00:00",
-   "ingested": "2026-12-09T02:58:40.722313+00:00",
-   "headline": "Trump aide Natalie Harp emailed Fed board members demanding interest-rate reductions: CNBC",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9886019,
-   "ts": "2026-12-09T02:48:36+00:00",
-   "ingested": "2026-12-09T02:48:50.751530+00:00",
-   "headline": "US lawmakers propose $12.5 billion for FAA air traffic control upgrades after nationwide groundstop last month",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885989,
-   "ts": "2026-12-09T02:33:55+00:00",
-   "ingested": "2026-12-09T02:35:30.741420+00:00",
-   "headline": "RBNZ's Conway: Don\u2019t anticipate hikes at each meeting",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885988,
-   "ts": "2026-12-09T02:31:14+00:00",
-   "ingested": "2026-12-09T02:32:10.712718+00:00",
-   "headline": "RBNZ's Silk: financial conditions remain generally accommodative",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885987,
-   "ts": "2026-12-09T02:30:48+00:00",
-   "ingested": "2026-12-09T02:32:10.712733+00:00",
-   "headline": "Senate unveils text of temporary funding bill to prevent government shutdown",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885986,
-   "ts": "2026-12-09T02:28:05+00:00",
-   "ingested": "2026-12-09T02:28:50.701601+00:00",
-   "headline": "RBNZ's Conway: Not aiming to suppress demand in economy",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885985,
-   "ts": "2026-12-09T02:27:31+00:00",
-   "ingested": "2026-12-09T02:28:50.701617+00:00",
-   "headline": "RBNZ's Conway: not starting an aggressive rate hike cycle, a measured rise",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885984,
-   "ts": "2026-12-09T02:26:45+00:00",
-   "ingested": "2026-12-09T02:27:10.727686+00:00",
-   "headline": "RBNZ's Silk: hoping for greater transmission from increased OCR to deposit rates",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885983,
-   "ts": "2026-12-09T02:18:39+00:00",
-   "ingested": "2026-12-09T02:18:50.703071+00:00",
-   "headline": "RBNZ\u2019s Silk: economic rebound is slowly expanding",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885982,
-   "ts": "2026-12-09T02:17:29+00:00",
-   "ingested": "2026-12-09T02:18:50.703087+00:00",
-   "headline": "RBNZ\u2019s Silk: not something under consideration now",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885981,
-   "ts": "2026-12-09T02:17:11+00:00",
-   "ingested": "2026-12-09T02:18:50.703101+00:00",
-   "headline": "RBNZ's Silk: several factors must align before considering intervention on NZ$",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885980,
-   "ts": "2026-12-09T02:16:29+00:00",
-   "ingested": "2026-12-09T02:17:10.717914+00:00",
-   "headline": "RBNZ's Conway: increase in NZ$ today is pleasing",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885979,
-   "ts": "2026-12-09T02:15:18+00:00",
-   "ingested": "2026-12-09T02:15:30.724396+00:00",
-   "headline": "RBNZ's Silk: economy has significant unused capacity",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885978,
-   "ts": "2026-12-09T02:14:30+00:00",
-   "ingested": "2026-12-09T02:15:30.724412+00:00",
-   "headline": "RBNZ's Silk: global elements major influences on NZ$",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885977,
-   "ts": "2026-12-09T02:13:44+00:00",
-   "ingested": "2026-12-09T02:15:30.724426+00:00",
-   "headline": "RBNZ\u2019s Silk: New Zealand dollar backing export industries",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885976,
-   "ts": "2026-12-09T02:12:51+00:00",
-   "ingested": "2026-12-09T02:13:50.771969+00:00",
-   "headline": "RBNZ\u2019s Silk: monitoring impact of weaker NZ$ on inflation",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885975,
-   "ts": "2026-12-09T02:10:09+00:00",
-   "ingested": "2026-12-09T02:10:30.704062+00:00",
-   "headline": "RBNZ's Silk: risks present on both sides for OCR path",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885974,
-   "ts": "2026-12-09T02:09:22+00:00",
-   "ingested": "2026-12-09T02:10:30.704077+00:00",
-   "headline": "RBNZ's Silk: higher OCR path is a forecast, not a guarantee",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885972,
-   "ts": "2026-12-09T02:02:35+00:00",
-   "ingested": "2026-12-09T02:03:50.757469+00:00",
-   "headline": "China's six-month and one-year yuan implied volatility hit highest level since June",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885853,
-   "ts": "2026-12-09T01:40:04+00:00",
-   "ingested": "2026-12-09T01:40:30.690236+00:00",
-   "headline": "S.Korea central bank says sells two-year monetary stabilization bonds at 3.760% yield",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885852,
-   "ts": "2026-12-09T01:38:45+00:00",
-   "ingested": "2026-12-09T01:40:30.690252+00:00",
-   "headline": "Japan chief cabinet secretary Kihara: up to BoJ to determine monetary policy details",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885851,
-   "ts": "2026-12-09T01:36:43+00:00",
-   "ingested": "2026-12-09T01:37:10.740642+00:00",
-   "headline": "Japan chief cabinet secretary Kihara: will oversee forex market following Japan-US statement",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885850,
-   "ts": "2026-12-09T01:35:05+00:00",
-   "ingested": "2026-12-09T01:35:30.685974+00:00",
-   "headline": "Japan chief cabinet secretary Kihara: expect BoJ to implement suitable monetary policy to sustainably, stably achieve 2% inflation target, collaborating closely with government",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885849,
-   "ts": "2026-12-09T01:34:56+00:00",
-   "ingested": "2026-12-09T01:35:30.685991+00:00",
-   "headline": "Japan chief cabinet secretary Kihara: BoJ monetary policy not aimed at forex market",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885848,
-   "ts": "2026-12-09T01:34:22+00:00",
-   "ingested": "2026-12-09T01:35:30.686002+00:00",
-   "headline": "Japan chief cabinet secretary Kihara: closely monitoring forex moves with heightened urgency",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885847,
-   "ts": "2026-12-09T01:34:09+00:00",
-   "ingested": "2026-12-09T01:34:30.682676+00:00",
-   "headline": "Japan chief cabinet secretary Kihara: will not comment on currency fluctuations",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885846,
-   "ts": "2026-12-09T01:33:58+00:00",
-   "ingested": "2026-12-09T01:34:30.682692+00:00",
-   "headline": "Japan chief cabinet secretary Kihara: currency fluctuations driven by multiple factors",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885845,
-   "ts": "2026-12-09T01:33:38+00:00",
-   "ingested": "2026-12-09T01:34:30.682704+00:00",
-   "headline": "Saudi civil defence: Riyadh tower attack wounds seven Saudis, six foreign residents",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885837,
-   "ts": "2026-12-09T01:31:54+00:00",
-   "ingested": "2026-12-09T01:32:50.703833+00:00",
-   "headline": "Saudi civil defence: 13 injured in projectile strike on Riyadh tower",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885823,
-   "ts": "2026-12-09T01:31:00+00:00",
-   "ingested": "2026-12-09T01:32:50.703850+00:00",
-   "headline": "Chinese CPI MoM Actual -0.2% (Forecast -, Previous 0.0%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885820,
-   "ts": "2026-12-09T01:30:54+00:00",
-   "ingested": "2026-12-09T01:32:50.703863+00:00",
-   "headline": "Chinese PPI YoY Actual 5.3% (Forecast 5.2%, Previous 5.7%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885825,
-   "ts": "2026-12-09T01:30:20+00:00",
-   "ingested": "2026-12-09T01:31:10.697231+00:00",
-   "headline": "China November CPI declines 0.2% from prior month in line with poll",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885824,
-   "ts": "2026-12-09T01:30:19+00:00",
-   "ingested": "2026-12-09T01:31:10.697248+00:00",
-   "headline": "China: November food CPI down 3.7% from a year earlier; non-food CPI up 1.6%",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885822,
-   "ts": "2026-12-09T01:30:15+00:00",
-   "ingested": "2026-12-09T01:31:10.697260+00:00",
-   "headline": "China November producer prices fall 0.3% month-on-month",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885821,
-   "ts": "2026-12-09T01:30:15+00:00",
-   "ingested": "2026-12-09T01:31:10.697272+00:00",
-   "headline": "China November consumer price index rises 0.6% from year ago in line with poll",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885819,
-   "ts": "2026-12-09T01:30:11+00:00",
-   "ingested": "2026-12-09T01:31:10.697283+00:00",
-   "headline": "Chinese CPI YoY Actual 0.6% (Forecast 0.6%, Previous 0.7%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885818,
-   "ts": "2026-12-09T01:21:10+00:00",
-   "ingested": "2026-12-09T01:22:50.675336+00:00",
-   "headline": "China cbank pumps 242.5 billion yuan via overnight reverse repos at 1.25%: statement",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885803,
-   "ts": "2026-12-09T01:04:13+00:00",
-   "ingested": "2026-12-09T01:05:10.701361+00:00",
-   "headline": "RBNZ minutes: inflation forecast to return within target band by mid-2027",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885802,
-   "ts": "2026-12-09T01:04:02+00:00",
-   "ingested": "2026-12-09T01:05:10.701376+00:00",
-   "headline": "RBNZ minutes: excess capacity continues in economy",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885801,
-   "ts": "2026-12-09T01:03:47+00:00",
-   "ingested": "2026-12-09T01:05:10.701388+00:00",
-   "headline": "Rbnz minutes: domestic financial conditions stay relatively accommodative",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885800,
-   "ts": "2026-12-09T01:03:29+00:00",
-   "ingested": "2026-12-09T01:05:10.701400+00:00",
-   "headline": "RBNZ minutes: judged financial stability concerns did not limit this monetary policy decision",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885799,
-   "ts": "2026-12-09T01:03:17+00:00",
-   "ingested": "2026-12-09T01:03:30.689857+00:00",
-   "headline": "RBNZ minutes: further hikes likely if inflation pressures develop as expected",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885798,
-   "ts": "2026-12-09T01:03:11+00:00",
-   "ingested": "2026-12-09T01:03:30.689874+00:00",
-   "headline": "RBNZ minutes: committee observed rise would lift OCR near central estimate of long-term neutral rate",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885797,
-   "ts": "2026-12-09T01:02:57+00:00",
-   "ingested": "2026-12-09T01:03:30.689886+00:00",
-   "headline": "RBNZ minutes: central projection indicates more tightening soon, timing and scale of increases remain uncertain",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885784,
-   "ts": "2026-12-09T01:02:38+00:00",
-   "ingested": "2026-12-09T01:03:30.689897+00:00",
-   "headline": "RBNZ minutes: committee agrees to raise OCR by 25 basis points to 3 percent",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885783,
-   "ts": "2026-12-09T01:02:29+00:00",
-   "ingested": "2026-12-09T01:03:30.689908+00:00",
-   "headline": "RBNZ minutes: members agree further hikes likely if inflation pressures develop as expected",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885780,
-   "ts": "2026-12-09T01:02:11+00:00",
-   "ingested": "2026-12-09T01:03:30.689919+00:00",
-   "headline": "RBNZ: labour market weak with high unemployment and modest wage growth limiting inflation pressure",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885779,
-   "ts": "2026-12-09T01:02:06+00:00",
-   "ingested": "2026-12-09T01:03:30.689930+00:00",
-   "headline": "RBNZ: inflation expectations at longer horizons stay near 2%, wage growth remains contained",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885778,
-   "ts": "2026-12-09T01:01:51+00:00",
-   "ingested": "2026-12-09T01:03:30.689943+00:00",
-   "headline": "RBNZ: earlier OCR hikes gradually reflecting in borrowing costs for households and companies",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885777,
-   "ts": "2026-12-09T01:01:46+00:00",
-   "ingested": "2026-12-09T01:03:30.689955+00:00",
-   "headline": "RBNZ: inflation forecast to hit 4.3% in December quarter before easing into target range by mid-2027",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885776,
-   "ts": "2026-12-09T01:01:32+00:00",
-   "ingested": "2026-12-09T01:01:50.696103+00:00",
-   "headline": "RBNZ: Risks to global economy remain significant, New Zealand recovery may be stronger or weaker than expected",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885775,
-   "ts": "2026-12-09T01:01:28+00:00",
-   "ingested": "2026-12-09T01:01:50.696120+00:00",
-   "headline": "rbnz: projects OCR at 3.47% in June 2028, 3.49% in December 2028",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885774,
-   "ts": "2026-12-09T01:01:28+00:00",
-   "ingested": "2026-12-09T01:01:50.696134+00:00",
-   "headline": "RBNZ: Committee judges 25 basis point OCR hike at this meeting appropriate to guard against higher near-term inflation risk",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885773,
-   "ts": "2026-12-09T01:01:28+00:00",
-   "ingested": "2026-12-09T01:01:50.696144+00:00",
-   "headline": "RBNZ forecasts OCR at 3.42% in December 2027",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885772,
-   "ts": "2026-12-09T01:01:25+00:00",
-   "ingested": "2026-12-09T01:01:50.696155+00:00",
-   "headline": "RBNZ forecasts OCR at 3.23% in June 2027",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885771,
-   "ts": "2026-12-09T01:01:24+00:00",
-   "ingested": "2026-12-09T01:01:50.696165+00:00",
-   "headline": "rbnz: future hikes depend on medium-term inflation outlook",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885770,
-   "ts": "2026-12-09T01:01:23+00:00",
-   "ingested": "2026-12-09T01:01:50.696174+00:00",
-   "headline": "RBNZ: additional hikes in OCR likely needed",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885769,
-   "ts": "2026-12-09T01:01:20+00:00",
-   "ingested": "2026-12-09T01:01:50.696184+00:00",
-   "headline": "Reserve Bank of New Zealand sets official cash rate at 3.0%",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885768,
-   "ts": "2026-12-09T01:01:19+00:00",
-   "ingested": "2026-12-09T01:01:50.696195+00:00",
-   "headline": "OCR rises 25 basis points to 3%",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885767,
-   "ts": "2026-12-09T01:01:19+00:00",
-   "ingested": "2026-12-09T01:01:50.696204+00:00",
-   "headline": "New Zealand Reserve Bank lifts OCR to 3.00%",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885766,
-   "ts": "2026-12-09T01:01:19+00:00",
-   "ingested": "2026-12-09T01:01:50.696216+00:00",
-   "headline": "monetary policy committee today agrees to lift official cash rate by 25 basis points to 3 percent",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885763,
-   "ts": "2026-12-09T01:00:51+00:00",
-   "ingested": "2026-12-09T01:01:50.696226+00:00",
-   "headline": "New Zealand Cash Rate Actual 3.00% (Forecast 3%, Previous 2.75%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885762,
-   "ts": "2026-12-09T00:52:46+00:00",
-   "ingested": "2026-12-09T00:53:21.768173+00:00",
-   "headline": "Taiwan overnight interbank rate starts at 0.814% versus 0.805% in prior session opening",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885750,
-   "ts": "2026-12-09T00:43:13+00:00",
-   "ingested": "2026-12-09T00:45:01.785674+00:00",
-   "headline": "IMF: board approves $203 million under new extended credit facility for Niger",
    "channel": "rss",
    "source": "financialjuice"
   }
