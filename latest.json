@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-11T20:34:09.039403+00:00",
+ "updated": "2026-12-11T20:42:29.180966+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9891006,
+   "ts": "2026-12-11T20:42:12+00:00",
+   "ingested": "2026-12-11T20:42:29.180208+00:00",
+   "headline": "WTI CFTC Positions Week of December 8th - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9891005,
+   "ts": "2026-12-11T20:41:40+00:00",
+   "ingested": "2026-12-11T20:42:29.180221+00:00",
+   "headline": "Copper CFTC Positions Week of December 8th - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9891004,
+   "ts": "2026-12-11T20:41:19+00:00",
+   "ingested": "2026-12-11T20:42:29.180229+00:00",
+   "headline": "Gold CFTC Positions Week of December 8th - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9891003,
    "ts": "2026-12-11T20:33:17+00:00",
@@ -3975,30 +3999,6 @@
    "ts": "2026-12-09T10:37:21+00:00",
    "ingested": "2026-12-09T10:38:01.538932+00:00",
    "headline": "Putin: Complete russian control over the Donetsk region remains one of the priority tasks",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9886500,
-   "ts": "2026-12-09T10:13:54+00:00",
-   "ingested": "2026-12-09T10:14:41.514042+00:00",
-   "headline": "Stryker on 90-day positive catalyst watch at Citi",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9886499,
-   "ts": "2026-12-09T10:13:38+00:00",
-   "ingested": "2026-12-09T10:14:41.514058+00:00",
-   "headline": "Mexico extends tariffs on cold-rolled steel sheets from China",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9886498,
-   "ts": "2026-12-09T10:10:40+00:00",
-   "ingested": "2026-12-09T10:11:21.516183+00:00",
-   "headline": "Austria launches \u20ac920 million of 2.9% 2033 bonds at 3.23% average",
    "channel": "rss",
    "source": "financialjuice"
   }

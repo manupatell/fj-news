@@ -29330,3 +29330,6 @@
 {"guid": 9890992, "ts": "2026-12-11T20:21:47+00:00", "ingested": "2026-12-11T20:22:29.024225+00:00", "headline": "Monday FX Options Expiries", "channel": "rss", "source": "financialjuice"}
 {"guid": 9890995, "ts": "2026-12-11T20:30:34+00:00", "ingested": "2026-12-11T20:30:49.036062+00:00", "headline": "CFTC Positions in the Week Ended December 8th", "channel": "rss", "source": "financialjuice"}
 {"guid": 9891003, "ts": "2026-12-11T20:33:17+00:00", "ingested": "2026-12-11T20:34:09.038701+00:00", "headline": "Zelenskiy: Ukraine supports holiday ceasefire proposed by Trump", "channel": "rss", "source": "financialjuice"}
+{"guid": 9891004, "ts": "2026-12-11T20:41:19+00:00", "ingested": "2026-12-11T20:42:29.180229+00:00", "headline": "Gold CFTC Positions Week of December 8th - FJElite", "channel": "rss", "source": "financialjuice"}
+{"guid": 9891005, "ts": "2026-12-11T20:41:40+00:00", "ingested": "2026-12-11T20:42:29.180221+00:00", "headline": "Copper CFTC Positions Week of December 8th - FJElite", "channel": "rss", "source": "financialjuice"}
+{"guid": 9891006, "ts": "2026-12-11T20:42:12+00:00", "ingested": "2026-12-11T20:42:29.180208+00:00", "headline": "WTI CFTC Positions Week of December 8th - FJElite", "channel": "rss", "source": "financialjuice"}
