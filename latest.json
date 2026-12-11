@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-11T21:42:29.063899+00:00",
+ "updated": "2026-12-11T21:44:09.066387+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9891073,
+   "ts": "2026-12-11T21:43:42+00:00",
+   "ingested": "2026-12-11T21:44:09.065744+00:00",
+   "headline": "Microsoft released patches for two critical vulnerabilities. $MSFT",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9891072,
+   "ts": "2026-12-11T21:42:56+00:00",
+   "ingested": "2026-12-11T21:44:09.065758+00:00",
+   "headline": "White House issues memo on AI, bolstering US cybersecurity.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9891071,
+   "ts": "2026-12-11T21:42:37+00:00",
+   "ingested": "2026-12-11T21:44:09.065767+00:00",
+   "headline": "Microsoft tracks active exploit of two critical vulnerabilities. $MSFT",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9891070,
    "ts": "2026-12-11T21:42:03+00:00",
@@ -3975,30 +3999,6 @@
    "ts": "2026-12-09T19:40:00+00:00",
    "ingested": "2026-12-09T22:08:27.153402+00:00",
    "headline": "Fed Chair Warsh: Dollar's appreciation since September rate hike has put downward pressure on inflation",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887317,
-   "ts": "2026-12-09T19:39:13+00:00",
-   "ingested": "2026-12-09T22:08:27.153415+00:00",
-   "headline": "Fed Chair Warsh: Financial conditions have clearly tightened since September for some businesses, households; lowest-rated corporate bond spreads have increased",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887316,
-   "ts": "2026-12-09T19:38:41+00:00",
-   "ingested": "2026-12-09T22:08:27.153425+00:00",
-   "headline": "Fed's Chair Warsh: Should also case higher risk premiums, stricter bank lending standards",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887315,
-   "ts": "2026-12-09T19:37:58+00:00",
-   "ingested": "2026-12-09T22:08:27.153434+00:00",
-   "headline": "Fed Chair Warsh: Tighter monetary policy should temper investor risk-taking",
    "channel": "rss",
    "source": "financialjuice"
   }
