@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-11T20:30:49.036791+00:00",
+ "updated": "2026-12-11T20:34:09.039403+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9891003,
+   "ts": "2026-12-11T20:33:17+00:00",
+   "ingested": "2026-12-11T20:34:09.038701+00:00",
+   "headline": "Zelenskiy: Ukraine supports holiday ceasefire proposed by Trump",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9890995,
    "ts": "2026-12-11T20:30:34+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-09T10:10:40+00:00",
    "ingested": "2026-12-09T10:11:21.516183+00:00",
    "headline": "Austria launches \u20ac920 million of 2.9% 2033 bonds at 3.23% average",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9886497,
-   "ts": "2026-12-09T10:10:39+00:00",
-   "ingested": "2026-12-09T10:11:21.516200+00:00",
-   "headline": "Austria sells EU517.5 million 3.2% 2036 bond at 3.388% average",
    "channel": "rss",
    "source": "financialjuice"
   }
