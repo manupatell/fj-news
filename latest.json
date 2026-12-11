@@ -1,7 +1,63 @@
 {
- "updated": "2026-12-11T06:57:26.674191+00:00",
+ "updated": "2026-12-11T07:00:51.213623+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9889934,
+   "ts": "2026-12-11T07:00:04+00:00",
+   "ingested": "2026-12-11T07:00:51.213017+00:00",
+   "headline": "UK Goods Trade Balance Actual -22.373B (Forecast -20.9B, Previous -22.29B)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9889932,
+   "ts": "2026-12-11T07:00:04+00:00",
+   "ingested": "2026-12-11T07:00:51.213033+00:00",
+   "headline": "UK Industrial Production YoY Actual 1.8% (Forecast 1.4%, Previous 3.1%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9889930,
+   "ts": "2026-12-11T07:00:04+00:00",
+   "ingested": "2026-12-11T07:00:51.213045+00:00",
+   "headline": "UK Manufacturing Production MoM Actual -0.4% (Forecast 0.1%, Previous 0.7%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9889924,
+   "ts": "2026-12-11T07:00:02+00:00",
+   "ingested": "2026-12-11T07:00:51.213055+00:00",
+   "headline": "UK GDP Estimate MoM Actual 0% (Forecast 0.1%, Previous 0.2%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9889923,
+   "ts": "2026-12-11T07:00:01+00:00",
+   "ingested": "2026-12-11T07:00:51.213065+00:00",
+   "headline": "UK GDP Estimate 3M/3M Actual 0.6% (Forecast 0.6%, Previous 0.7%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9889922,
+   "ts": "2026-12-11T07:00:01+00:00",
+   "ingested": "2026-12-11T07:00:51.213075+00:00",
+   "headline": "UK Services MoM Actual -0.1% (Forecast 0.1%, Previous 0.2%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9889921,
+   "ts": "2026-12-11T07:00:00+00:00",
+   "ingested": "2026-12-11T07:00:51.213086+00:00",
+   "headline": "UK Construction Output MoM Actual 0.7% (Forecast -0.2%, Previous 0.8%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9889866,
    "ts": "2026-12-11T06:11:28+00:00",
@@ -3943,62 +3999,6 @@
    "ts": "2026-12-08T22:26:22+00:00",
    "ingested": "2026-12-08T22:26:41.734807+00:00",
    "headline": "Altagas CEO: Ridley Island energy export terminal may reach full 500,000 bpd capacity by late 2030s",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885625,
-   "ts": "2026-12-08T22:24:57+00:00",
-   "ingested": "2026-12-08T22:26:41.734822+00:00",
-   "headline": "Reporter observes missile descending over central Riyadh",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885624,
-   "ts": "2026-12-08T22:23:50+00:00",
-   "ingested": "2026-12-08T22:25:01.735442+00:00",
-   "headline": "IDB authorized $2.87 billion loan for Venezuela on December 4, project register shows",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885623,
-   "ts": "2026-12-08T22:23:50+00:00",
-   "ingested": "2026-12-08T22:25:01.735458+00:00",
-   "headline": "IDB approves Venezuela loan under special development finance window, register shows",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885622,
-   "ts": "2026-12-08T22:22:13+00:00",
-   "ingested": "2026-12-08T22:23:21.728944+00:00",
-   "headline": "Saudi civil defense issues warning of possible hazard in Eastern Province",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885611,
-   "ts": "2026-12-08T22:17:28+00:00",
-   "ingested": "2026-12-08T22:18:21.737497+00:00",
-   "headline": "Saudi civil defense issues warning of possible threat in Riyadh",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885603,
-   "ts": "2026-12-08T22:07:25+00:00",
-   "ingested": "2026-12-08T22:08:11.744810+00:00",
-   "headline": "Meta spokesperson: board reviews section 16 officer designations annually, determines specific designation no longer needed",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885602,
-   "ts": "2026-12-08T22:06:01+00:00",
-   "ingested": "2026-12-08T22:06:31.833186+00:00",
-   "headline": "Meta: aligned with current practice at most peer firms, which don\u2019t designate their CTOs as section 16 officers",
    "channel": "rss",
    "source": "financialjuice"
   }
