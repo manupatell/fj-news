@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-11T06:15:46.658860+00:00",
+ "updated": "2026-12-11T06:17:26.660982+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9889866,
+   "ts": "2026-12-11T06:11:28+00:00",
+   "ingested": "2026-12-11T06:17:26.660480+00:00",
+   "headline": "Dutch Trade Balance Actual 8.605B (Forecast -, Previous 12.262B)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9889422,
    "ts": "2026-12-10T22:43:18+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-08T22:06:01+00:00",
    "ingested": "2026-12-08T22:06:31.833186+00:00",
    "headline": "Meta: aligned with current practice at most peer firms, which don\u2019t designate their CTOs as section 16 officers",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885600,
-   "ts": "2026-12-08T22:05:25+00:00",
-   "ingested": "2026-12-08T22:06:31.833212+00:00",
-   "headline": "Meta: no changes to Andrew Bosworth\u2019s responsibilities as CTO overseeing AI transformation, Reality Labs, and future bets like robotics",
    "channel": "rss",
    "source": "financialjuice"
   }
