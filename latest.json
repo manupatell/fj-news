@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-11T07:44:06.695913+00:00",
+ "updated": "2026-12-11T07:47:26.677790+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9889993,
+   "ts": "2026-12-11T07:46:01+00:00",
+   "ingested": "2026-12-11T07:47:26.677241+00:00",
+   "headline": "French CPI YoY NSA Actual 2.8% (Forecast 2.9%, Previous 2.9%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9889991,
+   "ts": "2026-12-11T07:45:51+00:00",
+   "ingested": "2026-12-11T07:47:26.677257+00:00",
+   "headline": "French HICP MoM Final Actual -0.8% (Forecast -0.7%, Previous -0.7%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9889990,
+   "ts": "2026-12-11T07:45:51+00:00",
+   "ingested": "2026-12-11T07:47:26.677268+00:00",
+   "headline": "French HICP YoY Final Actual 3.1% (Forecast 3.2%, Previous 3.2%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9889992,
+   "ts": "2026-12-11T07:45:43+00:00",
+   "ingested": "2026-12-11T07:47:26.677279+00:00",
+   "headline": "French CPI MoM NSA Actual -0.7% (Forecast -0.7%, Previous -0.7%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9889989,
    "ts": "2026-12-11T07:42:51+00:00",
@@ -3967,38 +3999,6 @@
    "ts": "2026-12-08T23:00:03+00:00",
    "ingested": "2026-12-08T23:01:41.757337+00:00",
    "headline": "Tankan: Japan non-manufacturing index steady at +35 in December",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885653,
-   "ts": "2026-12-08T23:00:03+00:00",
-   "ingested": "2026-12-08T23:01:41.757353+00:00",
-   "headline": "S. Korea revises Q3 GDP up 1.1% q/q vs 1.0% estimated earlier: central bank",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885651,
-   "ts": "2026-12-08T23:00:01+00:00",
-   "ingested": "2026-12-08T23:01:41.757369+00:00",
-   "headline": "S. Korean GDP YoY Revised Actual 3.5% (Forecast 3.4%, Previous 3.4%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885650,
-   "ts": "2026-12-08T23:00:00+00:00",
-   "ingested": "2026-12-08T23:01:41.757407+00:00",
-   "headline": "S. Korean GDP QoQ Revised Actual 1.1% (Forecast 1%, Previous 1.0%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885649,
-   "ts": "2026-12-08T22:57:53+00:00",
-   "ingested": "2026-12-08T22:58:21.754853+00:00",
-   "headline": "Roundtable led by DNI Clayton, OPM Director Kupor with VP Vance, JPMorgan's Dimon and Goldman Sachs' Solomon attending: Politico",
    "channel": "rss",
    "source": "financialjuice"
   }
