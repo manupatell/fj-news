@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-11T07:42:26.678608+00:00",
+ "updated": "2026-12-11T07:44:06.695913+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9889989,
+   "ts": "2026-12-11T07:42:51+00:00",
+   "ingested": "2026-12-11T07:44:06.695388+00:00",
+   "headline": "China and the US held a defence work meeting - China's defence ministry",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9889935,
    "ts": "2026-12-11T07:00:54+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-08T22:57:53+00:00",
    "ingested": "2026-12-08T22:58:21.754853+00:00",
    "headline": "Roundtable led by DNI Clayton, OPM Director Kupor with VP Vance, JPMorgan's Dimon and Goldman Sachs' Solomon attending: Politico",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885648,
-   "ts": "2026-12-08T22:55:43+00:00",
-   "ingested": "2026-12-08T22:56:41.765171+00:00",
-   "headline": "Trump's al task force to hold cybersecurity and critical infrastructure roundtable at White House on Wednesday: Politico, citing administration officials",
    "channel": "rss",
    "source": "financialjuice"
   }
