@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-11T20:44:09.030818+00:00",
+ "updated": "2026-12-11T20:45:49.030569+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9891014,
+   "ts": "2026-12-11T20:45:20+00:00",
+   "ingested": "2026-12-11T20:45:49.029804+00:00",
+   "headline": "CHF CFTC Positions Week of December 8th - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9891013,
+   "ts": "2026-12-11T20:44:55+00:00",
+   "ingested": "2026-12-11T20:45:49.029817+00:00",
+   "headline": "NZD CFTC Positions Week of December 8th - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9891012,
+   "ts": "2026-12-11T20:44:31+00:00",
+   "ingested": "2026-12-11T20:45:49.029825+00:00",
+   "headline": "CAD CFTC Positions Week of December 8th - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9891011,
+   "ts": "2026-12-11T20:44:08+00:00",
+   "ingested": "2026-12-11T20:45:49.029834+00:00",
+   "headline": "ZN CFTC Positions Week of December 8th - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9891010,
    "ts": "2026-12-11T20:43:43+00:00",
@@ -3967,38 +3999,6 @@
    "ts": "2026-12-09T12:17:44+00:00",
    "ingested": "2026-12-09T12:18:01.561429+00:00",
    "headline": "Poll: ECB to raise deposit rate to 2.75% in December, said all 73 economists.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9886633,
-   "ts": "2026-12-09T12:17:26+00:00",
-   "ingested": "2026-12-09T12:18:01.561448+00:00",
-   "headline": "Poll: ECB deposit rate to peak at 3.00%, said 39 of 73 economists (vs 25 of 71 in November poll)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9886595,
-   "ts": "2026-12-09T12:00:47+00:00",
-   "ingested": "2026-12-09T12:06:21.552378+00:00",
-   "headline": "US MBA 30-Yr Mortgage Rate Actual 7.35% (Forecast -, Previous 7.28%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9886594,
-   "ts": "2026-12-09T12:00:00+00:00",
-   "ingested": "2026-12-09T12:01:21.548537+00:00",
-   "headline": "US MBA Mortgage Applications Actual -0.8% (Forecast -, Previous -3.6%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9886593,
-   "ts": "2026-12-09T11:52:09+00:00",
-   "ingested": "2026-12-09T11:53:01.540695+00:00",
-   "headline": "ECB's Nagel: The ECB potentially has to act again in December.",
    "channel": "rss",
    "source": "financialjuice"
   }

@@ -29337,3 +29337,7 @@
 {"guid": 9891008, "ts": "2026-12-11T20:42:57+00:00", "ingested": "2026-12-11T20:44:09.030067+00:00", "headline": "NQ CFTC Positions Week of December 8th - FJElite", "channel": "rss", "source": "financialjuice"}
 {"guid": 9891009, "ts": "2026-12-11T20:43:19+00:00", "ingested": "2026-12-11T20:44:09.030057+00:00", "headline": "VIX CFTC Positions Week of December 8th - FJElite", "channel": "rss", "source": "financialjuice"}
 {"guid": 9891010, "ts": "2026-12-11T20:43:43+00:00", "ingested": "2026-12-11T20:44:09.030044+00:00", "headline": "ZT CFTC Positions Week of December 8th - FJElite", "channel": "rss", "source": "financialjuice"}
+{"guid": 9891011, "ts": "2026-12-11T20:44:08+00:00", "ingested": "2026-12-11T20:45:49.029834+00:00", "headline": "ZN CFTC Positions Week of December 8th - FJElite", "channel": "rss", "source": "financialjuice"}
+{"guid": 9891012, "ts": "2026-12-11T20:44:31+00:00", "ingested": "2026-12-11T20:45:49.029825+00:00", "headline": "CAD CFTC Positions Week of December 8th - FJElite", "channel": "rss", "source": "financialjuice"}
+{"guid": 9891013, "ts": "2026-12-11T20:44:55+00:00", "ingested": "2026-12-11T20:45:49.029817+00:00", "headline": "NZD CFTC Positions Week of December 8th - FJElite", "channel": "rss", "source": "financialjuice"}
+{"guid": 9891014, "ts": "2026-12-11T20:45:20+00:00", "ingested": "2026-12-11T20:45:49.029804+00:00", "headline": "CHF CFTC Positions Week of December 8th - FJElite", "channel": "rss", "source": "financialjuice"}
