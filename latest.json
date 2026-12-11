@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-11T23:05:49.062861+00:00",
+ "updated": "2026-12-11T23:07:29.067339+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9891151,
+   "ts": "2026-12-11T23:05:40+00:00",
+   "ingested": "2026-12-11T23:07:29.066763+00:00",
+   "headline": "IMF: arrangement permits Egypt authorities to access roughly $2.3 billion",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9891150,
    "ts": "2026-12-11T23:04:51+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-09T19:42:02+00:00",
    "ingested": "2026-12-09T22:08:27.153353+00:00",
    "headline": "Fed Chair Warsh: Have to be confident that underlying inflation is moving to objective clearly, and at sufficient speed",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887322,
-   "ts": "2026-12-09T19:41:51+00:00",
-   "ingested": "2026-12-09T22:08:27.153363+00:00",
-   "headline": "Fed's Chair Warsh: The fed must be serious, steady, deliberative, decisive",
    "channel": "rss",
    "source": "financialjuice"
   }
