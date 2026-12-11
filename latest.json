@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-11T20:22:29.024956+00:00",
+ "updated": "2026-12-11T20:30:49.036791+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9890995,
+   "ts": "2026-12-11T20:30:34+00:00",
+   "ingested": "2026-12-11T20:30:49.036062+00:00",
+   "headline": "CFTC Positions in the Week Ended December 8th",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9890992,
    "ts": "2026-12-11T20:21:47+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-09T10:10:39+00:00",
    "ingested": "2026-12-09T10:11:21.516200+00:00",
    "headline": "Austria sells EU517.5 million 3.2% 2036 bond at 3.388% average",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9886496,
-   "ts": "2026-12-09T10:10:28+00:00",
-   "ingested": "2026-12-09T10:11:21.516212+00:00",
-   "headline": "Moody's downgrades Dallas County MHMR Center's revenue bonds to caa2 from aa3; outlook negative",
    "channel": "rss",
    "source": "financialjuice"
   }
