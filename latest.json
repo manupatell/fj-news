@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-11T08:50:46.693836+00:00",
+ "updated": "2026-12-11T09:00:46.712977+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9890078,
+   "ts": "2026-12-11T09:00:34+00:00",
+   "ingested": "2026-12-11T09:00:46.712496+00:00",
+   "headline": "Italian Industrial Production MoM Actual 0.2% (Forecast -0.3%, Previous 1.2%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9890043,
    "ts": "2026-12-11T08:19:25+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-08T23:00:03+00:00",
    "ingested": "2026-12-08T23:01:41.757286+00:00",
    "headline": "S. Korea revises Q3 GDP growth to 3.5% y/y vs 3.4% earlier estimate: central bank",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885656,
-   "ts": "2026-12-08T23:00:03+00:00",
-   "ingested": "2026-12-08T23:01:41.757304+00:00",
-   "headline": "S.Korea revises Q3 facilities investment to +4.6% q/q versus earlier 4.1% estimate: central bank",
    "channel": "rss",
    "source": "financialjuice"
   }
