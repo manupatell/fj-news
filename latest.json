@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-11T22:57:29.074897+00:00",
+ "updated": "2026-12-11T23:05:49.062861+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9891150,
+   "ts": "2026-12-11T23:04:51+00:00",
+   "ingested": "2026-12-11T23:05:49.062227+00:00",
+   "headline": "IMF: board finalizes select evaluations for Egypt",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9891109,
    "ts": "2026-12-11T22:14:42+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-09T19:41:51+00:00",
    "ingested": "2026-12-09T22:08:27.153363+00:00",
    "headline": "Fed's Chair Warsh: The fed must be serious, steady, deliberative, decisive",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887321,
-   "ts": "2026-12-09T19:41:30+00:00",
-   "ingested": "2026-12-09T22:08:27.153371+00:00",
-   "headline": "Fed's Chair Warsh: No escaping uncertainties",
    "channel": "rss",
    "source": "financialjuice"
   }
