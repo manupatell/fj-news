@@ -1,7 +1,71 @@
 {
- "updated": "2026-12-11T09:00:46.712977+00:00",
+ "updated": "2026-12-11T09:02:26.715972+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9890086,
+   "ts": "2026-12-11T09:01:31+00:00",
+   "ingested": "2026-12-11T09:02:26.715369+00:00",
+   "headline": "IEA: Russian oil production fell by 760,000 bpd in November from October to 8.06 million bpd due to Ukrainian drone attacks",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890085,
+   "ts": "2026-12-11T09:01:23+00:00",
+   "ingested": "2026-12-11T09:02:26.715389+00:00",
+   "headline": "IEA: Russia's gasoil and diesel exports increased for the second month in a row in November from October, by 120,000 bpd to 390,000 bpd",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890084,
+   "ts": "2026-12-11T09:01:14+00:00",
+   "ingested": "2026-12-11T09:02:26.715404+00:00",
+   "headline": "IEA cuts global oil supply forecast in 2027 by 1.3 million bpd to 106.9 million bpd, citing rising pace of attacks on Middle East and Russian energy infrastructure",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890083,
+   "ts": "2026-12-11T09:01:08+00:00",
+   "ingested": "2026-12-11T09:02:26.715418+00:00",
+   "headline": "IEA lowers Russia's 2027 oil and gas condensate supply forecast by 300,000 bpd to 9.6 million bpd",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890082,
+   "ts": "2026-12-11T09:01:01+00:00",
+   "ingested": "2026-12-11T09:02:26.715432+00:00",
+   "headline": "IEA expects world oil supply to exceed demand by 2.5 million bpd in 2027 in its base case (vs. 3.8 million bpd prev. forecast)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890081,
+   "ts": "2026-12-11T09:00:54+00:00",
+   "ingested": "2026-12-11T09:02:26.715444+00:00",
+   "headline": "IEA sees world oil demand in 2027 rising by 2.18 million bpd, up 170,000 bpd from previous forecast",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890080,
+   "ts": "2026-12-11T09:00:45+00:00",
+   "ingested": "2026-12-11T09:02:26.715456+00:00",
+   "headline": "IEA: Fully restoring crude and condensate stocks drawn down in 2026 could take until 2028 in its base case",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9890079,
+   "ts": "2026-12-11T09:00:40+00:00",
+   "ingested": "2026-12-11T09:02:26.715469+00:00",
+   "headline": "IEA: Member countries plan to release a further 50 million barrels of emergency oil stocks through end-February 2027, broadly split between US SPR crude and products in Europe",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9890078,
    "ts": "2026-12-11T09:00:34+00:00",
@@ -3935,70 +3999,6 @@
    "ts": "2026-12-09T00:43:13+00:00",
    "ingested": "2026-12-09T00:45:01.785674+00:00",
    "headline": "IMF: board approves $203 million under new extended credit facility for Niger",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885730,
-   "ts": "2026-12-09T00:22:32+00:00",
-   "ingested": "2026-12-09T00:23:21.800741+00:00",
-   "headline": "China PBOC set yuan midpoint at 6.6698 per dollar: estimate",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885710,
-   "ts": "2026-12-08T23:48:36+00:00",
-   "ingested": "2026-12-08T23:50:01.771681+00:00",
-   "headline": "Venezuela's interim president Delcy Rodriguez appoints Ricardo Gomez as new electricity minister",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885709,
-   "ts": "2026-12-08T23:47:59+00:00",
-   "ingested": "2026-12-08T23:48:21.756721+00:00",
-   "headline": "US Senate blocks attempt to halt Trump\u2019s Saudi civilian nuclear deal",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885679,
-   "ts": "2026-12-08T23:26:09+00:00",
-   "ingested": "2026-12-08T23:26:41.743329+00:00",
-   "headline": "Saudi-led coalition: tower suffers significant damage",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885678,
-   "ts": "2026-12-08T23:24:57+00:00",
-   "ingested": "2026-12-08T23:26:41.743345+00:00",
-   "headline": "Saudi-led coalition: air defences intercept and destroy two Houthi ballistic missiles targeting Riyadh",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885659,
-   "ts": "2026-12-08T23:00:04+00:00",
-   "ingested": "2026-12-08T23:01:41.757240+00:00",
-   "headline": "S. Korea revises Q3 private consumption q/q to -0.2% from earlier estimate of -0.2%, central bank",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885658,
-   "ts": "2026-12-08T23:00:03+00:00",
-   "ingested": "2026-12-08T23:01:41.757267+00:00",
-   "headline": "Tankan: Japan manufacturers\u2019 March index projected at 21, non-manufacturers at 30",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9885657,
-   "ts": "2026-12-08T23:00:03+00:00",
-   "ingested": "2026-12-08T23:01:41.757286+00:00",
-   "headline": "S. Korea revises Q3 GDP growth to 3.5% y/y vs 3.4% earlier estimate: central bank",
    "channel": "rss",
    "source": "financialjuice"
   }
