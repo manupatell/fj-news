@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-11T20:49:09.027954+00:00",
+ "updated": "2026-12-11T20:50:49.028999+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9891034,
+   "ts": "2026-12-11T20:49:32+00:00",
+   "ingested": "2026-12-11T20:50:49.028351+00:00",
+   "headline": "White House Reviewing Plan For AI Safety Institute - Politico",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9891033,
    "ts": "2026-12-11T20:48:31+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-09T19:36:37+00:00",
    "ingested": "2026-12-09T22:08:27.153476+00:00",
    "headline": "Fed's Chair Warsh: we at Fed are working to do something about inflation",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887310,
-   "ts": "2026-12-09T19:36:02+00:00",
-   "ingested": "2026-12-09T22:08:27.153485+00:00",
-   "headline": "Fed's Chair Warsh: Inflation too high",
    "channel": "rss",
    "source": "financialjuice"
   }
