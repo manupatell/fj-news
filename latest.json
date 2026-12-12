@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-12T16:00:03.466942+00:00",
+ "updated": "2026-12-12T16:01:43.449260+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9891700,
+   "ts": "2026-12-12T16:00:16+00:00",
+   "ingested": "2026-12-12T16:01:43.448785+00:00",
+   "headline": "India permits duty-free raw sugar imports without quantity limits until July 31, 2027: government order",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9891699,
    "ts": "2026-12-12T15:59:07+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-09T21:41:00+00:00",
    "ingested": "2026-12-09T22:08:27.152850+00:00",
    "headline": "Nvidia - Jensen Huang resigned as president and CEO on November 11, 2026, annual base salary reduced to $1 through FY2028 - SEC Filing.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887485,
-   "ts": "2026-12-09T21:39:32+00:00",
-   "ingested": "2026-12-09T22:08:27.152862+00:00",
-   "headline": "US Intel Chief Clayton: The industry and the government should share information about cyber threats - White House Statement.",
    "channel": "rss",
    "source": "financialjuice"
   }
