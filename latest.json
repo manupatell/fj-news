@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-12T14:33:23.419656+00:00",
+ "updated": "2026-12-12T14:35:03.423771+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9891654,
+   "ts": "2026-12-12T14:34:26+00:00",
+   "ingested": "2026-12-12T14:35:03.423243+00:00",
+   "headline": "Russia ready to offer Serbia necessary aid after blast at facility near Belgrade: foreign ministry",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9891640,
    "ts": "2026-12-12T14:01:38+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-09T20:03:25+00:00",
    "ingested": "2026-12-09T22:08:27.153059+00:00",
    "headline": "Fed's Chair Walsh: Impressed by the deliberation at the FOMC table",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887365,
-   "ts": "2026-12-09T20:03:05+00:00",
-   "ingested": "2026-12-09T22:08:27.153069+00:00",
-   "headline": "Fed Chair Warsh: We just had a good family fight",
    "channel": "rss",
    "source": "financialjuice"
   }
