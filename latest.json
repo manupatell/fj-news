@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-12T15:38:23.440232+00:00",
+ "updated": "2026-12-12T15:40:03.458698+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9891685,
+   "ts": "2026-12-12T15:39:33+00:00",
+   "ingested": "2026-12-12T15:40:03.458100+00:00",
+   "headline": "White House: no announcements expected from Trump-Xi meeting",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9891684,
+   "ts": "2026-12-12T15:38:49+00:00",
+   "ingested": "2026-12-12T15:40:03.458124+00:00",
+   "headline": "Trump to meet China\u2019s Xi on Tuesday",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9891683,
+   "ts": "2026-12-12T15:38:17+00:00",
+   "ingested": "2026-12-12T15:40:03.458139+00:00",
+   "headline": "Trump to hold news briefing Tuesday at G20 summit",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9891682,
    "ts": "2026-12-12T15:37:54+00:00",
@@ -3975,30 +3999,6 @@
    "ts": "2026-12-09T21:16:22+00:00",
    "ingested": "2026-12-09T22:08:27.152945+00:00",
    "headline": "$AVGO Broadcom Q4 Earnings & Q1 Guidance",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887404,
-   "ts": "2026-12-09T20:35:04+00:00",
-   "ingested": "2026-12-09T22:08:27.152958+00:00",
-   "headline": "GM CEO Barra wrote letter in support of China car ban bill $GM",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887379,
-   "ts": "2026-12-09T20:09:47+00:00",
-   "ingested": "2026-12-09T22:08:27.152967+00:00",
-   "headline": "Fed Chair Warsh ends news conference",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887378,
-   "ts": "2026-12-09T20:09:32+00:00",
-   "ingested": "2026-12-09T22:08:27.152977+00:00",
-   "headline": "Fed's Chair Warsh: Likely to have a series of public conferences on task forces",
    "channel": "rss",
    "source": "financialjuice"
   }
