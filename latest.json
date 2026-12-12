@@ -1,7 +1,103 @@
 {
- "updated": "2026-12-12T01:50:49.114543+00:00",
+ "updated": "2026-12-12T10:33:23.411050+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9891529,
+   "ts": "2026-12-12T09:52:00+00:00",
+   "ingested": "2026-12-12T10:33:23.410342+00:00",
+   "headline": "Saudi civil defense: danger over in Farasan governorate",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9891528,
+   "ts": "2026-12-12T09:49:50+00:00",
+   "ingested": "2026-12-12T10:33:23.410367+00:00",
+   "headline": "Saudi civil defense issues warning of possible threat in Farasan governorate",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9891524,
+   "ts": "2026-12-12T09:29:28+00:00",
+   "ingested": "2026-12-12T10:33:23.410386+00:00",
+   "headline": "EU's Von der Leyen: deeply moved by the devastating blast in Baric this morning, Europe expresses full solidarity with Serbia",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9891516,
+   "ts": "2026-12-12T09:04:59+00:00",
+   "ingested": "2026-12-12T10:33:23.410407+00:00",
+   "headline": "Catalan separatist leader Puigdemont arrives in Spain, concluding nine years of exile",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9891498,
+   "ts": "2026-12-12T07:55:57+00:00",
+   "ingested": "2026-12-12T10:33:23.410425+00:00",
+   "headline": "Deaths reported in explosion at Serbia's defense industry facility, official says",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9891497,
+   "ts": "2026-12-12T07:55:57+00:00",
+   "ingested": "2026-12-12T10:33:23.410439+00:00",
+   "headline": "700 injured in blast at Serbia's defense industry plant, official says",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9891458,
+   "ts": "2026-12-12T05:08:08+00:00",
+   "ingested": "2026-12-12T10:33:23.410458+00:00",
+   "headline": "USTR: Mexico's manufacturing practices are unreasonable restrictions on U.S. trade, subject to action under Section 301 of Trade Act",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9891438,
+   "ts": "2026-12-12T04:58:13+00:00",
+   "ingested": "2026-12-12T10:33:23.410471+00:00",
+   "headline": "USTR on Mexico: to propose responsive measures in investigation at later date",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9891437,
+   "ts": "2026-12-12T04:57:51+00:00",
+   "ingested": "2026-12-12T10:33:23.410489+00:00",
+   "headline": "USTR: releasing detailed report on Mexico's acts, policies, practices contributing to structural excess capacity and production",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9891436,
+   "ts": "2026-12-12T04:56:56+00:00",
+   "ingested": "2026-12-12T10:33:23.410503+00:00",
+   "headline": "USTR makes rulings in Section 301 probe of Mexico on structural overcapacity and manufacturing output",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9891396,
+   "ts": "2026-12-12T03:00:54+00:00",
+   "ingested": "2026-12-12T10:33:23.410517+00:00",
+   "headline": "Saudi-led coalition: intercepted and destroyed two drones launched by Yemen's Houthis towards Riyadh, western regions",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9891261,
+   "ts": "2026-12-12T01:56:13+00:00",
+   "ingested": "2026-12-12T10:33:23.410533+00:00",
+   "headline": "US Senate approves bill to finance government through March 19, avoiding shutdown, sends to Trump to sign into law",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9891260,
    "ts": "2026-12-12T01:49:22+00:00",
@@ -3903,102 +3999,6 @@
    "ts": "2026-12-09T19:56:41+00:00",
    "ingested": "2026-12-09T22:08:27.153138+00:00",
    "headline": "Fed Chair Warsh: Inflation is from a mix of shocks and past policy decisions",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887348,
-   "ts": "2026-12-09T19:56:12+00:00",
-   "ingested": "2026-12-09T22:08:27.153148+00:00",
-   "headline": "Fed's Chair Warsh: Don't think inflation has gotten worse since I arrived",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887347,
-   "ts": "2026-12-09T19:51:32+00:00",
-   "ingested": "2026-12-09T22:08:27.153158+00:00",
-   "headline": "Fed Chair Warsh: A lot of confidence in the judgment of BoJ's Ueda",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887346,
-   "ts": "2026-12-09T19:50:48+00:00",
-   "ingested": "2026-12-09T22:08:27.153168+00:00",
-   "headline": "Fed's Chair Warsh: trend going into today showed further action was needed",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887345,
-   "ts": "2026-12-09T19:49:30+00:00",
-   "ingested": "2026-12-09T22:08:27.153177+00:00",
-   "headline": "Fed Chair Warsh: Last six weeks turned out to be pretty information-rich",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887344,
-   "ts": "2026-12-09T19:48:31+00:00",
-   "ingested": "2026-12-09T22:08:27.153188+00:00",
-   "headline": "Fed's Chair Warsh: But look at financial conditions with a much broader measure than the equity markets,",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887343,
-   "ts": "2026-12-09T19:48:10+00:00",
-   "ingested": "2026-12-09T22:08:27.153200+00:00",
-   "headline": "Fed Chair Warsh: Don't want to say that the equity markets are irrelevant; they affect wealth, confidence and consumption",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887338,
-   "ts": "2026-12-09T19:47:01+00:00",
-   "ingested": "2026-12-09T22:08:27.153209+00:00",
-   "headline": "Brent crude futures settle at $89.70/bbl, down $1.05, 1.16%",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887337,
-   "ts": "2026-12-09T19:46:02+00:00",
-   "ingested": "2026-12-09T22:08:27.153219+00:00",
-   "headline": "Fed's Chair Warsh: I personally am happy to engage with the president",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887336,
-   "ts": "2026-12-09T19:45:42+00:00",
-   "ingested": "2026-12-09T22:08:27.153228+00:00",
-   "headline": "Fed's Chair Warsh: I periodically have discussions with the president",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887334,
-   "ts": "2026-12-09T19:44:27+00:00",
-   "ingested": "2026-12-09T22:08:27.153237+00:00",
-   "headline": "Fed Chair Warsh: Haven't over-read signals from recent labor readings",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887333,
-   "ts": "2026-12-09T19:44:17+00:00",
-   "ingested": "2026-12-09T22:08:27.153247+00:00",
-   "headline": "Fed Chair Warsh: Prepared to do what we have to about inflation",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887332,
-   "ts": "2026-12-09T19:44:08+00:00",
-   "ingested": "2026-12-09T22:08:27.153257+00:00",
-   "headline": "US 2-year yield exceeds 5-year for first time since July 2025",
    "channel": "rss",
    "source": "financialjuice"
   }
