@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-12T15:46:43.443239+00:00",
+ "updated": "2026-12-12T15:56:43.453320+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9891698,
+   "ts": "2026-12-12T15:55:39+00:00",
+   "ingested": "2026-12-12T15:56:43.452787+00:00",
+   "headline": "India allows duty-free imports of raw sugar without quantity limits: government order",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9891694,
    "ts": "2026-12-12T15:45:58+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-09T21:33:12+00:00",
    "ingested": "2026-12-09T22:08:27.152873+00:00",
    "headline": "Trump joined white house al task force meeting to discuss cybersecurity, AI on Wednesday - White House Statement",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887479,
-   "ts": "2026-12-09T21:32:42+00:00",
-   "ingested": "2026-12-09T22:08:27.152884+00:00",
-   "headline": "US CPI Prep: Less than a Day Post-Hike, Focus on Core MoM - FJElite",
    "channel": "rss",
    "source": "financialjuice"
   }
