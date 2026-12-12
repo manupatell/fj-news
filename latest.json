@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-12T13:21:43.394384+00:00",
+ "updated": "2026-12-12T13:26:43.411341+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9891620,
+   "ts": "2026-12-12T13:26:24+00:00",
+   "ingested": "2026-12-12T13:26:43.410769+00:00",
+   "headline": "Ukraine\u2019s military: strike targets electronics factory in Russia\u2019s Novgorod region",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9891594,
    "ts": "2026-12-12T12:41:13+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-09T19:59:24+00:00",
    "ingested": "2026-12-09T22:08:27.153088+00:00",
    "headline": "Fed Chair Warsh: Housing market is strained",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887353,
-   "ts": "2026-12-09T19:59:03+00:00",
-   "ingested": "2026-12-09T22:08:27.153097+00:00",
-   "headline": "Fed's Chair Warsh: US economic growth is on a very strong trajectory now",
    "channel": "rss",
    "source": "financialjuice"
   }
