@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-12T01:42:29.120657+00:00",
+ "updated": "2026-12-12T01:50:49.114543+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9891260,
+   "ts": "2026-12-12T01:49:22+00:00",
+   "ingested": "2026-12-12T01:50:49.113984+00:00",
+   "headline": "US legislation to avoid government shutdown Saturday secures enough Senate votes for passage; voting continues",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9891221,
    "ts": "2026-12-12T00:51:43+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-09T19:44:08+00:00",
    "ingested": "2026-12-09T22:08:27.153257+00:00",
    "headline": "US 2-year yield exceeds 5-year for first time since July 2025",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887331,
-   "ts": "2026-12-09T19:43:57+00:00",
-   "ingested": "2026-12-09T22:08:27.153267+00:00",
-   "headline": "Fed's Chair Warsh: Economy strong, labor markets largely in balance",
    "channel": "rss",
    "source": "financialjuice"
   }
