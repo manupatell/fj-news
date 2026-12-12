@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-12T15:45:03.446848+00:00",
+ "updated": "2026-12-12T15:46:43.443239+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9891694,
+   "ts": "2026-12-12T15:45:58+00:00",
+   "ingested": "2026-12-12T15:46:43.442708+00:00",
+   "headline": "We don't foresee a major negotiation with China, US official says",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9891693,
+   "ts": "2026-12-12T15:45:46+00:00",
+   "ingested": "2026-12-12T15:46:43.442728+00:00",
+   "headline": "Wide-ranging talks expected between Trump and Xi, official says",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9891692,
+   "ts": "2026-12-12T15:45:27+00:00",
+   "ingested": "2026-12-12T15:46:43.442743+00:00",
+   "headline": "Senior US official: Trump-Xi meeting expected to be assessment of trade deal progress",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9891688,
    "ts": "2026-12-12T15:43:39+00:00",
@@ -3975,30 +3999,6 @@
    "ts": "2026-12-09T21:32:42+00:00",
    "ingested": "2026-12-09T22:08:27.152884+00:00",
    "headline": "US CPI Prep: Less than a Day Post-Hike, Focus on Core MoM - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887478,
-   "ts": "2026-12-09T21:32:40+00:00",
-   "ingested": "2026-12-09T22:08:27.152892+00:00",
-   "headline": "US November CPI Crib Sheet - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887460,
-   "ts": "2026-12-09T21:30:17+00:00",
-   "ingested": "2026-12-09T22:08:27.152901+00:00",
-   "headline": "House passes bill to ban Chinese cars from US - House clerk",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887458,
-   "ts": "2026-12-09T21:28:50+00:00",
-   "ingested": "2026-12-09T22:08:27.152913+00:00",
-   "headline": "The Tokyo Stock Exchange is considering extending its trading hours to counter the US move towards 23-hour trading - Nikkei",
    "channel": "rss",
    "source": "financialjuice"
   }
