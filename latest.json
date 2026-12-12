@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-12T15:16:43.448824+00:00",
+ "updated": "2026-12-12T15:20:03.435130+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9891673,
+   "ts": "2026-12-12T15:18:30+00:00",
+   "ingested": "2026-12-12T15:20:03.434599+00:00",
+   "headline": "Iran Supreme Leader Ayatollah Mojtaba Khamenei rejects calls to serve as top Shi'ite Muslim authority: state media",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9891665,
    "ts": "2026-12-12T15:15:28+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-09T20:06:34+00:00",
    "ingested": "2026-12-09T22:08:27.153021+00:00",
    "headline": "Fed Chair Warsh: Feel pretty comfortable about the state of the labor market",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887373,
-   "ts": "2026-12-09T20:05:48+00:00",
-   "ingested": "2026-12-09T22:08:27.153030+00:00",
-   "headline": "Fed Chair Warsh: Rising job postings suggest some churn could be coming",
    "channel": "rss",
    "source": "financialjuice"
   }
