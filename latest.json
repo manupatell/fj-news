@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-12T11:33:23.365025+00:00",
+ "updated": "2026-12-12T11:36:43.362469+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9891562,
+   "ts": "2026-12-12T11:35:09+00:00",
+   "ingested": "2026-12-12T11:36:43.361948+00:00",
+   "headline": "Germany's SPD party nominates eastern state premier Manuela Schwesig to co-lead party, SPD spokesperson says - source",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9891529,
    "ts": "2026-12-12T09:52:00+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-09T19:57:32+00:00",
    "ingested": "2026-12-09T22:08:27.153129+00:00",
    "headline": "Fed Chair Warsh: Productivity has been moving up, expect that trend to continue",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887349,
-   "ts": "2026-12-09T19:56:41+00:00",
-   "ingested": "2026-12-09T22:08:27.153138+00:00",
-   "headline": "Fed Chair Warsh: Inflation is from a mix of shocks and past policy decisions",
    "channel": "rss",
    "source": "financialjuice"
   }
