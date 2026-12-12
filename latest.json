@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-12T00:27:29.092055+00:00",
+ "updated": "2026-12-12T00:32:29.114650+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9891208,
+   "ts": "2026-12-12T00:31:52+00:00",
+   "ingested": "2026-12-12T00:32:29.114045+00:00",
+   "headline": "OpenAI won't disclose hardware device in 2026 as planned: Fortune",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9891207,
    "ts": "2026-12-12T00:26:52+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-09T19:43:02+00:00",
    "ingested": "2026-12-09T22:08:27.153299+00:00",
    "headline": "Fed Chair Warsh: Will start receiving task-force findings in coming weeks",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887327,
-   "ts": "2026-12-09T19:42:48+00:00",
-   "ingested": "2026-12-09T22:08:27.153311+00:00",
-   "headline": "Fed Chair Warsh: Other central banks are making similar judgments; inflation is a problem not confined to the US, so synchronous tightening is to be expected",
    "channel": "rss",
    "source": "financialjuice"
   }
