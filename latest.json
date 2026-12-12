@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-12T00:32:29.114650+00:00",
+ "updated": "2026-12-12T00:37:29.097817+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9891209,
+   "ts": "2026-12-12T00:37:02+00:00",
+   "ingested": "2026-12-12T00:37:29.097209+00:00",
+   "headline": "US judge halts Trump administration rule ending housing aid for families with mixed immigration status",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9891208,
    "ts": "2026-12-12T00:31:52+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-09T19:43:22+00:00",
    "ingested": "2026-12-09T22:08:27.153289+00:00",
    "headline": "Fed Chair Warsh: Will consider more changes to improve conduct of monetary policy with results of task forces in new year",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887328,
-   "ts": "2026-12-09T19:43:02+00:00",
-   "ingested": "2026-12-09T22:08:27.153299+00:00",
-   "headline": "Fed Chair Warsh: Will start receiving task-force findings in coming weeks",
    "channel": "rss",
    "source": "financialjuice"
   }
