@@ -1,7 +1,55 @@
 {
- "updated": "2026-12-13T08:00:02.823931+00:00",
+ "updated": "2026-12-13T16:27:49.565769+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9892151,
+   "ts": "2026-12-13T16:19:30+00:00",
+   "ingested": "2026-12-13T16:27:49.565140+00:00",
+   "headline": "Republican Blake Miguez wins runoff in Louisiana's 6th congressional district, NBC News projects",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9892150,
+   "ts": "2026-12-13T16:19:30+00:00",
+   "ingested": "2026-12-13T16:27:49.565166+00:00",
+   "headline": "Fed's Kashkari: No current signs that AI industry is a 'complete bubble' - CBS interview",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9892147,
+   "ts": "2026-12-13T16:02:32+00:00",
+   "ingested": "2026-12-13T16:27:49.565187+00:00",
+   "headline": "Saudi defense minister to meet Trump: urge reduction of tensions in Iran - Axios",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9892117,
+   "ts": "2026-12-13T14:46:02+00:00",
+   "ingested": "2026-12-13T16:27:49.565210+00:00",
+   "headline": "Redlands Amazon employees launch Teamsters union drive",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9892111,
+   "ts": "2026-12-13T14:27:58+00:00",
+   "ingested": "2026-12-13T16:27:49.565230+00:00",
+   "headline": "EU's von der Leyen: spoke with Gadi Eisenkot, Israel's new PM, by phone to congratulate him on election",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9892110,
+   "ts": "2026-12-13T14:21:12+00:00",
+   "ingested": "2026-12-13T16:27:49.565246+00:00",
+   "headline": "U.S.-China AI dialogue stalled ahead of Xi-Trump meeting in Miami: FT",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9891821,
    "ts": "2026-12-12T22:10:33+00:00",
@@ -3951,54 +3999,6 @@
    "ts": "2026-12-09T22:00:16+00:00",
    "ingested": "2026-12-09T22:08:27.152599+00:00",
    "headline": "Poll: 55% say BoJ's rate increase hindered if one or both new board members are dovish",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887529,
-   "ts": "2026-12-09T22:00:16+00:00",
-   "ingested": "2026-12-09T22:08:27.152610+00:00",
-   "headline": "Poll: Successors of BoJ hawkish board members Takata, Tamura likely to be dovish, say 58% of economists",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887528,
-   "ts": "2026-12-09T22:00:15+00:00",
-   "ingested": "2026-12-09T22:08:27.152621+00:00",
-   "headline": "Poll: Bank of Japan rates to hit 2% by end-2027, median projection shows (vs 1.75% in November poll)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887527,
-   "ts": "2026-12-09T22:00:11+00:00",
-   "ingested": "2026-12-09T22:08:27.152634+00:00",
-   "headline": "Nvidia: Receiving broad information requests from regulators, including China, on GPU sales, supply allocation, foundation models and partnerships $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887526,
-   "ts": "2026-12-09T21:59:35+00:00",
-   "ingested": "2026-12-09T22:08:27.152643+00:00",
-   "headline": "NVIDIA made $2.4 billion in sales from Hopper exports to China $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887525,
-   "ts": "2026-12-09T21:57:41+00:00",
-   "ingested": "2026-12-09T22:08:27.152658+00:00",
-   "headline": "Nvidia: Annual report for FY25 shouldn't be relied upon. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887524,
-   "ts": "2026-12-09T21:54:55+00:00",
-   "ingested": "2026-12-09T22:08:27.152679+00:00",
-   "headline": "Nvidia reviewing workers' US security clearance requirements $NVDA",
    "channel": "rss",
    "source": "financialjuice"
   }
