@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-13T17:36:09.537494+00:00",
+ "updated": "2026-12-13T17:37:49.554024+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9892168,
+   "ts": "2026-12-13T17:36:52+00:00",
+   "ingested": "2026-12-13T17:37:49.553483+00:00",
+   "headline": "Israeli PM Eisenkot likely to meet Trump in Florida next week: senior Israeli official",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9892167,
    "ts": "2026-12-13T17:34:32+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-09T22:00:52+00:00",
    "ingested": "2026-12-09T22:08:27.152553+00:00",
    "headline": "Brazil cenbank sees CPI at 3.6% in key period through 2Q 2028",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887539,
-   "ts": "2026-12-09T22:00:29+00:00",
-   "ingested": "2026-12-09T22:08:27.152566+00:00",
-   "headline": "Poll: 55% Say BoJ Rate Hikes Impeded if Successors to Hawkish Board Members Takata, Tamura Are Dovish; 58% See Dovish Picks Most Likely",
    "channel": "rss",
    "source": "financialjuice"
   }
