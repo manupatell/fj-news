@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-13T21:19:29.643042+00:00",
+ "updated": "2026-12-13T21:21:09.595507+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9892232,
+   "ts": "2026-12-13T21:20:21+00:00",
+   "ingested": "2026-12-13T21:21:09.594916+00:00",
+   "headline": "Earthquake of magnitude 5.82 hits Gansu, China: GFZ",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9892217,
    "ts": "2026-12-13T20:58:44+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-09T22:05:37+00:00",
    "ingested": "2026-12-09T22:08:27.152504+00:00",
    "headline": "Nvidia: after end of Q3 2027 through Dec. 7, $11 billion of new marketable and non-marketable investments acquired or pledged",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887548,
-   "ts": "2026-12-09T22:03:08+00:00",
-   "ingested": "2026-12-09T22:08:27.152517+00:00",
-   "headline": "Nvidia: Neocloud partners experienced, may still encounter delays in fundraising and data center build-out",
    "channel": "rss",
    "source": "financialjuice"
   }
