@@ -1,7 +1,135 @@
 {
- "updated": "2026-12-12T16:11:43.453707+00:00",
+ "updated": "2026-12-13T02:21:32.754492+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9891821,
+   "ts": "2026-12-12T22:10:33+00:00",
+   "ingested": "2026-12-13T02:21:32.753838+00:00",
+   "headline": "India govt: Canada-India trade pact covers goods, services, digital commerce, FDI; signing planned for 2027",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9891820,
+   "ts": "2026-12-12T22:09:41+00:00",
+   "ingested": "2026-12-13T02:21:32.753859+00:00",
+   "headline": "India govt: Canada-India trade pact targets bilateral commerce of CAD 70 billion by 2030",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9891819,
+   "ts": "2026-12-12T22:09:26+00:00",
+   "ingested": "2026-12-13T02:21:32.753873+00:00",
+   "headline": "India govt: Canada and India finalize talks on comprehensive economic partnership agreement",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9891818,
+   "ts": "2026-12-12T22:06:56+00:00",
+   "ingested": "2026-12-13T02:21:32.753887+00:00",
+   "headline": "Israel's PM Eisenkot has appointed Ron Prosor as Israel's next ambassador to US - Israel's Channel 14 News",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9891813,
+   "ts": "2026-12-12T21:45:38+00:00",
+   "ingested": "2026-12-13T02:21:32.753898+00:00",
+   "headline": "Tariffs on over 95% of Canada-India trade to be cut or removed: Carney",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9891812,
+   "ts": "2026-12-12T21:45:38+00:00",
+   "ingested": "2026-12-13T02:21:32.753909+00:00",
+   "headline": "Canada's PM Carney: Canada and India conclude talks on broad free trade deal",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9891789,
+   "ts": "2026-12-12T20:39:42+00:00",
+   "ingested": "2026-12-13T02:21:32.753918+00:00",
+   "headline": "no immediate Saudi confirmation of Houthi claim",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9891788,
+   "ts": "2026-12-12T20:39:22+00:00",
+   "ingested": "2026-12-13T02:21:32.753927+00:00",
+   "headline": "Yemen's Houthis: attack on Gasco gas plant supplying Riyadh",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9891787,
+   "ts": "2026-12-12T20:35:20+00:00",
+   "ingested": "2026-12-13T02:21:32.753936+00:00",
+   "headline": "Yemen's Houthis: Attack on financial hub in Saudi capital Riyadh",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9891786,
+   "ts": "2026-12-12T20:33:47+00:00",
+   "ingested": "2026-12-13T02:21:32.753945+00:00",
+   "headline": "Yemen's Houthis: attack on Saudi Arabia's Jeddah port",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9891785,
+   "ts": "2026-12-12T20:33:25+00:00",
+   "ingested": "2026-12-13T02:21:32.753955+00:00",
+   "headline": "Yemen's Houthis: pumping station targeted on Saudi Arabia's east-west pipeline",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9891745,
+   "ts": "2026-12-12T18:18:38+00:00",
+   "ingested": "2026-12-13T02:21:32.753966+00:00",
+   "headline": "Microsoft: sign-in problem with Microsoft 365 desktop clients resolved after user confirmation",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9891730,
+   "ts": "2026-12-12T17:29:33+00:00",
+   "ingested": "2026-12-13T02:21:32.753977+00:00",
+   "headline": "Microsoft: remediation steps implemented for users with sign-in errors on 365 desktop clients; telemetry shows recovery",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9891724,
+   "ts": "2026-12-12T17:15:03+00:00",
+   "ingested": "2026-12-13T02:21:32.753989+00:00",
+   "headline": "US president urges Ukrainian counterpart to visit Moscow for direct talks with Vladimir Putin in 50-minute call between leaders - FT",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9891723,
+   "ts": "2026-12-12T17:14:50+00:00",
+   "ingested": "2026-12-13T02:21:32.753998+00:00",
+   "headline": "Trump accuses Zelenskyy of blocking peace talks in tense call - FT",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9891715,
+   "ts": "2026-12-12T16:38:06+00:00",
+   "ingested": "2026-12-13T02:21:32.754012+00:00",
+   "headline": "Houthi-run Saba news agency: 55 killed, 27 injured in Saudi air strikes on security facility in Saada on Friday; no immediate Saudi confirmation",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9891700,
    "ts": "2026-12-12T16:00:16+00:00",
@@ -3871,134 +3999,6 @@
    "ts": "2026-12-09T21:54:55+00:00",
    "ingested": "2026-12-09T22:08:27.152679+00:00",
    "headline": "Nvidia reviewing workers' US security clearance requirements $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887523,
-   "ts": "2026-12-09T21:52:39+00:00",
-   "ingested": "2026-12-09T22:08:27.152689+00:00",
-   "headline": "US citing Trump: Innovation must enhance cybersecurity",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887522,
-   "ts": "2026-12-09T21:51:29+00:00",
-   "ingested": "2026-12-09T22:08:27.152700+00:00",
-   "headline": "US On AI Task Force: Vance urged industry leaders to better coordinate efforts",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887521,
-   "ts": "2026-12-09T21:50:42+00:00",
-   "ingested": "2026-12-09T22:08:27.152711+00:00",
-   "headline": "Nvidia Board: The White House said that there is no evidence that Huang broke laws. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887520,
-   "ts": "2026-12-09T21:50:19+00:00",
-   "ingested": "2026-12-09T22:08:27.152720+00:00",
-   "headline": "Nvidia warns AI computing neoclouds are seeing financing delays $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887519,
-   "ts": "2026-12-09T21:49:27+00:00",
-   "ingested": "2026-12-09T22:08:27.152732+00:00",
-   "headline": "Nvidia: Our compliance measures and those of our customers and partners may not prevent or detect all instances of diversion or other noncompliance $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887501,
-   "ts": "2026-12-09T21:46:43+00:00",
-   "ingested": "2026-12-09T22:08:27.152742+00:00",
-   "headline": "Nvidia will self-report if it violated export rules - SEC Filing $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887500,
-   "ts": "2026-12-09T21:46:35+00:00",
-   "ingested": "2026-12-09T22:08:27.152753+00:00",
-   "headline": "Nvidia: SEC, DOJ, Commerce probing matters tied to Megaspeed; received grand jury subpoena on Megaspeed in Dec. 2025 $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887499,
-   "ts": "2026-12-09T21:46:10+00:00",
-   "ingested": "2026-12-09T22:08:27.152762+00:00",
-   "headline": "Nvidia: Disclosure controls were not effective $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887494,
-   "ts": "2026-12-09T21:45:48+00:00",
-   "ingested": "2026-12-09T22:08:27.152772+00:00",
-   "headline": "New Zealand Visitor Arrivals Actual 2,810 (Forecast -, Previous 2,290 ,Revision 2,700)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887493,
-   "ts": "2026-12-09T21:45:47+00:00",
-   "ingested": "2026-12-09T22:08:27.152783+00:00",
-   "headline": "New Zealand External Migration & Visitors Actual 9.7% (Forecast -, Previous 9.8%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887492,
-   "ts": "2026-12-09T21:43:19+00:00",
-   "ingested": "2026-12-09T22:08:27.152793+00:00",
-   "headline": "Trump reiterates Iran pickaxe mountain threat.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887491,
-   "ts": "2026-12-09T21:43:15+00:00",
-   "ingested": "2026-12-09T22:08:27.152803+00:00",
-   "headline": "Trump on Iran strikes: Perhaps have another one to do",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887490,
-   "ts": "2026-12-09T21:42:29+00:00",
-   "ingested": "2026-12-09T22:08:27.152815+00:00",
-   "headline": "Nvidia: Colette M. Kress to receive $250,000 cash stipend and $20 mln RSU grant for interim CEO role - SEC filing $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887489,
-   "ts": "2026-12-09T21:41:48+00:00",
-   "ingested": "2026-12-09T22:08:27.152826+00:00",
-   "headline": "Nvidia: Jensen Huang to receive no cash incentives or new equity awards through FY2028 - SEC filing $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887488,
-   "ts": "2026-12-09T21:41:22+00:00",
-   "ingested": "2026-12-09T22:08:27.152838+00:00",
-   "headline": "Nvidia: Jensen Huang reinstated as president and CEO; annual base salary reduced to $1 through FY2028 - SEC filing $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887487,
-   "ts": "2026-12-09T21:41:00+00:00",
-   "ingested": "2026-12-09T22:08:27.152850+00:00",
-   "headline": "Nvidia - Jensen Huang resigned as president and CEO on November 11, 2026, annual base salary reduced to $1 through FY2028 - SEC Filing.",
    "channel": "rss",
    "source": "financialjuice"
   }
