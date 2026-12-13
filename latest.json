@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-13T21:41:09.606256+00:00",
+ "updated": "2026-12-13T21:46:09.674124+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9892235,
+   "ts": "2026-12-13T21:45:04+00:00",
+   "ingested": "2026-12-13T21:46:09.673509+00:00",
+   "headline": "NZ actual electronic card retail sales decline 3.3% in November from year earlier",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9892234,
+   "ts": "2026-12-13T21:45:03+00:00",
+   "ingested": "2026-12-13T21:46:09.673533+00:00",
+   "headline": "NZ s/adj electronic card retail sales decline 0.5% in Nov vs previous month",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9892232,
    "ts": "2026-12-13T21:20:21+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-09T22:08:31+00:00",
    "ingested": "2026-12-09T22:10:07.113106+00:00",
    "headline": "Nvidia: results of previous reports about Ajay Puri were not escalated to proper personnel and policy lacked clarity on escalation timing",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887550,
-   "ts": "2026-12-09T22:07:08+00:00",
-   "ingested": "2026-12-09T22:08:27.152483+00:00",
-   "headline": "Nvidia: failed to uphold effective controls over assessment and escalation of reports through speak up hotline",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9887549,
-   "ts": "2026-12-09T22:05:37+00:00",
-   "ingested": "2026-12-09T22:08:27.152504+00:00",
-   "headline": "Nvidia: after end of Q3 2027 through Dec. 7, $11 billion of new marketable and non-marketable investments acquired or pledged",
    "channel": "rss",
    "source": "financialjuice"
   }
