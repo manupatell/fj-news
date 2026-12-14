@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-14T09:26:24.150147+00:00",
+ "updated": "2026-12-14T09:34:44.149416+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9892825,
+   "ts": "2026-12-14T09:34:18+00:00",
+   "ingested": "2026-12-14T09:34:44.148878+00:00",
+   "headline": "Europe Sentiment: A Week of Central Bank Decisions - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9892814,
    "ts": "2026-12-14T09:25:28+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-10T08:31:14+00:00",
    "ingested": "2026-12-10T10:24:58.156590+00:00",
    "headline": "SNB sees 2027 Swiss GDP growth at 1.5% (previously 1.5%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9888241,
-   "ts": "2026-12-10T08:31:08+00:00",
-   "ingested": "2026-12-10T10:24:58.156599+00:00",
-   "headline": "SNB sees 2026 Swiss GDP growth at 1.7% (previously 1.5-2.0%)",
    "channel": "rss",
    "source": "financialjuice"
   }
