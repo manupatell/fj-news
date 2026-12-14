@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-14T09:51:24.165804+00:00",
+ "updated": "2026-12-14T09:53:04.170789+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9892846,
+   "ts": "2026-12-14T09:51:18+00:00",
+   "ingested": "2026-12-14T09:53:04.170172+00:00",
+   "headline": "ING: The JPY - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9892844,
    "ts": "2026-12-14T09:49:46+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-10T08:31:32+00:00",
    "ingested": "2026-12-10T10:24:58.156571+00:00",
    "headline": "SNB: Swiss economy is likely to move largely in step with the global economy over the coming quarters.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9888243,
-   "ts": "2026-12-10T08:31:16+00:00",
-   "ingested": "2026-12-10T10:24:58.156580+00:00",
-   "headline": "SNB: Seeing initial signs of broader inflation dynamics",
    "channel": "rss",
    "source": "financialjuice"
   }
