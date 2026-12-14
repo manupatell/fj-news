@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-14T09:23:04.164960+00:00",
+ "updated": "2026-12-14T09:26:24.150147+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9892814,
+   "ts": "2026-12-14T09:25:28+00:00",
+   "ingested": "2026-12-14T09:26:24.149620+00:00",
+   "headline": "German Economy Ministry: No signs of broader economic recovery at turn of year.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9892813,
+   "ts": "2026-12-14T09:25:15+00:00",
+   "ingested": "2026-12-14T09:26:24.149633+00:00",
+   "headline": "German Economy Ministry: only modest economic recovery expected at year-end.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9892728,
    "ts": "2026-12-14T08:02:52+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-10T08:31:08+00:00",
    "ingested": "2026-12-10T10:24:58.156599+00:00",
    "headline": "SNB sees 2026 Swiss GDP growth at 1.7% (previously 1.5-2.0%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9888240,
-   "ts": "2026-12-10T08:31:00+00:00",
-   "ingested": "2026-12-10T10:24:58.156609+00:00",
-   "headline": "SNB sees 2026 inflation at 0.7%; 2027 at 0.9%; 2028 at 0.9%.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9888239,
-   "ts": "2026-12-10T08:31:00+00:00",
-   "ingested": "2026-12-10T10:24:58.156618+00:00",
-   "headline": "SNB sees Q3 2029 inflation at +1.1%",
    "channel": "rss",
    "source": "financialjuice"
   }
