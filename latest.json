@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-14T07:51:24.117655+00:00",
+ "updated": "2026-12-14T07:54:44.134931+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9892699,
+   "ts": "2026-12-14T07:53:53+00:00",
+   "ingested": "2026-12-14T07:54:44.134233+00:00",
+   "headline": "Japan's Fin. Min. Katayama: Additional deficit bonds unnecessary to fund tax cut",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9892698,
+   "ts": "2026-12-14T07:53:30+00:00",
+   "ingested": "2026-12-14T07:54:44.134247+00:00",
+   "headline": "Japan's Fin. Min. Katayama: I see substantial savings from the effort to cut redundancy",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9892617,
    "ts": "2026-12-14T06:32:08+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-10T08:30:35+00:00",
    "ingested": "2026-12-10T10:24:58.156647+00:00",
    "headline": "SNB sees 2026 inflation at 0.7% (previous forecast was for 0.7%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9888229,
-   "ts": "2026-12-10T08:30:25+00:00",
-   "ingested": "2026-12-10T10:24:58.156658+00:00",
-   "headline": "SNB: Sight deposits will be remunerated at the policy rate up to a certain threshold",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9888228,
-   "ts": "2026-12-10T08:30:01+00:00",
-   "ingested": "2026-12-10T10:24:58.156668+00:00",
-   "headline": "Swiss Interest Rate Actual 0% (Forecast 0%, Previous 0.00%)",
    "channel": "rss",
    "source": "financialjuice"
   }
