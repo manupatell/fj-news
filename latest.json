@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-15T23:31:29.506605+00:00",
+ "updated": "2026-12-15T23:33:09.499694+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9895824,
+   "ts": "2026-12-15T23:32:44+00:00",
+   "ingested": "2026-12-15T23:33:09.498944+00:00",
+   "headline": "IMF on Argentina: also approved waiver for missing end-June 2026 performance target",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895823,
+   "ts": "2026-12-15T23:32:36+00:00",
+   "ingested": "2026-12-15T23:33:09.498964+00:00",
+   "headline": "IMF: structural and institutional reform agenda in Argentina has intensified with approval of enhanced central bank charter",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895812,
+   "ts": "2026-12-15T23:32:10+00:00",
+   "ingested": "2026-12-15T23:33:09.498974+00:00",
+   "headline": "IMF on Argentina: board decision allows immediate payout of about $900 million",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895811,
+   "ts": "2026-12-15T23:31:43+00:00",
+   "ingested": "2026-12-15T23:33:09.498984+00:00",
+   "headline": "IMF: board finishes third evaluation of extended arrangement under extended fund facility with Argentina",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9895807,
    "ts": "2026-12-15T23:30:27+00:00",
@@ -3967,38 +3999,6 @@
    "ts": "2026-12-11T18:15:51+00:00",
    "ingested": "2026-12-11T20:11:27.004764+00:00",
    "headline": "US Energy Secretary Wright sees permitting law speeding mines, pipes and transmission.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890821,
-   "ts": "2026-12-11T18:12:33+00:00",
-   "ingested": "2026-12-11T20:11:27.004772+00:00",
-   "headline": "TikTok no longer banned on Senate devices or network - Punchbowl",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890820,
-   "ts": "2026-12-11T18:11:57+00:00",
-   "ingested": "2026-12-11T20:11:27.004780+00:00",
-   "headline": "US backs LATAM tech fund with up to $400 mln to counter China.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890819,
-   "ts": "2026-12-11T18:10:46+00:00",
-   "ingested": "2026-12-11T20:11:27.004789+00:00",
-   "headline": "France's Lescure: French government faces six no-confidence votes, two on Monday.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890818,
-   "ts": "2026-12-11T18:09:53+00:00",
-   "ingested": "2026-12-11T20:11:27.004797+00:00",
-   "headline": "WATCH LIVE: US Energy Secretary Wright Speaks",
    "channel": "rss",
    "source": "financialjuice"
   }
