@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-15T05:57:08.248151+00:00",
+ "updated": "2026-12-15T06:02:08.234579+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9894398,
+   "ts": "2026-12-15T06:01:02+00:00",
+   "ingested": "2026-12-15T06:02:08.234094+00:00",
+   "headline": "Russia enforces export ban on liquefied hydrocarbon gases by non-producers until April 30: IFX",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9894395,
    "ts": "2026-12-15T05:55:29+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-10T18:00:33+00:00",
    "ingested": "2026-12-11T03:43:56.679071+00:00",
    "headline": "Fitch Ratings: World growth revised up on AI boom but monetary tightening gathers pace",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889061,
-   "ts": "2026-12-10T18:00:19+00:00",
-   "ingested": "2026-12-11T03:43:56.679081+00:00",
-   "headline": "Treasury WI 30 Yr yield 5.289% before $22 billion auction",
    "channel": "rss",
    "source": "financialjuice"
   }
