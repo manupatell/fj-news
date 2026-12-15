@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-15T05:43:48.232635+00:00",
+ "updated": "2026-12-15T05:45:28.224588+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9894377,
+   "ts": "2026-12-15T05:44:03+00:00",
+   "ingested": "2026-12-15T05:45:28.224022+00:00",
+   "headline": "Saudi Arabia nov CPI rises 0.1% m/m: govt data",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9894376,
+   "ts": "2026-12-15T05:43:55+00:00",
+   "ingested": "2026-12-15T05:45:28.224035+00:00",
+   "headline": "Saudi November CPI rises 1.7% year on year: government data",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9894372,
    "ts": "2026-12-15T05:32:26+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-10T17:12:00+00:00",
    "ingested": "2026-12-11T03:43:56.679113+00:00",
    "headline": "JPMorgan's Dimon: Speaking with lawmakers on cybersecurity risks.  speaks to reporters at the Capitol. $JPM",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889016,
-   "ts": "2026-12-10T17:08:26+00:00",
-   "ingested": "2026-12-11T03:43:56.679126+00:00",
-   "headline": "Google launches Gemini Transcribe Live 1, Transcribe 1; Transcribe Live 1 built for real-time streaming voice agents and live phone calls. $GOOGL",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889015,
-   "ts": "2026-12-10T17:05:02+00:00",
-   "ingested": "2026-12-11T03:43:56.679135+00:00",
-   "headline": "US 3Q household net worth falls $1.329 trln",
    "channel": "rss",
    "source": "financialjuice"
   }
