@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-15T05:25:28.241928+00:00",
+ "updated": "2026-12-15T05:33:48.235780+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9894372,
+   "ts": "2026-12-15T05:32:26+00:00",
+   "ingested": "2026-12-15T05:33:48.235225+00:00",
+   "headline": "India foreign secy: trade pact with US will have extremely positive impact on India-US ties",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9894371,
+   "ts": "2026-12-15T05:32:24+00:00",
+   "ingested": "2026-12-15T05:33:48.235238+00:00",
+   "headline": "Bank of Korea chief: fiscal spending next year to back demand side of inflation",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9894366,
    "ts": "2026-12-15T05:24:04+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-10T17:05:02+00:00",
    "ingested": "2026-12-11T03:43:56.679135+00:00",
    "headline": "US 3Q household net worth falls $1.329 trln",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889013,
-   "ts": "2026-12-10T17:02:52+00:00",
-   "ingested": "2026-12-11T03:43:56.679144+00:00",
-   "headline": "Google: Gemini adds over 70 connected apps to its platform. $GOOGL",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889003,
-   "ts": "2026-12-10T17:02:08+00:00",
-   "ingested": "2026-12-11T03:43:56.679155+00:00",
-   "headline": "Freddie Mac: US 30-year fixed-rate mortgage averages 7.23% in Dec 10 week vs 7.21% prior week",
    "channel": "rss",
    "source": "financialjuice"
   }
