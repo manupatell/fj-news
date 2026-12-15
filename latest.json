@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-15T03:00:28.198541+00:00",
+ "updated": "2026-12-15T03:02:08.190161+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9894195,
+   "ts": "2026-12-15T03:01:46+00:00",
+   "ingested": "2026-12-15T03:02:08.189437+00:00",
+   "headline": "India trade minister: safeguards included in deal to keep India's tariff below peer economies",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9894193,
    "ts": "2026-12-15T03:00:04+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-10T15:36:05+00:00",
    "ingested": "2026-12-10T15:36:28.761864+00:00",
    "headline": "WH Sr. Adviser Hassett: If there are more CPI reports like this, I don't see 2 Fed hikes",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9888884,
-   "ts": "2026-12-10T15:35:26+00:00",
-   "ingested": "2026-12-10T15:36:28.761879+00:00",
-   "headline": "Hassett: We're looking at 4% US growth thanks to supply gains",
    "channel": "rss",
    "source": "financialjuice"
   }
