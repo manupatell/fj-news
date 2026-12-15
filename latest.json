@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-15T08:00:28.280666+00:00",
+ "updated": "2026-12-15T08:02:08.287292+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9894549,
+   "ts": "2026-12-15T08:00:19+00:00",
+   "ingested": "2026-12-15T08:02:08.286729+00:00",
+   "headline": "Libya Hamada field output loss: 634k barrels as of December 14th - NOC",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9894548,
    "ts": "2026-12-15T08:00:04+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-10T19:30:00+00:00",
    "ingested": "2026-12-11T03:43:56.678851+00:00",
    "headline": "French PM Lecornu: Spending cuts in planned 2027 budget raised to \u20ac58 billion to bring deficit to 5%",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889181,
-   "ts": "2026-12-10T19:27:09+00:00",
-   "ingested": "2026-12-11T03:43:56.678864+00:00",
-   "headline": "South Korea, US agree to resume talks on nuclear-powered submarines and nuclear fuel enrichment - Yonhap, citing National Security Adviser Wi Sung-lac.",
    "channel": "rss",
    "source": "financialjuice"
   }
