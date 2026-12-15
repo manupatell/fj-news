@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-15T07:30:28.261537+00:00",
+ "updated": "2026-12-15T07:40:28.278909+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9894529,
+   "ts": "2026-12-15T07:38:50+00:00",
+   "ingested": "2026-12-15T07:40:28.278450+00:00",
+   "headline": "Qatar appears to restart nearly all undamaged LNG trains",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9894513,
    "ts": "2026-12-15T07:30:00+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-10T19:00:48+00:00",
    "ingested": "2026-12-11T03:43:56.678916+00:00",
    "headline": "US Federal Budget Balance Actual -183.00B (Forecast -241.5B, Previous -404.00B)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889137,
-   "ts": "2026-12-10T18:52:40+00:00",
-   "ingested": "2026-12-11T03:43:56.678930+00:00",
-   "headline": "Claude: Claude Duet is out of research preview, available on iOS, Android, Mac and web to all Pro, Max, Ultra, Team subscribers, except in EEA, UK, Switzerland.",
    "channel": "rss",
    "source": "financialjuice"
   }
