@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-15T04:47:08.213952+00:00",
+ "updated": "2026-12-15T04:53:48.234635+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9894308,
+   "ts": "2026-12-15T04:52:55+00:00",
+   "ingested": "2026-12-15T04:53:48.233905+00:00",
+   "headline": "offered no compromises to US on cereals, rice, maize, millets, soya, meat, poultry, dairy, oilseeds",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9894307,
+   "ts": "2026-12-15T04:52:55+00:00",
+   "ingested": "2026-12-15T04:53:48.233918+00:00",
+   "headline": "also offered no concessions to US for certain animal feed, groundnut, honey, tobacco",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9894306,
+   "ts": "2026-12-15T04:52:53+00:00",
+   "ingested": "2026-12-15T04:53:48.233930+00:00",
+   "headline": "Russia hits cargo ship in Black Sea used for Ukraine military, Russian newswires quote defense ministry",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9894305,
+   "ts": "2026-12-15T04:52:53+00:00",
+   "ingested": "2026-12-15T04:53:48.233939+00:00",
+   "headline": "No opening up of ethanol imports from US under deal",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9894243,
    "ts": "2026-12-15T03:45:19+00:00",
@@ -3967,38 +3999,6 @@
    "ts": "2026-12-10T16:49:11+00:00",
    "ingested": "2026-12-11T03:43:56.679214+00:00",
    "headline": "UK's Healey: UK government hasn't given up on cutting benefits bill.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9888975,
-   "ts": "2026-12-10T16:43:01+00:00",
-   "ingested": "2026-12-11T03:43:56.679226+00:00",
-   "headline": "Hackers recently accessed two US Cyber Command networks and have attempted to target software platforms used by the Pentagon - NBC, citing two sources familiar.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9888974,
-   "ts": "2026-12-10T16:39:16+00:00",
-   "ingested": "2026-12-11T03:43:56.679237+00:00",
-   "headline": "IBM CEO Arvind Krishna: It is time to be worried about cybersecurity - CNBC Interview. $IBM",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9888972,
-   "ts": "2026-12-10T16:36:48+00:00",
-   "ingested": "2026-12-11T03:43:56.679246+00:00",
-   "headline": "Hack involved 2 internal cyber command networks - NBC.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9888971,
-   "ts": "2026-12-10T16:36:20+00:00",
-   "ingested": "2026-12-11T03:43:56.679256+00:00",
-   "headline": "US Cyber Command was hacked by foreign adversary - NBC.",
    "channel": "rss",
    "source": "financialjuice"
   }
