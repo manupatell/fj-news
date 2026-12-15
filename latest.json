@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-15T23:39:49.505861+00:00",
+ "updated": "2026-12-15T23:43:09.504632+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9895832,
+   "ts": "2026-12-15T23:42:52+00:00",
+   "ingested": "2026-12-15T23:43:09.503989+00:00",
+   "headline": "IMF staff report: projects Argentina's end-2027 inflation at 20% versus previous 12.5% estimate",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895831,
+   "ts": "2026-12-15T23:41:54+00:00",
+   "ingested": "2026-12-15T23:43:09.504004+00:00",
+   "headline": "IMF staff report: Argentina missed end-June primary surplus goal by 574 billion pesos",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9895830,
    "ts": "2026-12-15T23:39:08+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-11T19:00:21+00:00",
    "ingested": "2026-12-11T20:11:27.004693+00:00",
    "headline": "OpenAI debuts new Astra AI model after backlash to prior update",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890866,
-   "ts": "2026-12-11T18:51:46+00:00",
-   "ingested": "2026-12-11T20:11:27.004701+00:00",
-   "headline": "WATCH LIVE: Fed's Waller Speaks 2 PM ET",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890852,
-   "ts": "2026-12-11T18:42:47+00:00",
-   "ingested": "2026-12-11T20:11:27.004709+00:00",
-   "headline": "Senator seeks Nvidia answer on preservation hold by Dec. 18. $NVDA",
    "channel": "rss",
    "source": "financialjuice"
   }
