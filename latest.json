@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-15T23:38:09.499759+00:00",
+ "updated": "2026-12-15T23:39:49.505861+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9895830,
+   "ts": "2026-12-15T23:39:08+00:00",
+   "ingested": "2026-12-15T23:39:49.505211+00:00",
+   "headline": "IMF staff report: Argentina's 2027 financing baseline includes $5 billion in local-law foreign currency bonds, $1.2 billion in loans supported by official creditors",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895829,
+   "ts": "2026-12-15T23:38:18+00:00",
+   "ingested": "2026-12-15T23:39:49.505226+00:00",
+   "headline": "IMF staff report: argentina financing baseline excludes foreign-law bond sales in 2027, $10 billion in 2028",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9895828,
    "ts": "2026-12-15T23:36:33+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-11T18:42:47+00:00",
    "ingested": "2026-12-11T20:11:27.004709+00:00",
    "headline": "Senator seeks Nvidia answer on preservation hold by Dec. 18. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890851,
-   "ts": "2026-12-11T18:37:29+00:00",
-   "ingested": "2026-12-11T20:11:27.004718+00:00",
-   "headline": "Fitch Ratings: Global oil & gas prices will ease but support solid credit profiles",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890845,
-   "ts": "2026-12-11T18:27:24+00:00",
-   "ingested": "2026-12-11T20:11:27.004727+00:00",
-   "headline": "US Energy Secretary Wright: The US asked for more ships in meeting with oil traders.",
    "channel": "rss",
    "source": "financialjuice"
   }
