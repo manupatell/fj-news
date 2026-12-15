@@ -1,7 +1,79 @@
 {
- "updated": "2026-12-15T06:58:48.259578+00:00",
+ "updated": "2026-12-15T07:00:28.258395+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9894471,
+   "ts": "2026-12-15T07:00:09+00:00",
+   "ingested": "2026-12-15T07:00:28.257669+00:00",
+   "headline": "German Wholesale Price Index MoM Actual -0.4% (Forecast -, Previous 0.4%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9894470,
+   "ts": "2026-12-15T07:00:06+00:00",
+   "ingested": "2026-12-15T07:00:28.257683+00:00",
+   "headline": "German Wholesale Price Index YoY Actual 8% (Forecast -, Previous 8.8%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9894469,
+   "ts": "2026-12-15T07:00:05+00:00",
+   "ingested": "2026-12-15T07:00:28.257692+00:00",
+   "headline": "Norwegian Trade Balance Actual 120.591B (Forecast -, Previous 121.40B)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9894464,
+   "ts": "2026-12-15T07:00:03+00:00",
+   "ingested": "2026-12-15T07:00:28.257702+00:00",
+   "headline": "UK Unemployment Rate Actual 4.7% (Forecast 4.6%, Previous 4.6%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9894467,
+   "ts": "2026-12-15T07:00:02+00:00",
+   "ingested": "2026-12-15T07:00:28.257712+00:00",
+   "headline": "UK Average Weekly Earnings YoY Actual 3.3% (Forecast 3.4%, Previous 3.6%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9894465,
+   "ts": "2026-12-15T07:00:02+00:00",
+   "ingested": "2026-12-15T07:00:28.257720+00:00",
+   "headline": "UK Average Earnings (Ex-Bonus) Actual 3.4% (Forecast 3.4%, Previous 3.5%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9894463,
+   "ts": "2026-12-15T07:00:02+00:00",
+   "ingested": "2026-12-15T07:00:28.257729+00:00",
+   "headline": "UK Employment Change 3M/3M Actual 114k (Forecast 160k, Previous 156k)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9894462,
+   "ts": "2026-12-15T07:00:01+00:00",
+   "ingested": "2026-12-15T07:00:28.257741+00:00",
+   "headline": "UK Employment Change SA Actual 1k (Forecast -10k, Previous -34k)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9894461,
+   "ts": "2026-12-15T07:00:00+00:00",
+   "ingested": "2026-12-15T07:00:28.257752+00:00",
+   "headline": "UK Unemployment Change Actual 16.5k (Forecast -, Previous 33.2k)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9894460,
    "ts": "2026-12-15T06:47:48+00:00",
@@ -3927,78 +3999,6 @@
    "ts": "2026-12-10T18:41:47+00:00",
    "ingested": "2026-12-11T03:43:56.678972+00:00",
    "headline": "Nvidia set to erase gain since Huang returned as CEO. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889116,
-   "ts": "2026-12-10T18:34:21+00:00",
-   "ingested": "2026-12-11T03:43:56.678982+00:00",
-   "headline": "Huang doesn't talk to reporters on his way to hearing. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889092,
-   "ts": "2026-12-10T18:29:58+00:00",
-   "ingested": "2026-12-11T03:43:56.678991+00:00",
-   "headline": "EU's Pierrakakis: War in middle east has damaged growth.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889091,
-   "ts": "2026-12-10T18:29:02+00:00",
-   "ingested": "2026-12-11T03:43:56.679001+00:00",
-   "headline": "EU's Pierrakakis: Inflation has risen, driven by geopolitics.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889090,
-   "ts": "2026-12-10T18:28:31+00:00",
-   "ingested": "2026-12-11T03:43:56.679011+00:00",
-   "headline": "Nvidia CEO Jensen Huang arrives at US House for closed-door testimony. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889085,
-   "ts": "2026-12-10T18:16:43+00:00",
-   "ingested": "2026-12-11T03:43:56.679022+00:00",
-   "headline": "Republican Senator Moreno: Expects Senate to take up Chinese connected vehicle bill as soon as Friday",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889084,
-   "ts": "2026-12-10T18:04:29+00:00",
-   "ingested": "2026-12-11T03:43:56.679032+00:00",
-   "headline": "Fitch Ratings revises near-term oil and gas price assumptions",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889082,
-   "ts": "2026-12-10T18:03:42+00:00",
-   "ingested": "2026-12-11T03:43:56.679042+00:00",
-   "headline": "US 30-Year Bond Bid-to-Cover Actual 2.570 (Forecast -, Previous 2.360)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889078,
-   "ts": "2026-12-10T18:02:54+00:00",
-   "ingested": "2026-12-11T03:43:56.679051+00:00",
-   "headline": "US 30 Yr Bond Auction",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889068,
-   "ts": "2026-12-10T18:01:42+00:00",
-   "ingested": "2026-12-11T03:43:56.679061+00:00",
-   "headline": "US 30-Year Bond High Yield Actual 5.3% (Forecast -, Previous 5.441%)",
    "channel": "rss",
    "source": "financialjuice"
   }
