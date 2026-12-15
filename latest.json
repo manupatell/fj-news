@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-15T02:58:48.180998+00:00",
+ "updated": "2026-12-15T03:00:28.198541+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9894193,
+   "ts": "2026-12-15T03:00:04+00:00",
+   "ingested": "2026-12-15T03:00:28.197759+00:00",
+   "headline": "India trade minister: unconcerned about reduced US tariff rates on developed regions like Europe and Japan",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9894192,
+   "ts": "2026-12-15T03:00:03+00:00",
+   "ingested": "2026-12-15T03:00:28.197774+00:00",
+   "headline": "Korea oct l-money supply climbs 7.4% y/y vs 7.0% in sept: c.bank",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9894191,
+   "ts": "2026-12-15T03:00:03+00:00",
+   "ingested": "2026-12-15T03:00:28.197785+00:00",
+   "headline": "India trade minister: legal review of the deal to take two to two and a half months",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9894190,
+   "ts": "2026-12-15T03:00:03+00:00",
+   "ingested": "2026-12-15T03:00:28.197795+00:00",
+   "headline": "S. Korea Oct M2 money supply rises 5.7% y/y vs 5.5% in Sept: central bank",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9894189,
+   "ts": "2026-12-15T02:59:55+00:00",
+   "ingested": "2026-12-15T03:00:28.197806+00:00",
+   "headline": "Minister: legal review of deal would take two to two and a half months to complete",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9894188,
    "ts": "2026-12-15T02:57:29+00:00",
@@ -3959,46 +3999,6 @@
    "ts": "2026-12-10T15:35:26+00:00",
    "ingested": "2026-12-10T15:36:28.761879+00:00",
    "headline": "Hassett: We're looking at 4% US growth thanks to supply gains",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9888883,
-   "ts": "2026-12-10T15:33:51+00:00",
-   "ingested": "2026-12-10T15:34:48.727446+00:00",
-   "headline": "Trump on Iran: I'd like to be nice, sometimes nice doesn't work",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9888882,
-   "ts": "2026-12-10T15:33:20+00:00",
-   "ingested": "2026-12-10T15:34:48.727462+00:00",
-   "headline": "Trump at FBI Academy: Doing really well in Iran",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9888881,
-   "ts": "2026-12-10T15:32:42+00:00",
-   "ingested": "2026-12-10T15:33:08.738535+00:00",
-   "headline": "Hassett on energy costs: We're on the other side, now falling",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9888876,
-   "ts": "2026-12-10T15:31:22+00:00",
-   "ingested": "2026-12-10T15:33:08.738552+00:00",
-   "headline": "IBM plans to invest over $10 bln in quantum computing over next five years. $IBM",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9888875,
-   "ts": "2026-12-10T15:31:02+00:00",
-   "ingested": "2026-12-10T15:31:28.736940+00:00",
-   "headline": "IBM projects delivering ~$5 bln annual book of business by 2030. $IBM",
    "channel": "rss",
    "source": "financialjuice"
   }
