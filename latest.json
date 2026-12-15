@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-15T03:10:28.189127+00:00",
+ "updated": "2026-12-15T03:12:08.201671+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9894208,
+   "ts": "2026-12-15T03:10:32+00:00",
+   "ingested": "2026-12-15T03:12:08.200946+00:00",
+   "headline": "India trade minister: offered no concessions to US on some animal feed, groundnut, honey, tobacco",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9894207,
    "ts": "2026-12-15T03:09:53+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-10T15:58:20+00:00",
    "ingested": "2026-12-10T15:59:08.729686+00:00",
    "headline": "Meta adds 7 connectors for Muse for small business. $META",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9888912,
-   "ts": "2026-12-10T15:50:41+00:00",
-   "ingested": "2026-12-10T15:51:28.933808+00:00",
-   "headline": "Israel's Prime Minister Eisenkot: Overarching goal of the next government is to change the direction in which the country is heading and to calm things down.",
    "channel": "rss",
    "source": "financialjuice"
   }
