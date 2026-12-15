@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-15T05:45:28.224588+00:00",
+ "updated": "2026-12-15T05:52:08.231193+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9894393,
+   "ts": "2026-12-15T05:50:33+00:00",
+   "ingested": "2026-12-15T05:52:08.230642+00:00",
+   "headline": "Saudi civil defense: danger has passed in Jazan province",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9894377,
    "ts": "2026-12-15T05:44:03+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-10T17:14:58+00:00",
    "ingested": "2026-12-11T03:43:56.679102+00:00",
    "headline": "US Military: Aware of North Korea missile launches Dec. 10th.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889017,
-   "ts": "2026-12-10T17:12:00+00:00",
-   "ingested": "2026-12-11T03:43:56.679113+00:00",
-   "headline": "JPMorgan's Dimon: Speaking with lawmakers on cybersecurity risks.  speaks to reporters at the Capitol. $JPM",
    "channel": "rss",
    "source": "financialjuice"
   }
