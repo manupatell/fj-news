@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-15T02:51:58.182928+00:00",
+ "updated": "2026-12-15T02:58:48.180998+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9894188,
+   "ts": "2026-12-15T02:57:29+00:00",
+   "ingested": "2026-12-15T02:58:48.180259+00:00",
+   "headline": "Minister: India can purchase almost $50 billion in coking coal from US over next 5 years",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9894187,
+   "ts": "2026-12-15T02:57:28+00:00",
+   "ingested": "2026-12-15T02:58:48.180273+00:00",
+   "headline": "Minister: unconcerned about reduced US tariff rates on developed countries like Europe and Japan",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9894186,
+   "ts": "2026-12-15T02:57:28+00:00",
+   "ingested": "2026-12-15T02:58:48.180284+00:00",
+   "headline": "Minister: India may purchase aircraft, data center gear from US, total could exceed $500 billion over time",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9894185,
    "ts": "2026-12-15T02:50:38+00:00",
@@ -3975,30 +3999,6 @@
    "ts": "2026-12-10T15:31:02+00:00",
    "ingested": "2026-12-10T15:31:28.736940+00:00",
    "headline": "IBM projects delivering ~$5 bln annual book of business by 2030. $IBM",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9888874,
-   "ts": "2026-12-10T15:30:37+00:00",
-   "ingested": "2026-12-10T15:31:28.736957+00:00",
-   "headline": "IBM showcases scale of its quantum business, projects annual revenue potential of $30 billion within a decade. $IBM",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9888871,
-   "ts": "2026-12-10T15:30:01+00:00",
-   "ingested": "2026-12-10T15:31:28.736969+00:00",
-   "headline": "EIA Natural Gas Change BCF Actual -23B (Forecast -28B, Previous -24B)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9888869,
-   "ts": "2026-12-10T15:28:10+00:00",
-   "ingested": "2026-12-10T15:29:48.749325+00:00",
-   "headline": "Senator Murray: Iran war funding talks have stalled.",
    "channel": "rss",
    "source": "financialjuice"
   }
