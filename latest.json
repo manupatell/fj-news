@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-15T23:14:49.495358+00:00",
+ "updated": "2026-12-15T23:23:09.503704+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9895801,
+   "ts": "2026-12-15T23:21:53+00:00",
+   "ingested": "2026-12-15T23:23:09.502981+00:00",
+   "headline": "Japan PM Takaichi flagged concerns over arbitrary export limits on critical minerals, urged coordinated action at G20 meeting",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9895781,
    "ts": "2026-12-15T23:04:21+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-11T17:31:11+00:00",
    "ingested": "2026-12-11T20:11:27.004841+00:00",
    "headline": "US Senate advances funding bill to avert shutdown, passage expected later on Friday.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890731,
-   "ts": "2026-12-11T17:30:56+00:00",
-   "ingested": "2026-12-11T20:11:27.004853+00:00",
-   "headline": "France\u2019s President Macron: Confirms March EU summit cannot be used for budget.",
    "channel": "rss",
    "source": "financialjuice"
   }
