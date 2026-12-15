@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-15T23:51:29.501023+00:00",
+ "updated": "2026-12-15T23:56:29.504301+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9895857,
+   "ts": "2026-12-15T23:54:40+00:00",
+   "ingested": "2026-12-15T23:56:29.503649+00:00",
+   "headline": "OpenAI privately urged Congress to scrutinize US data sales to Chinese AI firms: Business Insider",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9895856,
    "ts": "2026-12-15T23:50:12+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-11T19:25:56+00:00",
    "ingested": "2026-12-11T20:11:27.004490+00:00",
    "headline": "Fed's Waller: If there is a correction in AI through equities or corporate bonds that is fine, and involves losses that are part of capitalism",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890906,
-   "ts": "2026-12-11T19:23:06+00:00",
-   "ingested": "2026-12-11T20:11:27.004500+00:00",
-   "headline": "Fed's Waller: Interest in CBDCs has waned; many countries are no longer seriously exploring the idea",
    "channel": "rss",
    "source": "financialjuice"
   }
