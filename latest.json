@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-15T23:44:49.535140+00:00",
+ "updated": "2026-12-15T23:49:49.514597+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9895839,
+   "ts": "2026-12-15T23:48:21+00:00",
+   "ingested": "2026-12-15T23:49:49.513931+00:00",
+   "headline": "IMF staff report: cuts Argentina 2026 GDP forecast to 1.0% from 2.1% in October WEO",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9895833,
    "ts": "2026-12-15T23:44:24+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-11T19:03:20+00:00",
    "ingested": "2026-12-11T20:11:27.004673+00:00",
    "headline": "US: Implementing licensing requirement on certain critical quantum and semiconductor commodities, software and technologies essential to US national security - Federal Register.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890870,
-   "ts": "2026-12-11T19:01:09+00:00",
-   "ingested": "2026-12-11T20:11:27.004685+00:00",
-   "headline": "OpenAI debuts new Astra AI model after backlash to prior update; GPT-6.3 Astra rolling out in API starting today, prices per mln tokens unchanged from GPT-6.2 Astra",
    "channel": "rss",
    "source": "financialjuice"
   }
