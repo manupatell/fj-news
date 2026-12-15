@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-15T23:36:29.503858+00:00",
+ "updated": "2026-12-15T23:38:09.499759+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9895828,
+   "ts": "2026-12-15T23:36:33+00:00",
+   "ingested": "2026-12-15T23:38:09.499081+00:00",
+   "headline": "Japan PM Takaichi: told China's Xi Japan ready to assist in earthquake relief efforts",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9895827,
    "ts": "2026-12-15T23:34:53+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-11T18:27:24+00:00",
    "ingested": "2026-12-11T20:11:27.004727+00:00",
    "headline": "US Energy Secretary Wright: The US asked for more ships in meeting with oil traders.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890844,
-   "ts": "2026-12-11T18:25:47+00:00",
-   "ingested": "2026-12-11T20:11:27.004737+00:00",
-   "headline": "US Energy Secretary Wright: US wants more oil tankers in the Strait of Hormuz.",
    "channel": "rss",
    "source": "financialjuice"
   }
