@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-15T03:13:48.180717+00:00",
+ "updated": "2026-12-15T03:15:28.191593+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9894215,
+   "ts": "2026-12-15T03:14:21+00:00",
+   "ingested": "2026-12-15T03:15:28.190805+00:00",
+   "headline": "India foreign secy: anticipate much quicker progress on key aspects of India-US relations after this deal",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9894214,
+   "ts": "2026-12-15T03:14:11+00:00",
+   "ingested": "2026-12-15T03:15:28.190824+00:00",
+   "headline": "China\u2019s statistics bureau: AI emerges as new driver for high-quality growth of China\u2019s economy",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9894213,
+   "ts": "2026-12-15T03:14:10+00:00",
+   "ingested": "2026-12-15T03:15:28.190836+00:00",
+   "headline": "India foreign secy: trade pact with US to have a highly beneficial effect on India-US ties",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9894212,
+   "ts": "2026-12-15T03:14:09+00:00",
+   "ingested": "2026-12-15T03:15:28.190847+00:00",
+   "headline": "India trade minister: believes deal won\u2019t require US Congress ratification",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9894211,
    "ts": "2026-12-15T03:12:24+00:00",
@@ -3967,38 +3999,6 @@
    "ts": "2026-12-10T16:33:49+00:00",
    "ingested": "2026-12-11T03:43:56.679265+00:00",
    "headline": "US 4-Week Bill Auction",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9888969,
-   "ts": "2026-12-10T16:32:41+00:00",
-   "ingested": "2026-12-11T03:43:56.679274+00:00",
-   "headline": "US 4-Week Bill High Yield Actual 4.105% (Forecast -, Previous 4.100%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9888968,
-   "ts": "2026-12-10T16:32:41+00:00",
-   "ingested": "2026-12-11T03:43:56.679284+00:00",
-   "headline": "US 4-Week Bill Bid-to-Cover Actual 2.92 (Forecast -, Previous 2.960)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9888944,
-   "ts": "2026-12-10T16:15:27+00:00",
-   "ingested": "2026-12-11T03:43:56.679294+00:00",
-   "headline": "Fed bids for 4-Week bills total $9.9 bln.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9888936,
-   "ts": "2026-12-10T16:11:32+00:00",
-   "ingested": "2026-12-11T03:43:56.679302+00:00",
-   "headline": "Trump ends remarks at the FBI Academy",
    "channel": "rss",
    "source": "financialjuice"
   }
