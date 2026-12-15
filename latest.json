@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-15T23:34:49.498356+00:00",
+ "updated": "2026-12-15T23:36:29.503858+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9895827,
+   "ts": "2026-12-15T23:34:53+00:00",
+   "ingested": "2026-12-15T23:36:29.503183+00:00",
+   "headline": "IMF: Argentina implements further changes to draw new investment flows",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9895826,
    "ts": "2026-12-15T23:34:06+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-11T18:25:47+00:00",
    "ingested": "2026-12-11T20:11:27.004737+00:00",
    "headline": "US Energy Secretary Wright: US wants more oil tankers in the Strait of Hormuz.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890843,
-   "ts": "2026-12-11T18:25:01+00:00",
-   "ingested": "2026-12-11T20:11:27.004746+00:00",
-   "headline": "US Energy Secretary Wright: There is 'room' for US fuel prices to decrease further",
    "channel": "rss",
    "source": "financialjuice"
   }
