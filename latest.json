@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-15T23:23:09.503704+00:00",
+ "updated": "2026-12-15T23:26:29.508866+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9895802,
+   "ts": "2026-12-15T23:25:24+00:00",
+   "ingested": "2026-12-15T23:26:29.508144+00:00",
+   "headline": "Japan PM Takaichi: called on G20 for unified response to critical mineral supply limits",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9895801,
    "ts": "2026-12-15T23:21:53+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-11T17:53:28+00:00",
    "ingested": "2026-12-11T20:11:27.004832+00:00",
    "headline": "Cloudflare CEO Matthew Prince: Added a Cloudflare WAF rule to protect customers against Microsoft's IIS flaw. $MSFT $NET",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890732,
-   "ts": "2026-12-11T17:31:11+00:00",
-   "ingested": "2026-12-11T20:11:27.004841+00:00",
-   "headline": "US Senate advances funding bill to avert shutdown, passage expected later on Friday.",
    "channel": "rss",
    "source": "financialjuice"
   }
