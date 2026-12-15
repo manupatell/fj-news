@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-15T05:55:28.246599+00:00",
+ "updated": "2026-12-15T05:57:08.248151+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9894395,
+   "ts": "2026-12-15T05:55:29+00:00",
+   "ingested": "2026-12-15T05:57:08.247747+00:00",
+   "headline": "India to issue 140 billion rupees of 7.71% GS 2066 bonds: DEA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9894394,
    "ts": "2026-12-15T05:54:51+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-10T18:00:19+00:00",
    "ingested": "2026-12-11T03:43:56.679081+00:00",
    "headline": "Treasury WI 30 Yr yield 5.289% before $22 billion auction",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889049,
-   "ts": "2026-12-10T17:47:03+00:00",
-   "ingested": "2026-12-11T03:43:56.679092+00:00",
-   "headline": "US Air Force locks down software delivery system 'Platform One' after AI firm finds Chinese code inside - Sources",
    "channel": "rss",
    "source": "financialjuice"
   }
