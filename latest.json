@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-15T08:02:08.287292+00:00",
+ "updated": "2026-12-15T08:05:28.278133+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9894568,
+   "ts": "2026-12-15T08:03:58+00:00",
+   "ingested": "2026-12-15T08:05:28.277545+00:00",
+   "headline": "Currency Strength Chart: Strongest: AUD, NZD, CAD, USD, GBP, CHF, EUR, GBP - Weakest",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9894549,
    "ts": "2026-12-15T08:00:19+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-10T19:30:53+00:00",
    "ingested": "2026-12-11T03:43:56.678838+00:00",
    "headline": "NYMEX WTI crude futures settle at $81.91 a barrel, down 10 cents, 0.12%",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889182,
-   "ts": "2026-12-10T19:30:00+00:00",
-   "ingested": "2026-12-11T03:43:56.678851+00:00",
-   "headline": "French PM Lecornu: Spending cuts in planned 2027 budget raised to \u20ac58 billion to bring deficit to 5%",
    "channel": "rss",
    "source": "financialjuice"
   }
