@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-15T07:27:08.260890+00:00",
+ "updated": "2026-12-15T07:30:28.261537+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9894513,
+   "ts": "2026-12-15T07:30:00+00:00",
+   "ingested": "2026-12-15T07:30:28.260952+00:00",
+   "headline": "Swiss PPI YoY Actual 1.8% (Forecast -, Previous 0.9%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9894512,
+   "ts": "2026-12-15T07:30:00+00:00",
+   "ingested": "2026-12-15T07:30:28.260966+00:00",
+   "headline": "Swiss PPI MoM Actual 0.4% (Forecast -, Previous 0.9%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9894497,
    "ts": "2026-12-15T07:06:13+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-10T18:52:40+00:00",
    "ingested": "2026-12-11T03:43:56.678930+00:00",
    "headline": "Claude: Claude Duet is out of research preview, available on iOS, Android, Mac and web to all Pro, Max, Ultra, Team subscribers, except in EEA, UK, Switzerland.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889136,
-   "ts": "2026-12-10T18:51:59+00:00",
-   "ingested": "2026-12-11T03:43:56.678939+00:00",
-   "headline": "Claude: Claude Duet is out of research preview.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889121,
-   "ts": "2026-12-10T18:46:58+00:00",
-   "ingested": "2026-12-11T03:43:56.678951+00:00",
-   "headline": "Nvidia's Jensen Huang releases opening remarks for Thursday's classified hearing with US House Intelligence Committee $NVDA",
    "channel": "rss",
    "source": "financialjuice"
   }
