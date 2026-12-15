@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-15T03:08:48.193884+00:00",
+ "updated": "2026-12-15T03:10:28.189127+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9894207,
+   "ts": "2026-12-15T03:09:53+00:00",
+   "ingested": "2026-12-15T03:10:28.188333+00:00",
+   "headline": "India trade minister: India\u2019s $500 billion purchase plan not legally binding, no clawback in deal",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9894206,
+   "ts": "2026-12-15T03:09:53+00:00",
+   "ingested": "2026-12-15T03:10:28.188354+00:00",
+   "headline": "India trade minister: india may purchase almost $50 billion in coking coal from US over next five years",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9894205,
+   "ts": "2026-12-15T03:09:51+00:00",
+   "ingested": "2026-12-15T03:10:28.188395+00:00",
+   "headline": "India trade minister: offered no compromises to US for cereals, rice, maize, millets, soya, meat, poultry, dairy, oilseeds",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9894204,
+   "ts": "2026-12-15T03:09:51+00:00",
+   "ingested": "2026-12-15T03:10:28.188410+00:00",
+   "headline": "Opening of ethanol imports from US under deal",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9894203,
+   "ts": "2026-12-15T03:08:42+00:00",
+   "ingested": "2026-12-15T03:10:28.188423+00:00",
+   "headline": "India trade minister: no easing of ethanol imports from US under deal",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9894202,
    "ts": "2026-12-15T03:08:16+00:00",
@@ -3959,46 +3999,6 @@
    "ts": "2026-12-10T15:50:41+00:00",
    "ingested": "2026-12-10T15:51:28.933808+00:00",
    "headline": "Israel's Prime Minister Eisenkot: Overarching goal of the next government is to change the direction in which the country is heading and to calm things down.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9888911,
-   "ts": "2026-12-10T15:48:35+00:00",
-   "ingested": "2026-12-10T15:49:48.741971+00:00",
-   "headline": "Israel's Prime Minister Eisenkot: Iran still poses a threat to the State of Israel.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9888894,
-   "ts": "2026-12-10T15:46:20+00:00",
-   "ingested": "2026-12-10T15:48:08.738507+00:00",
-   "headline": "Canada's PM Carney: US and Canada have made no progress in trade talks since last month, there has been no setback",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9888889,
-   "ts": "2026-12-10T15:40:17+00:00",
-   "ingested": "2026-12-10T15:41:28.724051+00:00",
-   "headline": "White House NEC Director Hassett TV interview ends",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9888888,
-   "ts": "2026-12-10T15:38:26+00:00",
-   "ingested": "2026-12-10T15:39:48.730594+00:00",
-   "headline": "SpaceXSI: Projected community investment is $164 bln. $SPCX",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9888887,
-   "ts": "2026-12-10T15:37:56+00:00",
-   "ingested": "2026-12-10T15:38:08.737336+00:00",
-   "headline": "Hassett: Will get briefing on US Labor Dept cyberattack reports. Need to move as fast as possible to post-quantum security.",
    "channel": "rss",
    "source": "financialjuice"
   }
