@@ -1,7 +1,791 @@
 {
- "updated": "2026-12-15T08:27:08.286781+00:00",
+ "updated": "2026-12-15T22:42:59.518350+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9895756,
+   "ts": "2026-12-15T22:41:46+00:00",
+   "ingested": "2026-12-15T22:42:59.516568+00:00",
+   "headline": "Trump on Zelenskiy: If he wants to resign, let him",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895755,
+   "ts": "2026-12-15T22:37:09+00:00",
+   "ingested": "2026-12-15T22:42:59.516586+00:00",
+   "headline": "Trump: Nvidia situation has definitely damaged the economy",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895754,
+   "ts": "2026-12-15T22:36:01+00:00",
+   "ingested": "2026-12-15T22:42:59.516599+00:00",
+   "headline": "Japan PM Takaichi talks with US President Trump for about 35 minutes on sidelines of G20, NHK reports citing Japan government",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895753,
+   "ts": "2026-12-15T22:35:26+00:00",
+   "ingested": "2026-12-15T22:42:59.516609+00:00",
+   "headline": "Trump: spoke with Xi about Nvidia's Huang",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895734,
+   "ts": "2026-12-15T22:31:42+00:00",
+   "ingested": "2026-12-15T22:42:59.516618+00:00",
+   "headline": "Trump: my ties with Putin are positive",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895722,
+   "ts": "2026-12-15T22:20:33+00:00",
+   "ingested": "2026-12-15T22:42:59.516628+00:00",
+   "headline": "Amazon to face labor grievance over Chicago-area delivery drivers, NLRB emails reveal",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895708,
+   "ts": "2026-12-15T22:17:16+00:00",
+   "ingested": "2026-12-15T22:42:59.516636+00:00",
+   "headline": "Trump: there is a chance we will do them jointly",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895707,
+   "ts": "2026-12-15T22:16:31+00:00",
+   "ingested": "2026-12-15T22:42:59.516648+00:00",
+   "headline": "Trump: AI guardrails may be key topic in discussions with China\u2019s Xi",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895705,
+   "ts": "2026-12-15T22:14:33+00:00",
+   "ingested": "2026-12-15T22:42:59.516657+00:00",
+   "headline": "Grand jury declines to indict former FBI director James Comey over classified leak last week: source",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895704,
+   "ts": "2026-12-15T22:10:41+00:00",
+   "ingested": "2026-12-15T22:42:59.516665+00:00",
+   "headline": "Trump: Venezuela to free all political detainees",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895685,
+   "ts": "2026-12-15T22:00:00+00:00",
+   "ingested": "2026-12-15T22:42:59.516674+00:00",
+   "headline": "Australian Services PMI Flash Actual 42.4 (Forecast -, Previous 46.3)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895684,
+   "ts": "2026-12-15T22:00:00+00:00",
+   "ingested": "2026-12-15T22:42:59.516683+00:00",
+   "headline": "Australian Composite PMI Flash Actual 42.4 (Forecast -, Previous 46.3)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895683,
+   "ts": "2026-12-15T22:00:00+00:00",
+   "ingested": "2026-12-15T22:42:59.516691+00:00",
+   "headline": "Australian Manufacturing PMI Flash Actual 45.7 (Forecast -, Previous 49.1)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895682,
+   "ts": "2026-12-15T21:59:07+00:00",
+   "ingested": "2026-12-15T22:42:59.516699+00:00",
+   "headline": "Trump: Will talk about AI with China\u2019s President Xi.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895681,
+   "ts": "2026-12-15T21:51:27+00:00",
+   "ingested": "2026-12-15T22:42:59.516707+00:00",
+   "headline": "President Trump Hosts a Press Conference",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895680,
+   "ts": "2026-12-15T21:50:18+00:00",
+   "ingested": "2026-12-15T22:42:59.516717+00:00",
+   "headline": "Google: Releasing Gemini Decision 2, our latest decision model - Blog; costs $0.10 per 1m input tokens",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895677,
+   "ts": "2026-12-15T21:46:39+00:00",
+   "ingested": "2026-12-15T22:42:59.516725+00:00",
+   "headline": "US API Distillate Stock Change Actual 0.255M (Forecast -, Previous 5.3M)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895676,
+   "ts": "2026-12-15T21:46:28+00:00",
+   "ingested": "2026-12-15T22:42:59.516734+00:00",
+   "headline": "US API Gasoline Stock Change Actual 0.495M (Forecast -, Previous 5.1M)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895675,
+   "ts": "2026-12-15T21:46:17+00:00",
+   "ingested": "2026-12-15T22:42:59.516742+00:00",
+   "headline": "US API Cushing Stock Change Actual -0.695M (Forecast -, Previous -0.4M)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895674,
+   "ts": "2026-12-15T21:45:54+00:00",
+   "ingested": "2026-12-15T22:42:59.516751+00:00",
+   "headline": "US API Crude Stock Change Actual -1.432M (Forecast 0.5M, Previous 2.2M)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895670,
+   "ts": "2026-12-15T21:37:51+00:00",
+   "ingested": "2026-12-15T22:42:59.516761+00:00",
+   "headline": "Anthropic: Believe embedded evaluation should be required across the industry, urge policymakers to pass such laws in 2027. $ANT",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895649,
+   "ts": "2026-12-15T21:29:24+00:00",
+   "ingested": "2026-12-15T22:42:59.516768+00:00",
+   "headline": "BoC's Macklem press conference ends",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895648,
+   "ts": "2026-12-15T21:29:17+00:00",
+   "ingested": "2026-12-15T22:42:59.516779+00:00",
+   "headline": "BoC Governor Macklem: If spending on AI safety puts a little pressure on financial markets, that makes it well worth the investment",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895647,
+   "ts": "2026-12-15T21:29:10+00:00",
+   "ingested": "2026-12-15T22:42:59.516787+00:00",
+   "headline": "BoC Governor Macklem: Focused on headline inflation 6-12 months ahead.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895631,
+   "ts": "2026-12-15T21:13:18+00:00",
+   "ingested": "2026-12-15T22:42:59.516795+00:00",
+   "headline": "BoC's Gov. Macklem: Private credit opacity can hide leverage levels",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895630,
+   "ts": "2026-12-15T21:13:00+00:00",
+   "ingested": "2026-12-15T22:42:59.516804+00:00",
+   "headline": "BoC Governor Macklem: Harder to see who ultimately holds AI financing risk.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895629,
+   "ts": "2026-12-15T21:11:16+00:00",
+   "ingested": "2026-12-15T22:42:59.516814+00:00",
+   "headline": "BoC's Governor Macklem: There is a build-up of price pressures, and they will keep some upward pressure on inflation.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895627,
+   "ts": "2026-12-15T21:08:11+00:00",
+   "ingested": "2026-12-15T22:42:59.516822+00:00",
+   "headline": "BoC Governor Macklem: Private credit worries are not big enough to be systemic.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895623,
+   "ts": "2026-12-15T21:03:07+00:00",
+   "ingested": "2026-12-15T22:42:59.516831+00:00",
+   "headline": "Nvidia drops 50% from record, erasing $2.9 trillion in value $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895619,
+   "ts": "2026-12-15T21:01:37+00:00",
+   "ingested": "2026-12-15T22:42:59.516840+00:00",
+   "headline": "China's US Treasury securities holdings $559 bln in Oct vs 564 bln in Sept.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895618,
+   "ts": "2026-12-15T21:01:15+00:00",
+   "ingested": "2026-12-15T22:42:59.516848+00:00",
+   "headline": "Japan's US Treasury holdings 1.094 trln dlrs in Oct vs 1.063 trln in Sept.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895617,
+   "ts": "2026-12-15T21:00:57+00:00",
+   "ingested": "2026-12-15T22:42:59.516857+00:00",
+   "headline": "United Kingdom's US Treasury holdings $945 bln in Oct vs 986 bln in Sept.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895615,
+   "ts": "2026-12-15T21:00:04+00:00",
+   "ingested": "2026-12-15T22:42:59.516866+00:00",
+   "headline": "US Overall Net Capital Flows Actual 19.1B (Forecast -, Previous 261.0B ,Revision 265.6B)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895614,
+   "ts": "2026-12-15T21:00:03+00:00",
+   "ingested": "2026-12-15T22:42:59.516875+00:00",
+   "headline": "US TIC Long-Term Transactions Actual -13.7B (Forecast -, Previous 155.3B ,Revision 160.1B)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895613,
+   "ts": "2026-12-15T20:53:56+00:00",
+   "ingested": "2026-12-15T22:42:59.516884+00:00",
+   "headline": "Nvidia gives Amazon a full year to pay for chips - Semafor. $NVDA $AMZN",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895612,
+   "ts": "2026-12-15T20:53:33+00:00",
+   "ingested": "2026-12-15T22:42:59.516892+00:00",
+   "headline": "Nvidia extends favorable payment terms to Amazon - Semafor $NVDA $AMZN",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895591,
+   "ts": "2026-12-15T20:38:01+00:00",
+   "ingested": "2026-12-15T22:42:59.516923+00:00",
+   "headline": "South Korea's President Lee: Discussed restoring bilateral ties with China's Xi.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895589,
+   "ts": "2026-12-15T20:36:35+00:00",
+   "ingested": "2026-12-15T22:42:59.516933+00:00",
+   "headline": "Ukraine's Zelenskiy: I would never go to Moscow, ready for talks in any neutral place.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895565,
+   "ts": "2026-12-15T20:29:03+00:00",
+   "ingested": "2026-12-15T22:42:59.516943+00:00",
+   "headline": "BoC's Macklem: Globally we do need to be worried about very high levels of issuance and large deficits in some large nations",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895564,
+   "ts": "2026-12-15T20:21:36+00:00",
+   "ingested": "2026-12-15T22:42:59.516950+00:00",
+   "headline": "Wednesday FX Option Expiries",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895563,
+   "ts": "2026-12-15T20:19:59+00:00",
+   "ingested": "2026-12-15T22:42:59.516959+00:00",
+   "headline": "BoC's Macklem, pressed about new PRIMA forecasting tool: Monetary policy is not run by a model",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895562,
+   "ts": "2026-12-15T20:19:06+00:00",
+   "ingested": "2026-12-15T22:42:59.516968+00:00",
+   "headline": "BoC's Macklem: We do take the value of CAD into account when setting monetary policy",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895561,
+   "ts": "2026-12-15T20:18:27+00:00",
+   "ingested": "2026-12-15T22:42:59.516977+00:00",
+   "headline": "BoC's Macklem: Weakness of CAD does not reflect a made-in-Canada problem.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895560,
+   "ts": "2026-12-15T20:17:59+00:00",
+   "ingested": "2026-12-15T22:42:59.516985+00:00",
+   "headline": "BoC's Macklem: CAD is weak against the USD, which is strong against everybody",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895552,
+   "ts": "2026-12-15T20:16:59+00:00",
+   "ingested": "2026-12-15T22:42:59.516993+00:00",
+   "headline": "BoC's Gov. Macklem: Falling oil prices take some risk out of inflation",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895551,
+   "ts": "2026-12-15T20:16:30+00:00",
+   "ingested": "2026-12-15T22:42:59.517002+00:00",
+   "headline": "BoC's Macklem: There is still a risk of broad pass-through from energy prices",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895550,
+   "ts": "2026-12-15T20:16:11+00:00",
+   "ingested": "2026-12-15T22:42:59.517012+00:00",
+   "headline": "BoC's Macklem: We do expect to see some slowing in Q4; number of reasons to believe growth will then start to pick up again",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895544,
+   "ts": "2026-12-15T20:14:57+00:00",
+   "ingested": "2026-12-15T22:42:59.517021+00:00",
+   "headline": "BoC's Macklem: Lower gas prices do take some of the inflation risk out",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895543,
+   "ts": "2026-12-15T20:14:49+00:00",
+   "ingested": "2026-12-15T22:42:59.517030+00:00",
+   "headline": "Lutnick urged by Republican to curb China's remote chip access.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895542,
+   "ts": "2026-12-15T20:13:37+00:00",
+   "ingested": "2026-12-15T22:42:59.517038+00:00",
+   "headline": "BoC's Macklem: Inflation has been too high",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895541,
+   "ts": "2026-12-15T20:13:05+00:00",
+   "ingested": "2026-12-15T22:42:59.517048+00:00",
+   "headline": "BoC's Macklem: Economy has been more resilient than expected; we did get some good inflation data on Monday.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895540,
+   "ts": "2026-12-15T20:12:43+00:00",
+   "ingested": "2026-12-15T22:42:59.517058+00:00",
+   "headline": "Microsoft's Copilot passes 80 million weekly active users; metric includes some free users $MSFT",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895539,
+   "ts": "2026-12-15T20:11:23+00:00",
+   "ingested": "2026-12-15T22:42:59.517068+00:00",
+   "headline": "USTR Greer: Trade agreements among other countries outside the US won't change Washington's 'Pro America' focus",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895538,
+   "ts": "2026-12-15T20:09:15+00:00",
+   "ingested": "2026-12-15T22:42:59.517077+00:00",
+   "headline": "Google, Zoom, and Intel take part in Melania Trump's G20 event",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895537,
+   "ts": "2026-12-15T20:03:31+00:00",
+   "ingested": "2026-12-15T22:42:59.517087+00:00",
+   "headline": "USTR Greer: US trade negotiators will keep working with Canada, Mexico; no trade deals expected during G20 summit",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895530,
+   "ts": "2026-12-15T20:00:46+00:00",
+   "ingested": "2026-12-15T22:42:59.517095+00:00",
+   "headline": "Fed's Williams: The job market is not tight today based on wage growth.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895529,
+   "ts": "2026-12-15T20:00:42+00:00",
+   "ingested": "2026-12-15T22:42:59.517105+00:00",
+   "headline": "Fed's Williams: Don't think Fed is behind the curve in cooling inflation to target",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895528,
+   "ts": "2026-12-15T20:00:29+00:00",
+   "ingested": "2026-12-15T22:42:59.517115+00:00",
+   "headline": "Fed's Williams: Fed bank oversight work is \u2018completely\u2019 separate from monetary policy work.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895524,
+   "ts": "2026-12-15T20:00:20+00:00",
+   "ingested": "2026-12-15T22:42:59.517124+00:00",
+   "headline": "Fed's Williams: Fed actions and expectations about them have clearly tightened financial conditions.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895523,
+   "ts": "2026-12-15T20:00:20+00:00",
+   "ingested": "2026-12-15T22:42:59.517135+00:00",
+   "headline": "Fed's Williams: Data that drove Fed to hike last week was \u2018crystal clear\u2019",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895522,
+   "ts": "2026-12-15T20:00:14+00:00",
+   "ingested": "2026-12-15T22:42:59.517143+00:00",
+   "headline": "Fed's Williams: Flow of data will drive cadence of future monetary policy actions.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895520,
+   "ts": "2026-12-15T19:48:01+00:00",
+   "ingested": "2026-12-15T22:42:59.517152+00:00",
+   "headline": "Jensen Huang set to appear at CES in January - The Information $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895509,
+   "ts": "2026-12-15T19:44:53+00:00",
+   "ingested": "2026-12-15T22:42:59.517159+00:00",
+   "headline": "Trump ends G20 in Doral",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895508,
+   "ts": "2026-12-15T19:42:47+00:00",
+   "ingested": "2026-12-15T22:42:59.517168+00:00",
+   "headline": "Brent crude futures settle at $83.17 a barrel, down $1.61, 1.9%",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895507,
+   "ts": "2026-12-15T19:42:29+00:00",
+   "ingested": "2026-12-15T22:42:59.517180+00:00",
+   "headline": "Iran's Rezaei: requisite orders have been issued to the armed forces, and the operation will begin as scheduled, with each step following in due course",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895506,
+   "ts": "2026-12-15T19:41:37+00:00",
+   "ingested": "2026-12-15T22:42:59.517190+00:00",
+   "headline": "Iran's Top Security Official Rezaei: Concrete steps are now being taken to break the US blockade - X",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895505,
+   "ts": "2026-12-15T19:35:16+00:00",
+   "ingested": "2026-12-15T22:42:59.517198+00:00",
+   "headline": "Nvidia provided Oracle's $15.7b vendor financing - Semafor $NVDA $ORCL",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895504,
+   "ts": "2026-12-15T19:34:18+00:00",
+   "ingested": "2026-12-15T22:42:59.517207+00:00",
+   "headline": "UK's PM Burnham: 10-year plan for Britain to be published Thursday",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895503,
+   "ts": "2026-12-15T19:32:47+00:00",
+   "ingested": "2026-12-15T22:42:59.517215+00:00",
+   "headline": "Israel's Eisenkot holds first security cabinet meeting",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895493,
+   "ts": "2026-12-15T19:32:04+00:00",
+   "ingested": "2026-12-15T22:42:59.517223+00:00",
+   "headline": "Trump: G20 developed a statement, the \"Dora Declaration\"",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895492,
+   "ts": "2026-12-15T19:31:45+00:00",
+   "ingested": "2026-12-15T22:42:59.517235+00:00",
+   "headline": "NYMEX Nat Gas Jan. futures settle at $3.8520/MMBTU",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895491,
+   "ts": "2026-12-15T19:31:12+00:00",
+   "ingested": "2026-12-15T22:42:59.517243+00:00",
+   "headline": "NYMEX diesel January futures settle at $3.1343 a gallon",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895490,
+   "ts": "2026-12-15T19:31:04+00:00",
+   "ingested": "2026-12-15T22:42:59.517252+00:00",
+   "headline": "NYMEX gasoline January futures settle at $2.3107 a gallon",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895489,
+   "ts": "2026-12-15T19:30:55+00:00",
+   "ingested": "2026-12-15T22:42:59.517261+00:00",
+   "headline": "NYMEX WTI crude January futures settle at $76.08 a barrel, down $1.44, 1.86%",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895482,
+   "ts": "2026-12-15T19:27:35+00:00",
+   "ingested": "2026-12-15T22:42:59.517270+00:00",
+   "headline": "USTR Greer: Prefers shorter extensions of US-China trade truce to keep focus on implementation",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895481,
+   "ts": "2026-12-15T19:27:22+00:00",
+   "ingested": "2026-12-15T22:42:59.517279+00:00",
+   "headline": "USTR Greer: US and China trade ties on 'right trajectory; extension possible if that continues",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895480,
+   "ts": "2026-12-15T19:27:03+00:00",
+   "ingested": "2026-12-15T22:42:59.517288+00:00",
+   "headline": "USTR Greer: US and China have time to extend trade truce before January 10th expiration",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895479,
+   "ts": "2026-12-15T19:26:41+00:00",
+   "ingested": "2026-12-15T22:42:59.517298+00:00",
+   "headline": "USTR Greer: Chinese critical minerals flow has improved, but not at the value or pace that the US wants",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895478,
+   "ts": "2026-12-15T19:26:20+00:00",
+   "ingested": "2026-12-15T22:42:59.517308+00:00",
+   "headline": "USTR Greer: Trump to raise concerns to Xi Jinping about flow of rare earths, critical minerals - Inrerview",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895477,
+   "ts": "2026-12-15T19:24:56+00:00",
+   "ingested": "2026-12-15T22:42:59.517316+00:00",
+   "headline": "BoE Bank Rate Past Market Reactions, Sentiment & Deviations - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895476,
+   "ts": "2026-12-15T19:22:29+00:00",
+   "ingested": "2026-12-15T22:42:59.517325+00:00",
+   "headline": "BoC's Gov. Macklem: Sharper correction could travel beyond tech stocks",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895475,
+   "ts": "2026-12-15T19:22:02+00:00",
+   "ingested": "2026-12-15T22:42:59.517334+00:00",
+   "headline": "BoC's Gov. Macklem: Big tech taking on high debt, including Canada bonds; tech-driven selloff could have domino effect",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895474,
+   "ts": "2026-12-15T19:21:39+00:00",
+   "ingested": "2026-12-15T22:42:59.517343+00:00",
+   "headline": "BoC's Gov. Macklem speech has no new commentary on near-term rate path",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895473,
+   "ts": "2026-12-15T19:21:10+00:00",
+   "ingested": "2026-12-15T22:42:59.517353+00:00",
+   "headline": "BoC's Gov. Macklem: AI projects increasingly rely on debt and long-term commitments, raising prospect of leverage on leverage",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895472,
+   "ts": "2026-12-15T19:20:45+00:00",
+   "ingested": "2026-12-15T22:42:59.517361+00:00",
+   "headline": "BoC's Gov. Macklem: vulnerabilities in AI financing could amplify a market correction",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895452,
+   "ts": "2026-12-15T19:13:11+00:00",
+   "ingested": "2026-12-15T22:42:59.517371+00:00",
+   "headline": "USTR Greer: The UK does not have a major part to play in the AI safety debate - Politico",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895451,
+   "ts": "2026-12-15T19:07:03+00:00",
+   "ingested": "2026-12-15T22:42:59.517380+00:00",
+   "headline": "Fed's Williams: Inflation-targeting central banks have had better experiences with inflation expectations",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895450,
+   "ts": "2026-12-15T19:04:46+00:00",
+   "ingested": "2026-12-15T22:42:59.517388+00:00",
+   "headline": "Fed's Williams: Don't see financial stability risk from AI",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895449,
+   "ts": "2026-12-15T19:03:29+00:00",
+   "ingested": "2026-12-15T22:42:59.517397+00:00",
+   "headline": "Fed's Williams: Hard for financial conditions indexes to capture needed levels of nuance",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895436,
+   "ts": "2026-12-15T18:59:38+00:00",
+   "ingested": "2026-12-15T22:42:59.517408+00:00",
+   "headline": "China's President Xi: China and the US have established AI dialogue, China ready for dialogue and cooperation with other countries on AI",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895435,
+   "ts": "2026-12-15T18:59:18+00:00",
+   "ingested": "2026-12-15T22:42:59.517418+00:00",
+   "headline": "China\u2019s President Xi: China are to offer 100 tech research exchanges in 3 years.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895434,
+   "ts": "2026-12-15T18:59:16+00:00",
+   "ingested": "2026-12-15T22:42:59.517426+00:00",
+   "headline": "China's President Xi: China prepared to have AI dialogue with nations",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895433,
+   "ts": "2026-12-15T18:58:59+00:00",
+   "ingested": "2026-12-15T22:42:59.517436+00:00",
+   "headline": "Fed's Williams: Fed is providing a 'pretty clear view' on its thinking on the economy and policy",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895432,
+   "ts": "2026-12-15T18:57:48+00:00",
+   "ingested": "2026-12-15T22:42:59.517445+00:00",
+   "headline": "Fed's Williams: Fed has a suite of communications tools to share views on policy and outlook",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895431,
+   "ts": "2026-12-15T18:56:30+00:00",
+   "ingested": "2026-12-15T22:42:59.517455+00:00",
+   "headline": "Fed's Williams: This is not the time for forward guidance on rates, policy will need to respond to data",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895430,
+   "ts": "2026-12-15T18:55:37+00:00",
+   "ingested": "2026-12-15T22:42:59.517464+00:00",
+   "headline": "China's President Xi: It's important to actively engage in minerals cooperation",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895427,
+   "ts": "2026-12-15T18:53:43+00:00",
+   "ingested": "2026-12-15T22:42:59.517477+00:00",
+   "headline": "China's President Xi: Need to give top energy priority to developing nations",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9895426,
+   "ts": "2026-12-15T18:53:35+00:00",
+   "ingested": "2026-12-15T22:42:59.517485+00:00",
+   "headline": "Fed's Williams: Now facing a classic demand shock from AI",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9894568,
    "ts": "2026-12-15T08:03:58+00:00",
@@ -3215,790 +3999,6 @@
    "ts": "2026-12-11T16:14:15+00:00",
    "ingested": "2026-12-11T20:11:27.004918+00:00",
    "headline": "Traders mostly erase wagers on more than two Fed hikes in 2027.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890626,
-   "ts": "2026-12-11T16:02:00+00:00",
-   "ingested": "2026-12-11T20:11:27.004929+00:00",
-   "headline": "Fed's Barkin: Fed must take a big picture view of market conditions, not focus on day-to-day changes.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890625,
-   "ts": "2026-12-11T16:01:47+00:00",
-   "ingested": "2026-12-11T20:11:27.004939+00:00",
-   "headline": "Fed's Barkin: Key question about any equity decline is how it effects real variables like consumer spending and investment.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890624,
-   "ts": "2026-12-11T16:01:37+00:00",
-   "ingested": "2026-12-11T20:11:27.004948+00:00",
-   "headline": "Fed's Barkin: I did not get an email from Trump aide about monetary policy.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890623,
-   "ts": "2026-12-11T16:01:21+00:00",
-   "ingested": "2026-12-11T20:11:27.004960+00:00",
-   "headline": "Fed's Barkin: Fed has to be attentive to broad-based financial conditions, but nothing yet in stock or other market action to argue against Wednesday's rate hike.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890622,
-   "ts": "2026-12-11T16:01:08+00:00",
-   "ingested": "2026-12-11T20:11:27.004971+00:00",
-   "headline": "Fed's Barkin: I do not see broad overheating in the economy right now, but demand and consumption are strong on a broad basis.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890621,
-   "ts": "2026-12-11T16:00:55+00:00",
-   "ingested": "2026-12-11T20:11:27.004981+00:00",
-   "headline": "Fed's Barkin: The degree of further tightening remains a judgment call as officials assess sources of inflation, impact of demand.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890620,
-   "ts": "2026-12-11T16:00:46+00:00",
-   "ingested": "2026-12-11T20:11:27.004991+00:00",
-   "headline": "Fed's Barkin: I expect that trend to have a significant impact on prices in the first quarter of the year.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890619,
-   "ts": "2026-12-11T16:00:35+00:00",
-   "ingested": "2026-12-11T20:11:27.005002+00:00",
-   "headline": "Fed's Barkin: I do not feel inflation expectations have been moving higher, and hopefully Fed actions will prevent that from happening.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890617,
-   "ts": "2026-12-11T16:00:21+00:00",
-   "ingested": "2026-12-11T20:11:27.005012+00:00",
-   "headline": "Fed's Barkin: Businesses are experiencing broad-based price pressures and are determined to pass them along.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890616,
-   "ts": "2026-12-11T15:58:38+00:00",
-   "ingested": "2026-12-11T20:11:27.005022+00:00",
-   "headline": "French National Rally's (RN) Tanguy: No reason to back no-confidence motion against government",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890615,
-   "ts": "2026-12-11T15:54:40+00:00",
-   "ingested": "2026-12-11T20:11:27.005030+00:00",
-   "headline": "US House passes five-year farm bill, sends it to the Senate for a vote",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890598,
-   "ts": "2026-12-11T15:41:51+00:00",
-   "ingested": "2026-12-11T20:11:27.005039+00:00",
-   "headline": "France Unbowed to call new no-confidence motion in Govt.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890597,
-   "ts": "2026-12-11T15:40:43+00:00",
-   "ingested": "2026-12-11T20:11:27.005047+00:00",
-   "headline": "Israel's Ambassador to US to step down in coming weeks.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890596,
-   "ts": "2026-12-11T15:39:01+00:00",
-   "ingested": "2026-12-11T20:11:27.005056+00:00",
-   "headline": "US House has enough votes to pass five-year farm bill; voting continues",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890595,
-   "ts": "2026-12-11T15:34:19+00:00",
-   "ingested": "2026-12-11T20:11:27.005064+00:00",
-   "headline": "Russia's Novak: Russia to expand gas export capacity to Central Asia to 11 BCM.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890591,
-   "ts": "2026-12-11T15:32:30+00:00",
-   "ingested": "2026-12-11T20:11:27.005075+00:00",
-   "headline": "French PM forces part of state budget bill through parliament without a vote, invoking Article 49.3 of the Constitution",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890577,
-   "ts": "2026-12-11T15:31:23+00:00",
-   "ingested": "2026-12-11T20:11:27.005083+00:00",
-   "headline": "Russia's Novak: Russia to expand gas export capacity to Central Asia",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890575,
-   "ts": "2026-12-11T15:27:28+00:00",
-   "ingested": "2026-12-11T20:11:27.005093+00:00",
-   "headline": "Fed's Barkin: As long as the job market stays healthy, it is hard to see what would make people pull back",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890574,
-   "ts": "2026-12-11T15:24:54+00:00",
-   "ingested": "2026-12-11T20:11:27.005102+00:00",
-   "headline": "White House: Anthropic's Brown donating stock to Trump Accounts. $ANT",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890573,
-   "ts": "2026-12-11T15:22:03+00:00",
-   "ingested": "2026-12-11T20:11:27.005112+00:00",
-   "headline": "Fed's Barkin: The key issue for the AI workforce transition is how fast it happens and how much job-to-skills mismatch there is.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890572,
-   "ts": "2026-12-11T15:21:05+00:00",
-   "ingested": "2026-12-11T20:11:27.005122+00:00",
-   "headline": "Fed's Barkin: AI will be transformative to the labor market, but so far has had a narrow impact in particular occupations",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890571,
-   "ts": "2026-12-11T15:20:44+00:00",
-   "ingested": "2026-12-11T20:11:27.005131+00:00",
-   "headline": "Fed's Barkin: Employers today regard the labor market as balanced.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890570,
-   "ts": "2026-12-11T15:20:37+00:00",
-   "ingested": "2026-12-11T20:11:27.005139+00:00",
-   "headline": "Fed's Goolsbee: I still think the job market is pretty strong",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890569,
-   "ts": "2026-12-11T15:19:40+00:00",
-   "ingested": "2026-12-11T20:11:27.005148+00:00",
-   "headline": "Fear & Greed Index: 24/100 - Extreme Fear",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890568,
-   "ts": "2026-12-11T15:19:40+00:00",
-   "ingested": "2026-12-11T20:11:27.005156+00:00",
-   "headline": "Fed's Barkin: In an \"odd\" labor market with the workforce not growing",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890566,
-   "ts": "2026-12-11T15:18:46+00:00",
-   "ingested": "2026-12-11T20:11:27.005164+00:00",
-   "headline": "House Minority Leader Jeffries: New Congress will move to raise minimum wage.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890564,
-   "ts": "2026-12-11T15:17:59+00:00",
-   "ingested": "2026-12-11T20:11:27.005178+00:00",
-   "headline": "House Minority Leader Jeffries: Will move to end Iran war and also end tariffs in new Congress.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890544,
-   "ts": "2026-12-11T15:14:49+00:00",
-   "ingested": "2026-12-11T20:11:27.005186+00:00",
-   "headline": "Fed's Barkin: Consumption and AI investment boom has kept the economy growing",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890543,
-   "ts": "2026-12-11T15:14:39+00:00",
-   "ingested": "2026-12-11T20:11:27.005196+00:00",
-   "headline": "Fed's Barkin: Consumer spending has remained vibrant, people have jobs and wages are flat to up",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890086,
-   "ts": "2026-12-11T09:01:31+00:00",
-   "ingested": "2026-12-11T09:02:26.715369+00:00",
-   "headline": "IEA: Russian oil production fell by 760,000 bpd in November from October to 8.06 million bpd due to Ukrainian drone attacks",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890085,
-   "ts": "2026-12-11T09:01:23+00:00",
-   "ingested": "2026-12-11T09:02:26.715389+00:00",
-   "headline": "IEA: Russia's gasoil and diesel exports increased for the second month in a row in November from October, by 120,000 bpd to 390,000 bpd",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890084,
-   "ts": "2026-12-11T09:01:14+00:00",
-   "ingested": "2026-12-11T09:02:26.715404+00:00",
-   "headline": "IEA cuts global oil supply forecast in 2027 by 1.3 million bpd to 106.9 million bpd, citing rising pace of attacks on Middle East and Russian energy infrastructure",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890083,
-   "ts": "2026-12-11T09:01:08+00:00",
-   "ingested": "2026-12-11T09:02:26.715418+00:00",
-   "headline": "IEA lowers Russia's 2027 oil and gas condensate supply forecast by 300,000 bpd to 9.6 million bpd",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890082,
-   "ts": "2026-12-11T09:01:01+00:00",
-   "ingested": "2026-12-11T09:02:26.715432+00:00",
-   "headline": "IEA expects world oil supply to exceed demand by 2.5 million bpd in 2027 in its base case (vs. 3.8 million bpd prev. forecast)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890081,
-   "ts": "2026-12-11T09:00:54+00:00",
-   "ingested": "2026-12-11T09:02:26.715444+00:00",
-   "headline": "IEA sees world oil demand in 2027 rising by 2.18 million bpd, up 170,000 bpd from previous forecast",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890080,
-   "ts": "2026-12-11T09:00:45+00:00",
-   "ingested": "2026-12-11T09:02:26.715456+00:00",
-   "headline": "IEA: Fully restoring crude and condensate stocks drawn down in 2026 could take until 2028 in its base case",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890079,
-   "ts": "2026-12-11T09:00:40+00:00",
-   "ingested": "2026-12-11T09:02:26.715469+00:00",
-   "headline": "IEA: Member countries plan to release a further 50 million barrels of emergency oil stocks through end-February 2027, broadly split between US SPR crude and products in Europe",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890078,
-   "ts": "2026-12-11T09:00:34+00:00",
-   "ingested": "2026-12-11T09:00:46.712496+00:00",
-   "headline": "Italian Industrial Production MoM Actual 0.2% (Forecast -0.3%, Previous 1.2%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890043,
-   "ts": "2026-12-11T08:19:25+00:00",
-   "ingested": "2026-12-11T08:20:46.700988+00:00",
-   "headline": "UBS Global Wealth Management expects the US Fed to deliver two 25 bps rate hikes each in January and March 2027 vs. the prior forecast of a single rate hike in March",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890012,
-   "ts": "2026-12-11T08:01:15+00:00",
-   "ingested": "2026-12-11T08:02:26.683371+00:00",
-   "headline": "Currency Strength Chart: Strongest: CHF, NZD, EUR, JPY, GBP, CAD, AUD, USD - Weakest",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889993,
-   "ts": "2026-12-11T07:46:01+00:00",
-   "ingested": "2026-12-11T07:47:26.677241+00:00",
-   "headline": "French CPI YoY NSA Actual 2.8% (Forecast 2.9%, Previous 2.9%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889991,
-   "ts": "2026-12-11T07:45:51+00:00",
-   "ingested": "2026-12-11T07:47:26.677257+00:00",
-   "headline": "French HICP MoM Final Actual -0.8% (Forecast -0.7%, Previous -0.7%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889990,
-   "ts": "2026-12-11T07:45:51+00:00",
-   "ingested": "2026-12-11T07:47:26.677268+00:00",
-   "headline": "French HICP YoY Final Actual 3.1% (Forecast 3.2%, Previous 3.2%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889992,
-   "ts": "2026-12-11T07:45:43+00:00",
-   "ingested": "2026-12-11T07:47:26.677279+00:00",
-   "headline": "French CPI MoM NSA Actual -0.7% (Forecast -0.7%, Previous -0.7%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889989,
-   "ts": "2026-12-11T07:42:51+00:00",
-   "ingested": "2026-12-11T07:44:06.695388+00:00",
-   "headline": "China and the US held a defence work meeting - China's defence ministry",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889935,
-   "ts": "2026-12-11T07:00:54+00:00",
-   "ingested": "2026-12-11T07:02:26.684855+00:00",
-   "headline": "UK Goods Trade Balance Non-EU Actual -9.772B (Forecast -, Previous -8.985B)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889931,
-   "ts": "2026-12-11T07:00:52+00:00",
-   "ingested": "2026-12-11T07:02:26.684871+00:00",
-   "headline": "Swedish CPI MoM Actual 0.6% (Forecast 0.6%, Previous 0.6%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889929,
-   "ts": "2026-12-11T07:00:52+00:00",
-   "ingested": "2026-12-11T07:02:26.684882+00:00",
-   "headline": "Swedish CPI YoY Actual 1.9% (Forecast 1.9%, Previous 1.9%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889928,
-   "ts": "2026-12-11T07:00:52+00:00",
-   "ingested": "2026-12-11T07:02:26.684892+00:00",
-   "headline": "UK Manufacturing Production YoY Actual 3.6% (Forecast -, Previous 4.4%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889926,
-   "ts": "2026-12-11T07:00:51+00:00",
-   "ingested": "2026-12-11T07:02:26.684902+00:00",
-   "headline": "UK Industrial Production MoM Actual 0.3% (Forecast 0%, Previous 0.3%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889925,
-   "ts": "2026-12-11T07:00:51+00:00",
-   "ingested": "2026-12-11T07:02:26.684913+00:00",
-   "headline": "UK GDP Estimate YoY Actual 2.2% (Forecast -, Previous 2.1%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889934,
-   "ts": "2026-12-11T07:00:04+00:00",
-   "ingested": "2026-12-11T07:00:51.213017+00:00",
-   "headline": "UK Goods Trade Balance Actual -22.373B (Forecast -20.9B, Previous -22.29B)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889932,
-   "ts": "2026-12-11T07:00:04+00:00",
-   "ingested": "2026-12-11T07:00:51.213033+00:00",
-   "headline": "UK Industrial Production YoY Actual 1.8% (Forecast 1.4%, Previous 3.1%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889930,
-   "ts": "2026-12-11T07:00:04+00:00",
-   "ingested": "2026-12-11T07:00:51.213045+00:00",
-   "headline": "UK Manufacturing Production MoM Actual -0.4% (Forecast 0.1%, Previous 0.7%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889924,
-   "ts": "2026-12-11T07:00:02+00:00",
-   "ingested": "2026-12-11T07:00:51.213055+00:00",
-   "headline": "UK GDP Estimate MoM Actual 0% (Forecast 0.1%, Previous 0.2%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889923,
-   "ts": "2026-12-11T07:00:01+00:00",
-   "ingested": "2026-12-11T07:00:51.213065+00:00",
-   "headline": "UK GDP Estimate 3M/3M Actual 0.6% (Forecast 0.6%, Previous 0.7%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889922,
-   "ts": "2026-12-11T07:00:01+00:00",
-   "ingested": "2026-12-11T07:00:51.213075+00:00",
-   "headline": "UK Services MoM Actual -0.1% (Forecast 0.1%, Previous 0.2%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889921,
-   "ts": "2026-12-11T07:00:00+00:00",
-   "ingested": "2026-12-11T07:00:51.213086+00:00",
-   "headline": "UK Construction Output MoM Actual 0.7% (Forecast -0.2%, Previous 0.8%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889866,
-   "ts": "2026-12-11T06:11:28+00:00",
-   "ingested": "2026-12-11T06:17:26.660480+00:00",
-   "headline": "Dutch Trade Balance Actual 8.605B (Forecast -, Previous 12.262B)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889422,
-   "ts": "2026-12-10T22:43:18+00:00",
-   "ingested": "2026-12-11T03:43:56.678388+00:00",
-   "headline": "Microchip and PMC Solutions accelerate transition to post-quantum cryptography",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889421,
-   "ts": "2026-12-10T22:39:19+00:00",
-   "ingested": "2026-12-11T03:43:56.678410+00:00",
-   "headline": "U.S. House backs resolution limiting Trump\u2019s war powers on Iran",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889409,
-   "ts": "2026-12-10T22:23:28+00:00",
-   "ingested": "2026-12-11T03:43:56.678427+00:00",
-   "headline": "US House intelligence committee chairman Crawford: disappointed by Nvidia CEO Jensen Huang's failure to answer some questions",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889392,
-   "ts": "2026-12-10T22:03:16+00:00",
-   "ingested": "2026-12-11T03:43:56.678439+00:00",
-   "headline": "Earthquake magnitude 4.6 hits Caraballeda, Venezuela: USGS",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889378,
-   "ts": "2026-12-10T22:01:17+00:00",
-   "ingested": "2026-12-11T03:43:56.678450+00:00",
-   "headline": "IMF: executive board approves $105 million in urgent financial aid for Nepal",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889376,
-   "ts": "2026-12-10T21:54:44+00:00",
-   "ingested": "2026-12-11T03:43:56.678465+00:00",
-   "headline": "House Intel Committee Ranking Democrat Himes: Ability to protect supply chains, especially in chips, is about as leaky as it can get; retrospective view is one of negligence.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889375,
-   "ts": "2026-12-10T21:52:17+00:00",
-   "ingested": "2026-12-11T03:43:56.678475+00:00",
-   "headline": "North Korea: Nuclear weapons are inviolable and irreversible",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889374,
-   "ts": "2026-12-10T21:50:09+00:00",
-   "ingested": "2026-12-11T03:43:56.678485+00:00",
-   "headline": "Huang leaves the Capitol after the House Intel Committee hearing.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889359,
-   "ts": "2026-12-10T21:46:29+00:00",
-   "ingested": "2026-12-11T03:43:56.678495+00:00",
-   "headline": "US Rep. Crenshaw: Huang didn't answer more than in past hearings. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889356,
-   "ts": "2026-12-10T21:36:29+00:00",
-   "ingested": "2026-12-11T03:43:56.678506+00:00",
-   "headline": "Australia Treasurer: Cyber attacks have become more automated, more aggressive, and more frequent.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889355,
-   "ts": "2026-12-10T21:35:23+00:00",
-   "ingested": "2026-12-11T03:43:56.678531+00:00",
-   "headline": "Australia Treasurer: Recent cyber attacks in Australia add to volatility and vulnerability in the economy.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889348,
-   "ts": "2026-12-10T21:30:39+00:00",
-   "ingested": "2026-12-11T03:43:56.678547+00:00",
-   "headline": "Australia MYEFO: Government finds net savings of A$13.2 bln in 2026/27, sees budget deficit at A$25.1 bln vs A$31.5 bln projected in May, but deficit to widen from there",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889347,
-   "ts": "2026-12-10T21:30:33+00:00",
-   "ingested": "2026-12-11T03:43:56.678561+00:00",
-   "headline": "Australia raises CPI inflation forecast to 3.5% in 2026/27, sees 2.5% through 2029/30; lifts unemployment rate forecast to 5.0% in 2026/27, 5.25% for 2027/28.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889341,
-   "ts": "2026-12-10T21:30:00+00:00",
-   "ingested": "2026-12-11T03:43:56.678580+00:00",
-   "headline": "New Zealand Manufacturing PMI Actual 54.1 (Forecast -, Previous 54.9)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889339,
-   "ts": "2026-12-10T21:25:34+00:00",
-   "ingested": "2026-12-11T03:43:56.678591+00:00",
-   "headline": "US Representative Crow: I personally would want the FBI director to come before the House Intel Committee.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889338,
-   "ts": "2026-12-10T21:25:03+00:00",
-   "ingested": "2026-12-11T03:43:56.678604+00:00",
-   "headline": "US Representative Crenshaw, upon leaving the Huang classified hearing: I was hoping to come out of this and be less concerned, and I'm not less concerned. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889322,
-   "ts": "2026-12-10T21:15:38+00:00",
-   "ingested": "2026-12-11T03:43:56.678612+00:00",
-   "headline": "$COST Costco Q1 Earnings",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889320,
-   "ts": "2026-12-10T21:10:31+00:00",
-   "ingested": "2026-12-11T03:43:56.678622+00:00",
-   "headline": "Commerce links BigCommerce merchants to Google AI via UCP. $GOOGL",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889319,
-   "ts": "2026-12-10T21:10:11+00:00",
-   "ingested": "2026-12-11T03:43:56.678632+00:00",
-   "headline": "Commerce: Merchants now can make sales in Google Search and Gemini. $GOOGL",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889318,
-   "ts": "2026-12-10T21:07:18+00:00",
-   "ingested": "2026-12-11T03:43:56.678641+00:00",
-   "headline": "North Korea condemns South Korea-US Nuclear Consultative Group - KCNA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889303,
-   "ts": "2026-12-10T20:57:20+00:00",
-   "ingested": "2026-12-11T03:43:56.678651+00:00",
-   "headline": "Iran: Ships visiting Israeli ports face 2-year Hormuz ban.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889301,
-   "ts": "2026-12-10T20:50:33+00:00",
-   "ingested": "2026-12-11T03:43:56.678660+00:00",
-   "headline": "US Commerce Secretary Lutnick ends remarks to reporters.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889299,
-   "ts": "2026-12-10T20:50:13+00:00",
-   "ingested": "2026-12-11T03:43:56.678673+00:00",
-   "headline": "US Commerce Secretary Lutnick on chip diversions: We will see more indictments.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889298,
-   "ts": "2026-12-10T20:48:04+00:00",
-   "ingested": "2026-12-11T03:43:56.678683+00:00",
-   "headline": "US Commerce Secretary Lutnick: We have increased end-use checks by 40% this year.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889286,
-   "ts": "2026-12-10T20:46:29+00:00",
-   "ingested": "2026-12-11T03:43:56.678693+00:00",
-   "headline": "US Attorney General Blanche: This week's indictment shows elaborate chip diversion.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889281,
-   "ts": "2026-12-10T20:43:14+00:00",
-   "ingested": "2026-12-11T03:43:56.678704+00:00",
-   "headline": "White House touts $700 million in savings from EU methane delay",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889279,
-   "ts": "2026-12-10T20:33:53+00:00",
-   "ingested": "2026-12-11T03:43:56.678715+00:00",
-   "headline": "US House of Representatives blocks defense policy and surveillance bills, complicating chances of passage this year",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889271,
-   "ts": "2026-12-10T20:32:37+00:00",
-   "ingested": "2026-12-11T03:43:56.678727+00:00",
-   "headline": "US Secretary of State Rubio is going to attend the G20 leaders\u2019 summit in Miami.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889259,
-   "ts": "2026-12-10T20:29:28+00:00",
-   "ingested": "2026-12-11T03:43:56.678739+00:00",
-   "headline": "Records show Megaspeed authorized a Chinese businessman accused of Nvidia chip smuggling to sell its services in Southeast Asia.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889258,
-   "ts": "2026-12-10T20:26:34+00:00",
-   "ingested": "2026-12-11T03:43:56.678747+00:00",
-   "headline": "Friday FX Option Expiries",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889239,
-   "ts": "2026-12-10T20:14:51+00:00",
-   "ingested": "2026-12-11T03:43:56.678756+00:00",
-   "headline": "Israel's Eisenkot wins parliament confidence vote - Channel 12.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889208,
-   "ts": "2026-12-10T19:43:58+00:00",
-   "ingested": "2026-12-11T03:43:56.678766+00:00",
-   "headline": "Brent crude futures settle at $90.18/bbl, up 48 cents, 0.54%.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889206,
-   "ts": "2026-12-10T19:35:15+00:00",
-   "ingested": "2026-12-11T03:43:56.678776+00:00",
-   "headline": "Nscale also mulls bridge financing and a credit backstop with NVIDIA - FT.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889205,
-   "ts": "2026-12-10T19:32:52+00:00",
-   "ingested": "2026-12-11T03:43:56.678790+00:00",
-   "headline": "Nscale\u2019s board is holding talks on urgently raising capital, including the option of selling its flagship West Virginia data centre site - FT.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889189,
-   "ts": "2026-12-10T19:31:50+00:00",
-   "ingested": "2026-12-11T03:43:56.678799+00:00",
-   "headline": "NYMEX Nat Gas January futures settle at $3.9740/MMBTU",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889188,
-   "ts": "2026-12-10T19:31:45+00:00",
-   "ingested": "2026-12-11T03:43:56.678809+00:00",
-   "headline": "Nscale board considers selling off flagship West Virginia site - FT.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889187,
-   "ts": "2026-12-10T19:31:13+00:00",
-   "ingested": "2026-12-11T03:43:56.678818+00:00",
-   "headline": "NYMEX gasoline January futures settle at $2.4785 a gallon",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889186,
-   "ts": "2026-12-10T19:31:07+00:00",
-   "ingested": "2026-12-11T03:43:56.678828+00:00",
-   "headline": "NYMEX diesel January futures settle at $3.3501 a gallon.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889185,
-   "ts": "2026-12-10T19:30:53+00:00",
-   "ingested": "2026-12-11T03:43:56.678838+00:00",
-   "headline": "NYMEX WTI crude futures settle at $81.91 a barrel, down 10 cents, 0.12%",
    "channel": "rss",
    "source": "financialjuice"
   }
