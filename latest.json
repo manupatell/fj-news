@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-15T05:23:48.228796+00:00",
+ "updated": "2026-12-15T05:25:28.241928+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9894366,
+   "ts": "2026-12-15T05:24:04+00:00",
+   "ingested": "2026-12-15T05:25:28.241336+00:00",
+   "headline": "Russia and Ukraine to conduct POW exchange in Belarus on December 15-16, BelTA reports",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9894365,
    "ts": "2026-12-15T05:23:34+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-10T17:02:08+00:00",
    "ingested": "2026-12-11T03:43:56.679155+00:00",
    "headline": "Freddie Mac: US 30-year fixed-rate mortgage averages 7.23% in Dec 10 week vs 7.21% prior week",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889001,
-   "ts": "2026-12-10T17:01:31+00:00",
-   "ingested": "2026-12-11T03:43:56.679165+00:00",
-   "headline": "WASDE Wheat End Stocks Actual 748M (Forecast 743M, Previous 743M)",
    "channel": "rss",
    "source": "financialjuice"
   }
