@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-15T23:29:49.500788+00:00",
+ "updated": "2026-12-15T23:31:29.506605+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9895807,
+   "ts": "2026-12-15T23:30:27+00:00",
+   "ingested": "2026-12-15T23:31:29.505887+00:00",
+   "headline": "Japan PM Takaichi tells Trump Japan to reveal new national security strategy soon",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9895805,
    "ts": "2026-12-15T23:28:43+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-11T18:09:53+00:00",
    "ingested": "2026-12-11T20:11:27.004797+00:00",
    "headline": "WATCH LIVE: US Energy Secretary Wright Speaks",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890817,
-   "ts": "2026-12-11T18:04:02+00:00",
-   "ingested": "2026-12-11T20:11:27.004806+00:00",
-   "headline": "Senate Appropriations Committee to hold Dec. 17 hearing on AI",
    "channel": "rss",
    "source": "financialjuice"
   }
