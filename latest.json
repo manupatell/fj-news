@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-15T04:55:28.229214+00:00",
+ "updated": "2026-12-15T05:03:48.217846+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9894343,
+   "ts": "2026-12-15T05:03:34+00:00",
+   "ingested": "2026-12-15T05:03:48.217220+00:00",
+   "headline": "In separate deal, Meta given 90 days to settle payment for Nvidia GPUs: FT",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9894317,
+   "ts": "2026-12-15T05:01:59+00:00",
+   "ingested": "2026-12-15T05:03:48.217233+00:00",
+   "headline": "Nvidia tells Amazon it can postpone chip payments for up to a year: FT",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9894310,
    "ts": "2026-12-15T04:54:44+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-10T17:01:20+00:00",
    "ingested": "2026-12-11T03:43:56.679175+00:00",
    "headline": "WASDE Soybean End Stocks Actual 300M (Forecast 300M, Previous 300M)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9888999,
-   "ts": "2026-12-10T17:01:03+00:00",
-   "ingested": "2026-12-11T03:43:56.679185+00:00",
-   "headline": "WASDE Cotton End Stocks Actual 3M (Forecast 3.4M, Previous 3.7M)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9888998,
-   "ts": "2026-12-10T17:00:55+00:00",
-   "ingested": "2026-12-11T03:43:56.679194+00:00",
-   "headline": "WASDE Corn End Stocks Actual 1858M (Forecast 1783M, Previous 1783M)",
    "channel": "rss",
    "source": "financialjuice"
   }
