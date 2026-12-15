@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-15T06:42:08.248258+00:00",
+ "updated": "2026-12-15T06:48:48.247101+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9894460,
+   "ts": "2026-12-15T06:47:48+00:00",
+   "ingested": "2026-12-15T06:48:48.246510+00:00",
+   "headline": "Nvidia gives Amazon 'buy now, pay later' deal on chips - FT $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9894398,
    "ts": "2026-12-15T06:01:02+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-10T18:01:42+00:00",
    "ingested": "2026-12-11T03:43:56.679061+00:00",
    "headline": "US 30-Year Bond High Yield Actual 5.3% (Forecast -, Previous 5.441%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889067,
-   "ts": "2026-12-10T18:00:33+00:00",
-   "ingested": "2026-12-11T03:43:56.679071+00:00",
-   "headline": "Fitch Ratings: World growth revised up on AI boom but monetary tightening gathers pace",
    "channel": "rss",
    "source": "financialjuice"
   }
