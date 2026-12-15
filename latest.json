@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-15T23:28:09.511478+00:00",
+ "updated": "2026-12-15T23:29:49.500788+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9895805,
+   "ts": "2026-12-15T23:28:43+00:00",
+   "ingested": "2026-12-15T23:29:49.500089+00:00",
+   "headline": "Japan PM Takaichi: outlined Japan\u2019s planned update to national security strategy to President Trump",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9895804,
    "ts": "2026-12-15T23:27:09+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-11T18:04:02+00:00",
    "ingested": "2026-12-11T20:11:27.004806+00:00",
    "headline": "Senate Appropriations Committee to hold Dec. 17 hearing on AI",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890804,
-   "ts": "2026-12-11T18:01:33+00:00",
-   "ingested": "2026-12-11T20:11:27.004814+00:00",
-   "headline": "US Baker Hughes Oil Rig Count Actual 472 (Forecast -, Previous 470)",
    "channel": "rss",
    "source": "financialjuice"
   }
