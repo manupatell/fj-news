@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-15T04:53:48.234635+00:00",
+ "updated": "2026-12-15T04:55:28.229214+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9894310,
+   "ts": "2026-12-15T04:54:44+00:00",
+   "ingested": "2026-12-15T04:55:28.228610+00:00",
+   "headline": "Russia strikes power substations in Vinnytsia and Sumy regions: Ifax quotes defense ministry",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9894309,
+   "ts": "2026-12-15T04:53:38+00:00",
+   "ingested": "2026-12-15T04:55:28.228628+00:00",
+   "headline": "Russia hits Dnipro river bridge in Ukraine\u2019s Zaporizhzhia: Ifax cites defense ministry",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9894308,
    "ts": "2026-12-15T04:52:55+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-10T17:00:55+00:00",
    "ingested": "2026-12-11T03:43:56.679194+00:00",
    "headline": "WASDE Corn End Stocks Actual 1858M (Forecast 1783M, Previous 1783M)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9888994,
-   "ts": "2026-12-10T16:52:31+00:00",
-   "ingested": "2026-12-11T03:43:56.679204+00:00",
-   "headline": "FDIC Board approves final rule implementing GENIUS Act. Rule takes effect Jan 18th, 2027",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9888993,
-   "ts": "2026-12-10T16:49:11+00:00",
-   "ingested": "2026-12-11T03:43:56.679214+00:00",
-   "headline": "UK's Healey: UK government hasn't given up on cutting benefits bill.",
    "channel": "rss",
    "source": "financialjuice"
   }
