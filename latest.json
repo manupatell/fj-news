@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-15T07:50:28.275768+00:00",
+ "updated": "2026-12-15T08:00:28.280666+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9894548,
+   "ts": "2026-12-15T08:00:04+00:00",
+   "ingested": "2026-12-15T08:00:28.280049+00:00",
+   "headline": "Spanish Core CPI YoY Actual 2.6% (Forecast -, Previous 3.1%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9894547,
+   "ts": "2026-12-15T08:00:00+00:00",
+   "ingested": "2026-12-15T08:00:28.280064+00:00",
+   "headline": "Spanish HICP Final YoY Actual 4.1% (Forecast 4.1%, Previous 4.1%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9894546,
+   "ts": "2026-12-15T08:00:00+00:00",
+   "ingested": "2026-12-15T08:00:28.280074+00:00",
+   "headline": "Spanish HICP Final MoM Actual -0.8% (Forecast -0.7%, Previous -0.7%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9894545,
+   "ts": "2026-12-15T08:00:00+00:00",
+   "ingested": "2026-12-15T08:00:28.280082+00:00",
+   "headline": "Spanish CPI YoY Final Actual 4% (Forecast 4.1%, Previous 4.1%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9894544,
+   "ts": "2026-12-15T08:00:00+00:00",
+   "ingested": "2026-12-15T08:00:28.280091+00:00",
+   "headline": "Spanish CPI MoM Final Actual -0.6% (Forecast -0.6%, Previous -0.6%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9894529,
    "ts": "2026-12-15T07:38:50+00:00",
@@ -3959,46 +3999,6 @@
    "ts": "2026-12-10T19:27:09+00:00",
    "ingested": "2026-12-11T03:43:56.678864+00:00",
    "headline": "South Korea, US agree to resume talks on nuclear-powered submarines and nuclear fuel enrichment - Yonhap, citing National Security Adviser Wi Sung-lac.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889180,
-   "ts": "2026-12-10T19:24:10+00:00",
-   "ingested": "2026-12-11T03:43:56.678873+00:00",
-   "headline": "Microsoft releases an out-of-band IIS security update. $MSFT",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889179,
-   "ts": "2026-12-10T19:22:38+00:00",
-   "ingested": "2026-12-11T03:43:56.678883+00:00",
-   "headline": "Iran shuts all schools and universities due to a gas shortage - Reports.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889170,
-   "ts": "2026-12-10T19:13:09+00:00",
-   "ingested": "2026-12-11T03:43:56.678894+00:00",
-   "headline": "Trump: The Federal Reserve Board just drove down the stock market 1500 points, or $2.3 trillion - Truth Social.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889169,
-   "ts": "2026-12-10T19:09:46+00:00",
-   "ingested": "2026-12-11T03:43:56.678905+00:00",
-   "headline": "EU Commission's Von der Leyen: I will not seek a third term as president.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889138,
-   "ts": "2026-12-10T19:00:48+00:00",
-   "ingested": "2026-12-11T03:43:56.678916+00:00",
-   "headline": "US Federal Budget Balance Actual -183.00B (Forecast -241.5B, Previous -404.00B)",
    "channel": "rss",
    "source": "financialjuice"
   }
