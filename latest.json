@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-15T07:03:48.268348+00:00",
+ "updated": "2026-12-15T07:07:08.259630+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9894497,
+   "ts": "2026-12-15T07:06:13+00:00",
+   "ingested": "2026-12-15T07:07:08.259034+00:00",
+   "headline": "UK ONS: HMRC data issues since January 2026 have led to an issue that may be causing a 0.2 percentage point understatement of average weekly earnings growth",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9894496,
    "ts": "2026-12-15T07:03:32+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-10T18:46:58+00:00",
    "ingested": "2026-12-11T03:43:56.678951+00:00",
    "headline": "Nvidia's Jensen Huang releases opening remarks for Thursday's classified hearing with US House Intelligence Committee $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9889120,
-   "ts": "2026-12-10T18:46:50+00:00",
-   "ingested": "2026-12-11T03:43:56.678961+00:00",
-   "headline": "Nvidia's CEO Huang: Nvidia to own computers sent to regional cloud customers. $NVDA",
    "channel": "rss",
    "source": "financialjuice"
   }
