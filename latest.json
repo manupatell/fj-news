@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-16T22:08:49.330610+00:00",
+ "updated": "2026-12-16T22:13:49.335023+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9897637,
+   "ts": "2026-12-16T22:13:14+00:00",
+   "ingested": "2026-12-16T22:13:49.334385+00:00",
+   "headline": "IMF: enables immediate release of about $76.9 mln, total disbursements reach about $231.8 mln under both agreements",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9897636,
+   "ts": "2026-12-16T22:12:30+00:00",
+   "ingested": "2026-12-16T22:13:49.334400+00:00",
+   "headline": "IMF: Executive board finishes fourth review under extended credit facility and first review under resilience and sustainability facility",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9897635,
    "ts": "2026-12-16T22:07:08+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-15T02:46:55+00:00",
    "ingested": "2026-12-15T02:48:38.226202+00:00",
    "headline": "China's statistics bureau: expects moderate increase in consumer prices",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9894180,
-   "ts": "2026-12-15T02:46:38+00:00",
-   "ingested": "2026-12-15T02:48:38.226221+00:00",
-   "headline": "India trade minister: interim pact to cover all bilateral goods trade, next full deal to include digital trade and other areas",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9894166,
-   "ts": "2026-12-15T02:39:41+00:00",
-   "ingested": "2026-12-15T02:48:38.226233+00:00",
-   "headline": "China's offshore yuan slides to 6.7066 per dollar, weakest since Oct. 7",
    "channel": "rss",
    "source": "financialjuice"
   }
