@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-16T02:31:18.715836+00:00",
+ "updated": "2026-12-16T02:32:58.735967+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9896043,
+   "ts": "2026-12-16T02:32:10+00:00",
+   "ingested": "2026-12-16T02:32:58.735425+00:00",
+   "headline": "China finance ministry auctions 1-month deposits at 1.30% yield: statement",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9896042,
    "ts": "2026-12-16T02:20:56+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-11T19:41:18+00:00",
    "ingested": "2026-12-11T20:11:27.004370+00:00",
    "headline": "Fed's Cook: Inflation has become more broad-based",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890936,
-   "ts": "2026-12-11T19:41:12+00:00",
-   "ingested": "2026-12-11T20:11:27.004379+00:00",
-   "headline": "Fed's Waller: US must rely on productivity gains for growth",
    "channel": "rss",
    "source": "financialjuice"
   }
