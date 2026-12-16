@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-16T14:16:46.541650+00:00",
+ "updated": "2026-12-16T14:18:26.505261+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9896935,
+   "ts": "2026-12-16T14:17:18+00:00",
+   "ingested": "2026-12-16T14:18:26.504548+00:00",
+   "headline": "US Industrial Production YoY Actual 1.8% (Forecast -, Previous 1.70%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9896934,
    "ts": "2026-12-16T14:16:21+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-13T21:45:04+00:00",
    "ingested": "2026-12-13T21:46:09.673509+00:00",
    "headline": "NZ actual electronic card retail sales decline 3.3% in November from year earlier",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9892234,
-   "ts": "2026-12-13T21:45:03+00:00",
-   "ingested": "2026-12-13T21:46:09.673533+00:00",
-   "headline": "NZ s/adj electronic card retail sales decline 0.5% in Nov vs previous month",
    "channel": "rss",
    "source": "financialjuice"
   }
