@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-16T13:42:05.140153+00:00",
+ "updated": "2026-12-16T13:45:25.134364+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9896847,
+   "ts": "2026-12-16T13:45:05+00:00",
+   "ingested": "2026-12-16T13:45:25.133694+00:00",
+   "headline": "US Treasury Secretary Bessent and UK's Chancellor Healey talk market implications of UK's 10-year vision",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9896846,
    "ts": "2026-12-16T13:41:43+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-12T15:45:58+00:00",
    "ingested": "2026-12-12T15:46:43.442708+00:00",
    "headline": "We don't foresee a major negotiation with China, US official says",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9891693,
-   "ts": "2026-12-12T15:45:46+00:00",
-   "ingested": "2026-12-12T15:46:43.442728+00:00",
-   "headline": "Wide-ranging talks expected between Trump and Xi, official says",
    "channel": "rss",
    "source": "financialjuice"
   }
