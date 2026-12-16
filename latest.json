@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-16T22:57:09.359311+00:00",
+ "updated": "2026-12-16T22:58:49.357501+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9897700,
+   "ts": "2026-12-16T22:57:23+00:00",
+   "ingested": "2026-12-16T22:58:49.356887+00:00",
+   "headline": "White House: Colombia committed to simplifying regulatory approvals for US pharma and medical device exports",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9897699,
+   "ts": "2026-12-16T22:57:20+00:00",
+   "ingested": "2026-12-16T22:58:49.356901+00:00",
+   "headline": "White House: United States and Colombia to continue talks in coming weeks, aiming to finalize agreement",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9897698,
    "ts": "2026-12-16T22:56:52+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-15T03:06:52+00:00",
    "ingested": "2026-12-15T03:07:08.199208+00:00",
    "headline": "China's statistics bureau: AI emerges as new driver for high-quality economic growth",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9894195,
-   "ts": "2026-12-15T03:01:46+00:00",
-   "ingested": "2026-12-15T03:02:08.189437+00:00",
-   "headline": "India trade minister: safeguards included in deal to keep India's tariff below peer economies",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9894193,
-   "ts": "2026-12-15T03:00:04+00:00",
-   "ingested": "2026-12-15T03:00:28.197759+00:00",
-   "headline": "India trade minister: unconcerned about reduced US tariff rates on developed regions like Europe and Japan",
    "channel": "rss",
    "source": "financialjuice"
   }
