@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-16T22:28:49.367398+00:00",
+ "updated": "2026-12-16T22:37:09.344928+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9897677,
+   "ts": "2026-12-16T22:35:59+00:00",
+   "ingested": "2026-12-16T22:37:09.344323+00:00",
+   "headline": "Apollo, Goldman devise innovative structure to back $500 billion Nvidia chip project: the information",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9897643,
    "ts": "2026-12-16T22:17:25+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-15T02:50:00+00:00",
    "ingested": "2026-12-15T02:50:18.186685+00:00",
    "headline": "India trade minister: india may purchase almost $50 billion in coking coal from us over next 5 years",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9894183,
-   "ts": "2026-12-15T02:49:33+00:00",
-   "ingested": "2026-12-15T02:50:18.186703+00:00",
-   "headline": "India trade minister: India\u2019s $500 billion purchase intent non-binding, excludes clawback in agreement",
    "channel": "rss",
    "source": "financialjuice"
   }
