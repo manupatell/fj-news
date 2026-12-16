@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-16T21:45:29.376303+00:00",
+ "updated": "2026-12-16T21:48:49.336555+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9897610,
+   "ts": "2026-12-16T21:47:22+00:00",
+   "ingested": "2026-12-16T21:48:49.335962+00:00",
+   "headline": "US money-market fund assets down $57.63b for week ended Dec. 15 - iMoneyNet",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9897605,
    "ts": "2026-12-16T21:45:04+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-15T02:39:40+00:00",
    "ingested": "2026-12-15T02:48:38.226265+00:00",
    "headline": "India trade minister: nearly 50% of Indian exports to face zero tariffs in US market",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9894162,
-   "ts": "2026-12-15T02:39:40+00:00",
-   "ingested": "2026-12-15T02:48:38.226274+00:00",
-   "headline": "China's statistics bureau: China's economic activity stays steady in Q4",
    "channel": "rss",
    "source": "financialjuice"
   }

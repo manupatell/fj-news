@@ -30083,3 +30083,4 @@
 {"guid": 9897603, "ts": "2026-12-16T21:45:00+00:00", "ingested": "2026-12-16T21:45:29.375690+00:00", "headline": "New Zealand GDP QoQ Actual 0.3% (Forecast 0.5%, Previous 0.2%)", "channel": "rss", "source": "financialjuice"}
 {"guid": 9897604, "ts": "2026-12-16T21:45:04+00:00", "ingested": "2026-12-16T21:45:29.375674+00:00", "headline": "New Zealand GDP YoY Actual 1.7% (Forecast 2.1%, Previous 2.6%)", "channel": "rss", "source": "financialjuice"}
 {"guid": 9897605, "ts": "2026-12-16T21:45:04+00:00", "ingested": "2026-12-16T21:45:29.375626+00:00", "headline": "New Zealand Expenditure GDP QoQ Actual 0.6% (Forecast -, Previous 0.4%)", "channel": "rss", "source": "financialjuice"}
+{"guid": 9897610, "ts": "2026-12-16T21:47:22+00:00", "ingested": "2026-12-16T21:48:49.335962+00:00", "headline": "US money-market fund assets down $57.63b for week ended Dec. 15 - iMoneyNet", "channel": "rss", "source": "financialjuice"}
