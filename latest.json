@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-16T14:45:06.524530+00:00",
+ "updated": "2026-12-16T14:46:46.538938+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9897002,
+   "ts": "2026-12-16T14:45:23+00:00",
+   "ingested": "2026-12-16T14:46:46.538244+00:00",
+   "headline": "OPEC's Group's Secretary-General: Iraq isn\u2019t leaving OPEC",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9896997,
+   "ts": "2026-12-16T14:45:00+00:00",
+   "ingested": "2026-12-16T14:46:46.538263+00:00",
+   "headline": "US S&P Manufacturing PMI Flash Actual 52.2 (Forecast 54, Previous 53.8)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9896996,
+   "ts": "2026-12-16T14:45:00+00:00",
+   "ingested": "2026-12-16T14:46:46.538273+00:00",
+   "headline": "US S&P Composite PMI Flash  Actual 51.3 (Forecast 54.2, Previous 53.7)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9896995,
+   "ts": "2026-12-16T14:45:00+00:00",
+   "ingested": "2026-12-16T14:46:46.538282+00:00",
+   "headline": "US S&P Services PMI Flash Actual 51.7 (Forecast 54.4, Previous 53.8)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9896994,
    "ts": "2026-12-16T14:44:51+00:00",
@@ -3967,38 +3999,6 @@
    "ts": "2026-12-14T04:36:13+00:00",
    "ingested": "2026-12-14T06:41:14.140540+00:00",
    "headline": "Microsoft service health status: no Azure problems detected currently",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9892487,
-   "ts": "2026-12-14T04:17:57+00:00",
-   "ingested": "2026-12-14T06:41:14.140551+00:00",
-   "headline": "Microsoft on azure storage issue: recovery has advanced further, with over 99.99% of affected VMs reported as restored",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9892313,
-   "ts": "2026-12-14T00:53:43+00:00",
-   "ingested": "2026-12-14T06:41:14.140559+00:00",
-   "headline": "Killed in earthquake in China's Gansu: Xinhua",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9892308,
-   "ts": "2026-12-14T00:33:01+00:00",
-   "ingested": "2026-12-14T06:41:14.140567+00:00",
-   "headline": "Trump on Iran war: we may go offensive",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9892305,
-   "ts": "2026-12-14T00:26:38+00:00",
-   "ingested": "2026-12-14T06:41:14.140576+00:00",
-   "headline": "China PBOC projected to fix yuan midpoint at 6.6842 per dollar: estimate",
    "channel": "rss",
    "source": "financialjuice"
   }
