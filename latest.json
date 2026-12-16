@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-16T13:37:05.180351+00:00",
+ "updated": "2026-12-16T13:42:05.140153+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9896846,
+   "ts": "2026-12-16T13:41:43+00:00",
+   "ingested": "2026-12-16T13:42:05.139474+00:00",
+   "headline": "US Treasury Secretary Bessent met UK's Healey on shared economic priorities; discussed European bond market developments",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9896845,
+   "ts": "2026-12-16T13:40:46+00:00",
+   "ingested": "2026-12-16T13:42:05.139489+00:00",
+   "headline": "US Treasury Secretary Bessent met UK's Healey on shared economic priorities",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9896844,
    "ts": "2026-12-16T13:36:09+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-12T15:45:46+00:00",
    "ingested": "2026-12-12T15:46:43.442728+00:00",
    "headline": "Wide-ranging talks expected between Trump and Xi, official says",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9891692,
-   "ts": "2026-12-12T15:45:27+00:00",
-   "ingested": "2026-12-12T15:46:43.442743+00:00",
-   "headline": "Senior US official: Trump-Xi meeting expected to be assessment of trade deal progress",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9891688,
-   "ts": "2026-12-12T15:43:39+00:00",
-   "ingested": "2026-12-12T15:45:03.446267+00:00",
-   "headline": "No detailed talk of artificial intelligence expected at Trump-Xi dinner next week: senior administration official",
    "channel": "rss",
    "source": "financialjuice"
   }
