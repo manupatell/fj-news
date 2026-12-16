@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-16T04:06:28.750286+00:00",
+ "updated": "2026-12-16T04:08:08.751340+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9896143,
+   "ts": "2026-12-16T04:07:48+00:00",
+   "ingested": "2026-12-16T04:08:08.750770+00:00",
+   "headline": "Both sides agreed to proceed with chip collaboration: Xinhua",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9896142,
+   "ts": "2026-12-16T04:07:11+00:00",
+   "ingested": "2026-12-16T04:08:08.750784+00:00",
+   "headline": "China finance ministry offers 6-month bills at 1.0159% yield: traders",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9896141,
+   "ts": "2026-12-16T04:07:11+00:00",
+   "ingested": "2026-12-16T04:08:08.750794+00:00",
+   "headline": "Xi outlines China's stance on Taiwan: Xinhua",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9896140,
+   "ts": "2026-12-16T04:07:01+00:00",
+   "ingested": "2026-12-16T04:08:08.750803+00:00",
+   "headline": "Should respect each other's essential interests, key concerns: Xinhua",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9896139,
+   "ts": "2026-12-16T04:06:23+00:00",
+   "ingested": "2026-12-16T04:08:08.750812+00:00",
+   "headline": "China, U.S. should stay dedicated to constructive strategic stability relationship: Xinhua",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9896138,
    "ts": "2026-12-16T04:05:56+00:00",
@@ -3959,46 +3999,6 @@
    "ts": "2026-12-11T20:21:47+00:00",
    "ingested": "2026-12-11T20:22:29.024225+00:00",
    "headline": "Monday FX Options Expiries",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890975,
-   "ts": "2026-12-11T20:03:02+00:00",
-   "ingested": "2026-12-11T20:11:27.004232+00:00",
-   "headline": "Fed to buy $10 billion of bills for reserve management.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890972,
-   "ts": "2026-12-11T20:02:53+00:00",
-   "ingested": "2026-12-11T20:11:27.004252+00:00",
-   "headline": "New York Fed: Plans $12.4 bln of reinvestment purchases and $10 bln of reserve management purchases between Dec 14 and Jan 14.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890966,
-   "ts": "2026-12-11T20:02:03+00:00",
-   "ingested": "2026-12-11T20:11:27.004264+00:00",
-   "headline": "Fed's Cook: At least two or three more hikes are in order.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890965,
-   "ts": "2026-12-11T20:01:51+00:00",
-   "ingested": "2026-12-11T20:11:27.004274+00:00",
-   "headline": "Fed's Cook: Fed rate hikes so far have not been 'enough'.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890958,
-   "ts": "2026-12-11T19:59:07+00:00",
-   "ingested": "2026-12-11T20:11:27.004283+00:00",
-   "headline": "Fed's Cook: Having regular conversations about AI-related cyber risk.",
    "channel": "rss",
    "source": "financialjuice"
   }
