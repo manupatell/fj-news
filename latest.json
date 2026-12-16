@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-16T10:56:45.052216+00:00",
+ "updated": "2026-12-16T11:03:25.053782+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9896627,
+   "ts": "2026-12-16T11:02:40+00:00",
+   "ingested": "2026-12-16T11:03:25.052974+00:00",
+   "headline": "Senate panel seeks intel on tech diversion to China; panel seeks nearly 7 years' worth of info - CBS",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9896572,
    "ts": "2026-12-16T10:16:17+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-12T07:55:57+00:00",
    "ingested": "2026-12-12T10:33:23.410425+00:00",
    "headline": "Deaths reported in explosion at Serbia's defense industry facility, official says",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9891497,
-   "ts": "2026-12-12T07:55:57+00:00",
-   "ingested": "2026-12-12T10:33:23.410439+00:00",
-   "headline": "700 injured in blast at Serbia's defense industry plant, official says",
    "channel": "rss",
    "source": "financialjuice"
   }
