@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-16T14:23:26.537226+00:00",
+ "updated": "2026-12-16T14:25:06.533138+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9896958,
+   "ts": "2026-12-16T14:24:43+00:00",
+   "ingested": "2026-12-16T14:25:06.532405+00:00",
+   "headline": "Fed's Bowman: I supported last week's rate hike.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9896957,
+   "ts": "2026-12-16T14:23:23+00:00",
+   "ingested": "2026-12-16T14:25:06.532421+00:00",
+   "headline": "Fed's Bowman: Important to give energy markets time to adjust.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9896956,
    "ts": "2026-12-16T14:22:51+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-13T23:50:05+00:00",
    "ingested": "2026-12-14T06:41:14.140726+00:00",
    "headline": "boj tankan: december big manufacturers\u2019 output capacity index drops to -4 from -2 in september",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9892274,
-   "ts": "2026-12-13T23:50:05+00:00",
-   "ingested": "2026-12-14T06:41:14.140735+00:00",
-   "headline": "BOJ Tankan: Japan major manufacturers forecast FY2026/27 recurring profits rise 22%",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9892273,
-   "ts": "2026-12-13T23:50:05+00:00",
-   "ingested": "2026-12-14T06:41:14.140745+00:00",
-   "headline": "BOJ Tankan: Japan all firms forecast dollar averaging 155.36 yen for FY2026/27",
    "channel": "rss",
    "source": "financialjuice"
   }
