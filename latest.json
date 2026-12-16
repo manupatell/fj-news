@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-16T00:16:29.528795+00:00",
+ "updated": "2026-12-16T00:23:09.536956+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9895876,
+   "ts": "2026-12-16T00:22:00+00:00",
+   "ingested": "2026-12-16T00:23:09.536329+00:00",
+   "headline": "China PBOC to set yuan midpoint at 6.6960 per dollar: Estimate",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9895857,
    "ts": "2026-12-15T23:54:40+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-11T19:26:36+00:00",
    "ingested": "2026-12-11T20:11:27.004479+00:00",
    "headline": "Fed's Waller: Biggest concern is how regulated banks are exposed to the AI boom and financing",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890907,
-   "ts": "2026-12-11T19:25:56+00:00",
-   "ingested": "2026-12-11T20:11:27.004490+00:00",
-   "headline": "Fed's Waller: If there is a correction in AI through equities or corporate bonds that is fine, and involves losses that are part of capitalism",
    "channel": "rss",
    "source": "financialjuice"
   }
