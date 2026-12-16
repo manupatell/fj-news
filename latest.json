@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-16T09:58:15.231587+00:00",
+ "updated": "2026-12-16T10:01:45.039485+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9896551,
+   "ts": "2026-12-16T10:00:56+00:00",
+   "ingested": "2026-12-16T10:01:45.038502+00:00",
+   "headline": "Italian Trade Balance EU Actual -1.544B (Forecast -, Previous -0.784B)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9896550,
+   "ts": "2026-12-16T10:00:56+00:00",
+   "ingested": "2026-12-16T10:01:45.038517+00:00",
+   "headline": "Italian International Trade Balance Actual 0.913B (Forecast -, Previous 2.083B)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9896544,
+   "ts": "2026-12-16T10:00:07+00:00",
+   "ingested": "2026-12-16T10:01:45.038528+00:00",
+   "headline": "Eurozone Trade Balance NSA Actual -18.3B (Forecast -, Previous -10.3B)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9896533,
    "ts": "2026-12-16T09:32:32+00:00",
@@ -3975,30 +3999,6 @@
    "ts": "2026-12-12T04:57:51+00:00",
    "ingested": "2026-12-12T10:33:23.410489+00:00",
    "headline": "USTR: releasing detailed report on Mexico's acts, policies, practices contributing to structural excess capacity and production",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9891436,
-   "ts": "2026-12-12T04:56:56+00:00",
-   "ingested": "2026-12-12T10:33:23.410503+00:00",
-   "headline": "USTR makes rulings in Section 301 probe of Mexico on structural overcapacity and manufacturing output",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9891396,
-   "ts": "2026-12-12T03:00:54+00:00",
-   "ingested": "2026-12-12T10:33:23.410517+00:00",
-   "headline": "Saudi-led coalition: intercepted and destroyed two drones launched by Yemen's Houthis towards Riyadh, western regions",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9891261,
-   "ts": "2026-12-12T01:56:13+00:00",
-   "ingested": "2026-12-12T10:33:23.410533+00:00",
-   "headline": "US Senate approves bill to finance government through March 19, avoiding shutdown, sends to Trump to sign into law",
    "channel": "rss",
    "source": "financialjuice"
   }
