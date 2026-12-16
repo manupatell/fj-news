@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-16T15:02:26.571847+00:00",
+ "updated": "2026-12-16T15:05:06.603529+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9897041,
+   "ts": "2026-12-16T15:04:53+00:00",
+   "ingested": "2026-12-16T15:05:06.602866+00:00",
+   "headline": "OpenAI faces resistance from some banks on an expanded credit line; some banks are wary about exposure to AI firms with a long path to profit - Sources.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9897022,
    "ts": "2026-12-16T15:01:38+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-14T05:30:14+00:00",
    "ingested": "2026-12-14T06:41:14.140466+00:00",
    "headline": "Meta status and outage page show disruptions affecting Facebook Ads Manager and WhatsApp Business API",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9892534,
-   "ts": "2026-12-14T05:17:18+00:00",
-   "ingested": "2026-12-14T06:41:14.140476+00:00",
-   "headline": "Microsoft on Azure storage issue: restored services after outage affected some customers",
    "channel": "rss",
    "source": "financialjuice"
   }
