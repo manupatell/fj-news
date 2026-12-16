@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-16T13:23:45.129263+00:00",
+ "updated": "2026-12-16T13:25:25.129799+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9896818,
+   "ts": "2026-12-16T13:25:07+00:00",
+   "ingested": "2026-12-16T13:25:25.129100+00:00",
+   "headline": "Instagram and Facebook add new safety features for teens - ABC News $META",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9896817,
+   "ts": "2026-12-16T13:24:00+00:00",
+   "ingested": "2026-12-16T13:25:25.129120+00:00",
+   "headline": "Chevron and Iraq sign term sheets for West Qurna 2 and Nasiriyah; West Qurna term sheet seeks to boost output to 800k b/d $CVX",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9896816,
    "ts": "2026-12-16T13:23:09+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-12T15:38:17+00:00",
    "ingested": "2026-12-12T15:40:03.458139+00:00",
    "headline": "Trump to hold news briefing Tuesday at G20 summit",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9891682,
-   "ts": "2026-12-12T15:37:54+00:00",
-   "ingested": "2026-12-12T15:38:23.439670+00:00",
-   "headline": "White House: Trump to meet leaders from Armenia, Azerbaijan, Uzbekistan and Kazakhstan to sign declaration on Trump route",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9891681,
-   "ts": "2026-12-12T15:37:38+00:00",
-   "ingested": "2026-12-12T15:38:23.439691+00:00",
-   "headline": "Trump will call for firm commitment to boosting energy production, White House says",
    "channel": "rss",
    "source": "financialjuice"
   }
