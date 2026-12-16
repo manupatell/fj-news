@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-16T01:01:55.088144+00:00",
+ "updated": "2026-12-16T01:08:28.690677+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9895910,
+   "ts": "2026-12-16T01:07:56+00:00",
+   "ingested": "2026-12-16T01:08:28.690232+00:00",
+   "headline": "Taiwan shares fall over 2%",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9895907,
    "ts": "2026-12-16T01:00:54+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-11T19:39:46+00:00",
    "ingested": "2026-12-11T20:11:27.004406+00:00",
    "headline": "Fed's Waller: Concerned there is not enough churn in the labor market, but that is not a problem monetary policy can address.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890932,
-   "ts": "2026-12-11T19:39:02+00:00",
-   "ingested": "2026-12-11T20:11:27.004414+00:00",
-   "headline": "Fed's Waller: Q4 growth may be around 2.5% range",
    "channel": "rss",
    "source": "financialjuice"
   }
