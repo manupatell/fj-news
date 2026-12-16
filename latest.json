@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-16T14:46:46.538938+00:00",
+ "updated": "2026-12-16T14:56:56.575174+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9897009,
+   "ts": "2026-12-16T14:55:43+00:00",
+   "ingested": "2026-12-16T14:56:56.574504+00:00",
+   "headline": "Fed's Bowman: We don't have the ability to collect all data on AI debt",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9897002,
    "ts": "2026-12-16T14:45:23+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-14T04:39:39+00:00",
    "ingested": "2026-12-14T06:41:14.140531+00:00",
    "headline": "Japanese Capacity Utilization MoM Actual -0.2% (Forecast -, Previous 1.6%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9892490,
-   "ts": "2026-12-14T04:36:13+00:00",
-   "ingested": "2026-12-14T06:41:14.140540+00:00",
-   "headline": "Microsoft service health status: no Azure problems detected currently",
    "channel": "rss",
    "source": "financialjuice"
   }
