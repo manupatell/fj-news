@@ -1,7 +1,63 @@
 {
- "updated": "2026-12-16T14:02:36.630459+00:00",
+ "updated": "2026-12-16T14:04:16.556564+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9896911,
+   "ts": "2026-12-16T14:04:04+00:00",
+   "ingested": "2026-12-16T14:04:16.555793+00:00",
+   "headline": "Fed's Bowman: Concerned about cyber risks from AI",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9896910,
+   "ts": "2026-12-16T14:03:42+00:00",
+   "ingested": "2026-12-16T14:04:16.555816+00:00",
+   "headline": "Fed's Bowman: Expect AI adoption to raise productivity, lower inflation pressures\u270e",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9896909,
+   "ts": "2026-12-16T14:03:41+00:00",
+   "ingested": "2026-12-16T14:04:16.555826+00:00",
+   "headline": "Adobe launches AI agent tools for brands in CX Enterprise. $ADBE",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9896908,
+   "ts": "2026-12-16T14:03:12+00:00",
+   "ingested": "2026-12-16T14:04:16.555841+00:00",
+   "headline": "Fed's Bowman: Complex and circular financing of data-center buildout makes it harder to assess risk; see risks to financial stability from AI financing\u270e",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9896907,
+   "ts": "2026-12-16T14:03:12+00:00",
+   "ingested": "2026-12-16T14:04:16.555850+00:00",
+   "headline": "Apple: Apple Home collection available starting today. $AAPL",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9896906,
+   "ts": "2026-12-16T14:02:52+00:00",
+   "ingested": "2026-12-16T14:04:16.555860+00:00",
+   "headline": "Lutnick held up release of recent OpenAI models - The Information.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9896905,
+   "ts": "2026-12-16T14:02:47+00:00",
+   "ingested": "2026-12-16T14:04:16.555869+00:00",
+   "headline": "Fed's Bowman: Expects SI adoption to raise productivity, lower inflation pressures",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9896893,
    "ts": "2026-12-16T14:01:57+00:00",
@@ -3943,62 +3999,6 @@
    "ts": "2026-12-12T22:10:33+00:00",
    "ingested": "2026-12-13T02:21:32.753838+00:00",
    "headline": "India govt: Canada-India trade pact covers goods, services, digital commerce, FDI; signing planned for 2027",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9891820,
-   "ts": "2026-12-12T22:09:41+00:00",
-   "ingested": "2026-12-13T02:21:32.753859+00:00",
-   "headline": "India govt: Canada-India trade pact targets bilateral commerce of CAD 70 billion by 2030",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9891819,
-   "ts": "2026-12-12T22:09:26+00:00",
-   "ingested": "2026-12-13T02:21:32.753873+00:00",
-   "headline": "India govt: Canada and India finalize talks on comprehensive economic partnership agreement",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9891818,
-   "ts": "2026-12-12T22:06:56+00:00",
-   "ingested": "2026-12-13T02:21:32.753887+00:00",
-   "headline": "Israel's PM Eisenkot has appointed Ron Prosor as Israel's next ambassador to US - Israel's Channel 14 News",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9891813,
-   "ts": "2026-12-12T21:45:38+00:00",
-   "ingested": "2026-12-13T02:21:32.753898+00:00",
-   "headline": "Tariffs on over 95% of Canada-India trade to be cut or removed: Carney",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9891812,
-   "ts": "2026-12-12T21:45:38+00:00",
-   "ingested": "2026-12-13T02:21:32.753909+00:00",
-   "headline": "Canada's PM Carney: Canada and India conclude talks on broad free trade deal",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9891789,
-   "ts": "2026-12-12T20:39:42+00:00",
-   "ingested": "2026-12-13T02:21:32.753918+00:00",
-   "headline": "no immediate Saudi confirmation of Houthi claim",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9891788,
-   "ts": "2026-12-12T20:39:22+00:00",
-   "ingested": "2026-12-13T02:21:32.753927+00:00",
-   "headline": "Yemen's Houthis: attack on Gasco gas plant supplying Riyadh",
    "channel": "rss",
    "source": "financialjuice"
   }
