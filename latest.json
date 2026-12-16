@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-16T10:15:05.050420+00:00",
+ "updated": "2026-12-16T10:16:45.032975+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9896572,
+   "ts": "2026-12-16T10:16:17+00:00",
+   "ingested": "2026-12-16T10:16:45.032152+00:00",
+   "headline": "HSBC: The EUR - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9896568,
    "ts": "2026-12-16T10:14:27+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-12T07:55:57+00:00",
    "ingested": "2026-12-12T10:33:23.410439+00:00",
    "headline": "700 injured in blast at Serbia's defense industry plant, official says",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9891458,
-   "ts": "2026-12-12T05:08:08+00:00",
-   "ingested": "2026-12-12T10:33:23.410458+00:00",
-   "headline": "USTR: Mexico's manufacturing practices are unreasonable restrictions on U.S. trade, subject to action under Section 301 of Trade Act",
    "channel": "rss",
    "source": "financialjuice"
   }
