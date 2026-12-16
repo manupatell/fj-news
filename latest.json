@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-16T23:02:09.364483+00:00",
+ "updated": "2026-12-16T23:12:09.375242+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9897709,
+   "ts": "2026-12-16T23:11:52+00:00",
+   "ingested": "2026-12-16T23:12:09.374624+00:00",
+   "headline": "EU's Costa: next EU leaders meeting to debate 7-year budget set for January 21",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9897703,
    "ts": "2026-12-16T23:01:28+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-15T03:08:42+00:00",
    "ingested": "2026-12-15T03:10:28.188423+00:00",
    "headline": "India trade minister: no easing of ethanol imports from US under deal",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9894202,
-   "ts": "2026-12-15T03:08:16+00:00",
-   "ingested": "2026-12-15T03:08:48.193125+00:00",
-   "headline": "India trade minister: all genetically modified food products excluded from deal",
    "channel": "rss",
    "source": "financialjuice"
   }
