@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-16T21:08:49.323923+00:00",
+ "updated": "2026-12-16T21:17:09.331239+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9897564,
+   "ts": "2026-12-16T21:16:42+00:00",
+   "ingested": "2026-12-16T21:17:09.330626+00:00",
+   "headline": "OpenAI's latest funding round remains unfilled - Fortune",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9897550,
    "ts": "2026-12-16T21:07:32+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-15T02:38:03+00:00",
    "ingested": "2026-12-15T02:48:38.226301+00:00",
    "headline": "IISER says India-U.S. agreement gives Indian marine exporters a competitive edge over rivals",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9894150,
-   "ts": "2026-12-15T02:38:03+00:00",
-   "ingested": "2026-12-15T02:48:38.226310+00:00",
-   "headline": "Ister: deal includes safeguards to address future tariffs and maintain competitive edge",
    "channel": "rss",
    "source": "financialjuice"
   }
