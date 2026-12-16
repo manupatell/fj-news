@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-16T00:36:29.517952+00:00",
+ "updated": "2026-12-16T00:43:09.518158+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9895900,
+   "ts": "2026-12-16T00:41:44+00:00",
+   "ingested": "2026-12-16T00:43:09.517526+00:00",
+   "headline": "South Korea's Lee to meet Trump at Mar-a-Lago: Blue House official",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9895899,
    "ts": "2026-12-16T00:35:53+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-11T19:32:18+00:00",
    "ingested": "2026-12-11T20:11:27.004423+00:00",
    "headline": "NYMEX Nat Gas Jan. futures settle at $3.9710/MMBTU",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890915,
-   "ts": "2026-12-11T19:31:12+00:00",
-   "ingested": "2026-12-11T20:11:27.004431+00:00",
-   "headline": "NYMEX diesel Jan. futures settle at $3.2193 a gallon",
    "channel": "rss",
    "source": "financialjuice"
   }
