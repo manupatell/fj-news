@@ -1,7 +1,55 @@
 {
- "updated": "2026-12-16T14:15:06.584255+00:00",
+ "updated": "2026-12-16T14:16:46.541650+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9896934,
+   "ts": "2026-12-16T14:16:21+00:00",
+   "ingested": "2026-12-16T14:16:46.540915+00:00",
+   "headline": "Micron to Produce First US LPDDR5X, Invest $1B+ in Manassas From 2028 - Apple $AAPL",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9896933,
+   "ts": "2026-12-16T14:16:02+00:00",
+   "ingested": "2026-12-16T14:16:46.540930+00:00",
+   "headline": "JPMorgan: Hawkish Fed Seen as Biggest Risk to Equities Amid Market Deleveraging - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9896932,
+   "ts": "2026-12-16T14:15:49+00:00",
+   "ingested": "2026-12-16T14:16:46.540941+00:00",
+   "headline": "Micron and Apple expand partnership with American-made memory $AAPL",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9896927,
+   "ts": "2026-12-16T14:15:18+00:00",
+   "ingested": "2026-12-16T14:16:46.540951+00:00",
+   "headline": "US Industrial Production MoM Actual -0.1% (Forecast 0.1%, Previous -0.4%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9896926,
+   "ts": "2026-12-16T14:15:18+00:00",
+   "ingested": "2026-12-16T14:16:46.540961+00:00",
+   "headline": "US Manufacturing Output MoM Actual -0.2% (Forecast 0.1%, Previous 0.3%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9896925,
+   "ts": "2026-12-16T14:15:18+00:00",
+   "ingested": "2026-12-16T14:16:46.540971+00:00",
+   "headline": "US Capacity Utilization Actual 76.7% (Forecast 76.8%, Previous 76.4%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9896924,
    "ts": "2026-12-16T14:14:42+00:00",
@@ -3951,54 +3999,6 @@
    "ts": "2026-12-13T21:45:03+00:00",
    "ingested": "2026-12-13T21:46:09.673533+00:00",
    "headline": "NZ s/adj electronic card retail sales decline 0.5% in Nov vs previous month",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9892232,
-   "ts": "2026-12-13T21:20:21+00:00",
-   "ingested": "2026-12-13T21:21:09.594916+00:00",
-   "headline": "Earthquake of magnitude 5.82 hits Gansu, China: GFZ",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9892217,
-   "ts": "2026-12-13T20:58:44+00:00",
-   "ingested": "2026-12-13T20:59:29.586358+00:00",
-   "headline": "Microsoft on Azure storage issue: initial review finds no sign of cybersecurity breach",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9892207,
-   "ts": "2026-12-13T19:41:54+00:00",
-   "ingested": "2026-12-13T19:42:49.633045+00:00",
-   "headline": "US military: no vessels struck sea mines while passing internationally through Strait of Hormuz",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9892197,
-   "ts": "2026-12-13T19:08:59+00:00",
-   "ingested": "2026-12-13T19:09:29.600412+00:00",
-   "headline": "Microsoft: Azure storage facing disruptions across several regions",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9892168,
-   "ts": "2026-12-13T17:36:52+00:00",
-   "ingested": "2026-12-13T17:37:49.553483+00:00",
-   "headline": "Israeli PM Eisenkot likely to meet Trump in Florida next week: senior Israeli official",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9892167,
-   "ts": "2026-12-13T17:34:32+00:00",
-   "ingested": "2026-12-13T17:36:09.536942+00:00",
-   "headline": "Israeli PM Eisenkot to visit Trump in Mar-a-Lago next week: Israeli broadcaster",
    "channel": "rss",
    "source": "financialjuice"
   }
