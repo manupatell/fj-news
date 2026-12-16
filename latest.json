@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-16T21:58:49.329948+00:00",
+ "updated": "2026-12-16T22:05:29.344038+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9897633,
+   "ts": "2026-12-16T22:04:37+00:00",
+   "ingested": "2026-12-16T22:05:29.343319+00:00",
+   "headline": "Attack on power generation plant in Saudi Arabia's Jazan causes no casualties: Saudi state news agency citing energy ministry source",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9897610,
    "ts": "2026-12-16T21:47:22+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-15T02:39:40+00:00",
    "ingested": "2026-12-15T02:48:38.226254+00:00",
    "headline": "India trade minister: $3 billion of auto components exports will not face extra section 232 tariffs",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9894163,
-   "ts": "2026-12-15T02:39:40+00:00",
-   "ingested": "2026-12-15T02:48:38.226265+00:00",
-   "headline": "India trade minister: nearly 50% of Indian exports to face zero tariffs in US market",
    "channel": "rss",
    "source": "financialjuice"
   }
