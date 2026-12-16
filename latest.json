@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-16T01:18:28.691603+00:00",
+ "updated": "2026-12-16T01:23:28.694304+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9895924,
+   "ts": "2026-12-16T01:21:52+00:00",
+   "ingested": "2026-12-16T01:23:28.693836+00:00",
+   "headline": "China cbank pumps 53.5 billion yuan via overnight reverse repos at 1.25%: statement",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9895910,
    "ts": "2026-12-16T01:07:56+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-11T19:39:52+00:00",
    "ingested": "2026-12-11T20:11:27.004396+00:00",
    "headline": "Fed's Waller: Monthly job growth of zero to 50k may be the \"new normal\"",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890933,
-   "ts": "2026-12-11T19:39:46+00:00",
-   "ingested": "2026-12-11T20:11:27.004406+00:00",
-   "headline": "Fed's Waller: Concerned there is not enough churn in the labor market, but that is not a problem monetary policy can address.",
    "channel": "rss",
    "source": "financialjuice"
   }
