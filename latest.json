@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-16T15:31:06.595659+00:00",
+ "updated": "2026-12-16T15:32:46.595092+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9897084,
+   "ts": "2026-12-16T15:30:22+00:00",
+   "ingested": "2026-12-16T15:32:46.594432+00:00",
+   "headline": "EIA Crude Cushing Inventories  Actual -0.257M (Forecast -, Previous -0.530M)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9897083,
    "ts": "2026-12-16T15:30:01+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-14T23:34:13+00:00",
    "ingested": "2026-12-15T02:48:38.227189+00:00",
    "headline": "UK\u2019s PM Burnham: King to invite Premier Li to Balmoral in Scotland",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9892964,
-   "ts": "2026-12-14T11:57:57+00:00",
-   "ingested": "2026-12-14T11:58:24.190381+00:00",
-   "headline": "DeepSeek upgrades flash model using NVIDIA and Huawei chips - Report $NVDA",
    "channel": "rss",
    "source": "financialjuice"
   }
