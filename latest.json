@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-16T14:00:25.123946+00:00",
+ "updated": "2026-12-16T14:02:05.135159+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9896892,
+   "ts": "2026-12-16T14:01:33+00:00",
+   "ingested": "2026-12-16T14:02:05.134395+00:00",
+   "headline": "Fed's Bowman: Complex and circular financing of data-center buildout makes it harder to assess risk",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9896891,
+   "ts": "2026-12-16T14:01:18+00:00",
+   "ingested": "2026-12-16T14:02:05.134411+00:00",
+   "headline": "Fed's Bowman: Data-center buildout likely affected by increased regulation, delays from public concern and local opposition",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9896890,
+   "ts": "2026-12-16T14:01:07+00:00",
+   "ingested": "2026-12-16T14:02:05.134423+00:00",
+   "headline": "Fed's Bowman: Inflation pressures from tech buildout seem to persist despite early signs of slowing",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9896889,
+   "ts": "2026-12-16T14:00:56+00:00",
+   "ingested": "2026-12-16T14:02:05.134442+00:00",
+   "headline": "Fed's Bowman: Data-center investment returns seem centered on a few large firms, some of which have governance questions that will pose additional risk",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9896888,
+   "ts": "2026-12-16T14:00:40+00:00",
+   "ingested": "2026-12-16T14:02:05.134453+00:00",
+   "headline": "Fed's Bowman: Prepared to adjust views on appropriate policy path as conditions require",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9896871,
    "ts": "2026-12-16T14:00:00+00:00",
@@ -3959,46 +3999,6 @@
    "ts": "2026-12-12T20:35:20+00:00",
    "ingested": "2026-12-13T02:21:32.753936+00:00",
    "headline": "Yemen's Houthis: Attack on financial hub in Saudi capital Riyadh",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9891786,
-   "ts": "2026-12-12T20:33:47+00:00",
-   "ingested": "2026-12-13T02:21:32.753945+00:00",
-   "headline": "Yemen's Houthis: attack on Saudi Arabia's Jeddah port",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9891785,
-   "ts": "2026-12-12T20:33:25+00:00",
-   "ingested": "2026-12-13T02:21:32.753955+00:00",
-   "headline": "Yemen's Houthis: pumping station targeted on Saudi Arabia's east-west pipeline",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9891745,
-   "ts": "2026-12-12T18:18:38+00:00",
-   "ingested": "2026-12-13T02:21:32.753966+00:00",
-   "headline": "Microsoft: sign-in problem with Microsoft 365 desktop clients resolved after user confirmation",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9891730,
-   "ts": "2026-12-12T17:29:33+00:00",
-   "ingested": "2026-12-13T02:21:32.753977+00:00",
-   "headline": "Microsoft: remediation steps implemented for users with sign-in errors on 365 desktop clients; telemetry shows recovery",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9891724,
-   "ts": "2026-12-12T17:15:03+00:00",
-   "ingested": "2026-12-13T02:21:32.753989+00:00",
-   "headline": "US president urges Ukrainian counterpart to visit Moscow for direct talks with Vladimir Putin in 50-minute call between leaders - FT",
    "channel": "rss",
    "source": "financialjuice"
   }
