@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-16T10:13:25.029083+00:00",
+ "updated": "2026-12-16T10:15:05.050420+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9896568,
+   "ts": "2026-12-16T10:14:27+00:00",
+   "ingested": "2026-12-16T10:15:05.049564+00:00",
+   "headline": "Lloyds: UK Employment - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9896567,
    "ts": "2026-12-16T10:06:40+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-12T05:08:08+00:00",
    "ingested": "2026-12-12T10:33:23.410458+00:00",
    "headline": "USTR: Mexico's manufacturing practices are unreasonable restrictions on U.S. trade, subject to action under Section 301 of Trade Act",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9891438,
-   "ts": "2026-12-12T04:58:13+00:00",
-   "ingested": "2026-12-12T10:33:23.410471+00:00",
-   "headline": "USTR on Mexico: to propose responsive measures in investigation at later date",
    "channel": "rss",
    "source": "financialjuice"
   }
