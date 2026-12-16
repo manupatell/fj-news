@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-16T19:53:49.319985+00:00",
+ "updated": "2026-12-16T20:02:09.325035+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9897475,
+   "ts": "2026-12-16T20:00:37+00:00",
+   "ingested": "2026-12-16T20:02:09.324266+00:00",
+   "headline": "UKMTO: Verified source reports a tanker was struck by an unknown projectile.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9897474,
+   "ts": "2026-12-16T20:00:28+00:00",
+   "ingested": "2026-12-16T20:02:09.324280+00:00",
+   "headline": "UKMTO: Received a time-late report of an incident near the port of Basra",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9897471,
    "ts": "2026-12-16T19:53:04+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-15T02:37:38+00:00",
    "ingested": "2026-12-15T02:48:38.226461+00:00",
    "headline": "India trade minister: agreement includes safeguards to manage future tariffs and maintain competitive edge",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9894137,
-   "ts": "2026-12-15T02:32:24+00:00",
-   "ingested": "2026-12-15T02:48:38.226469+00:00",
-   "headline": "China property investment declines 22.1% y/y Jan-Nov",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9894136,
-   "ts": "2026-12-15T02:32:22+00:00",
-   "ingested": "2026-12-15T02:48:38.226478+00:00",
-   "headline": "Minister: deal offers protections to manage any future tariffs and maintain competitive edge",
    "channel": "rss",
    "source": "financialjuice"
   }
