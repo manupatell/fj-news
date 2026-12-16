@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-16T00:31:29.515940+00:00",
+ "updated": "2026-12-16T00:36:29.517952+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9895899,
+   "ts": "2026-12-16T00:35:53+00:00",
+   "ingested": "2026-12-16T00:36:29.517324+00:00",
+   "headline": "South Korea's won drops 1% against dollar",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9895880,
    "ts": "2026-12-16T00:30:02+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-11T19:31:12+00:00",
    "ingested": "2026-12-11T20:11:27.004431+00:00",
    "headline": "NYMEX diesel Jan. futures settle at $3.2193 a gallon",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890914,
-   "ts": "2026-12-11T19:31:06+00:00",
-   "ingested": "2026-12-11T20:11:27.004439+00:00",
-   "headline": "NYMEX gasoline Jan. futures settle at $2.3563 a gallon",
    "channel": "rss",
    "source": "financialjuice"
   }
