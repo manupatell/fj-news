@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-16T12:53:45.088452+00:00",
+ "updated": "2026-12-16T13:00:25.098750+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9896774,
+   "ts": "2026-12-16T12:59:40+00:00",
+   "ingested": "2026-12-16T13:00:25.098074+00:00",
+   "headline": "Secured Overnight Financing Rate 4.20% Dec. 15 vs 4.14% Dec. 14",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9896773,
    "ts": "2026-12-16T12:52:46+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-12T14:34:26+00:00",
    "ingested": "2026-12-12T14:35:03.423243+00:00",
    "headline": "Russia ready to offer Serbia necessary aid after blast at facility near Belgrade: foreign ministry",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9891640,
-   "ts": "2026-12-12T14:01:38+00:00",
-   "ingested": "2026-12-12T14:03:23.414102+00:00",
-   "headline": "Belgian government collapses: king accepts Prime Minister De Wever's resignation, palace statement says",
    "channel": "rss",
    "source": "financialjuice"
   }
