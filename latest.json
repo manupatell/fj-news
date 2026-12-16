@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-16T03:53:08.743712+00:00",
+ "updated": "2026-12-16T03:59:48.743673+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9896129,
+   "ts": "2026-12-16T03:57:59+00:00",
+   "ingested": "2026-12-16T03:59:48.743147+00:00",
+   "headline": "Nvidia CEO Jensen Huang admits to relations with more foreign women, sparking concerns - NYT",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9896128,
+   "ts": "2026-12-16T03:57:59+00:00",
+   "ingested": "2026-12-16T03:59:48.743165+00:00",
+   "headline": "New York attorney general investigates Nvidia over Huang\u2019s interests, Megaspeed transactions - WSJ",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9896110,
    "ts": "2026-12-16T03:42:57+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-11T19:54:01+00:00",
    "ingested": "2026-12-11T20:11:27.004307+00:00",
    "headline": "Fed's Cook: My biggest fear is inflation expectations becoming unanchored",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890953,
-   "ts": "2026-12-11T19:52:44+00:00",
-   "ingested": "2026-12-11T20:11:27.004316+00:00",
-   "headline": "Brent crude futures settle at $84.77/bbl, down $5.41, 6%.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890942,
-   "ts": "2026-12-11T19:46:00+00:00",
-   "ingested": "2026-12-11T20:11:27.004326+00:00",
-   "headline": "Fed's Cook: Markets are functioning based on a broad range of indicators",
    "channel": "rss",
    "source": "financialjuice"
   }
