@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-16T15:26:06.617568+00:00",
+ "updated": "2026-12-16T15:31:06.595659+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9897083,
+   "ts": "2026-12-16T15:30:01+00:00",
+   "ingested": "2026-12-16T15:31:06.594933+00:00",
+   "headline": "EIA Distillate Inventories Actual 0.637M (Forecast 1.8M, Previous 5.890M)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9897082,
+   "ts": "2026-12-16T15:30:01+00:00",
+   "ingested": "2026-12-16T15:31:06.594947+00:00",
+   "headline": "EIA Gasoline Inventories Actual 3.109M (Forecast 2.8M, Previous 4.420M)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9897081,
+   "ts": "2026-12-16T15:30:01+00:00",
+   "ingested": "2026-12-16T15:31:06.594957+00:00",
+   "headline": "EIA Crude Oil Inventories Actual -2.074M (Forecast 2.17M, Previous 2.360M)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9897080,
+   "ts": "2026-12-16T15:29:27+00:00",
+   "ingested": "2026-12-16T15:31:06.594968+00:00",
+   "headline": "Tesla seeks driverless vehicle testing permit in California; application under review - California DMV. $TSLA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9897079,
    "ts": "2026-12-16T15:24:31+00:00",
@@ -3967,38 +3999,6 @@
    "ts": "2026-12-14T11:57:57+00:00",
    "ingested": "2026-12-14T11:58:24.190381+00:00",
    "headline": "DeepSeek upgrades flash model using NVIDIA and Huawei chips - Report $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9892908,
-   "ts": "2026-12-14T10:58:56+00:00",
-   "ingested": "2026-12-14T11:00:04.175152+00:00",
-   "headline": "French government survives the second no-confidence motion, filed by the Socialist Party",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9892907,
-   "ts": "2026-12-14T10:54:43+00:00",
-   "ingested": "2026-12-14T10:55:04.177205+00:00",
-   "headline": "Hezbollah lawmaker Fadlallah: We are not leaving the streets before a solution",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9892906,
-   "ts": "2026-12-14T10:54:25+00:00",
-   "ingested": "2026-12-14T10:55:04.177222+00:00",
-   "headline": "Hezbollah lawmaker Hassan Fadelallah: Ignoring protesters' demands will lead to wider protests and 'steps the authorities do not expect'",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9892846,
-   "ts": "2026-12-14T09:51:18+00:00",
-   "ingested": "2026-12-14T09:53:04.170172+00:00",
-   "headline": "ING: The JPY - FJElite",
    "channel": "rss",
    "source": "financialjuice"
   }
