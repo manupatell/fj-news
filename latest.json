@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-16T20:42:09.314735+00:00",
+ "updated": "2026-12-16T20:45:29.321501+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9897523,
+   "ts": "2026-12-16T20:45:05+00:00",
+   "ingested": "2026-12-16T20:45:29.320910+00:00",
+   "headline": "Rep. Meeks Releases Transcribed Huang Testimony",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9897507,
    "ts": "2026-12-16T20:21:47+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-15T02:37:38+00:00",
    "ingested": "2026-12-15T02:48:38.226406+00:00",
    "headline": "India trade minister: India-U.S. deal offers Indian marine exporters an edge over competitors",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9894141,
-   "ts": "2026-12-15T02:37:38+00:00",
-   "ingested": "2026-12-15T02:48:38.226417+00:00",
-   "headline": "India trade minister: several Indian agricultural products to receive zero-duty access to US",
    "channel": "rss",
    "source": "financialjuice"
   }
