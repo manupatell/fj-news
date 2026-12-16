@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-16T20:03:49.323073+00:00",
+ "updated": "2026-12-16T20:12:09.312753+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9897490,
+   "ts": "2026-12-16T20:10:44+00:00",
+   "ingested": "2026-12-16T20:12:09.312080+00:00",
+   "headline": "US Treasury Secretary Bessent ends event in Miami.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9897476,
    "ts": "2026-12-16T20:02:03+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-15T02:37:38+00:00",
    "ingested": "2026-12-15T02:48:38.226440+00:00",
    "headline": "India trade minister: deal to help India join trusted global value chains, boost US investments",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9894139,
-   "ts": "2026-12-15T02:37:38+00:00",
-   "ingested": "2026-12-15T02:48:38.226450+00:00",
-   "headline": "India trade minister: India expands calibrated domestic market access to US, addressing farm concerns",
    "channel": "rss",
    "source": "financialjuice"
   }
