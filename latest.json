@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-16T14:40:06.591171+00:00",
+ "updated": "2026-12-16T14:45:06.524530+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9896994,
+   "ts": "2026-12-16T14:44:51+00:00",
+   "ingested": "2026-12-16T14:45:06.523857+00:00",
+   "headline": "Fed's Bowman: Expect to see inflation relax as energy prices ebb",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9896993,
+   "ts": "2026-12-16T14:43:19+00:00",
+   "ingested": "2026-12-16T14:45:06.523877+00:00",
+   "headline": "The UAE exit doesn\u2019t make a big difference to OPEC - Secretary General.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9896992,
    "ts": "2026-12-16T14:39:37+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-14T00:26:38+00:00",
    "ingested": "2026-12-14T06:41:14.140576+00:00",
    "headline": "China PBOC projected to fix yuan midpoint at 6.6842 per dollar: estimate",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9892300,
-   "ts": "2026-12-14T00:03:15+00:00",
-   "ingested": "2026-12-14T06:41:14.140584+00:00",
-   "headline": "China's Xi meets German chancellor in Miami: CCTV reports",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9892288,
-   "ts": "2026-12-13T23:53:18+00:00",
-   "ingested": "2026-12-14T06:41:14.140594+00:00",
-   "headline": "Boj tankan: sentiment gauges for small manufacturers, non-manufacturers reach highest level since August 1991",
    "channel": "rss",
    "source": "financialjuice"
   }
