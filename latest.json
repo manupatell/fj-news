@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-16T11:03:25.053782+00:00",
+ "updated": "2026-12-16T11:11:45.055731+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9896628,
+   "ts": "2026-12-16T11:10:41+00:00",
+   "ingested": "2026-12-16T11:11:45.054947+00:00",
+   "headline": "Google: Google Cloud dedicated has entered its operational transition phase, initiating early-access operations ahead of general availability in 2027.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9896627,
    "ts": "2026-12-16T11:02:40+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-12T09:04:59+00:00",
    "ingested": "2026-12-12T10:33:23.410407+00:00",
    "headline": "Catalan separatist leader Puigdemont arrives in Spain, concluding nine years of exile",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9891498,
-   "ts": "2026-12-12T07:55:57+00:00",
-   "ingested": "2026-12-12T10:33:23.410425+00:00",
-   "headline": "Deaths reported in explosion at Serbia's defense industry facility, official says",
    "channel": "rss",
    "source": "financialjuice"
   }
