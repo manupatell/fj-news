@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-16T22:53:49.365493+00:00",
+ "updated": "2026-12-16T22:55:29.374109+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9897694,
+   "ts": "2026-12-16T22:53:47+00:00",
+   "ingested": "2026-12-16T22:55:29.373492+00:00",
+   "headline": "Colombia president: 81% of Colombian exports to US exempt from reciprocal tariffs, up from 69%",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9897693,
    "ts": "2026-12-16T22:52:33+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-15T02:59:55+00:00",
    "ingested": "2026-12-15T03:00:28.197806+00:00",
    "headline": "Minister: legal review of deal would take two to two and a half months to complete",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9894188,
-   "ts": "2026-12-15T02:57:29+00:00",
-   "ingested": "2026-12-15T02:58:48.180259+00:00",
-   "headline": "Minister: India can purchase almost $50 billion in coking coal from US over next 5 years",
    "channel": "rss",
    "source": "financialjuice"
   }
