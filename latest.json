@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-16T20:12:09.312753+00:00",
+ "updated": "2026-12-16T20:22:09.328327+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9897507,
+   "ts": "2026-12-16T20:21:47+00:00",
+   "ingested": "2026-12-16T20:22:09.327606+00:00",
+   "headline": "US Air Force releases new plan for the  Sentinel ICBM program, rollout may be delayed 5-years, and cost $185 billion.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9897490,
    "ts": "2026-12-16T20:10:44+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-15T02:37:38+00:00",
    "ingested": "2026-12-15T02:48:38.226417+00:00",
    "headline": "India trade minister: several Indian agricultural products to receive zero-duty access to US",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9894140,
-   "ts": "2026-12-15T02:37:38+00:00",
-   "ingested": "2026-12-15T02:48:38.226440+00:00",
-   "headline": "India trade minister: deal to help India join trusted global value chains, boost US investments",
    "channel": "rss",
    "source": "financialjuice"
   }
