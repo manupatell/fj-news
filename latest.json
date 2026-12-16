@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-16T14:31:46.529047+00:00",
+ "updated": "2026-12-16T14:33:26.517737+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9896984,
+   "ts": "2026-12-16T14:32:39+00:00",
+   "ingested": "2026-12-16T14:33:26.517115+00:00",
+   "headline": "Fed's Bowman: Fed rate projections are a distraction.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9896971,
    "ts": "2026-12-16T14:30:37+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-13T23:50:05+00:00",
    "ingested": "2026-12-14T06:41:14.140657+00:00",
    "headline": "BoJ tankan: Japan firms predict consumer prices to increase 2.5% annually in 3 years vs 2.6% in previous survey",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9892281,
-   "ts": "2026-12-13T23:50:05+00:00",
-   "ingested": "2026-12-14T06:41:14.140667+00:00",
-   "headline": "BOJ Tankan: Japan big manufacturers expect dollar to average 155.75 yen in FY2026/27",
    "channel": "rss",
    "source": "financialjuice"
   }
