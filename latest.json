@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-16T14:38:26.525477+00:00",
+ "updated": "2026-12-16T14:40:06.591171+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9896992,
+   "ts": "2026-12-16T14:39:37+00:00",
+   "ingested": "2026-12-16T14:40:06.590446+00:00",
+   "headline": "OPEC Chief: There is \u201cabsolutely not\u2019 any oil surplus expected.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9896991,
+   "ts": "2026-12-16T14:38:46+00:00",
+   "ingested": "2026-12-16T14:40:06.590464+00:00",
+   "headline": "Fed's Bowman: There is no dynamism in the job market.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9896990,
    "ts": "2026-12-16T14:37:28+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-13T23:53:18+00:00",
    "ingested": "2026-12-14T06:41:14.140594+00:00",
    "headline": "Boj tankan: sentiment gauges for small manufacturers, non-manufacturers reach highest level since August 1991",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9892287,
-   "ts": "2026-12-13T23:52:36+00:00",
-   "ingested": "2026-12-14T06:41:14.140603+00:00",
-   "headline": "BOJ Tankan: big non-manufacturers' confidence index reaches highest since June 2026",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9892286,
-   "ts": "2026-12-13T23:52:22+00:00",
-   "ingested": "2026-12-14T06:41:14.140615+00:00",
-   "headline": "BOJ Tankan: big makers\u2019 sentiment index reaches highest since May 1991",
    "channel": "rss",
    "source": "financialjuice"
   }
