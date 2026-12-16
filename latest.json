@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-16T12:01:45.075650+00:00",
+ "updated": "2026-12-16T12:05:05.076989+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9896696,
+   "ts": "2026-12-16T12:03:29+00:00",
+   "ingested": "2026-12-16T12:05:05.076249+00:00",
+   "headline": "4 state sue OpenAI, Anthropic, Google to halt AI training - Axios",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9896682,
+   "ts": "2026-12-16T12:00:07+00:00",
+   "ingested": "2026-12-16T12:05:05.076263+00:00",
+   "headline": "US MBA 30-Yr Mortgage Rate Actual 7.32% (Forecast -, Previous 7.35%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9896681,
    "ts": "2026-12-16T12:00:00+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-12T11:35:09+00:00",
    "ingested": "2026-12-12T11:36:43.361948+00:00",
    "headline": "Germany's SPD party nominates eastern state premier Manuela Schwesig to co-lead party, SPD spokesperson says - source",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9891529,
-   "ts": "2026-12-12T09:52:00+00:00",
-   "ingested": "2026-12-12T10:33:23.410342+00:00",
-   "headline": "Saudi civil defense: danger over in Farasan governorate",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9891528,
-   "ts": "2026-12-12T09:49:50+00:00",
-   "ingested": "2026-12-12T10:33:23.410367+00:00",
-   "headline": "Saudi civil defense issues warning of possible threat in Farasan governorate",
    "channel": "rss",
    "source": "financialjuice"
   }
