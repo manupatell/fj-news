@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-16T14:26:46.524008+00:00",
+ "updated": "2026-12-16T14:28:26.516123+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9896963,
+   "ts": "2026-12-16T14:27:44+00:00",
+   "ingested": "2026-12-16T14:28:26.515456+00:00",
+   "headline": "Fed's Bowman: Conditions could change materially to the upside or downside in 2027; the Fed must be responsive",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9896962,
    "ts": "2026-12-16T14:25:41+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-13T23:50:05+00:00",
    "ingested": "2026-12-14T06:41:14.140676+00:00",
    "headline": "BoJ Tankan: December all firms employment index at -38",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9892279,
-   "ts": "2026-12-13T23:50:05+00:00",
-   "ingested": "2026-12-14T06:41:14.140685+00:00",
-   "headline": "BOJ Tankan: Japan all firms project euro averaging 178.38 yen for FY2026/27",
    "channel": "rss",
    "source": "financialjuice"
   }
