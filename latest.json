@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-16T00:53:09.523832+00:00",
+ "updated": "2026-12-16T01:01:55.088144+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9895907,
+   "ts": "2026-12-16T01:00:54+00:00",
+   "ingested": "2026-12-16T01:01:55.087479+00:00",
+   "headline": "Taiwan overnight interbank rate opens at 0.805% versus previous session at 0.805%",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9895900,
    "ts": "2026-12-16T00:41:44+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-11T19:39:02+00:00",
    "ingested": "2026-12-11T20:11:27.004414+00:00",
    "headline": "Fed's Waller: Q4 growth may be around 2.5% range",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9890917,
-   "ts": "2026-12-11T19:32:18+00:00",
-   "ingested": "2026-12-11T20:11:27.004423+00:00",
-   "headline": "NYMEX Nat Gas Jan. futures settle at $3.9710/MMBTU",
    "channel": "rss",
    "source": "financialjuice"
   }
