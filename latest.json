@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-16T20:45:29.321501+00:00",
+ "updated": "2026-12-16T20:53:49.314700+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9897536,
+   "ts": "2026-12-16T20:53:22+00:00",
+   "ingested": "2026-12-16T20:53:49.314051+00:00",
+   "headline": "SpaceX is developing in-house AI chip with Broadcom. Plans to use TSMC to manufacture the chip - Sources. $SPCX $AVGO $TSM",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9897523,
    "ts": "2026-12-16T20:45:05+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-15T02:37:38+00:00",
    "ingested": "2026-12-15T02:48:38.226397+00:00",
    "headline": "China's statistics bureau: china has solid basis and conditions for reaching 2026 economic growth goal",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9894142,
-   "ts": "2026-12-15T02:37:38+00:00",
-   "ingested": "2026-12-15T02:48:38.226406+00:00",
-   "headline": "India trade minister: India-U.S. deal offers Indian marine exporters an edge over competitors",
    "channel": "rss",
    "source": "financialjuice"
   }
