@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-16T14:25:06.533138+00:00",
+ "updated": "2026-12-16T14:26:46.524008+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9896962,
+   "ts": "2026-12-16T14:25:41+00:00",
+   "ingested": "2026-12-16T14:26:46.523344+00:00",
+   "headline": "Fed's Bowman: Inflation is too high and price pressures are well above target.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9896961,
+   "ts": "2026-12-16T14:25:30+00:00",
+   "ingested": "2026-12-16T14:26:46.523358+00:00",
+   "headline": "Fed's Bowman: I won't reveal if the outlier 2027 rate projection was hers.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9896960,
+   "ts": "2026-12-16T14:25:13+00:00",
+   "ingested": "2026-12-16T14:26:46.523370+00:00",
+   "headline": "Fed's Bowman: It's important to see how financial conditions react to past hikes before making the next move.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9896959,
+   "ts": "2026-12-16T14:24:58+00:00",
+   "ingested": "2026-12-16T14:26:46.523381+00:00",
+   "headline": "Fed's Bowman: Conditions could change to the upside or downside in 2027",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9896958,
    "ts": "2026-12-16T14:24:43+00:00",
@@ -3967,38 +3999,6 @@
    "ts": "2026-12-13T23:50:05+00:00",
    "ingested": "2026-12-14T06:41:14.140685+00:00",
    "headline": "BOJ Tankan: Japan all firms project euro averaging 178.38 yen for FY2026/27",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9892278,
-   "ts": "2026-12-13T23:50:05+00:00",
-   "ingested": "2026-12-14T06:41:14.140696+00:00",
-   "headline": "Boj tankan: Japan small firms expect fy2026/27 capex to drop 3.6% (poll: -1.8%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9892277,
-   "ts": "2026-12-13T23:50:05+00:00",
-   "ingested": "2026-12-14T06:41:14.140707+00:00",
-   "headline": "BOJ Dec Tankan corporate price outlook: Japan firms anticipate 2.5% consumer price increase in a year vs 2.6% before",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9892276,
-   "ts": "2026-12-13T23:50:05+00:00",
-   "ingested": "2026-12-14T06:41:14.140716+00:00",
-   "headline": "BOJ tankan: Japan large companies forecast FY2026/27 capex up 11.4% (Poll: 11.5%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9892275,
-   "ts": "2026-12-13T23:50:05+00:00",
-   "ingested": "2026-12-14T06:41:14.140726+00:00",
-   "headline": "boj tankan: december big manufacturers\u2019 output capacity index drops to -4 from -2 in september",
    "channel": "rss",
    "source": "financialjuice"
   }
