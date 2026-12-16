@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-16T22:13:49.335023+00:00",
+ "updated": "2026-12-16T22:18:49.337709+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9897643,
+   "ts": "2026-12-16T22:17:25+00:00",
+   "ingested": "2026-12-16T22:18:49.337102+00:00",
+   "headline": "IMF on Sierra Leone: executive board finishes fourth review under extended credit and first review under resilience and sustainability facility",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9897642,
+   "ts": "2026-12-16T22:17:25+00:00",
+   "ingested": "2026-12-16T22:18:49.337117+00:00",
+   "headline": "IMF on Sierra Leone: enables immediate release of about $76.9 mln, bringing total disbursements under both arrangements to about $231.8 mln",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9897637,
    "ts": "2026-12-16T22:13:14+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-15T02:49:33+00:00",
    "ingested": "2026-12-15T02:50:18.186703+00:00",
    "headline": "India trade minister: India\u2019s $500 billion purchase intent non-binding, excludes clawback in agreement",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9894182,
-   "ts": "2026-12-15T02:49:04+00:00",
-   "ingested": "2026-12-15T02:50:18.186716+00:00",
-   "headline": "India trade minister: $500 billion purchase intent from US will include private sector views but confident target will be met",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9894181,
-   "ts": "2026-12-15T02:46:55+00:00",
-   "ingested": "2026-12-15T02:48:38.226202+00:00",
-   "headline": "China's statistics bureau: expects moderate increase in consumer prices",
    "channel": "rss",
    "source": "financialjuice"
   }
