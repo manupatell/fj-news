@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-16T15:15:46.826974+00:00",
+ "updated": "2026-12-16T15:19:26.603549+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9897074,
+   "ts": "2026-12-16T15:18:27+00:00",
+   "ingested": "2026-12-16T15:19:26.602863+00:00",
+   "headline": "Crypto Fear and Greed Index: 6/100 = Extreme Fear",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9897073,
+   "ts": "2026-12-16T15:17:54+00:00",
+   "ingested": "2026-12-16T15:19:26.602875+00:00",
+   "headline": "Fear and Greed Index: 21/100 = Extreme Fear",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9897049,
    "ts": "2026-12-16T15:14:11+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-14T08:02:52+00:00",
    "ingested": "2026-12-14T08:03:04.134407+00:00",
    "headline": "Japan's Fin. Min. Katayama: Annual bond issuance likely to be controlled at a level ensuring market confidence.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9892727,
-   "ts": "2026-12-14T08:02:50+00:00",
-   "ingested": "2026-12-14T08:03:04.134422+00:00",
-   "headline": "Japan Finmin Katayama: Likely no need for additional deficit-covering bonds given higher corporate tax revenue and others",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9892705,
-   "ts": "2026-12-14T08:01:29+00:00",
-   "ingested": "2026-12-14T08:03:04.134432+00:00",
-   "headline": "Currency Strength Chart: Strongest: USD, CAD, EUR, JPY, GBP, CHF, NZD, AUD - Weakest",
    "channel": "rss",
    "source": "financialjuice"
   }
