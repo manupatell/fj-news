@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-16T20:02:09.325035+00:00",
+ "updated": "2026-12-16T20:03:49.323073+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9897476,
+   "ts": "2026-12-16T20:02:03+00:00",
+   "ingested": "2026-12-16T20:03:49.322302+00:00",
+   "headline": "Google: Announcing Gemini Live 1 and Gemini Live Duplex 1. $GOOGL",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9897475,
    "ts": "2026-12-16T20:00:37+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-15T02:37:38+00:00",
    "ingested": "2026-12-15T02:48:38.226450+00:00",
    "headline": "India trade minister: India expands calibrated domestic market access to US, addressing farm concerns",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9894138,
-   "ts": "2026-12-15T02:37:38+00:00",
-   "ingested": "2026-12-15T02:48:38.226461+00:00",
-   "headline": "India trade minister: agreement includes safeguards to manage future tariffs and maintain competitive edge",
    "channel": "rss",
    "source": "financialjuice"
   }
