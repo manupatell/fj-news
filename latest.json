@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-16T20:53:49.314700+00:00",
+ "updated": "2026-12-16T21:00:29.312943+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9897538,
+   "ts": "2026-12-16T20:59:47+00:00",
+   "ingested": "2026-12-16T21:00:29.312369+00:00",
+   "headline": "Industrial Accelerator Act would require EVs to be assembled within the EU to qualify for public support - Nikkei.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9897537,
+   "ts": "2026-12-16T20:59:19+00:00",
+   "ingested": "2026-12-16T21:00:29.312383+00:00",
+   "headline": "EU weighs excluding Japan, South Korea auto parts from EV incentives - Nikkei.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9897536,
    "ts": "2026-12-16T20:53:22+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-15T02:37:40+00:00",
    "ingested": "2026-12-15T02:48:38.226355+00:00",
    "headline": "India trade minister: agreement safeguards and upholds India's interests",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9894144,
-   "ts": "2026-12-15T02:37:40+00:00",
-   "ingested": "2026-12-15T02:48:38.226363+00:00",
-   "headline": "India trade minister: India secured crucial US supplies for data centers",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9894143,
-   "ts": "2026-12-15T02:37:38+00:00",
-   "ingested": "2026-12-15T02:48:38.226397+00:00",
-   "headline": "China's statistics bureau: china has solid basis and conditions for reaching 2026 economic growth goal",
    "channel": "rss",
    "source": "financialjuice"
   }
