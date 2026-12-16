@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-16T12:41:45.089622+00:00",
+ "updated": "2026-12-16T12:50:25.210925+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9896771,
+   "ts": "2026-12-16T12:49:03+00:00",
+   "ingested": "2026-12-16T12:50:25.210137+00:00",
+   "headline": "UKMTO: It has received a report of an incident 96 NM east of Saudi Arabia's Ras Al Khafji.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9896755,
    "ts": "2026-12-16T12:41:32+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-12T13:26:24+00:00",
    "ingested": "2026-12-12T13:26:43.410769+00:00",
    "headline": "Ukraine\u2019s military: strike targets electronics factory in Russia\u2019s Novgorod region",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9891594,
-   "ts": "2026-12-12T12:41:13+00:00",
-   "ingested": "2026-12-12T12:41:43.382249+00:00",
-   "headline": "UK Atomic Energy Authority staff unable to access services including Microsoft email and Teams: FT",
    "channel": "rss",
    "source": "financialjuice"
   }
