@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-16T15:08:26.560017+00:00",
+ "updated": "2026-12-16T15:10:06.563087+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9897048,
+   "ts": "2026-12-16T15:09:40+00:00",
+   "ingested": "2026-12-16T15:10:06.562412+00:00",
+   "headline": "China's Wang Yi: China views Europe as a partner, not a rival",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9897047,
    "ts": "2026-12-16T15:07:08+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-14T07:53:53+00:00",
    "ingested": "2026-12-14T07:54:44.134233+00:00",
    "headline": "Japan's Fin. Min. Katayama: Additional deficit bonds unnecessary to fund tax cut",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9892698,
-   "ts": "2026-12-14T07:53:30+00:00",
-   "ingested": "2026-12-14T07:54:44.134247+00:00",
-   "headline": "Japan's Fin. Min. Katayama: I see substantial savings from the effort to cut redundancy",
    "channel": "rss",
    "source": "financialjuice"
   }
