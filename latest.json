@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-16T12:33:25.096876+00:00",
+ "updated": "2026-12-16T12:41:45.089622+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9896755,
+   "ts": "2026-12-16T12:41:32+00:00",
+   "ingested": "2026-12-16T12:41:45.088913+00:00",
+   "headline": "Iraq: Two vessels got attacked by drones in its water - INA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9896729,
    "ts": "2026-12-16T12:22:20+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-12T12:41:13+00:00",
    "ingested": "2026-12-12T12:41:43.382249+00:00",
    "headline": "UK Atomic Energy Authority staff unable to access services including Microsoft email and Teams: FT",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9891591,
-   "ts": "2026-12-12T12:20:21+00:00",
-   "ingested": "2026-12-12T12:21:43.405491+00:00",
-   "headline": "Seven killed in explosives plant blast in Serbia: police official",
    "channel": "rss",
    "source": "financialjuice"
   }
