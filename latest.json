@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-16T15:00:46.577476+00:00",
+ "updated": "2026-12-16T15:02:26.571847+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9897022,
+   "ts": "2026-12-16T15:01:38+00:00",
+   "ingested": "2026-12-16T15:02:26.571159+00:00",
+   "headline": "China's President Xi concludes G20 trip, leaves Miami for Beijing - CCTV.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9897021,
+   "ts": "2026-12-16T15:00:43+00:00",
+   "ingested": "2026-12-16T15:02:26.571172+00:00",
+   "headline": "Bechtel to complete Intel's Arizona chipmaking facility. $INTC",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9897013,
    "ts": "2026-12-16T15:00:01+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-14T05:17:18+00:00",
    "ingested": "2026-12-14T06:41:14.140476+00:00",
    "headline": "Microsoft on Azure storage issue: restored services after outage affected some customers",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9892530,
-   "ts": "2026-12-14T05:08:14+00:00",
-   "ingested": "2026-12-14T06:41:14.140492+00:00",
-   "headline": "Japan's upper house approves bill to reduce food sales tax to 1% from 8% for two years starting April 2027",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9892506,
-   "ts": "2026-12-14T04:58:16+00:00",
-   "ingested": "2026-12-14T06:41:14.140503+00:00",
-   "headline": "Russia strikes logistics center in Ukraine's Dnipropetrovsk region: Russian newswires cite defense ministry",
    "channel": "rss",
    "source": "financialjuice"
   }
