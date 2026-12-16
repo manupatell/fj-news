@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-16T22:55:29.374109+00:00",
+ "updated": "2026-12-16T22:57:09.359311+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9897698,
+   "ts": "2026-12-16T22:56:52+00:00",
+   "ingested": "2026-12-16T22:57:09.358673+00:00",
+   "headline": "White House: Colombia pledges to remove and prevent non-tariff barriers to US agricultural exports",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9897697,
+   "ts": "2026-12-16T22:56:25+00:00",
+   "ingested": "2026-12-16T22:57:09.358693+00:00",
+   "headline": "White House: United States pledges preferential or most-favored nation treatment for select Colombian exports to US",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9897696,
+   "ts": "2026-12-16T22:56:07+00:00",
+   "ingested": "2026-12-16T22:57:09.358705+00:00",
+   "headline": "White House: Colombia pledges to remove remaining tariffs and quotas on U.S. agricultural imports",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9897695,
+   "ts": "2026-12-16T22:55:50+00:00",
+   "ingested": "2026-12-16T22:57:09.358716+00:00",
+   "headline": "White House: US and Colombia substantially finish negotiation of reciprocal trade pact",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9897694,
    "ts": "2026-12-16T22:53:47+00:00",
@@ -3967,38 +3999,6 @@
    "ts": "2026-12-15T03:00:04+00:00",
    "ingested": "2026-12-15T03:00:28.197759+00:00",
    "headline": "India trade minister: unconcerned about reduced US tariff rates on developed regions like Europe and Japan",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9894192,
-   "ts": "2026-12-15T03:00:03+00:00",
-   "ingested": "2026-12-15T03:00:28.197774+00:00",
-   "headline": "Korea oct l-money supply climbs 7.4% y/y vs 7.0% in sept: c.bank",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9894191,
-   "ts": "2026-12-15T03:00:03+00:00",
-   "ingested": "2026-12-15T03:00:28.197785+00:00",
-   "headline": "India trade minister: legal review of the deal to take two to two and a half months",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9894190,
-   "ts": "2026-12-15T03:00:03+00:00",
-   "ingested": "2026-12-15T03:00:28.197795+00:00",
-   "headline": "S. Korea Oct M2 money supply rises 5.7% y/y vs 5.5% in Sept: central bank",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9894189,
-   "ts": "2026-12-15T02:59:55+00:00",
-   "ingested": "2026-12-15T03:00:28.197806+00:00",
-   "headline": "Minister: legal review of deal would take two to two and a half months to complete",
    "channel": "rss",
    "source": "financialjuice"
   }
