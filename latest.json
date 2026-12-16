@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-16T15:21:06.589207+00:00",
+ "updated": "2026-12-16T15:22:46.594420+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9897078,
+   "ts": "2026-12-16T15:21:56+00:00",
+   "ingested": "2026-12-16T15:22:46.593741+00:00",
+   "headline": "Senator Warren: Nvidia chips potentially went to Chinese military $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9897077,
+   "ts": "2026-12-16T15:21:37+00:00",
+   "ingested": "2026-12-16T15:22:46.593757+00:00",
+   "headline": "German, French industry groups call for united European response to stop US MATCH Act - Joint Statement.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9897076,
    "ts": "2026-12-16T15:20:38+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-14T09:49:46+00:00",
    "ingested": "2026-12-14T09:51:24.165184+00:00",
    "headline": "Goldman Sachs: Oil Tankers - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9892825,
-   "ts": "2026-12-14T09:34:18+00:00",
-   "ingested": "2026-12-14T09:34:44.148878+00:00",
-   "headline": "Europe Sentiment: A Week of Central Bank Decisions - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9892814,
-   "ts": "2026-12-14T09:25:28+00:00",
-   "ingested": "2026-12-14T09:26:24.149620+00:00",
-   "headline": "German Economy Ministry: No signs of broader economic recovery at turn of year.",
    "channel": "rss",
    "source": "financialjuice"
   }
