@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-16T15:19:26.603549+00:00",
+ "updated": "2026-12-16T15:21:06.589207+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9897076,
+   "ts": "2026-12-16T15:20:38+00:00",
+   "ingested": "2026-12-16T15:21:06.588510+00:00",
+   "headline": "Senator Warren: Lutnick to be asked about China getting Nvidia chips $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9897075,
+   "ts": "2026-12-16T15:19:54+00:00",
+   "ingested": "2026-12-16T15:21:06.588526+00:00",
+   "headline": "Samsung ups Texas investment to $133b; to build three more chip fabs in Texas - CNBC",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9897074,
    "ts": "2026-12-16T15:18:27+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-14T09:25:28+00:00",
    "ingested": "2026-12-14T09:26:24.149620+00:00",
    "headline": "German Economy Ministry: No signs of broader economic recovery at turn of year.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9892813,
-   "ts": "2026-12-14T09:25:15+00:00",
-   "ingested": "2026-12-14T09:26:24.149633+00:00",
-   "headline": "German Economy Ministry: only modest economic recovery expected at year-end.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9892728,
-   "ts": "2026-12-14T08:02:52+00:00",
-   "ingested": "2026-12-14T08:03:04.134407+00:00",
-   "headline": "Japan's Fin. Min. Katayama: Annual bond issuance likely to be controlled at a level ensuring market confidence.",
    "channel": "rss",
    "source": "financialjuice"
   }
