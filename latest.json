@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-16T15:06:46.574062+00:00",
+ "updated": "2026-12-16T15:08:26.560017+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9897047,
+   "ts": "2026-12-16T15:07:08+00:00",
+   "ingested": "2026-12-16T15:08:26.559343+00:00",
+   "headline": "China's Wang Yi: China seeks coordination, not major-power rule.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9897046,
+   "ts": "2026-12-16T15:06:48+00:00",
+   "ingested": "2026-12-16T15:08:26.559357+00:00",
+   "headline": "China's Wang Yi: Xi's G20 trip strengthens global ties - Xinhua",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9897045,
    "ts": "2026-12-16T15:06:22+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-14T07:53:30+00:00",
    "ingested": "2026-12-14T07:54:44.134247+00:00",
    "headline": "Japan's Fin. Min. Katayama: I see substantial savings from the effort to cut redundancy",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9892617,
-   "ts": "2026-12-14T06:32:08+00:00",
-   "ingested": "2026-12-14T06:41:14.140390+00:00",
-   "headline": "NVIDIA China partner H3C cuts financial backing for chip purchases - FT.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9892560,
-   "ts": "2026-12-14T06:00:17+00:00",
-   "ingested": "2026-12-14T06:41:14.140441+00:00",
-   "headline": "Finnish October current account -0.6 billion euros: Statistics Finland",
    "channel": "rss",
    "source": "financialjuice"
   }
