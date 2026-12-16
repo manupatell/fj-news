@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-16T23:42:09.361117+00:00",
+ "updated": "2026-12-16T23:52:09.392469+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9897744,
+   "ts": "2026-12-16T23:51:26+00:00",
+   "ingested": "2026-12-16T23:52:09.391842+00:00",
+   "headline": "Trump: approved two major U.S. tech firms, Amazon and Microsoft, to join White House accord",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9897743,
+   "ts": "2026-12-16T23:50:40+00:00",
+   "ingested": "2026-12-16T23:52:09.391858+00:00",
+   "headline": "Japanese Foreign Stock Investment Actual 793.9B (Forecast -, Previous 682.6B ,Revision 682.5B)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9897742,
+   "ts": "2026-12-16T23:50:40+00:00",
+   "ingested": "2026-12-16T23:52:09.391869+00:00",
+   "headline": "Foreign Investment Japanese Bonds Actual 728.0B (Forecast -, Previous 1,940.3B)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9897741,
+   "ts": "2026-12-16T23:50:07+00:00",
+   "ingested": "2026-12-16T23:52:09.391879+00:00",
+   "headline": "Foreign Investment Japanese Stocks Actual -547.1B (Forecast -, Previous -260.8B)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9897740,
+   "ts": "2026-12-16T23:50:07+00:00",
+   "ingested": "2026-12-16T23:52:09.391887+00:00",
+   "headline": "Japanese Foreign Bond Investment Actual 611.5B (Forecast -, Previous -789.6B)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9897709,
    "ts": "2026-12-16T23:11:52+00:00",
@@ -3959,46 +3999,6 @@
    "ts": "2026-12-15T03:10:32+00:00",
    "ingested": "2026-12-15T03:12:08.200946+00:00",
    "headline": "India trade minister: offered no concessions to US on some animal feed, groundnut, honey, tobacco",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9894207,
-   "ts": "2026-12-15T03:09:53+00:00",
-   "ingested": "2026-12-15T03:10:28.188333+00:00",
-   "headline": "India trade minister: India\u2019s $500 billion purchase plan not legally binding, no clawback in deal",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9894206,
-   "ts": "2026-12-15T03:09:53+00:00",
-   "ingested": "2026-12-15T03:10:28.188354+00:00",
-   "headline": "India trade minister: india may purchase almost $50 billion in coking coal from US over next five years",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9894205,
-   "ts": "2026-12-15T03:09:51+00:00",
-   "ingested": "2026-12-15T03:10:28.188395+00:00",
-   "headline": "India trade minister: offered no compromises to US for cereals, rice, maize, millets, soya, meat, poultry, dairy, oilseeds",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9894204,
-   "ts": "2026-12-15T03:09:51+00:00",
-   "ingested": "2026-12-15T03:10:28.188410+00:00",
-   "headline": "Opening of ethanol imports from US under deal",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9894203,
-   "ts": "2026-12-15T03:08:42+00:00",
-   "ingested": "2026-12-15T03:10:28.188423+00:00",
-   "headline": "India trade minister: no easing of ethanol imports from US under deal",
    "channel": "rss",
    "source": "financialjuice"
   }
