@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-16T22:52:09.346343+00:00",
+ "updated": "2026-12-16T22:53:49.365493+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9897693,
+   "ts": "2026-12-16T22:52:33+00:00",
+   "ingested": "2026-12-16T22:53:49.364932+00:00",
+   "headline": "Colombia president: exports worth nearly $2.1 billion to be exempt from 12.5% tariff",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9897692,
    "ts": "2026-12-16T22:51:21+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-15T02:57:29+00:00",
    "ingested": "2026-12-15T02:58:48.180259+00:00",
    "headline": "Minister: India can purchase almost $50 billion in coking coal from US over next 5 years",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9894187,
-   "ts": "2026-12-15T02:57:28+00:00",
-   "ingested": "2026-12-15T02:58:48.180273+00:00",
-   "headline": "Minister: unconcerned about reduced US tariff rates on developed countries like Europe and Japan",
    "channel": "rss",
    "source": "financialjuice"
   }
