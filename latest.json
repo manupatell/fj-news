@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-16T11:53:25.076741+00:00",
+ "updated": "2026-12-16T12:01:45.075650+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9896681,
+   "ts": "2026-12-16T12:00:00+00:00",
+   "ingested": "2026-12-16T12:01:45.074867+00:00",
+   "headline": "US MBA Mortgage Applications Actual -0.9% (Forecast -, Previous -0.8%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9896680,
    "ts": "2026-12-16T11:52:49+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-12T09:49:50+00:00",
    "ingested": "2026-12-12T10:33:23.410367+00:00",
    "headline": "Saudi civil defense issues warning of possible threat in Farasan governorate",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9891524,
-   "ts": "2026-12-12T09:29:28+00:00",
-   "ingested": "2026-12-12T10:33:23.410386+00:00",
-   "headline": "EU's Von der Leyen: deeply moved by the devastating blast in Baric this morning, Europe expresses full solidarity with Serbia",
    "channel": "rss",
    "source": "financialjuice"
   }
