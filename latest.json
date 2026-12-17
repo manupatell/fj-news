@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-17T11:03:48.139035+00:00",
+ "updated": "2026-12-17T11:08:48.136283+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9898552,
+   "ts": "2026-12-17T11:07:32+00:00",
+   "ingested": "2026-12-17T11:08:48.135790+00:00",
+   "headline": "UKMTO: Has received a report of an incident within the Strait of Hormuz.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9898533,
    "ts": "2026-12-17T10:52:53+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-15T19:27:35+00:00",
    "ingested": "2026-12-15T22:42:59.517270+00:00",
    "headline": "USTR Greer: Prefers shorter extensions of US-China trade truce to keep focus on implementation",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895481,
-   "ts": "2026-12-15T19:27:22+00:00",
-   "ingested": "2026-12-15T22:42:59.517279+00:00",
-   "headline": "USTR Greer: US and China trade ties on 'right trajectory; extension possible if that continues",
    "channel": "rss",
    "source": "financialjuice"
   }
