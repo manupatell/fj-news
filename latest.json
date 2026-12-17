@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-17T14:51:49.073201+00:00",
+ "updated": "2026-12-17T14:53:29.067560+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9899072,
+   "ts": "2026-12-17T14:51:43+00:00",
+   "ingested": "2026-12-17T14:53:29.067091+00:00",
+   "headline": "ECB forecasts see inflation back at 2% in Q2 2029",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9899071,
    "ts": "2026-12-17T14:51:29+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-16T07:22:15+00:00",
    "ingested": "2026-12-16T09:58:15.230541+00:00",
    "headline": "UK Government: PM Burnham to set out major change in housing policy in his ten year plan.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896334,
-   "ts": "2026-12-16T07:00:07+00:00",
-   "ingested": "2026-12-16T09:58:15.230554+00:00",
-   "headline": "UK RPI MoM Actual -0.2% (Forecast -0.2%, Previous 0.6%)",
    "channel": "rss",
    "source": "financialjuice"
   }
