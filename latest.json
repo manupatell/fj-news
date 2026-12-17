@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-17T14:55:09.067786+00:00",
+ "updated": "2026-12-17T14:56:49.070059+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9899075,
+   "ts": "2026-12-17T14:56:04+00:00",
+   "ingested": "2026-12-17T14:56:49.069536+00:00",
+   "headline": "US Commerce Secretary Lutnick: Red flags were waving on Megaspeed in June 2025, that was when Megaspeed was put on the no-sale list",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9899074,
    "ts": "2026-12-17T14:54:26+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-16T08:15:00+00:00",
    "ingested": "2026-12-16T09:58:15.230515+00:00",
    "headline": "French Services PMI Flash Actual 45.9 (Forecast 48.1, Previous 47.7)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896408,
-   "ts": "2026-12-16T08:03:33+00:00",
-   "ingested": "2026-12-16T09:58:15.230523+00:00",
-   "headline": "BofA, JPMorgan to give loans for Japan chip plant in US - Nikkei",
    "channel": "rss",
    "source": "financialjuice"
   }
