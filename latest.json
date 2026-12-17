@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-17T16:25:09.141327+00:00",
+ "updated": "2026-12-17T16:30:09.116109+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9899262,
+   "ts": "2026-12-17T16:29:32+00:00",
+   "ingested": "2026-12-17T16:30:09.115589+00:00",
+   "headline": "US Commerce Secretary Lutnick: Sure, Jensen Huang should be investigated $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899261,
+   "ts": "2026-12-17T16:29:03+00:00",
+   "ingested": "2026-12-17T16:30:09.115607+00:00",
+   "headline": "UKMTO: Received multiple reports from verified sources of an incident within the Fujairah anchorage in the UAE.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9899260,
    "ts": "2026-12-17T16:24:35+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-16T14:01:07+00:00",
    "ingested": "2026-12-16T14:02:05.134423+00:00",
    "headline": "Fed's Bowman: Inflation pressures from tech buildout seem to persist despite early signs of slowing",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896889,
-   "ts": "2026-12-16T14:00:56+00:00",
-   "ingested": "2026-12-16T14:02:05.134442+00:00",
-   "headline": "Fed's Bowman: Data-center investment returns seem centered on a few large firms, some of which have governance questions that will pose additional risk",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896888,
-   "ts": "2026-12-16T14:00:40+00:00",
-   "ingested": "2026-12-16T14:02:05.134453+00:00",
-   "headline": "Fed's Bowman: Prepared to adjust views on appropriate policy path as conditions require",
    "channel": "rss",
    "source": "financialjuice"
   }
