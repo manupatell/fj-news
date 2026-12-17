@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-17T12:35:28.168457+00:00",
+ "updated": "2026-12-17T12:37:08.168906+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9898715,
+   "ts": "2026-12-17T12:36:52+00:00",
+   "ingested": "2026-12-17T12:37:08.168329+00:00",
+   "headline": "Fed's Hammack: Inflation has been broad-based, persistently elevated.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9898713,
    "ts": "2026-12-17T12:34:06+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-15T20:19:06+00:00",
    "ingested": "2026-12-15T22:42:59.516968+00:00",
    "headline": "BoC's Macklem: We do take the value of CAD into account when setting monetary policy",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895561,
-   "ts": "2026-12-15T20:18:27+00:00",
-   "ingested": "2026-12-15T22:42:59.516977+00:00",
-   "headline": "BoC's Macklem: Weakness of CAD does not reflect a made-in-Canada problem.",
    "channel": "rss",
    "source": "financialjuice"
   }
