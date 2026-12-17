@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-17T18:40:09.127153+00:00",
+ "updated": "2026-12-17T18:41:49.143634+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9899420,
+   "ts": "2026-12-17T18:41:23+00:00",
+   "ingested": "2026-12-17T18:41:49.143150+00:00",
+   "headline": "Nvidia to retain ownership of overseas chips under new approach $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899419,
+   "ts": "2026-12-17T18:41:12+00:00",
+   "ingested": "2026-12-17T18:41:49.143165+00:00",
+   "headline": "Nvidia offers details of business model shift announced December 10th $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9899411,
    "ts": "2026-12-17T18:28:51+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-16T14:20:17+00:00",
    "ingested": "2026-12-16T14:21:46.530806+00:00",
    "headline": "French PM survives all of Wednesday's censure votes on budget",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896954,
-   "ts": "2026-12-16T14:19:15+00:00",
-   "ingested": "2026-12-16T14:20:06.517879+00:00",
-   "headline": "Micron and Apple Expand US-Made Memory Partnership, include $8.5B Commitments $AAPL $MU",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896953,
-   "ts": "2026-12-16T14:18:24+00:00",
-   "ingested": "2026-12-16T14:20:06.517894+00:00",
-   "headline": "Micron and Apple: 5G modem solution production seen beginning 2028 $AAPL",
    "channel": "rss",
    "source": "financialjuice"
   }
