@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-17T20:03:29.170021+00:00",
+ "updated": "2026-12-17T20:05:09.160234+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9899519,
+   "ts": "2026-12-17T20:03:59+00:00",
+   "ingested": "2026-12-17T20:05:09.159674+00:00",
+   "headline": "Moolenaar writes to Scale AI, Surge AI, Mercor and AfterQuery",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899518,
+   "ts": "2026-12-17T20:03:25+00:00",
+   "ingested": "2026-12-17T20:05:09.159690+00:00",
+   "headline": "House China Panel Chair Moolenaar writes to data-labelling companies on China sales.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9899506,
    "ts": "2026-12-17T20:02:24+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-16T15:01:38+00:00",
    "ingested": "2026-12-16T15:02:26.571159+00:00",
    "headline": "China's President Xi concludes G20 trip, leaves Miami for Beijing - CCTV.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897021,
-   "ts": "2026-12-16T15:00:43+00:00",
-   "ingested": "2026-12-16T15:02:26.571172+00:00",
-   "headline": "Bechtel to complete Intel's Arizona chipmaking facility. $INTC",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897013,
-   "ts": "2026-12-16T15:00:01+00:00",
-   "ingested": "2026-12-16T15:00:46.576801+00:00",
-   "headline": "US Business Inventories MoM Actual 0.7% (Forecast 0.7%, Previous 0.5%)",
    "channel": "rss",
    "source": "financialjuice"
   }
