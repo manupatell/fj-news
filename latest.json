@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-17T21:52:43.266090+00:00",
+ "updated": "2026-12-17T22:02:43.301415+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9899656,
+   "ts": "2026-12-17T22:01:53+00:00",
+   "ingested": "2026-12-17T22:02:43.300852+00:00",
+   "headline": "Lfl reports unauthorized access to IT environment on Nov. 27",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899655,
+   "ts": "2026-12-17T22:01:19+00:00",
+   "ingested": "2026-12-17T22:02:43.300870+00:00",
+   "headline": "Fitch revises outlook on New American Funding LLC\u2019s US RMBS servicer to stable: affirms ratings",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9899647,
    "ts": "2026-12-17T21:51:40+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-16T15:35:49+00:00",
    "ingested": "2026-12-16T15:36:06.597874+00:00",
    "headline": "UKMTO: Received multiple reports from verified sources of an incident within the Fujairah anchorage in UAE.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897084,
-   "ts": "2026-12-16T15:30:22+00:00",
-   "ingested": "2026-12-16T15:32:46.594432+00:00",
-   "headline": "EIA Crude Cushing Inventories  Actual -0.257M (Forecast -, Previous -0.530M)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897083,
-   "ts": "2026-12-16T15:30:01+00:00",
-   "ingested": "2026-12-16T15:31:06.594933+00:00",
-   "headline": "EIA Distillate Inventories Actual 0.637M (Forecast 1.8M, Previous 5.890M)",
    "channel": "rss",
    "source": "financialjuice"
   }
