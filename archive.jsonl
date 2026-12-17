@@ -30167,3 +30167,4 @@
 {"guid": 9898379, "ts": "2026-12-17T09:00:20+00:00", "ingested": "2026-12-17T09:02:08.099222+00:00", "headline": "German IFO Current Conditions Actual 89.9 (Forecast 89.4, Previous 89.4)", "channel": "rss", "source": "financialjuice"}
 {"guid": 9898383, "ts": "2026-12-17T09:00:36+00:00", "ingested": "2026-12-17T09:03:48.101336+00:00", "headline": "German IFO Expectations Actual 91.5 (Forecast 92, Previous 91.9)", "channel": "rss", "source": "financialjuice"}
 {"guid": 9898397, "ts": "2026-12-17T09:02:39+00:00", "ingested": "2026-12-17T09:08:48.148541+00:00", "headline": "New Zealand Annual Trade Bal. Actual -7.52B (Forecast -, Previous -7.52B)", "channel": "rss", "source": "financialjuice"}
+{"guid": 9898398, "ts": "2026-12-17T09:13:49+00:00", "ingested": "2026-12-17T09:15:28.114019+00:00", "headline": "Iran's navy says a tanker struck a naval mine East of Strait of Hormuz this morning - Fars News", "channel": "rss", "source": "financialjuice"}
