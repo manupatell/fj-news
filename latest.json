@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-17T05:31:05.755397+00:00",
+ "updated": "2026-12-17T05:32:45.784839+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9898168,
+   "ts": "2026-12-17T05:32:17+00:00",
+   "ingested": "2026-12-17T05:32:45.784191+00:00",
+   "headline": "Dutch November unemployment rate at 4.2%: CBS",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9898163,
    "ts": "2026-12-17T05:30:15+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-15T07:06:13+00:00",
    "ingested": "2026-12-15T07:07:08.259034+00:00",
    "headline": "UK ONS: HMRC data issues since January 2026 have led to an issue that may be causing a 0.2 percentage point understatement of average weekly earnings growth",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9894496,
-   "ts": "2026-12-15T07:03:32+00:00",
-   "ingested": "2026-12-15T07:03:48.267783+00:00",
-   "headline": "UK ONS: Vacancies survey suggests smaller firms may not be recruiting due to cost issues",
    "channel": "rss",
    "source": "financialjuice"
   }
