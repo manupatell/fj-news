@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-17T15:16:49.094356+00:00",
+ "updated": "2026-12-17T15:18:29.087505+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9899114,
+   "ts": "2026-12-17T15:17:55+00:00",
+   "ingested": "2026-12-17T15:18:29.087033+00:00",
+   "headline": "Fear & Greed Index: 31/100 - Fear - CNN",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9899111,
    "ts": "2026-12-17T15:16:32+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-16T09:00:55+00:00",
    "ingested": "2026-12-16T09:58:15.230425+00:00",
    "headline": "Italian HICP Final YoY Actual 5.6% (Forecast 5.6%, Previous 5.6%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896459,
-   "ts": "2026-12-16T09:00:00+00:00",
-   "ingested": "2026-12-16T09:58:15.230435+00:00",
-   "headline": "Eurozone Services PMI Flash Actual 50.9 (Forecast 51.6, Previous 51.4)",
    "channel": "rss",
    "source": "financialjuice"
   }
