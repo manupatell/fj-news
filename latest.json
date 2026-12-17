@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-17T12:22:08.183168+00:00",
+ "updated": "2026-12-17T12:30:28.165888+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9898684,
+   "ts": "2026-12-17T12:29:13+00:00",
+   "ingested": "2026-12-17T12:30:28.165269+00:00",
+   "headline": "UK's PM Burnham: AI infrastructure could count towards national security spending.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9898682,
    "ts": "2026-12-17T12:21:41+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-15T20:16:30+00:00",
    "ingested": "2026-12-15T22:42:59.517002+00:00",
    "headline": "BoC's Macklem: There is still a risk of broad pass-through from energy prices",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895550,
-   "ts": "2026-12-15T20:16:11+00:00",
-   "ingested": "2026-12-15T22:42:59.517012+00:00",
-   "headline": "BoC's Macklem: We do expect to see some slowing in Q4; number of reasons to believe growth will then start to pick up again",
    "channel": "rss",
    "source": "financialjuice"
   }
