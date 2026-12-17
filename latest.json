@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-17T15:01:49.070145+00:00",
+ "updated": "2026-12-17T15:03:29.085387+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9899087,
+   "ts": "2026-12-17T15:02:27+00:00",
+   "ingested": "2026-12-17T15:03:29.084848+00:00",
+   "headline": "BoE's Gov. Bailey: I can understand why people are nervous about cyber risks, BoE's working on defences",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9899083,
    "ts": "2026-12-17T15:01:05+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-16T08:30:00+00:00",
    "ingested": "2026-12-16T09:58:15.230484+00:00",
    "headline": "German Manufacturing PMI Flash Actual 52.1 (Forecast 54.8, Previous 55.1)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896425,
-   "ts": "2026-12-16T08:30:00+00:00",
-   "ingested": "2026-12-16T09:58:15.230492+00:00",
-   "headline": "German Service PMI Flash Actual 52.3 (Forecast 54.5, Previous 55.1)",
    "channel": "rss",
    "source": "financialjuice"
   }
