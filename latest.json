@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-17T07:55:28.089215+00:00",
+ "updated": "2026-12-17T08:02:08.082673+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9898329,
+   "ts": "2026-12-17T08:01:51+00:00",
+   "ingested": "2026-12-17T08:02:08.082090+00:00",
+   "headline": "Currency Strength Chart: Strongest: AUD, CAD, EUR, JPY, GBP, USD, CHF, NZD- Weakest",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898328,
+   "ts": "2026-12-17T08:00:34+00:00",
+   "ingested": "2026-12-17T08:02:08.082115+00:00",
+   "headline": "Swiss Government sees 2026 GDP (sport event adj) growth at 1.7% (previous forecast was 1.7%).",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9898312,
    "ts": "2026-12-17T07:45:00+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-15T18:56:30+00:00",
    "ingested": "2026-12-15T22:42:59.517455+00:00",
    "headline": "Fed's Williams: This is not the time for forward guidance on rates, policy will need to respond to data",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895430,
-   "ts": "2026-12-15T18:55:37+00:00",
-   "ingested": "2026-12-15T22:42:59.517464+00:00",
-   "headline": "China's President Xi: It's important to actively engage in minerals cooperation",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895427,
-   "ts": "2026-12-15T18:53:43+00:00",
-   "ingested": "2026-12-15T22:42:59.517477+00:00",
-   "headline": "China's President Xi: Need to give top energy priority to developing nations",
    "channel": "rss",
    "source": "financialjuice"
   }
