@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-17T05:02:45.755601+00:00",
+ "updated": "2026-12-17T05:04:25.748162+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9898139,
+   "ts": "2026-12-17T05:03:57+00:00",
+   "ingested": "2026-12-17T05:04:25.747685+00:00",
+   "headline": "Trump: H.R. 185 is plainly unconstitutional",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898138,
+   "ts": "2026-12-17T05:03:38+00:00",
+   "ingested": "2026-12-17T05:04:25.747699+00:00",
+   "headline": "Trump: I will not approve laws penalizing witnesses who helped law enforcement",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898137,
+   "ts": "2026-12-17T05:03:25+00:00",
+   "ingested": "2026-12-17T05:04:25.747713+00:00",
+   "headline": "Trump: legislation wouldn\u2019t adequately safeguard personal or identifying data of innocent witnesses",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898136,
+   "ts": "2026-12-17T05:03:16+00:00",
+   "ingested": "2026-12-17T05:04:25.747723+00:00",
+   "headline": "Trump: Legislation would undo DOJ\u2019s meticulous efforts over past two years to safeguard victim identities",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898135,
+   "ts": "2026-12-17T05:03:01+00:00",
+   "ingested": "2026-12-17T05:04:25.747734+00:00",
+   "headline": "Trump: H.R. 185 billion would force DOJ to reveal highly sensitive details about Epstein\u2019s alleged victims without consent",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9898112,
    "ts": "2026-12-17T05:02:00+00:00",
@@ -3959,46 +3999,6 @@
    "ts": "2026-12-15T07:00:02+00:00",
    "ingested": "2026-12-15T07:00:28.257720+00:00",
    "headline": "UK Average Earnings (Ex-Bonus) Actual 3.4% (Forecast 3.4%, Previous 3.5%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9894463,
-   "ts": "2026-12-15T07:00:02+00:00",
-   "ingested": "2026-12-15T07:00:28.257729+00:00",
-   "headline": "UK Employment Change 3M/3M Actual 114k (Forecast 160k, Previous 156k)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9894462,
-   "ts": "2026-12-15T07:00:01+00:00",
-   "ingested": "2026-12-15T07:00:28.257741+00:00",
-   "headline": "UK Employment Change SA Actual 1k (Forecast -10k, Previous -34k)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9894461,
-   "ts": "2026-12-15T07:00:00+00:00",
-   "ingested": "2026-12-15T07:00:28.257752+00:00",
-   "headline": "UK Unemployment Change Actual 16.5k (Forecast -, Previous 33.2k)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9894460,
-   "ts": "2026-12-15T06:47:48+00:00",
-   "ingested": "2026-12-15T06:48:48.246510+00:00",
-   "headline": "Nvidia gives Amazon 'buy now, pay later' deal on chips - FT $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9894398,
-   "ts": "2026-12-15T06:01:02+00:00",
-   "ingested": "2026-12-15T06:02:08.234094+00:00",
-   "headline": "Russia enforces export ban on liquefied hydrocarbon gases by non-producers until April 30: IFX",
    "channel": "rss",
    "source": "financialjuice"
   }
