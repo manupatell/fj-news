@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-17T19:38:29.159393+00:00",
+ "updated": "2026-12-17T19:40:09.222006+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9899479,
+   "ts": "2026-12-17T19:39:58+00:00",
+   "ingested": "2026-12-17T19:40:09.221474+00:00",
+   "headline": "WATCH LIVE: Trump Speaks",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899478,
+   "ts": "2026-12-17T19:38:51+00:00",
+   "ingested": "2026-12-17T19:40:09.221491+00:00",
+   "headline": "Claude: Launches enterprise frontier safeguards with zero data retention in beta.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9899477,
    "ts": "2026-12-17T19:38:17+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-16T14:35:54+00:00",
    "ingested": "2026-12-16T14:36:46.626870+00:00",
    "headline": "Fed's Bowman: Shouldn't use rates to affect a particular sector",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896988,
-   "ts": "2026-12-16T14:35:38+00:00",
-   "ingested": "2026-12-16T14:36:46.626884+00:00",
-   "headline": "Fed's Bowman: Impact of rates on AI build-out an open question",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896987,
-   "ts": "2026-12-16T14:33:19+00:00",
-   "ingested": "2026-12-16T14:35:06.540133+00:00",
-   "headline": "Fed's Bowman: I wouldn't object to altering or getting rid of dots.",
    "channel": "rss",
    "source": "financialjuice"
   }
