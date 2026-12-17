@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-17T01:13:19.391815+00:00",
+ "updated": "2026-12-17T01:20:09.401131+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9897853,
+   "ts": "2026-12-17T01:18:42+00:00",
+   "ingested": "2026-12-17T01:20:09.400614+00:00",
+   "headline": "China\u2019s official yuan midpoint set stronger than expected for first time since March",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9897840,
    "ts": "2026-12-17T01:12:01+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-15T05:23:34+00:00",
    "ingested": "2026-12-15T05:23:48.228173+00:00",
    "headline": "Saudi civil defense issues warning of possible risk in Jazan province",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9894343,
-   "ts": "2026-12-15T05:03:34+00:00",
-   "ingested": "2026-12-15T05:03:48.217220+00:00",
-   "headline": "In separate deal, Meta given 90 days to settle payment for Nvidia GPUs: FT",
    "channel": "rss",
    "source": "financialjuice"
   }
