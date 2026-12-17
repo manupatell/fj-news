@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-17T22:02:43.301415+00:00",
+ "updated": "2026-12-17T22:04:23.263177+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9899674,
+   "ts": "2026-12-17T22:02:48+00:00",
+   "ingested": "2026-12-17T22:04:23.262780+00:00",
+   "headline": "Saudi civil defense issues warning of possible threat in Najran region",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899670,
+   "ts": "2026-12-17T22:02:41+00:00",
+   "ingested": "2026-12-17T22:04:23.262792+00:00",
+   "headline": "LFL: core financial systems remained unaffected",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899669,
+   "ts": "2026-12-17T22:02:41+00:00",
+   "ingested": "2026-12-17T22:04:23.262800+00:00",
+   "headline": "Saudi Arabia warns of possible threat in Najran province",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899661,
+   "ts": "2026-12-17T22:02:34+00:00",
+   "ingested": "2026-12-17T22:04:23.262809+00:00",
+   "headline": "LFL: disabled in-store and distribution center systems",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9899656,
    "ts": "2026-12-17T22:01:53+00:00",
@@ -3967,38 +3999,6 @@
    "ts": "2026-12-16T15:56:04+00:00",
    "ingested": "2026-12-16T19:51:59.147940+00:00",
    "headline": "Arm: Working with partners to bring the model hardware standard to more devices & developer tools as we prepare to open source it",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897130,
-   "ts": "2026-12-16T15:52:07+00:00",
-   "ingested": "2026-12-16T19:51:59.147952+00:00",
-   "headline": "Arm Holdings: Arm and Anthropic join forces to connect AI agents to the physical world; extend MHS pact to robotics, industry automation. $ANT",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897114,
-   "ts": "2026-12-16T15:46:38+00:00",
-   "ingested": "2026-12-16T19:51:59.147963+00:00",
-   "headline": "Oil and natural gas production rose at faster pace in Q4; oil and gas activity in Texas, Louisiana and New Mexico grew at slower pace - Dallas Fed Survey.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897110,
-   "ts": "2026-12-16T15:40:04+00:00",
-   "ingested": "2026-12-16T19:51:59.147974+00:00",
-   "headline": "Google to let schools opt out of AI Mode and pay $1 billion to settle FTC claims over AI and children's data - FTC Official $GOOGL",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897109,
-   "ts": "2026-12-16T15:35:49+00:00",
-   "ingested": "2026-12-16T15:36:06.597874+00:00",
-   "headline": "UKMTO: Received multiple reports from verified sources of an incident within the Fujairah anchorage in UAE.",
    "channel": "rss",
    "source": "financialjuice"
   }
