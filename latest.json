@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-17T09:57:08.138762+00:00",
+ "updated": "2026-12-17T10:00:28.121405+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9898464,
+   "ts": "2026-12-17T10:00:10+00:00",
+   "ingested": "2026-12-17T10:00:28.120757+00:00",
+   "headline": "Eurozone Labour Costs YoY Actual 3.5% (Forecast -, Previous 3.1%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898463,
+   "ts": "2026-12-17T10:00:02+00:00",
+   "ingested": "2026-12-17T10:00:28.120779+00:00",
+   "headline": "Eurozone CPI MoM Final Actual -0.6% (Forecast -0.6%, Previous 0.5%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898462,
+   "ts": "2026-12-17T10:00:02+00:00",
+   "ingested": "2026-12-17T10:00:28.120797+00:00",
+   "headline": "Eurozone Core CPI YoY Final Actual 2.4% (Forecast 2.4%, Previous 2.4%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898461,
+   "ts": "2026-12-17T10:00:01+00:00",
+   "ingested": "2026-12-17T10:00:28.120812+00:00",
+   "headline": "Eurozone CPI YoY Final Actual 3.7% (Forecast 3.7%, Previous 3.7%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9898444,
    "ts": "2026-12-17T09:45:35+00:00",
@@ -3967,38 +3999,6 @@
    "ts": "2026-12-15T19:21:39+00:00",
    "ingested": "2026-12-15T22:42:59.517343+00:00",
    "headline": "BoC's Gov. Macklem speech has no new commentary on near-term rate path",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895473,
-   "ts": "2026-12-15T19:21:10+00:00",
-   "ingested": "2026-12-15T22:42:59.517353+00:00",
-   "headline": "BoC's Gov. Macklem: AI projects increasingly rely on debt and long-term commitments, raising prospect of leverage on leverage",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895472,
-   "ts": "2026-12-15T19:20:45+00:00",
-   "ingested": "2026-12-15T22:42:59.517361+00:00",
-   "headline": "BoC's Gov. Macklem: vulnerabilities in AI financing could amplify a market correction",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895452,
-   "ts": "2026-12-15T19:13:11+00:00",
-   "ingested": "2026-12-15T22:42:59.517371+00:00",
-   "headline": "USTR Greer: The UK does not have a major part to play in the AI safety debate - Politico",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895451,
-   "ts": "2026-12-15T19:07:03+00:00",
-   "ingested": "2026-12-15T22:42:59.517380+00:00",
-   "headline": "Fed's Williams: Inflation-targeting central banks have had better experiences with inflation expectations",
    "channel": "rss",
    "source": "financialjuice"
   }
