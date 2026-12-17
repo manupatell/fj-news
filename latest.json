@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-17T12:33:48.181809+00:00",
+ "updated": "2026-12-17T12:35:28.168457+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9898713,
+   "ts": "2026-12-17T12:34:06+00:00",
+   "ingested": "2026-12-17T12:35:28.167823+00:00",
+   "headline": "Fed's Hammack: Every day inflation stays elevated, risks to pricing mindset rises.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9898712,
    "ts": "2026-12-17T12:33:37+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-15T20:18:27+00:00",
    "ingested": "2026-12-15T22:42:59.516977+00:00",
    "headline": "BoC's Macklem: Weakness of CAD does not reflect a made-in-Canada problem.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895560,
-   "ts": "2026-12-15T20:17:59+00:00",
-   "ingested": "2026-12-15T22:42:59.516985+00:00",
-   "headline": "BoC's Macklem: CAD is weak against the USD, which is strong against everybody",
    "channel": "rss",
    "source": "financialjuice"
   }
