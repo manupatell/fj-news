@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-17T11:32:08.172099+00:00",
+ "updated": "2026-12-17T11:37:08.160473+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9898593,
+   "ts": "2026-12-17T11:36:43+00:00",
+   "ingested": "2026-12-17T11:37:08.159940+00:00",
+   "headline": "Natixis: BoE & ECB - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9898575,
    "ts": "2026-12-17T11:30:40+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-15T19:31:45+00:00",
    "ingested": "2026-12-15T22:42:59.517235+00:00",
    "headline": "NYMEX Nat Gas Jan. futures settle at $3.8520/MMBTU",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895491,
-   "ts": "2026-12-15T19:31:12+00:00",
-   "ingested": "2026-12-15T22:42:59.517243+00:00",
-   "headline": "NYMEX diesel January futures settle at $3.1343 a gallon",
    "channel": "rss",
    "source": "financialjuice"
   }
