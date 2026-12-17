@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-17T02:31:05.713204+00:00",
+ "updated": "2026-12-17T02:36:05.703070+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9898003,
+   "ts": "2026-12-17T02:35:32+00:00",
+   "ingested": "2026-12-17T02:36:05.702379+00:00",
+   "headline": "Japan mulls new levy on electric and hybrid vehicles from 27,000 yen to 87,000 yen annually: Nikkei",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9897985,
    "ts": "2026-12-17T02:30:49+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-15T05:32:26+00:00",
    "ingested": "2026-12-15T05:33:48.235225+00:00",
    "headline": "India foreign secy: trade pact with US will have extremely positive impact on India-US ties",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9894371,
-   "ts": "2026-12-15T05:32:24+00:00",
-   "ingested": "2026-12-15T05:33:48.235238+00:00",
-   "headline": "Bank of Korea chief: fiscal spending next year to back demand side of inflation",
    "channel": "rss",
    "source": "financialjuice"
   }
