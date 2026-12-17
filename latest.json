@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-17T15:11:49.079959+00:00",
+ "updated": "2026-12-17T15:15:09.074536+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9899094,
+   "ts": "2026-12-17T15:13:26+00:00",
+   "ingested": "2026-12-17T15:15:09.074038+00:00",
+   "headline": "Charles Schwab: Took thinkorswim desktop offline after identifying activity warranting review in routine security monitoring; expects to begin restoring access as early as today $SCHW",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9899093,
    "ts": "2026-12-17T15:10:24+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-16T09:00:00+00:00",
    "ingested": "2026-12-16T09:58:15.230452+00:00",
    "headline": "Eurozone Composite PMI Flash Actual 51.3 (Forecast 52, Previous 51.9)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896446,
-   "ts": "2026-12-16T08:33:49+00:00",
-   "ingested": "2026-12-16T09:58:15.230461+00:00",
-   "headline": "NVIDIA wins court fight against EU antitrust scrutiny of Run:AI deal.",
    "channel": "rss",
    "source": "financialjuice"
   }
