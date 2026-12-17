@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-17T00:13:49.383935+00:00",
+ "updated": "2026-12-17T00:22:09.394721+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9897784,
+   "ts": "2026-12-17T00:21:12+00:00",
+   "ingested": "2026-12-17T00:22:09.394102+00:00",
+   "headline": "Saudi Arabia: danger has passed in eastern province",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9897772,
    "ts": "2026-12-17T00:13:04+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-15T03:12:24+00:00",
    "ingested": "2026-12-15T03:13:48.179971+00:00",
    "headline": "S.Korea Oct l-money supply up 47.4% y/y vs 7.0% in Sept: central bank",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9894210,
-   "ts": "2026-12-15T03:12:22+00:00",
-   "ingested": "2026-12-15T03:13:48.179986+00:00",
-   "headline": "Minister: also granted no discounts to us for some animal feed, groundnut, honey, tobacco",
    "channel": "rss",
    "source": "financialjuice"
   }
