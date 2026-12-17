@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-17T18:45:09.141009+00:00",
+ "updated": "2026-12-17T18:46:49.162562+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9899422,
+   "ts": "2026-12-17T18:45:03+00:00",
+   "ingested": "2026-12-17T18:46:49.162100+00:00",
+   "headline": "Nvidia is seeking commitments of multiple years from cloud computing companies to use its latest Vera Rubin 200 chips under new model $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9899421,
    "ts": "2026-12-17T18:44:23+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-16T14:23:23+00:00",
    "ingested": "2026-12-16T14:25:06.532421+00:00",
    "headline": "Fed's Bowman: Important to give energy markets time to adjust.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896956,
-   "ts": "2026-12-16T14:22:51+00:00",
-   "ingested": "2026-12-16T14:23:26.536567+00:00",
-   "headline": "Fed's Bowman: Important to watch conditions before hiking again",
    "channel": "rss",
    "source": "financialjuice"
   }
