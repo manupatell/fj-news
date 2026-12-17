@@ -1,7 +1,799 @@
 {
- "updated": "2026-12-17T13:15:28.189062+00:00",
+ "updated": "2026-12-17T14:38:19.186513+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9899025,
+   "ts": "2026-12-17T14:37:52+00:00",
+   "ingested": "2026-12-17T14:38:19.184826+00:00",
+   "headline": "US Commerce Secretary Lutnick takes credit for warning on chip diversion",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899024,
+   "ts": "2026-12-17T14:37:39+00:00",
+   "ingested": "2026-12-17T14:38:19.184844+00:00",
+   "headline": "US Commerce Secretary Lutnick: State Department cable was spreading BIS statement",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899023,
+   "ts": "2026-12-17T14:36:29+00:00",
+   "ingested": "2026-12-17T14:38:19.184857+00:00",
+   "headline": "ECB's President Lagarde ends press conference.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899022,
+   "ts": "2026-12-17T14:35:51+00:00",
+   "ingested": "2026-12-17T14:38:19.184871+00:00",
+   "headline": "US Commerce Secretary Lutnick: Bessent was wrong to say he refused to put Megaspeed on the export control blacklist.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899021,
+   "ts": "2026-12-17T14:35:45+00:00",
+   "ingested": "2026-12-17T14:38:19.184882+00:00",
+   "headline": "US Commerce Secretary Lutnick: US Treasury Secretary Bessent was wrong about Megaspeed and Blacklist",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899020,
+   "ts": "2026-12-17T14:33:28+00:00",
+   "ingested": "2026-12-17T14:38:19.184895+00:00",
+   "headline": "US Commerce Secretary Lutnick denies that he stood in the way of Trump taking action against suspected diversions of Nvidia chips. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899015,
+   "ts": "2026-12-17T14:32:34+00:00",
+   "ingested": "2026-12-17T14:38:19.184905+00:00",
+   "headline": "JPMorgan rolling out new AI platform to wealth advisors - CNBC. $JPM",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899005,
+   "ts": "2026-12-17T14:32:19+00:00",
+   "ingested": "2026-12-17T14:38:19.184915+00:00",
+   "headline": "ECB's President Lagarde: We haven't debated opening liquidity operations to NBFIs",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899003,
+   "ts": "2026-12-17T14:32:06+00:00",
+   "ingested": "2026-12-17T14:38:19.184948+00:00",
+   "headline": "US Commerce Secretary Lutnick: Nvidia did what it was supposed to do on Megaspeed; it was BIS that found Megaspeed and Alice Huang and interviewed her.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899002,
+   "ts": "2026-12-17T14:31:55+00:00",
+   "ingested": "2026-12-17T14:38:19.184960+00:00",
+   "headline": "ECB's Lagarde: Seeing a few more banks coming to the MRO and LTRO",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899001,
+   "ts": "2026-12-17T14:31:25+00:00",
+   "ingested": "2026-12-17T14:38:19.184971+00:00",
+   "headline": "US Commerce Secretary Lutnick: We are doing a good job stopping smuggling to China.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898995,
+   "ts": "2026-12-17T14:29:58+00:00",
+   "ingested": "2026-12-17T14:38:19.184984+00:00",
+   "headline": "US Commerce Secretary Lutnick: Nvidia did what it was supposed to do on Megaspeed $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898994,
+   "ts": "2026-12-17T14:29:22+00:00",
+   "ingested": "2026-12-17T14:38:19.184994+00:00",
+   "headline": "US Commerce Secretary Lutnick: Nvidia only sold 130,000 controlled chips. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898993,
+   "ts": "2026-12-17T14:28:52+00:00",
+   "ingested": "2026-12-17T14:38:19.185006+00:00",
+   "headline": "US Commerce Secretary Lutnick: We will make all communications with Nvidia and Huang available to the committee. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898992,
+   "ts": "2026-12-17T14:27:25+00:00",
+   "ingested": "2026-12-17T14:38:19.185016+00:00",
+   "headline": "US Commerce Secretary Lutnick: Huang said lost $40b of sales due to licenses $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898991,
+   "ts": "2026-12-17T14:27:04+00:00",
+   "ingested": "2026-12-17T14:38:19.185026+00:00",
+   "headline": "US Commerce Secretary Lutnick: I got a text from Huang complaining about licenses. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898990,
+   "ts": "2026-12-17T14:26:46+00:00",
+   "ingested": "2026-12-17T14:38:19.185036+00:00",
+   "headline": "ECB's President Lagarde: Cutoff date for projections was November 2027",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898989,
+   "ts": "2026-12-17T14:25:39+00:00",
+   "ingested": "2026-12-17T14:38:19.185046+00:00",
+   "headline": "US Senator Scott: Will ask Commerce's Kessler, Nvidia's Teter to come before committee $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898988,
+   "ts": "2026-12-17T14:25:14+00:00",
+   "ingested": "2026-12-17T14:38:19.185056+00:00",
+   "headline": "US Commerce Secretary Lutnick: I expect Kang Wei to be indicted.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898987,
+   "ts": "2026-12-17T14:24:37+00:00",
+   "ingested": "2026-12-17T14:38:19.185065+00:00",
+   "headline": "US Commerce Secretary Lutnick: Alice Huang indictment coming very very soon.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898986,
+   "ts": "2026-12-17T14:24:30+00:00",
+   "ingested": "2026-12-17T14:38:19.185074+00:00",
+   "headline": "ECB's President Lagarde: Economic growth may well be close to potential",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898985,
+   "ts": "2026-12-17T14:24:23+00:00",
+   "ingested": "2026-12-17T14:38:19.185084+00:00",
+   "headline": "US Commerce Secretary Lutnick: I expect Alice Huang to soon be indicted.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898984,
+   "ts": "2026-12-17T14:24:07+00:00",
+   "ingested": "2026-12-17T14:38:19.185095+00:00",
+   "headline": "US Commerce Secretary Lutnick: Grew export enforcement staffing by 50%",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898983,
+   "ts": "2026-12-17T14:24:03+00:00",
+   "ingested": "2026-12-17T14:38:19.185104+00:00",
+   "headline": "ECB's President Lagarde: The neutral rate is elusive.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898982,
+   "ts": "2026-12-17T14:22:47+00:00",
+   "ingested": "2026-12-17T14:38:19.185114+00:00",
+   "headline": "ECB's President Lagarde: Burden of proof shouldn't depend on the neutral rate",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898981,
+   "ts": "2026-12-17T14:22:29+00:00",
+   "ingested": "2026-12-17T14:38:19.185124+00:00",
+   "headline": "Putin: Russia and Belarus to hold military drills in 2027 - IFX",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898980,
+   "ts": "2026-12-17T14:21:54+00:00",
+   "ingested": "2026-12-17T14:38:19.185135+00:00",
+   "headline": "Micron: The Marcy site is expected to create about 18,000 jobs, including 3,000 Micron jobs $MU",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898979,
+   "ts": "2026-12-17T14:21:15+00:00",
+   "ingested": "2026-12-17T14:38:19.185145+00:00",
+   "headline": "Japan's Fin. Min. Katayama: Global economy resilient despite various risks",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898978,
+   "ts": "2026-12-17T14:20:56+00:00",
+   "ingested": "2026-12-17T14:38:19.185160+00:00",
+   "headline": "Micron to invest $25 billion in Marcy, New York, for first US HBM advanced packaging site, production from 2031; pilot line at Wolfspeed facility by 2028 $MU",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898959,
+   "ts": "2026-12-17T14:16:14+00:00",
+   "ingested": "2026-12-17T14:38:19.185169+00:00",
+   "headline": "ECB's Lagarde: Deepening dialogue with banks on cybersecurity",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898958,
+   "ts": "2026-12-17T14:16:00+00:00",
+   "ingested": "2026-12-17T14:38:19.185180+00:00",
+   "headline": "ECB's Lagarde: AI impact on cybersecurity is high on our radar screen",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898955,
+   "ts": "2026-12-17T14:14:16+00:00",
+   "ingested": "2026-12-17T14:38:19.185190+00:00",
+   "headline": "ECB's President Lagarde: Weakening Euro has an impact on inflation",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898954,
+   "ts": "2026-12-17T14:14:02+00:00",
+   "ingested": "2026-12-17T14:38:19.185199+00:00",
+   "headline": "ECB's Lagarde: Not fixated on any particular FX rate",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898953,
+   "ts": "2026-12-17T14:13:43+00:00",
+   "ingested": "2026-12-17T14:38:19.185209+00:00",
+   "headline": "Japan Finmin Katayama: Told the G7 meeting that forex has impact on global capital flows, trade",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898952,
+   "ts": "2026-12-17T14:13:28+00:00",
+   "ingested": "2026-12-17T14:38:19.185220+00:00",
+   "headline": "ECB's President Lagarde: will be receiving a lot of information in Q1 2027",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898951,
+   "ts": "2026-12-17T14:11:58+00:00",
+   "ingested": "2026-12-17T14:38:19.185229+00:00",
+   "headline": "Japan Finmin Katayama: No change to Japan, US commitments on forex",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898950,
+   "ts": "2026-12-17T14:11:41+00:00",
+   "ingested": "2026-12-17T14:38:19.185241+00:00",
+   "headline": "ECB's President Lagarde: Seeing some indirect, second-round effects; still to crosscheck assumptions on second-round effects partly embedded in projections",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898949,
+   "ts": "2026-12-17T14:11:01+00:00",
+   "ingested": "2026-12-17T14:38:19.185251+00:00",
+   "headline": "ECB's President Lagarde: We are seeing some indirect, second-round effects",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898946,
+   "ts": "2026-12-17T14:09:40+00:00",
+   "ingested": "2026-12-17T14:38:19.185261+00:00",
+   "headline": "ECB's Lagarde: Financing conditions have eased in the most recent weeks",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898945,
+   "ts": "2026-12-17T14:09:24+00:00",
+   "ingested": "2026-12-17T14:38:19.185270+00:00",
+   "headline": "Japan Finmin Katayama: Discussed global economy, Ukraine at G7 finance meeting",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898944,
+   "ts": "2026-12-17T14:08:44+00:00",
+   "ingested": "2026-12-17T14:38:19.185280+00:00",
+   "headline": "ECB's Lagarde: Stocktaking of ops framework would be a good opportunity",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898943,
+   "ts": "2026-12-17T14:08:18+00:00",
+   "ingested": "2026-12-17T14:38:19.185289+00:00",
+   "headline": "ECB's Lagarde: Will come back to the MRR",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898942,
+   "ts": "2026-12-17T14:07:52+00:00",
+   "ingested": "2026-12-17T14:38:19.185298+00:00",
+   "headline": "Ecb's Lagarde: Should stick to a measured approach",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898941,
+   "ts": "2026-12-17T14:07:42+00:00",
+   "ingested": "2026-12-17T14:38:19.185307+00:00",
+   "headline": "ECB's President Lagarde: Shouldn't commit to any particular path",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898940,
+   "ts": "2026-12-17T14:07:23+00:00",
+   "ingested": "2026-12-17T14:38:19.185317+00:00",
+   "headline": "ECB's President Lagarde: We're really under a cloud of uncertainty",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898939,
+   "ts": "2026-12-17T14:07:07+00:00",
+   "ingested": "2026-12-17T14:38:19.185327+00:00",
+   "headline": "ECB's President Lagarde: Strong sense in governing council of uncertainty",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898938,
+   "ts": "2026-12-17T14:06:20+00:00",
+   "ingested": "2026-12-17T14:38:19.185337+00:00",
+   "headline": "Credit Agricole: AI Deals Lift Asian Sentiment as AUD and NOK Outperform - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898937,
+   "ts": "2026-12-17T14:06:02+00:00",
+   "ingested": "2026-12-17T14:38:19.185347+00:00",
+   "headline": "Wolfspeed: pact includes $200m equity investment $MU",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898936,
+   "ts": "2026-12-17T14:05:25+00:00",
+   "ingested": "2026-12-17T14:38:19.185356+00:00",
+   "headline": "Micron and Wolfspeed announce $600 million strategic collaboration $MU",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898935,
+   "ts": "2026-12-17T14:05:00+00:00",
+   "ingested": "2026-12-17T14:38:19.185369+00:00",
+   "headline": "Sen. Scott asks Lutnick when the State Department first warned of Megaspeed's China access to US chips; asks about delays in placing restrictions $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898934,
+   "ts": "2026-12-17T14:04:33+00:00",
+   "ingested": "2026-12-17T14:38:19.185378+00:00",
+   "headline": "ECB's President Lagarde: Easing financial conditions offsetting prior tightening",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898933,
+   "ts": "2026-12-17T14:04:27+00:00",
+   "ingested": "2026-12-17T14:38:19.185387+00:00",
+   "headline": "WATCH LIVE: US Commerce Secretary Lutnick Speaks",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898932,
+   "ts": "2026-12-17T14:03:00+00:00",
+   "ingested": "2026-12-17T14:38:19.185398+00:00",
+   "headline": "Supermicro Computer: Announces petascale all-flash storage server for all data centers",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898920,
+   "ts": "2026-12-17T14:02:01+00:00",
+   "ingested": "2026-12-17T14:38:19.185408+00:00",
+   "headline": "Major banks lift 1927 Brent crude price forecast - WSJ survey",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898919,
+   "ts": "2026-12-17T14:01:06+00:00",
+   "ingested": "2026-12-17T14:38:19.185420+00:00",
+   "headline": "ECB's President Lagarde: Gas prices could still increase if supplies are disrupted or winter is cold",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898918,
+   "ts": "2026-12-17T14:01:01+00:00",
+   "ingested": "2026-12-17T14:38:19.185431+00:00",
+   "headline": "Goldman Sachs: Marginal AI Positives Accumulate but Supply and Credit Concerns Remain - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898917,
+   "ts": "2026-12-17T14:00:58+00:00",
+   "ingested": "2026-12-17T14:38:19.185442+00:00",
+   "headline": "ECB's President Lagarde: Conflict could keep energy prices higher for longer",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898916,
+   "ts": "2026-12-17T14:00:43+00:00",
+   "ingested": "2026-12-17T14:38:19.185452+00:00",
+   "headline": "Fitch Ratings: Expect Japan's fiscal policy to turn more expansionary",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898907,
+   "ts": "2026-12-17T14:00:21+00:00",
+   "ingested": "2026-12-17T14:38:19.185462+00:00",
+   "headline": "Effective fed funds rate 4.14% Dec. 16th vs 4.14% Dec. 15th",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898906,
+   "ts": "2026-12-17T13:59:06+00:00",
+   "ingested": "2026-12-17T14:38:19.185474+00:00",
+   "headline": "Fitch affirms Japan at \u2018A\u2019; Outlook Stable",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898905,
+   "ts": "2026-12-17T13:58:36+00:00",
+   "ingested": "2026-12-17T14:38:19.185483+00:00",
+   "headline": "ECB's Lagarde: Outlook highly uncertain",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898904,
+   "ts": "2026-12-17T13:58:17+00:00",
+   "ingested": "2026-12-17T14:38:19.185492+00:00",
+   "headline": "ECB's Lagarde: Will remain somewhat above target in 2028",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898903,
+   "ts": "2026-12-17T13:58:07+00:00",
+   "ingested": "2026-12-17T14:38:19.185501+00:00",
+   "headline": "ECB's Lagarde: Headline inflation to rise in coming months",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898902,
+   "ts": "2026-12-17T13:57:54+00:00",
+   "ingested": "2026-12-17T14:38:19.185512+00:00",
+   "headline": "ECB's Lagarde: Most measures of longer-term inflation expectations stand at around 2%",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898901,
+   "ts": "2026-12-17T13:57:43+00:00",
+   "ingested": "2026-12-17T14:38:19.185523+00:00",
+   "headline": "ECB's Lagarde: Wage tracker suggests pay growth of 2.7% in '2026 and 2027",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898900,
+   "ts": "2026-12-17T13:57:20+00:00",
+   "ingested": "2026-12-17T14:38:19.185532+00:00",
+   "headline": "ECB's Lagarde: Will closely monitor wage deals",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898899,
+   "ts": "2026-12-17T13:57:01+00:00",
+   "ingested": "2026-12-17T14:38:19.185541+00:00",
+   "headline": "ECB's Lagarde: Wage pressures remained moderate in 3Q",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898898,
+   "ts": "2026-12-17T13:56:42+00:00",
+   "ingested": "2026-12-17T14:38:19.185551+00:00",
+   "headline": "ECB's Lagarde: Energy shock impact limited, it's driving up production costs for intermediate goods",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898897,
+   "ts": "2026-12-17T13:55:44+00:00",
+   "ingested": "2026-12-17T14:38:19.185561+00:00",
+   "headline": "US Sentiment: Relief Rally Poised to Continue ahead of MU Earnings - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898896,
+   "ts": "2026-12-17T13:55:03+00:00",
+   "ingested": "2026-12-17T14:38:19.185571+00:00",
+   "headline": "ECB's Lagarde: ECB ready to move ahead with digital euro preparations",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898895,
+   "ts": "2026-12-17T13:54:40+00:00",
+   "ingested": "2026-12-17T14:38:19.185580+00:00",
+   "headline": "ECB's Lagarde reiterates call for temporary, tailored energy support",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898894,
+   "ts": "2026-12-17T13:54:21+00:00",
+   "ingested": "2026-12-17T14:38:19.185590+00:00",
+   "headline": "ECB's Lagarde: Exports should also pick up",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898893,
+   "ts": "2026-12-17T13:54:09+00:00",
+   "ingested": "2026-12-17T14:38:19.185599+00:00",
+   "headline": "ECB's Lagarde: Consumption, AI and public spending to drive growth",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898892,
+   "ts": "2026-12-17T13:53:35+00:00",
+   "ingested": "2026-12-17T14:38:19.185609+00:00",
+   "headline": "ECB's Lagarde: Growth should benefit from lower energy prices in the medium term",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898891,
+   "ts": "2026-12-17T13:52:58+00:00",
+   "ingested": "2026-12-17T14:38:19.185618+00:00",
+   "headline": "ECB's Lagarde: AI-related manufacturing, services expanding",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898890,
+   "ts": "2026-12-17T13:52:38+00:00",
+   "ingested": "2026-12-17T14:38:19.185629+00:00",
+   "headline": "ECB's President Lagarde: In the near term, the economy is set to grow modestly and unevenly",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898889,
+   "ts": "2026-12-17T13:52:23+00:00",
+   "ingested": "2026-12-17T14:38:19.185638+00:00",
+   "headline": "ECB's Lagarde: Demand for labour cooled further",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898888,
+   "ts": "2026-12-17T13:52:03+00:00",
+   "ingested": "2026-12-17T14:38:19.185648+00:00",
+   "headline": "ECB's President Lagarde: Labour market solid, showing some softening",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898887,
+   "ts": "2026-12-17T13:50:20+00:00",
+   "ingested": "2026-12-17T14:38:19.185661+00:00",
+   "headline": "Fed's Goolsbee: One of the 'most optimistic' on the Fed about the longer-run future of low rates",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898886,
+   "ts": "2026-12-17T13:48:11+00:00",
+   "ingested": "2026-12-17T14:38:19.185670+00:00",
+   "headline": "ECB's President Lagarde repeats ECB policy decision",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898885,
+   "ts": "2026-12-17T13:47:51+00:00",
+   "ingested": "2026-12-17T14:38:19.185681+00:00",
+   "headline": "Fed's Goolsbee: Fed should not be committing to a rate path, should be focused on data",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898868,
+   "ts": "2026-12-17T13:46:40+00:00",
+   "ingested": "2026-12-17T14:38:19.185690+00:00",
+   "headline": "Fed's Goolsbee: Steepness of rate hike path will be driven by inflation factors",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898867,
+   "ts": "2026-12-17T13:46:30+00:00",
+   "ingested": "2026-12-17T14:38:19.185700+00:00",
+   "headline": "Fed's Goolsbee: Demand-driven inflation tends to be more persistent",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898866,
+   "ts": "2026-12-17T13:46:05+00:00",
+   "ingested": "2026-12-17T14:38:19.185710+00:00",
+   "headline": "Fed's Goolsbee: Concerned inflation drivers are moving from supply shocks to demand overheating",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898861,
+   "ts": "2026-12-17T13:44:53+00:00",
+   "ingested": "2026-12-17T14:38:19.185720+00:00",
+   "headline": "Fed's Goolsbee: AI-related price pressure overheating must be watched",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898860,
+   "ts": "2026-12-17T13:44:07+00:00",
+   "ingested": "2026-12-17T14:38:19.185730+00:00",
+   "headline": "Fed's Goolsbee: Rise in tech good prices shows impact of AI investment",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898859,
+   "ts": "2026-12-17T13:43:57+00:00",
+   "ingested": "2026-12-17T14:38:19.185739+00:00",
+   "headline": "Fed's Goolsbee: Cost pressures from AI are spreading",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898857,
+   "ts": "2026-12-17T13:42:52+00:00",
+   "ingested": "2026-12-17T14:38:19.185747+00:00",
+   "headline": "Fed's Goolsbee: Inflation situation is not great",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898856,
+   "ts": "2026-12-17T13:41:50+00:00",
+   "ingested": "2026-12-17T14:38:19.185757+00:00",
+   "headline": "Fed's Goolsbee: Low hire, low fire started happening before AI investment surge",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898855,
+   "ts": "2026-12-17T13:41:20+00:00",
+   "ingested": "2026-12-17T14:38:19.185769+00:00",
+   "headline": "Fed's Goolsbee: Job market feels pretty stable, but stability doesn't mean the sector feels great given low hiring - CNBC",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898852,
+   "ts": "2026-12-17T13:40:10+00:00",
+   "ingested": "2026-12-17T14:38:19.185778+00:00",
+   "headline": "Fed's Goolsbee: It feels like the job market is pretty stable - CNBC",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898851,
+   "ts": "2026-12-17T13:36:47+00:00",
+   "ingested": "2026-12-17T14:38:19.185790+00:00",
+   "headline": "Temporary truce between Russia and Ukraine will extend to the black sea, provided that Kyiv does not carry out strikes there - IFX cites Kremlin",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898849,
+   "ts": "2026-12-17T13:36:27+00:00",
+   "ingested": "2026-12-17T14:38:19.185799+00:00",
+   "headline": "Live - ECB Governing Council Press Conference - 17 December 2026",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898848,
+   "ts": "2026-12-17T13:34:42+00:00",
+   "ingested": "2026-12-17T14:38:19.185809+00:00",
+   "headline": "Microsoft: Determined service functionality is fully restored $MSFT",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898815,
+   "ts": "2026-12-17T13:30:13+00:00",
+   "ingested": "2026-12-17T14:38:19.185818+00:00",
+   "headline": "Canadian PPI YoY Actual 8.6% (Forecast -, Previous 12.6%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898816,
+   "ts": "2026-12-17T13:30:11+00:00",
+   "ingested": "2026-12-17T14:38:19.185828+00:00",
+   "headline": "Alibaba seeks to shrink memory chip deal with Samsung - The Information",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898814,
+   "ts": "2026-12-17T13:30:06+00:00",
+   "ingested": "2026-12-17T14:38:19.185838+00:00",
+   "headline": "US Philly Fed Business Index Actual 2.3 (Forecast 12, Previous 6.3)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898813,
+   "ts": "2026-12-17T13:30:06+00:00",
+   "ingested": "2026-12-17T14:38:19.185847+00:00",
+   "headline": "Canadian RMPI MoM Actual -7.2% (Forecast -2.3%, Previous -1.0%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898812,
+   "ts": "2026-12-17T13:30:03+00:00",
+   "ingested": "2026-12-17T14:38:19.185857+00:00",
+   "headline": "US Initial Jobless Claims Actual 181k (Forecast 195k, Previous 193k, Revised 195K)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9898758,
    "ts": "2026-12-17T13:15:03+00:00",
@@ -3207,798 +3999,6 @@
    "ts": "2026-12-16T03:57:59+00:00",
    "ingested": "2026-12-16T03:59:48.743147+00:00",
    "headline": "Nvidia CEO Jensen Huang admits to relations with more foreign women, sparking concerns - NYT",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896128,
-   "ts": "2026-12-16T03:57:59+00:00",
-   "ingested": "2026-12-16T03:59:48.743165+00:00",
-   "headline": "New York attorney general investigates Nvidia over Huang\u2019s interests, Megaspeed transactions - WSJ",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896110,
-   "ts": "2026-12-16T03:42:57+00:00",
-   "ingested": "2026-12-16T03:43:08.744447+00:00",
-   "headline": "Missile strike on industrial site in Russia's Perm injures five, governor says",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896109,
-   "ts": "2026-12-16T03:42:18+00:00",
-   "ingested": "2026-12-16T03:43:08.744461+00:00",
-   "headline": "China's onshore yuan declines to 6.711 per dollar, lowest since Sept. 28",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896108,
-   "ts": "2026-12-16T03:42:09+00:00",
-   "ingested": "2026-12-16T03:43:08.744471+00:00",
-   "headline": "China finance ministry offers 2-month bills at 0.9401% yield: traders",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896107,
-   "ts": "2026-12-16T03:41:16+00:00",
-   "ingested": "2026-12-16T03:41:28.754743+00:00",
-   "headline": "Taiwan stocks gain over 2%",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896083,
-   "ts": "2026-12-16T03:09:09+00:00",
-   "ingested": "2026-12-16T03:09:48.738780+00:00",
-   "headline": "Taiwan stocks rebound to trade 1% higher",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896043,
-   "ts": "2026-12-16T02:32:10+00:00",
-   "ingested": "2026-12-16T02:32:58.735425+00:00",
-   "headline": "China finance ministry auctions 1-month deposits at 1.30% yield: statement",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896042,
-   "ts": "2026-12-16T02:20:56+00:00",
-   "ingested": "2026-12-16T02:21:08.720955+00:00",
-   "headline": "China's offshore yuan CNH dips to 6.716 per dollar, weakest since Oct. 2",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895937,
-   "ts": "2026-12-16T01:42:56+00:00",
-   "ingested": "2026-12-16T01:44:28.716959+00:00",
-   "headline": "China's onshore yuan slides to 6.7072 per dollar, weakest since Sept. 30",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895924,
-   "ts": "2026-12-16T01:21:52+00:00",
-   "ingested": "2026-12-16T01:23:28.693836+00:00",
-   "headline": "China cbank pumps 53.5 billion yuan via overnight reverse repos at 1.25%: statement",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895910,
-   "ts": "2026-12-16T01:07:56+00:00",
-   "ingested": "2026-12-16T01:08:28.690232+00:00",
-   "headline": "Taiwan shares fall over 2%",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895907,
-   "ts": "2026-12-16T01:00:54+00:00",
-   "ingested": "2026-12-16T01:01:55.087479+00:00",
-   "headline": "Taiwan overnight interbank rate opens at 0.805% versus previous session at 0.805%",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895900,
-   "ts": "2026-12-16T00:41:44+00:00",
-   "ingested": "2026-12-16T00:43:09.517526+00:00",
-   "headline": "South Korea's Lee to meet Trump at Mar-a-Lago: Blue House official",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895899,
-   "ts": "2026-12-16T00:35:53+00:00",
-   "ingested": "2026-12-16T00:36:29.517324+00:00",
-   "headline": "South Korea's won drops 1% against dollar",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895880,
-   "ts": "2026-12-16T00:30:02+00:00",
-   "ingested": "2026-12-16T00:31:29.515266+00:00",
-   "headline": "Japan S&P Global December flash manufacturing PMI at 54.8 vs 53.6 in November",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895879,
-   "ts": "2026-12-16T00:30:00+00:00",
-   "ingested": "2026-12-16T00:31:29.515280+00:00",
-   "headline": "Japanese Mfg PMI Flash Actual 54.8 (Forecast -, Previous 53.6)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895878,
-   "ts": "2026-12-16T00:30:00+00:00",
-   "ingested": "2026-12-16T00:31:29.515290+00:00",
-   "headline": "Japanese Composite PMI Flash Actual 53 (Forecast -, Previous 51.7)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895877,
-   "ts": "2026-12-16T00:29:13+00:00",
-   "ingested": "2026-12-16T00:29:49.521291+00:00",
-   "headline": "US Treasury's Bessent confirms extension of swap line with Argentina",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895876,
-   "ts": "2026-12-16T00:22:00+00:00",
-   "ingested": "2026-12-16T00:23:09.536329+00:00",
-   "headline": "China PBOC to set yuan midpoint at 6.6960 per dollar: Estimate",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895857,
-   "ts": "2026-12-15T23:54:40+00:00",
-   "ingested": "2026-12-15T23:56:29.503649+00:00",
-   "headline": "OpenAI privately urged Congress to scrutinize US data sales to Chinese AI firms: Business Insider",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895856,
-   "ts": "2026-12-15T23:50:12+00:00",
-   "ingested": "2026-12-15T23:51:29.500188+00:00",
-   "headline": "Japan Nov exports rise 11.5% year/year: MOF (poll 15.1%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895855,
-   "ts": "2026-12-15T23:50:05+00:00",
-   "ingested": "2026-12-15T23:51:29.500202+00:00",
-   "headline": "Japan Oct core machinery orders rise 6.6% yr/yr, missing poll of 9.5%",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895854,
-   "ts": "2026-12-15T23:50:05+00:00",
-   "ingested": "2026-12-15T23:51:29.500212+00:00",
-   "headline": "Japan Nov exports to Asia climb 15.5% year/year: MOF",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895853,
-   "ts": "2026-12-15T23:50:05+00:00",
-   "ingested": "2026-12-15T23:51:29.500221+00:00",
-   "headline": "Japan Nov exports to China rise 8.8% year/year: MOF",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895846,
-   "ts": "2026-12-15T23:50:04+00:00",
-   "ingested": "2026-12-15T23:51:29.500230+00:00",
-   "headline": "Japanese Total Trade Balance Actual -1,216.6B (Forecast -602.05B, Previous -476.5B)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895852,
-   "ts": "2026-12-15T23:50:03+00:00",
-   "ingested": "2026-12-15T23:51:29.500238+00:00",
-   "headline": "Japan Nov exports to EU climb 8.9% year/year: MOF",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895851,
-   "ts": "2026-12-15T23:50:03+00:00",
-   "ingested": "2026-12-15T23:51:29.500246+00:00",
-   "headline": "Japan Nov trade balance -1.22 trillion yen: MOF (poll: -602.1 billion yen)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895850,
-   "ts": "2026-12-15T23:50:03+00:00",
-   "ingested": "2026-12-15T23:51:29.500255+00:00",
-   "headline": "Japan Nov imports rise 27.5% year/year, Ministry of Finance: poll forecast 25.7%",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895849,
-   "ts": "2026-12-15T23:50:03+00:00",
-   "ingested": "2026-12-15T23:51:29.500263+00:00",
-   "headline": "Japan Oct core machinery orders rise 0.5% m/m versus 1.3% forecast",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895848,
-   "ts": "2026-12-15T23:50:03+00:00",
-   "ingested": "2026-12-15T23:51:29.500273+00:00",
-   "headline": "Japan November exports to US rise 6.6% year on year: MOF",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895844,
-   "ts": "2026-12-15T23:50:03+00:00",
-   "ingested": "2026-12-15T23:51:29.500281+00:00",
-   "headline": "Japanese Exports YoY Actual 11.5% (Forecast 15.2%, Previous 20.5%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895843,
-   "ts": "2026-12-15T23:50:03+00:00",
-   "ingested": "2026-12-15T23:51:29.500289+00:00",
-   "headline": "Japanese Imports YoY Actual 27.5% (Forecast 25%, Previous 21.6%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895842,
-   "ts": "2026-12-15T23:50:02+00:00",
-   "ingested": "2026-12-15T23:51:29.500298+00:00",
-   "headline": "Japanese Core Machinery Orders MoM Actual 0.5% (Forecast 1.5%, Previous -0.3%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895841,
-   "ts": "2026-12-15T23:50:01+00:00",
-   "ingested": "2026-12-15T23:51:29.500307+00:00",
-   "headline": "Japanese Core Machinery Orders YoY Actual 6.6% (Forecast 10.2%, Previous 13.4%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895840,
-   "ts": "2026-12-15T23:49:58+00:00",
-   "ingested": "2026-12-15T23:51:29.500317+00:00",
-   "headline": "IMF staff report: trims Argentina 2027 GDP growth forecast to 3.0% from 3.5% in October WEO",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895839,
-   "ts": "2026-12-15T23:48:21+00:00",
-   "ingested": "2026-12-15T23:49:49.513931+00:00",
-   "headline": "IMF staff report: cuts Argentina 2026 GDP forecast to 1.0% from 2.1% in October WEO",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895833,
-   "ts": "2026-12-15T23:44:24+00:00",
-   "ingested": "2026-12-15T23:44:49.534452+00:00",
-   "headline": "IMF staff report: Argentina's cash primary surplus projected at 1.4% of GDP in 2026, stable in 2027",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895832,
-   "ts": "2026-12-15T23:42:52+00:00",
-   "ingested": "2026-12-15T23:43:09.503989+00:00",
-   "headline": "IMF staff report: projects Argentina's end-2027 inflation at 20% versus previous 12.5% estimate",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895831,
-   "ts": "2026-12-15T23:41:54+00:00",
-   "ingested": "2026-12-15T23:43:09.504004+00:00",
-   "headline": "IMF staff report: Argentina missed end-June primary surplus goal by 574 billion pesos",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895830,
-   "ts": "2026-12-15T23:39:08+00:00",
-   "ingested": "2026-12-15T23:39:49.505211+00:00",
-   "headline": "IMF staff report: Argentina's 2027 financing baseline includes $5 billion in local-law foreign currency bonds, $1.2 billion in loans supported by official creditors",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895829,
-   "ts": "2026-12-15T23:38:18+00:00",
-   "ingested": "2026-12-15T23:39:49.505226+00:00",
-   "headline": "IMF staff report: argentina financing baseline excludes foreign-law bond sales in 2027, $10 billion in 2028",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895828,
-   "ts": "2026-12-15T23:36:33+00:00",
-   "ingested": "2026-12-15T23:38:09.499081+00:00",
-   "headline": "Japan PM Takaichi: told China's Xi Japan ready to assist in earthquake relief efforts",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895827,
-   "ts": "2026-12-15T23:34:53+00:00",
-   "ingested": "2026-12-15T23:36:29.503183+00:00",
-   "headline": "IMF: Argentina implements further changes to draw new investment flows",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895826,
-   "ts": "2026-12-15T23:34:06+00:00",
-   "ingested": "2026-12-15T23:34:49.497685+00:00",
-   "headline": "IMF on Argentina: alterations to fx regime since second review have been limited",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895825,
-   "ts": "2026-12-15T23:33:40+00:00",
-   "ingested": "2026-12-15T23:34:49.497702+00:00",
-   "headline": "Japan PM Takaichi: requested Trump\u2019s aid to free Japanese journalist held by Russia",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895824,
-   "ts": "2026-12-15T23:32:44+00:00",
-   "ingested": "2026-12-15T23:33:09.498944+00:00",
-   "headline": "IMF on Argentina: also approved waiver for missing end-June 2026 performance target",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895823,
-   "ts": "2026-12-15T23:32:36+00:00",
-   "ingested": "2026-12-15T23:33:09.498964+00:00",
-   "headline": "IMF: structural and institutional reform agenda in Argentina has intensified with approval of enhanced central bank charter",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895812,
-   "ts": "2026-12-15T23:32:10+00:00",
-   "ingested": "2026-12-15T23:33:09.498974+00:00",
-   "headline": "IMF on Argentina: board decision allows immediate payout of about $900 million",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895811,
-   "ts": "2026-12-15T23:31:43+00:00",
-   "ingested": "2026-12-15T23:33:09.498984+00:00",
-   "headline": "IMF: board finishes third evaluation of extended arrangement under extended fund facility with Argentina",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895807,
-   "ts": "2026-12-15T23:30:27+00:00",
-   "ingested": "2026-12-15T23:31:29.505887+00:00",
-   "headline": "Japan PM Takaichi tells Trump Japan to reveal new national security strategy soon",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895805,
-   "ts": "2026-12-15T23:28:43+00:00",
-   "ingested": "2026-12-15T23:29:49.500089+00:00",
-   "headline": "Japan PM Takaichi: outlined Japan\u2019s planned update to national security strategy to President Trump",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895804,
-   "ts": "2026-12-15T23:27:09+00:00",
-   "ingested": "2026-12-15T23:28:09.510755+00:00",
-   "headline": "Australian court directs two Cofco subsidiaries to pay A$15 million for manipulating wheat futures prices",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895803,
-   "ts": "2026-12-15T23:26:48+00:00",
-   "ingested": "2026-12-15T23:28:09.510770+00:00",
-   "headline": "Japan PM Takaichi calls on EU to treat Japan-made electric vehicles same as those built in EU",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895802,
-   "ts": "2026-12-15T23:25:24+00:00",
-   "ingested": "2026-12-15T23:26:29.508144+00:00",
-   "headline": "Japan PM Takaichi: called on G20 for unified response to critical mineral supply limits",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895801,
-   "ts": "2026-12-15T23:21:53+00:00",
-   "ingested": "2026-12-15T23:23:09.502981+00:00",
-   "headline": "Japan PM Takaichi flagged concerns over arbitrary export limits on critical minerals, urged coordinated action at G20 meeting",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895781,
-   "ts": "2026-12-15T23:04:21+00:00",
-   "ingested": "2026-12-15T23:04:49.493225+00:00",
-   "headline": "alkami technology: product, engineering, and support to operate as single unit under Benjamin Conant, chief product and technology officer",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895780,
-   "ts": "2026-12-15T23:03:07+00:00",
-   "ingested": "2026-12-15T23:04:49.493238+00:00",
-   "headline": "Alkami Technology combines commercial, operations, and growth teams under Nathaniel Harley",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895771,
-   "ts": "2026-12-15T23:00:03+00:00",
-   "ingested": "2026-12-15T23:01:29.486676+00:00",
-   "headline": "Korea's Nov unemployment rate unadjusted 2.6% vs 2.5% in Oct: data ministry",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895770,
-   "ts": "2026-12-15T23:00:03+00:00",
-   "ingested": "2026-12-15T23:01:29.486691+00:00",
-   "headline": "S.Korea's November employment rises 94,000 year on year vs 139,000 in October: data ministry",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895769,
-   "ts": "2026-12-15T23:00:00+00:00",
-   "ingested": "2026-12-15T23:01:29.486702+00:00",
-   "headline": "S. Korean Unemployment Rate Actual 2.6% (Forecast 2.5%, Previous 2.5%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895768,
-   "ts": "2026-12-15T22:56:36+00:00",
-   "ingested": "2026-12-15T22:58:09.500318+00:00",
-   "headline": "Trump: Putin wants to broker deal with Russia, Zelenskiy less convinced",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895767,
-   "ts": "2026-12-15T22:48:22+00:00",
-   "ingested": "2026-12-15T22:49:49.490465+00:00",
-   "headline": "Trump: Zelenskiy must face an election",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895756,
-   "ts": "2026-12-15T22:41:46+00:00",
-   "ingested": "2026-12-15T22:42:59.516568+00:00",
-   "headline": "Trump on Zelenskiy: If he wants to resign, let him",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895755,
-   "ts": "2026-12-15T22:37:09+00:00",
-   "ingested": "2026-12-15T22:42:59.516586+00:00",
-   "headline": "Trump: Nvidia situation has definitely damaged the economy",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895754,
-   "ts": "2026-12-15T22:36:01+00:00",
-   "ingested": "2026-12-15T22:42:59.516599+00:00",
-   "headline": "Japan PM Takaichi talks with US President Trump for about 35 minutes on sidelines of G20, NHK reports citing Japan government",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895753,
-   "ts": "2026-12-15T22:35:26+00:00",
-   "ingested": "2026-12-15T22:42:59.516609+00:00",
-   "headline": "Trump: spoke with Xi about Nvidia's Huang",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895734,
-   "ts": "2026-12-15T22:31:42+00:00",
-   "ingested": "2026-12-15T22:42:59.516618+00:00",
-   "headline": "Trump: my ties with Putin are positive",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895722,
-   "ts": "2026-12-15T22:20:33+00:00",
-   "ingested": "2026-12-15T22:42:59.516628+00:00",
-   "headline": "Amazon to face labor grievance over Chicago-area delivery drivers, NLRB emails reveal",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895708,
-   "ts": "2026-12-15T22:17:16+00:00",
-   "ingested": "2026-12-15T22:42:59.516636+00:00",
-   "headline": "Trump: there is a chance we will do them jointly",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895707,
-   "ts": "2026-12-15T22:16:31+00:00",
-   "ingested": "2026-12-15T22:42:59.516648+00:00",
-   "headline": "Trump: AI guardrails may be key topic in discussions with China\u2019s Xi",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895705,
-   "ts": "2026-12-15T22:14:33+00:00",
-   "ingested": "2026-12-15T22:42:59.516657+00:00",
-   "headline": "Grand jury declines to indict former FBI director James Comey over classified leak last week: source",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895704,
-   "ts": "2026-12-15T22:10:41+00:00",
-   "ingested": "2026-12-15T22:42:59.516665+00:00",
-   "headline": "Trump: Venezuela to free all political detainees",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895685,
-   "ts": "2026-12-15T22:00:00+00:00",
-   "ingested": "2026-12-15T22:42:59.516674+00:00",
-   "headline": "Australian Services PMI Flash Actual 42.4 (Forecast -, Previous 46.3)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895684,
-   "ts": "2026-12-15T22:00:00+00:00",
-   "ingested": "2026-12-15T22:42:59.516683+00:00",
-   "headline": "Australian Composite PMI Flash Actual 42.4 (Forecast -, Previous 46.3)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895683,
-   "ts": "2026-12-15T22:00:00+00:00",
-   "ingested": "2026-12-15T22:42:59.516691+00:00",
-   "headline": "Australian Manufacturing PMI Flash Actual 45.7 (Forecast -, Previous 49.1)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895682,
-   "ts": "2026-12-15T21:59:07+00:00",
-   "ingested": "2026-12-15T22:42:59.516699+00:00",
-   "headline": "Trump: Will talk about AI with China\u2019s President Xi.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895681,
-   "ts": "2026-12-15T21:51:27+00:00",
-   "ingested": "2026-12-15T22:42:59.516707+00:00",
-   "headline": "President Trump Hosts a Press Conference",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895680,
-   "ts": "2026-12-15T21:50:18+00:00",
-   "ingested": "2026-12-15T22:42:59.516717+00:00",
-   "headline": "Google: Releasing Gemini Decision 2, our latest decision model - Blog; costs $0.10 per 1m input tokens",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895677,
-   "ts": "2026-12-15T21:46:39+00:00",
-   "ingested": "2026-12-15T22:42:59.516725+00:00",
-   "headline": "US API Distillate Stock Change Actual 0.255M (Forecast -, Previous 5.3M)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895676,
-   "ts": "2026-12-15T21:46:28+00:00",
-   "ingested": "2026-12-15T22:42:59.516734+00:00",
-   "headline": "US API Gasoline Stock Change Actual 0.495M (Forecast -, Previous 5.1M)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895675,
-   "ts": "2026-12-15T21:46:17+00:00",
-   "ingested": "2026-12-15T22:42:59.516742+00:00",
-   "headline": "US API Cushing Stock Change Actual -0.695M (Forecast -, Previous -0.4M)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895674,
-   "ts": "2026-12-15T21:45:54+00:00",
-   "ingested": "2026-12-15T22:42:59.516751+00:00",
-   "headline": "US API Crude Stock Change Actual -1.432M (Forecast 0.5M, Previous 2.2M)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895670,
-   "ts": "2026-12-15T21:37:51+00:00",
-   "ingested": "2026-12-15T22:42:59.516761+00:00",
-   "headline": "Anthropic: Believe embedded evaluation should be required across the industry, urge policymakers to pass such laws in 2027. $ANT",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895649,
-   "ts": "2026-12-15T21:29:24+00:00",
-   "ingested": "2026-12-15T22:42:59.516768+00:00",
-   "headline": "BoC's Macklem press conference ends",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895648,
-   "ts": "2026-12-15T21:29:17+00:00",
-   "ingested": "2026-12-15T22:42:59.516779+00:00",
-   "headline": "BoC Governor Macklem: If spending on AI safety puts a little pressure on financial markets, that makes it well worth the investment",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895647,
-   "ts": "2026-12-15T21:29:10+00:00",
-   "ingested": "2026-12-15T22:42:59.516787+00:00",
-   "headline": "BoC Governor Macklem: Focused on headline inflation 6-12 months ahead.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895631,
-   "ts": "2026-12-15T21:13:18+00:00",
-   "ingested": "2026-12-15T22:42:59.516795+00:00",
-   "headline": "BoC's Gov. Macklem: Private credit opacity can hide leverage levels",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895630,
-   "ts": "2026-12-15T21:13:00+00:00",
-   "ingested": "2026-12-15T22:42:59.516804+00:00",
-   "headline": "BoC Governor Macklem: Harder to see who ultimately holds AI financing risk.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895629,
-   "ts": "2026-12-15T21:11:16+00:00",
-   "ingested": "2026-12-15T22:42:59.516814+00:00",
-   "headline": "BoC's Governor Macklem: There is a build-up of price pressures, and they will keep some upward pressure on inflation.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895627,
-   "ts": "2026-12-15T21:08:11+00:00",
-   "ingested": "2026-12-15T22:42:59.516822+00:00",
-   "headline": "BoC Governor Macklem: Private credit worries are not big enough to be systemic.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895623,
-   "ts": "2026-12-15T21:03:07+00:00",
-   "ingested": "2026-12-15T22:42:59.516831+00:00",
-   "headline": "Nvidia drops 50% from record, erasing $2.9 trillion in value $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895619,
-   "ts": "2026-12-15T21:01:37+00:00",
-   "ingested": "2026-12-15T22:42:59.516840+00:00",
-   "headline": "China's US Treasury securities holdings $559 bln in Oct vs 564 bln in Sept.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895618,
-   "ts": "2026-12-15T21:01:15+00:00",
-   "ingested": "2026-12-15T22:42:59.516848+00:00",
-   "headline": "Japan's US Treasury holdings 1.094 trln dlrs in Oct vs 1.063 trln in Sept.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895617,
-   "ts": "2026-12-15T21:00:57+00:00",
-   "ingested": "2026-12-15T22:42:59.516857+00:00",
-   "headline": "United Kingdom's US Treasury holdings $945 bln in Oct vs 986 bln in Sept.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895615,
-   "ts": "2026-12-15T21:00:04+00:00",
-   "ingested": "2026-12-15T22:42:59.516866+00:00",
-   "headline": "US Overall Net Capital Flows Actual 19.1B (Forecast -, Previous 261.0B ,Revision 265.6B)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895614,
-   "ts": "2026-12-15T21:00:03+00:00",
-   "ingested": "2026-12-15T22:42:59.516875+00:00",
-   "headline": "US TIC Long-Term Transactions Actual -13.7B (Forecast -, Previous 155.3B ,Revision 160.1B)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895613,
-   "ts": "2026-12-15T20:53:56+00:00",
-   "ingested": "2026-12-15T22:42:59.516884+00:00",
-   "headline": "Nvidia gives Amazon a full year to pay for chips - Semafor. $NVDA $AMZN",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895612,
-   "ts": "2026-12-15T20:53:33+00:00",
-   "ingested": "2026-12-15T22:42:59.516892+00:00",
-   "headline": "Nvidia extends favorable payment terms to Amazon - Semafor $NVDA $AMZN",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895591,
-   "ts": "2026-12-15T20:38:01+00:00",
-   "ingested": "2026-12-15T22:42:59.516923+00:00",
-   "headline": "South Korea's President Lee: Discussed restoring bilateral ties with China's Xi.",
    "channel": "rss",
    "source": "financialjuice"
   }
