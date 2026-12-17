@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-17T16:46:49.152785+00:00",
+ "updated": "2026-12-17T16:50:09.109680+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9899305,
+   "ts": "2026-12-17T16:49:14+00:00",
+   "ingested": "2026-12-17T16:50:09.109223+00:00",
+   "headline": "UK's PM Burnham: The UK state is quite bloated at the national level.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9899290,
    "ts": "2026-12-17T16:45:58+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-16T14:03:12+00:00",
    "ingested": "2026-12-16T14:04:16.555841+00:00",
    "headline": "Fed's Bowman: Complex and circular financing of data-center buildout makes it harder to assess risk; see risks to financial stability from AI financing\u270e",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896907,
-   "ts": "2026-12-16T14:03:12+00:00",
-   "ingested": "2026-12-16T14:04:16.555850+00:00",
-   "headline": "Apple: Apple Home collection available starting today. $AAPL",
    "channel": "rss",
    "source": "financialjuice"
   }
