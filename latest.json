@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-17T21:47:43.263785+00:00",
+ "updated": "2026-12-17T21:52:43.266090+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9899647,
+   "ts": "2026-12-17T21:51:40+00:00",
+   "ingested": "2026-12-17T21:52:43.265707+00:00",
+   "headline": "Micron has made advanced payments to ASML for litho tools $MU",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9899632,
    "ts": "2026-12-17T21:46:24+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-16T15:30:01+00:00",
    "ingested": "2026-12-16T15:31:06.594933+00:00",
    "headline": "EIA Distillate Inventories Actual 0.637M (Forecast 1.8M, Previous 5.890M)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897082,
-   "ts": "2026-12-16T15:30:01+00:00",
-   "ingested": "2026-12-16T15:31:06.594947+00:00",
-   "headline": "EIA Gasoline Inventories Actual 3.109M (Forecast 2.8M, Previous 4.420M)",
    "channel": "rss",
    "source": "financialjuice"
   }
