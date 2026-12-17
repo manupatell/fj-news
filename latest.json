@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-17T16:40:09.104395+00:00",
+ "updated": "2026-12-17T16:46:49.152785+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9899290,
+   "ts": "2026-12-17T16:45:58+00:00",
+   "ingested": "2026-12-17T16:46:49.152309+00:00",
+   "headline": "US Commerce Secretary Lutnick: If China ever attacks Taiwan, we are in big trouble.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9899283,
    "ts": "2026-12-17T16:39:30+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-16T14:03:12+00:00",
    "ingested": "2026-12-16T14:04:16.555850+00:00",
    "headline": "Apple: Apple Home collection available starting today. $AAPL",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896906,
-   "ts": "2026-12-16T14:02:52+00:00",
-   "ingested": "2026-12-16T14:04:16.555860+00:00",
-   "headline": "Lutnick held up release of recent OpenAI models - The Information.",
    "channel": "rss",
    "source": "financialjuice"
   }
