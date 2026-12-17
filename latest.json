@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-17T16:06:49.091400+00:00",
+ "updated": "2026-12-17T16:13:29.091628+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9899227,
+   "ts": "2026-12-17T16:11:56+00:00",
+   "ingested": "2026-12-17T16:13:29.091144+00:00",
+   "headline": "US Energy Secretary Wright: Any deal to send China crude oil would be  business deals, not government to government",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9899226,
    "ts": "2026-12-17T16:05:08+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-16T13:41:43+00:00",
    "ingested": "2026-12-16T13:42:05.139474+00:00",
    "headline": "US Treasury Secretary Bessent met UK's Healey on shared economic priorities; discussed European bond market developments",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896845,
-   "ts": "2026-12-16T13:40:46+00:00",
-   "ingested": "2026-12-16T13:42:05.139489+00:00",
-   "headline": "US Treasury Secretary Bessent met UK's Healey on shared economic priorities",
    "channel": "rss",
    "source": "financialjuice"
   }
