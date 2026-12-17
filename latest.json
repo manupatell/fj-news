@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-17T03:37:45.744589+00:00",
+ "updated": "2026-12-17T03:41:05.752035+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9898047,
+   "ts": "2026-12-17T03:40:27+00:00",
+   "ingested": "2026-12-17T03:41:05.751365+00:00",
+   "headline": "Japan's next fiscal year budget calls for about 40 trillion yen in new government bond issuance: sources",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9898003,
    "ts": "2026-12-17T02:35:32+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-15T05:43:55+00:00",
    "ingested": "2026-12-15T05:45:28.224035+00:00",
    "headline": "Saudi November CPI rises 1.7% year on year: government data",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9894372,
-   "ts": "2026-12-15T05:32:26+00:00",
-   "ingested": "2026-12-15T05:33:48.235225+00:00",
-   "headline": "India foreign secy: trade pact with US will have extremely positive impact on India-US ties",
    "channel": "rss",
    "source": "financialjuice"
   }
