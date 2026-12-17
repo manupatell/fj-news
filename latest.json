@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-17T22:26:03.278323+00:00",
+ "updated": "2026-12-17T22:34:23.288123+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9899700,
+   "ts": "2026-12-17T22:33:38+00:00",
+   "ingested": "2026-12-17T22:34:23.287724+00:00",
+   "headline": "Claude: certified queries and live sharing in Claude data now broadly accessible - website",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9899676,
    "ts": "2026-12-17T22:05:42+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-16T16:01:39+00:00",
    "ingested": "2026-12-16T19:51:59.147910+00:00",
    "headline": "French unemployment to rise to 8.5% by mid 2027 - INSEE",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897137,
-   "ts": "2026-12-16T16:00:41+00:00",
-   "ingested": "2026-12-16T19:51:59.147919+00:00",
-   "headline": "French economy to grow 0.1% each in Q1 and Q2 2027 - INSEE",
    "channel": "rss",
    "source": "financialjuice"
   }
