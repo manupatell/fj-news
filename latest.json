@@ -1,7 +1,55 @@
 {
- "updated": "2026-12-17T23:27:10.657466+00:00",
+ "updated": "2026-12-17T23:30:30.677717+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9899752,
+   "ts": "2026-12-17T23:30:14+00:00",
+   "ingested": "2026-12-17T23:30:30.677244+00:00",
+   "headline": "Japan Nov nationwide core-core CPI excluding fresh food, energy prices rises 2.2% yr/yr: govt",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899751,
+   "ts": "2026-12-17T23:30:05+00:00",
+   "ingested": "2026-12-17T23:30:30.677259+00:00",
+   "headline": "Japan Nov nationwide core CPI rises 2.6% yr/yr: govt (Poll: 2.6%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899750,
+   "ts": "2026-12-17T23:30:05+00:00",
+   "ingested": "2026-12-17T23:30:30.677268+00:00",
+   "headline": "Japan Nov CPI excluding fresh food, energy rises 2.2% yr/yr: govt",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899749,
+   "ts": "2026-12-17T23:30:05+00:00",
+   "ingested": "2026-12-17T23:30:30.677277+00:00",
+   "headline": "Japan Nov Nationwide overall CPI rises 2.5% yr/yr: govt",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899748,
+   "ts": "2026-12-17T23:30:03+00:00",
+   "ingested": "2026-12-17T23:30:30.677285+00:00",
+   "headline": "Japanese Core CPI Nationwide YoY Actual 2.6% (Forecast 2.6%, Previous 2.2%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899747,
+   "ts": "2026-12-17T23:30:03+00:00",
+   "ingested": "2026-12-17T23:30:30.677293+00:00",
+   "headline": "Japanese CPI Overall Nationwide Actual 2.5% (Forecast 2.5%, Previous 2.3%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9899729,
    "ts": "2026-12-17T23:06:35+00:00",
@@ -3951,54 +3999,6 @@
    "ts": "2026-12-16T16:48:03+00:00",
    "ingested": "2026-12-16T19:51:59.147816+00:00",
    "headline": "OpenAI executives discussed springtime IPO - The Information.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897180,
-   "ts": "2026-12-16T16:21:40+00:00",
-   "ingested": "2026-12-16T19:51:59.147824+00:00",
-   "headline": "Google to let parents limit AI in search via Family Link $GOOGL",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897179,
-   "ts": "2026-12-16T16:20:37+00:00",
-   "ingested": "2026-12-16T19:51:59.147834+00:00",
-   "headline": "Goldman, Apollo weigh $17 billion chip debt deal for Anthropic. $GS $ANT",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897178,
-   "ts": "2026-12-16T16:18:46+00:00",
-   "ingested": "2026-12-16T19:51:59.147843+00:00",
-   "headline": "Iran's President: We are at economic war with the US and EU - Tasnim",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897160,
-   "ts": "2026-12-16T16:16:38+00:00",
-   "ingested": "2026-12-16T19:51:59.147852+00:00",
-   "headline": "Iran's President: Working to open trade routes via neighbors; 75%-80% of the country's trade was by sea",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897154,
-   "ts": "2026-12-16T16:09:35+00:00",
-   "ingested": "2026-12-16T19:51:59.147861+00:00",
-   "headline": "The labor department to work with firms including Anthropic and Nvidia - AP $NVDA $ANT",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897153,
-   "ts": "2026-12-16T16:06:12+00:00",
-   "ingested": "2026-12-16T19:51:59.147873+00:00",
-   "headline": "US launches initiative to monitor how AI is shaping the economy; initial analysis from new 'SI Workforce Hub' shows AI transforming jobs instead of eliminating them - AP.",
    "channel": "rss",
    "source": "financialjuice"
   }
