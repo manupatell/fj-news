@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-17T11:53:48.167176+00:00",
+ "updated": "2026-12-17T12:00:28.192314+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9898606,
+   "ts": "2026-12-17T12:00:01+00:00",
+   "ingested": "2026-12-17T12:00:28.191756+00:00",
+   "headline": "BoE Bank Rate Actual 4% (Forecast 4.25%, Previous 4.00%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9898605,
    "ts": "2026-12-17T11:53:10+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-15T19:32:47+00:00",
    "ingested": "2026-12-15T22:42:59.517215+00:00",
    "headline": "Israel's Eisenkot holds first security cabinet meeting",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895493,
-   "ts": "2026-12-15T19:32:04+00:00",
-   "ingested": "2026-12-15T22:42:59.517223+00:00",
-   "headline": "Trump: G20 developed a statement, the \"Dora Declaration\"",
    "channel": "rss",
    "source": "financialjuice"
   }
