@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-17T10:50:28.145463+00:00",
+ "updated": "2026-12-17T10:53:48.134711+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9898533,
+   "ts": "2026-12-17T10:52:53+00:00",
+   "ingested": "2026-12-17T10:53:48.134134+00:00",
+   "headline": "New York A.G. Letitia James opens probe of NVIDIA - WAPO.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9898532,
    "ts": "2026-12-17T10:49:14+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-15T19:27:22+00:00",
    "ingested": "2026-12-15T22:42:59.517279+00:00",
    "headline": "USTR Greer: US and China trade ties on 'right trajectory; extension possible if that continues",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895480,
-   "ts": "2026-12-15T19:27:03+00:00",
-   "ingested": "2026-12-15T22:42:59.517288+00:00",
-   "headline": "USTR Greer: US and China have time to extend trade truce before January 10th expiration",
    "channel": "rss",
    "source": "financialjuice"
   }
