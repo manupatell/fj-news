@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-17T11:30:28.154654+00:00",
+ "updated": "2026-12-17T11:32:08.172099+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9898575,
+   "ts": "2026-12-17T11:30:40+00:00",
+   "ingested": "2026-12-17T11:32:08.171545+00:00",
+   "headline": "US Senate Panel to Seek Public Testimony From Three Nvidia Directors Overseeing National Security, Export Controls, Nvidia General Counsel Tim Teter, Commerce's Jeffrey Kessler - Committee Aide",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9898567,
    "ts": "2026-12-17T11:30:07+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-15T19:31:12+00:00",
    "ingested": "2026-12-15T22:42:59.517243+00:00",
    "headline": "NYMEX diesel January futures settle at $3.1343 a gallon",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895490,
-   "ts": "2026-12-15T19:31:04+00:00",
-   "ingested": "2026-12-15T22:42:59.517252+00:00",
-   "headline": "NYMEX gasoline January futures settle at $2.3107 a gallon",
    "channel": "rss",
    "source": "financialjuice"
   }
