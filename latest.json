@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-17T16:18:29.096540+00:00",
+ "updated": "2026-12-17T16:20:09.112644+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9899258,
+   "ts": "2026-12-17T16:19:30+00:00",
+   "ingested": "2026-12-17T16:20:09.112167+00:00",
+   "headline": "US Commerce Secretary Lutnick: I think China blocked H200s at the border. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899257,
+   "ts": "2026-12-17T16:19:20+00:00",
+   "ingested": "2026-12-17T16:20:09.112184+00:00",
+   "headline": "US Commerce Secretary Lutnick: Not sure 127,000 H200s ever made it into China $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9899252,
    "ts": "2026-12-17T16:17:54+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-16T13:59:23+00:00",
    "ingested": "2026-12-16T14:00:25.123272+00:00",
    "headline": "US Sentiment: Another Premarket Bounce, Another Afternoon Selloff? - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896869,
-   "ts": "2026-12-16T13:56:12+00:00",
-   "ingested": "2026-12-16T13:57:05.126654+00:00",
-   "headline": "French Premier survives 3rd of Wednesday's four censure votes",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896868,
-   "ts": "2026-12-16T13:52:12+00:00",
-   "ingested": "2026-12-16T13:53:45.136071+00:00",
-   "headline": "US Commerce Secretary Lutnick asks for retraction of report on Samsung Electronics",
    "channel": "rss",
    "source": "financialjuice"
   }
