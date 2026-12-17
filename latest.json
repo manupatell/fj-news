@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-17T05:04:25.748162+00:00",
+ "updated": "2026-12-17T05:06:05.787414+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9898140,
+   "ts": "2026-12-17T05:05:18+00:00",
+   "ingested": "2026-12-17T05:06:05.786959+00:00",
+   "headline": "Russian Defence Ministry: strike vessel carrying military cargo in Black Sea - RIA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9897506,
+   "ts": "2026-12-16T20:21:38+00:00",
+   "ingested": "2026-12-17T05:06:05.787017+00:00",
+   "headline": "Thursday FX Options Expiries",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9898139,
    "ts": "2026-12-17T05:03:57+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-15T07:00:03+00:00",
    "ingested": "2026-12-15T07:00:28.257702+00:00",
    "headline": "UK Unemployment Rate Actual 4.7% (Forecast 4.6%, Previous 4.6%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9894467,
-   "ts": "2026-12-15T07:00:02+00:00",
-   "ingested": "2026-12-15T07:00:28.257712+00:00",
-   "headline": "UK Average Weekly Earnings YoY Actual 3.3% (Forecast 3.4%, Previous 3.6%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9894465,
-   "ts": "2026-12-15T07:00:02+00:00",
-   "ingested": "2026-12-15T07:00:28.257720+00:00",
-   "headline": "UK Average Earnings (Ex-Bonus) Actual 3.4% (Forecast 3.4%, Previous 3.5%)",
    "channel": "rss",
    "source": "financialjuice"
   }
