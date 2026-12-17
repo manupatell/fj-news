@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-17T16:30:09.116109+00:00",
+ "updated": "2026-12-17T16:31:49.108461+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9899263,
+   "ts": "2026-12-17T16:30:12+00:00",
+   "ingested": "2026-12-17T16:31:49.107994+00:00",
+   "headline": "US Commerce Secretary Lutnick: Don't know if Jensen Huang was aligned with Alice Huang on smuggling. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9899262,
    "ts": "2026-12-17T16:29:32+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-16T14:01:18+00:00",
    "ingested": "2026-12-16T14:02:05.134411+00:00",
    "headline": "Fed's Bowman: Data-center buildout likely affected by increased regulation, delays from public concern and local opposition",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896890,
-   "ts": "2026-12-16T14:01:07+00:00",
-   "ingested": "2026-12-16T14:02:05.134423+00:00",
-   "headline": "Fed's Bowman: Inflation pressures from tech buildout seem to persist despite early signs of slowing",
    "channel": "rss",
    "source": "financialjuice"
   }
