@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-17T22:04:23.263177+00:00",
+ "updated": "2026-12-17T22:06:03.261322+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9899676,
+   "ts": "2026-12-17T22:05:42+00:00",
+   "ingested": "2026-12-17T22:06:03.260883+00:00",
+   "headline": "Saudi civil defence: danger has passed in Najran province",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899675,
+   "ts": "2026-12-17T22:04:36+00:00",
+   "ingested": "2026-12-17T22:06:03.260899+00:00",
+   "headline": "Arca: Frontier's members Stripe, Shopify, Workday, Anthropic and others to buy about 170,771 tonnes of permanent CO2 removal from Carbon for $84 million",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9899674,
    "ts": "2026-12-17T22:02:48+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-16T16:00:41+00:00",
    "ingested": "2026-12-16T19:51:59.147919+00:00",
    "headline": "French economy to grow 0.1% each in Q1 and Q2 2027 - INSEE",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897132,
-   "ts": "2026-12-16T15:57:21+00:00",
-   "ingested": "2026-12-16T19:51:59.147929+00:00",
-   "headline": "Texas approves Chevron power plant permit for data center; plant would power Microsoft data center. $CVX $MSFT",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897131,
-   "ts": "2026-12-16T15:56:04+00:00",
-   "ingested": "2026-12-16T19:51:59.147940+00:00",
-   "headline": "Arm: Working with partners to bring the model hardware standard to more devices & developer tools as we prepare to open source it",
    "channel": "rss",
    "source": "financialjuice"
   }
