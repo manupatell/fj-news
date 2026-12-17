@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-17T16:33:29.093274+00:00",
+ "updated": "2026-12-17T16:40:09.104395+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9899283,
+   "ts": "2026-12-17T16:39:30+00:00",
+   "ingested": "2026-12-17T16:40:09.103896+00:00",
+   "headline": "US Commerce Secretary Lutnick: Never asked staff to delay, narrow, or discontinue probe or enforcement action involving Megaspeed",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9899279,
    "ts": "2026-12-17T16:32:55+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-16T14:02:52+00:00",
    "ingested": "2026-12-16T14:04:16.555860+00:00",
    "headline": "Lutnick held up release of recent OpenAI models - The Information.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896905,
-   "ts": "2026-12-16T14:02:47+00:00",
-   "ingested": "2026-12-16T14:04:16.555869+00:00",
-   "headline": "Fed's Bowman: Expects SI adoption to raise productivity, lower inflation pressures",
    "channel": "rss",
    "source": "financialjuice"
   }
