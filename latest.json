@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-17T20:38:03.256234+00:00",
+ "updated": "2026-12-17T20:49:43.268847+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9899560,
+   "ts": "2026-12-17T20:48:42+00:00",
+   "ingested": "2026-12-17T20:49:43.268478+00:00",
+   "headline": "US Senators probe 'favored' SpaceX treatment in broadband program. $SPCX",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9899523,
    "ts": "2026-12-17T20:17:10+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-16T15:06:48+00:00",
    "ingested": "2026-12-16T15:08:26.559357+00:00",
    "headline": "China's Wang Yi: Xi's G20 trip strengthens global ties - Xinhua",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897045,
-   "ts": "2026-12-16T15:06:22+00:00",
-   "ingested": "2026-12-16T15:06:46.573391+00:00",
-   "headline": "China's Wang Yi: Xi and Trump agree to expand list of cooperation.",
    "channel": "rss",
    "source": "financialjuice"
   }
