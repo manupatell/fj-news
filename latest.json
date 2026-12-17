@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-17T19:33:29.144625+00:00",
+ "updated": "2026-12-17T19:38:29.159393+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9899477,
+   "ts": "2026-12-17T19:38:17+00:00",
+   "ingested": "2026-12-17T19:38:29.158873+00:00",
+   "headline": "Claude: Companies building products on Claude can now offer their eligible customers zero data retention",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9899476,
    "ts": "2026-12-17T19:33:03+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-16T14:33:19+00:00",
    "ingested": "2026-12-16T14:35:06.540133+00:00",
    "headline": "Fed's Bowman: I wouldn't object to altering or getting rid of dots.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896984,
-   "ts": "2026-12-16T14:32:39+00:00",
-   "ingested": "2026-12-16T14:33:26.517115+00:00",
-   "headline": "Fed's Bowman: Fed rate projections are a distraction.",
    "channel": "rss",
    "source": "financialjuice"
   }
