@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-17T21:03:03.247872+00:00",
+ "updated": "2026-12-17T21:11:23.303780+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9899581,
+   "ts": "2026-12-17T21:10:22+00:00",
+   "ingested": "2026-12-17T21:11:23.303367+00:00",
+   "headline": "Mercor CEO: We\u2019re ending sales to China this month",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9899565,
    "ts": "2026-12-17T21:02:19+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-16T15:09:40+00:00",
    "ingested": "2026-12-16T15:10:06.562412+00:00",
    "headline": "China's Wang Yi: China views Europe as a partner, not a rival",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897047,
-   "ts": "2026-12-16T15:07:08+00:00",
-   "ingested": "2026-12-16T15:08:26.559343+00:00",
-   "headline": "China's Wang Yi: China seeks coordination, not major-power rule.",
    "channel": "rss",
    "source": "financialjuice"
   }
