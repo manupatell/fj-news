@@ -1,7 +1,63 @@
 {
- "updated": "2026-12-17T14:48:29.073994+00:00",
+ "updated": "2026-12-17T14:50:09.068584+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9899067,
+   "ts": "2026-12-17T14:49:51+00:00",
+   "ingested": "2026-12-17T14:50:09.068016+00:00",
+   "headline": "ECB forecasts assume a 2029 oil price of $71.2/barrel",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899066,
+   "ts": "2026-12-17T14:49:36+00:00",
+   "ingested": "2026-12-17T14:50:09.068033+00:00",
+   "headline": "ECB's adverse scenario sees 2027 inflation at 3.7%",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899065,
+   "ts": "2026-12-17T14:49:34+00:00",
+   "ingested": "2026-12-17T14:50:09.068046+00:00",
+   "headline": "ECB forecasts assume a 2028 oil price of $73.8/barrel",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899064,
+   "ts": "2026-12-17T14:49:31+00:00",
+   "ingested": "2026-12-17T14:50:09.068058+00:00",
+   "headline": "ECB forecasts assume EUR/USD exchange rate of $1.10 in 2027, 2028 and 2029.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899063,
+   "ts": "2026-12-17T14:49:16+00:00",
+   "ingested": "2026-12-17T14:50:09.068067+00:00",
+   "headline": "ECB forecasts assume a 2027 oil price of $83/barrel",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899062,
+   "ts": "2026-12-17T14:48:52+00:00",
+   "ingested": "2026-12-17T14:50:09.068077+00:00",
+   "headline": "US Commerce Secretary Lutnick, asked on Rubio briefing: I don't know about it.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899061,
+   "ts": "2026-12-17T14:48:20+00:00",
+   "ingested": "2026-12-17T14:50:09.068086+00:00",
+   "headline": "ECB forecasts assume a 2026 oil price of $96/barrel",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9899058,
    "ts": "2026-12-17T14:47:34+00:00",
@@ -3943,62 +3999,6 @@
    "ts": "2026-12-16T07:00:07+00:00",
    "ingested": "2026-12-16T09:58:15.230585+00:00",
    "headline": "UK Core CPI MoM Actual -0.2% (Forecast -, Previous 0.3%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896339,
-   "ts": "2026-12-16T07:00:06+00:00",
-   "ingested": "2026-12-16T09:58:15.230593+00:00",
-   "headline": "UK PPI Input Prices MoM Actual -0.5% (Forecast -0.5%, Previous 2.2%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896338,
-   "ts": "2026-12-16T07:00:06+00:00",
-   "ingested": "2026-12-16T09:58:15.230600+00:00",
-   "headline": "UK PPI Output Prices YoY Actual 5% (Forecast 5%, Previous 5.1%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896337,
-   "ts": "2026-12-16T07:00:05+00:00",
-   "ingested": "2026-12-16T09:58:15.230608+00:00",
-   "headline": "UK PPI Input Prices YoY Actual 10% (Forecast 9.9%, Previous 10.8%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896336,
-   "ts": "2026-12-16T07:00:05+00:00",
-   "ingested": "2026-12-16T09:58:15.230617+00:00",
-   "headline": "UK PPI Output Prices MoM Actual 0.1% (Forecast -0.1%, Previous 0.4%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896209,
-   "ts": "2026-12-16T05:09:34+00:00",
-   "ingested": "2026-12-16T09:58:15.230660+00:00",
-   "headline": "Russian defence ministry: conducted extensive strike on Ukraine\u2019s military targets",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896208,
-   "ts": "2026-12-16T05:02:49+00:00",
-   "ingested": "2026-12-16T09:58:15.230668+00:00",
-   "headline": "EU and UK near steel tariff agreement: Brussels trade negotiator",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896180,
-   "ts": "2026-12-16T05:00:05+00:00",
-   "ingested": "2026-12-16T09:58:15.230677+00:00",
-   "headline": "India HSBC December manufacturing flash PMI at 56.5, beats forecast 55.9",
    "channel": "rss",
    "source": "financialjuice"
   }
