@@ -1,7 +1,71 @@
 {
- "updated": "2026-12-17T00:22:09.394721+00:00",
+ "updated": "2026-12-17T00:30:29.380996+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9897793,
+   "ts": "2026-12-17T00:30:05+00:00",
+   "ingested": "2026-12-17T00:30:29.380298+00:00",
+   "headline": "Australia Nov participation rate rises 66.5%, s/adj (Poll: 66.7%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9897787,
+   "ts": "2026-12-17T00:30:04+00:00",
+   "ingested": "2026-12-17T00:30:29.380311+00:00",
+   "headline": "Australian Unemployment Rate Actual 4.8% (Forecast 4.9%, Previous 4.9%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9897792,
+   "ts": "2026-12-17T00:30:04+00:00",
+   "ingested": "2026-12-17T00:30:29.380321+00:00",
+   "headline": "Australia November jobs increase 17.9k seasonally adjusted vs poll 25k",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9897786,
+   "ts": "2026-12-17T00:30:04+00:00",
+   "ingested": "2026-12-17T00:30:29.380331+00:00",
+   "headline": "Australian Full Time Employment Chg. Actual -41.8k (Forecast -, Previous -2.9k)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9897791,
+   "ts": "2026-12-17T00:30:04+00:00",
+   "ingested": "2026-12-17T00:30:29.380339+00:00",
+   "headline": "Australia Nov unemployment rate rises 4.8%, seasonally adjusted (Poll: 4.9%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9897790,
+   "ts": "2026-12-17T00:30:04+00:00",
+   "ingested": "2026-12-17T00:30:29.380349+00:00",
+   "headline": "Australia November full-time employment drops 41.8k seasonally adjusted",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9897789,
+   "ts": "2026-12-17T00:30:02+00:00",
+   "ingested": "2026-12-17T00:30:29.380358+00:00",
+   "headline": "Australian Participation Rate Actual 66.5% (Forecast 66.7%, Previous 66.6%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9897788,
+   "ts": "2026-12-17T00:30:01+00:00",
+   "ingested": "2026-12-17T00:30:29.380366+00:00",
+   "headline": "Australian Employment Change Actual 17.9k (Forecast 20k, Previous -43.5k)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9897784,
    "ts": "2026-12-17T00:21:12+00:00",
@@ -3935,70 +3999,6 @@
    "ts": "2026-12-15T04:52:55+00:00",
    "ingested": "2026-12-15T04:53:48.233918+00:00",
    "headline": "also offered no concessions to US for certain animal feed, groundnut, honey, tobacco",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9894306,
-   "ts": "2026-12-15T04:52:53+00:00",
-   "ingested": "2026-12-15T04:53:48.233930+00:00",
-   "headline": "Russia hits cargo ship in Black Sea used for Ukraine military, Russian newswires quote defense ministry",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9894305,
-   "ts": "2026-12-15T04:52:53+00:00",
-   "ingested": "2026-12-15T04:53:48.233939+00:00",
-   "headline": "No opening up of ethanol imports from US under deal",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9894243,
-   "ts": "2026-12-15T03:45:19+00:00",
-   "ingested": "2026-12-15T03:47:08.194970+00:00",
-   "headline": "Korea's won drops 1% against dollar",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9894215,
-   "ts": "2026-12-15T03:14:21+00:00",
-   "ingested": "2026-12-15T03:15:28.190805+00:00",
-   "headline": "India foreign secy: anticipate much quicker progress on key aspects of India-US relations after this deal",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9894214,
-   "ts": "2026-12-15T03:14:11+00:00",
-   "ingested": "2026-12-15T03:15:28.190824+00:00",
-   "headline": "China\u2019s statistics bureau: AI emerges as new driver for high-quality growth of China\u2019s economy",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9894213,
-   "ts": "2026-12-15T03:14:10+00:00",
-   "ingested": "2026-12-15T03:15:28.190836+00:00",
-   "headline": "India foreign secy: trade pact with US to have a highly beneficial effect on India-US ties",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9894212,
-   "ts": "2026-12-15T03:14:09+00:00",
-   "ingested": "2026-12-15T03:15:28.190847+00:00",
-   "headline": "India trade minister: believes deal won\u2019t require US Congress ratification",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9894211,
-   "ts": "2026-12-15T03:12:24+00:00",
-   "ingested": "2026-12-15T03:13:48.179971+00:00",
-   "headline": "S.Korea Oct l-money supply up 47.4% y/y vs 7.0% in Sept: central bank",
    "channel": "rss",
    "source": "financialjuice"
   }
