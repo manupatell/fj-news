@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-17T16:31:49.108461+00:00",
+ "updated": "2026-12-17T16:33:29.093274+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9899279,
+   "ts": "2026-12-17T16:32:55+00:00",
+   "ingested": "2026-12-17T16:33:29.092764+00:00",
+   "headline": "Traders add to BoE rate bets; favor three 25bps hikes next year.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899268,
+   "ts": "2026-12-17T16:31:53+00:00",
+   "ingested": "2026-12-17T16:33:29.092779+00:00",
+   "headline": "US 4-Week Bill High Yield Actual 4.135% (Forecast -, Previous 4.105%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899267,
+   "ts": "2026-12-17T16:31:53+00:00",
+   "ingested": "2026-12-17T16:33:29.092791+00:00",
+   "headline": "US 4-Week Bill Bid-to-Cover Actual 2.94 (Forecast -, Previous 2.920)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9899263,
    "ts": "2026-12-17T16:30:12+00:00",
@@ -3975,30 +3999,6 @@
    "ts": "2026-12-16T14:02:47+00:00",
    "ingested": "2026-12-16T14:04:16.555869+00:00",
    "headline": "Fed's Bowman: Expects SI adoption to raise productivity, lower inflation pressures",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896893,
-   "ts": "2026-12-16T14:01:57+00:00",
-   "ingested": "2026-12-16T14:02:36.629799+00:00",
-   "headline": "Fed's Bowman: See conditions in energy markets, durability of the buildout momentum as particularly important",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896892,
-   "ts": "2026-12-16T14:01:33+00:00",
-   "ingested": "2026-12-16T14:02:05.134395+00:00",
-   "headline": "Fed's Bowman: Complex and circular financing of data-center buildout makes it harder to assess risk",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896891,
-   "ts": "2026-12-16T14:01:18+00:00",
-   "ingested": "2026-12-16T14:02:05.134411+00:00",
-   "headline": "Fed's Bowman: Data-center buildout likely affected by increased regulation, delays from public concern and local opposition",
    "channel": "rss",
    "source": "financialjuice"
   }
