@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-17T09:45:28.112700+00:00",
+ "updated": "2026-12-17T09:47:08.120379+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9898444,
+   "ts": "2026-12-17T09:45:35+00:00",
+   "ingested": "2026-12-17T09:47:08.119849+00:00",
+   "headline": "NVIDIA fallout prompts probe of FBI, DoJ by key House Democrat",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9898443,
    "ts": "2026-12-17T09:45:05+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-15T19:07:03+00:00",
    "ingested": "2026-12-15T22:42:59.517380+00:00",
    "headline": "Fed's Williams: Inflation-targeting central banks have had better experiences with inflation expectations",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895450,
-   "ts": "2026-12-15T19:04:46+00:00",
-   "ingested": "2026-12-15T22:42:59.517388+00:00",
-   "headline": "Fed's Williams: Don't see financial stability risk from AI",
    "channel": "rss",
    "source": "financialjuice"
   }
