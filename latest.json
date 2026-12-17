@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-17T21:41:03.262059+00:00",
+ "updated": "2026-12-17T21:47:43.263785+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9899632,
+   "ts": "2026-12-17T21:46:24+00:00",
+   "ingested": "2026-12-17T21:47:43.263349+00:00",
+   "headline": "FTC and DOJ seek to clear uncertainty about reporting requirements for 'significant technology and talent transfers'.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899626,
+   "ts": "2026-12-17T21:45:10+00:00",
+   "ingested": "2026-12-17T21:47:43.263362+00:00",
+   "headline": "New Zealand Imports Actual 8.70B (Forecast -, Previous 9.72B ,Revision 9.71B)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899625,
+   "ts": "2026-12-17T21:45:09+00:00",
+   "ingested": "2026-12-17T21:47:43.263371+00:00",
+   "headline": "New Zealand Exports Actual 7.36B (Forecast -, Previous 6.95B ,Revision 6.87B)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899627,
+   "ts": "2026-12-17T21:45:09+00:00",
+   "ingested": "2026-12-17T21:47:43.263379+00:00",
+   "headline": "New Zealand Trade Balance Actual -1,341.0M (Forecast -, Previous -2,772.0M)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899624,
+   "ts": "2026-12-17T21:45:09+00:00",
+   "ingested": "2026-12-17T21:47:43.263386+00:00",
+   "headline": "New Zealand Food Price Index Actual 0.5% (Forecast -, Previous -0.4%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9899610,
    "ts": "2026-12-17T21:20:06+00:00",
@@ -3959,46 +3999,6 @@
    "ts": "2026-12-16T15:30:01+00:00",
    "ingested": "2026-12-16T15:31:06.594947+00:00",
    "headline": "EIA Gasoline Inventories Actual 3.109M (Forecast 2.8M, Previous 4.420M)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897081,
-   "ts": "2026-12-16T15:30:01+00:00",
-   "ingested": "2026-12-16T15:31:06.594957+00:00",
-   "headline": "EIA Crude Oil Inventories Actual -2.074M (Forecast 2.17M, Previous 2.360M)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897080,
-   "ts": "2026-12-16T15:29:27+00:00",
-   "ingested": "2026-12-16T15:31:06.594968+00:00",
-   "headline": "Tesla seeks driverless vehicle testing permit in California; application under review - California DMV. $TSLA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897079,
-   "ts": "2026-12-16T15:24:31+00:00",
-   "ingested": "2026-12-16T15:26:06.616909+00:00",
-   "headline": "Samsung's new Texas fabs will make advanced chips at the 2-nanometer node or better - CNBC.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897078,
-   "ts": "2026-12-16T15:21:56+00:00",
-   "ingested": "2026-12-16T15:22:46.593741+00:00",
-   "headline": "Senator Warren: Nvidia chips potentially went to Chinese military $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897077,
-   "ts": "2026-12-16T15:21:37+00:00",
-   "ingested": "2026-12-16T15:22:46.593757+00:00",
-   "headline": "German, French industry groups call for united European response to stop US MATCH Act - Joint Statement.",
    "channel": "rss",
    "source": "financialjuice"
   }
