@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-17T12:12:08.177491+00:00",
+ "updated": "2026-12-17T12:18:48.174047+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9898681,
+   "ts": "2026-12-17T12:17:32+00:00",
+   "ingested": "2026-12-17T12:18:48.173487+00:00",
+   "headline": "Kazakhstan says hasn't sought OPEC+ capacity revision - IFX",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9898656,
    "ts": "2026-12-17T12:10:37+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-15T20:14:57+00:00",
    "ingested": "2026-12-15T22:42:59.517021+00:00",
    "headline": "BoC's Macklem: Lower gas prices do take some of the inflation risk out",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895543,
-   "ts": "2026-12-15T20:14:49+00:00",
-   "ingested": "2026-12-15T22:42:59.517030+00:00",
-   "headline": "Lutnick urged by Republican to curb China's remote chip access.",
    "channel": "rss",
    "source": "financialjuice"
   }
