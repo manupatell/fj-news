@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-17T07:36:58.139982+00:00",
+ "updated": "2026-12-17T07:45:28.080275+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9898312,
+   "ts": "2026-12-17T07:45:00+00:00",
+   "ingested": "2026-12-17T07:45:28.079706+00:00",
+   "headline": "French Business Climate Mfg Actual 105 (Forecast 103.5, Previous 104)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898311,
+   "ts": "2026-12-17T07:45:00+00:00",
+   "ingested": "2026-12-17T07:45:28.079729+00:00",
+   "headline": "French Business Climate Overall Actual 95 (Forecast 96, Previous 95)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9898291,
    "ts": "2026-12-17T07:18:14+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-15T18:53:43+00:00",
    "ingested": "2026-12-15T22:42:59.517477+00:00",
    "headline": "China's President Xi: Need to give top energy priority to developing nations",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895426,
-   "ts": "2026-12-15T18:53:35+00:00",
-   "ingested": "2026-12-15T22:42:59.517485+00:00",
-   "headline": "Fed's Williams: Now facing a classic demand shock from AI",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9894568,
-   "ts": "2026-12-15T08:03:58+00:00",
-   "ingested": "2026-12-15T08:05:28.277545+00:00",
-   "headline": "Currency Strength Chart: Strongest: AUD, NZD, CAD, USD, GBP, CHF, EUR, GBP - Weakest",
    "channel": "rss",
    "source": "financialjuice"
   }
