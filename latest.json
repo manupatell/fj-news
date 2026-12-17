@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-17T16:23:29.096514+00:00",
+ "updated": "2026-12-17T16:25:09.141327+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9899260,
+   "ts": "2026-12-17T16:24:35+00:00",
+   "ingested": "2026-12-17T16:25:09.140824+00:00",
+   "headline": "Grok Build: Introducing Grok build for Android",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9899259,
    "ts": "2026-12-17T16:22:40+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-16T14:00:40+00:00",
    "ingested": "2026-12-16T14:02:05.134453+00:00",
    "headline": "Fed's Bowman: Prepared to adjust views on appropriate policy path as conditions require",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896871,
-   "ts": "2026-12-16T14:00:00+00:00",
-   "ingested": "2026-12-16T14:00:25.123258+00:00",
-   "headline": "Effective Fed Funds Rate 4.14% Dec. 15 vs 4.14% Dec. 14",
    "channel": "rss",
    "source": "financialjuice"
   }
