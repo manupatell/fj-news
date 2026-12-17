@@ -30399,3 +30399,4 @@
 {"guid": 9899208, "ts": "2026-12-17T15:56:51+00:00", "ingested": "2026-12-17T15:58:29.091538+00:00", "headline": "FERC approves pipe for Oracle-OpenAI data center in New Mexico $ORCL", "channel": "rss", "source": "financialjuice"}
 {"guid": 9899209, "ts": "2026-12-17T15:57:23+00:00", "ingested": "2026-12-17T15:58:29.091526+00:00", "headline": "US Commerce Secretary Lutnick denies son sold Nvidia stock after smuggling briefing $NVDA", "channel": "rss", "source": "financialjuice"}
 {"guid": 9899210, "ts": "2026-12-17T15:58:05+00:00", "ingested": "2026-12-17T15:58:29.091510+00:00", "headline": "Kansas City Fed Composite Index Actual 14 (Forecast 14, Previous 18)", "channel": "rss", "source": "financialjuice"}
+{"guid": 9899211, "ts": "2026-12-17T16:00:15+00:00", "ingested": "2026-12-17T16:01:49.109712+00:00", "headline": "Kansas City Fed Manufacturing Actual 20 (Forecast -, Previous 23)", "channel": "rss", "source": "financialjuice"}
