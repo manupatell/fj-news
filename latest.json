@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-17T23:30:30.677717+00:00",
+ "updated": "2026-12-17T23:32:10.664155+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9899755,
+   "ts": "2026-12-17T23:30:38+00:00",
+   "ingested": "2026-12-17T23:32:10.663775+00:00",
+   "headline": "Japan core CPI climbs at fastest rate since November 2025",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9899752,
    "ts": "2026-12-17T23:30:14+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-16T16:49:08+00:00",
    "ingested": "2026-12-16T19:51:59.147808+00:00",
    "headline": "OpenAI executives have discussed making its IPO filing public as early as late February - The Information",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897224,
-   "ts": "2026-12-16T16:48:03+00:00",
-   "ingested": "2026-12-16T19:51:59.147816+00:00",
-   "headline": "OpenAI executives discussed springtime IPO - The Information.",
    "channel": "rss",
    "source": "financialjuice"
   }
