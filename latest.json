@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-17T14:56:49.070059+00:00",
+ "updated": "2026-12-17T15:01:49.070145+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9899083,
+   "ts": "2026-12-17T15:01:05+00:00",
+   "ingested": "2026-12-17T15:01:49.069588+00:00",
+   "headline": "BoE's Bailey: UK PM Burnham is right to say that cyber risks could cause disruption to the UK",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899077,
+   "ts": "2026-12-17T15:00:09+00:00",
+   "ingested": "2026-12-17T15:01:49.069605+00:00",
+   "headline": "US Pending Homes Index Actual 62.7 (Forecast -, Previous 63.0 ,Revision 63.1)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899076,
+   "ts": "2026-12-17T15:00:00+00:00",
+   "ingested": "2026-12-17T15:01:49.069617+00:00",
+   "headline": "US Pending Home Sales Change MoM Actual -0.6% (Forecast 0%, Previous -4.7%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9899075,
    "ts": "2026-12-17T14:56:04+00:00",
@@ -3975,30 +3999,6 @@
    "ts": "2026-12-16T08:30:00+00:00",
    "ingested": "2026-12-16T09:58:15.230492+00:00",
    "headline": "German Service PMI Flash Actual 52.3 (Forecast 54.5, Previous 55.1)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896411,
-   "ts": "2026-12-16T08:15:00+00:00",
-   "ingested": "2026-12-16T09:58:15.230500+00:00",
-   "headline": "French Manufacturing PMI Flash Actual 48.7 (Forecast 48, Previous 47.6)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896410,
-   "ts": "2026-12-16T08:15:00+00:00",
-   "ingested": "2026-12-16T09:58:15.230508+00:00",
-   "headline": "French Comp Flash PMI Actual 46 (Forecast 47.9, Previous 47.1)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896409,
-   "ts": "2026-12-16T08:15:00+00:00",
-   "ingested": "2026-12-16T09:58:15.230515+00:00",
-   "headline": "French Services PMI Flash Actual 45.9 (Forecast 48.1, Previous 47.7)",
    "channel": "rss",
    "source": "financialjuice"
   }
