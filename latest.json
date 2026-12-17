@@ -1,7 +1,63 @@
 {
- "updated": "2026-12-17T12:02:08.158612+00:00",
+ "updated": "2026-12-17T12:03:48.162885+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9898651,
+   "ts": "2026-12-17T12:03:27+00:00",
+   "ingested": "2026-12-17T12:03:48.162184+00:00",
+   "headline": "BoE's Taylor: No case for further hike given current evidence",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898650,
+   "ts": "2026-12-17T12:03:20+00:00",
+   "ingested": "2026-12-17T12:03:48.162205+00:00",
+   "headline": "BoE's Ramsden: Agents' pay survey is encouraging but preliminary",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898649,
+   "ts": "2026-12-17T12:03:03+00:00",
+   "ingested": "2026-12-17T12:03:48.162221+00:00",
+   "headline": "BoE's Taylor: CPI overshoot overwhelmingly down to energy",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898648,
+   "ts": "2026-12-17T12:02:57+00:00",
+   "ingested": "2026-12-17T12:03:48.162236+00:00",
+   "headline": "BoE's Mann: Small comfort in energy prices as conflict continues",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898646,
+   "ts": "2026-12-17T12:02:43+00:00",
+   "ingested": "2026-12-17T12:03:48.162253+00:00",
+   "headline": "BoE's Mann: Research on central bank credibility shows high risk of breaching threshold for de-anchoring of inflation",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898643,
+   "ts": "2026-12-17T12:02:30+00:00",
+   "ingested": "2026-12-17T12:03:48.162269+00:00",
+   "headline": "BoE: Limited evidence of knock-on effects from energy shock; for some, lack of second-round effects gives scope to wait",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898630,
+   "ts": "2026-12-17T12:02:16+00:00",
+   "ingested": "2026-12-17T12:03:48.162284+00:00",
+   "headline": "BoE's Ramsden: At least one more increase in Bank Rate probably needed, possibly as soon as February",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9898629,
    "ts": "2026-12-17T12:01:56+00:00",
@@ -3943,62 +3999,6 @@
    "ts": "2026-12-15T20:11:23+00:00",
    "ingested": "2026-12-15T22:42:59.517068+00:00",
    "headline": "USTR Greer: Trade agreements among other countries outside the US won't change Washington's 'Pro America' focus",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895538,
-   "ts": "2026-12-15T20:09:15+00:00",
-   "ingested": "2026-12-15T22:42:59.517077+00:00",
-   "headline": "Google, Zoom, and Intel take part in Melania Trump's G20 event",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895537,
-   "ts": "2026-12-15T20:03:31+00:00",
-   "ingested": "2026-12-15T22:42:59.517087+00:00",
-   "headline": "USTR Greer: US trade negotiators will keep working with Canada, Mexico; no trade deals expected during G20 summit",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895530,
-   "ts": "2026-12-15T20:00:46+00:00",
-   "ingested": "2026-12-15T22:42:59.517095+00:00",
-   "headline": "Fed's Williams: The job market is not tight today based on wage growth.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895529,
-   "ts": "2026-12-15T20:00:42+00:00",
-   "ingested": "2026-12-15T22:42:59.517105+00:00",
-   "headline": "Fed's Williams: Don't think Fed is behind the curve in cooling inflation to target",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895528,
-   "ts": "2026-12-15T20:00:29+00:00",
-   "ingested": "2026-12-15T22:42:59.517115+00:00",
-   "headline": "Fed's Williams: Fed bank oversight work is \u2018completely\u2019 separate from monetary policy work.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895524,
-   "ts": "2026-12-15T20:00:20+00:00",
-   "ingested": "2026-12-15T22:42:59.517124+00:00",
-   "headline": "Fed's Williams: Fed actions and expectations about them have clearly tightened financial conditions.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895523,
-   "ts": "2026-12-15T20:00:20+00:00",
-   "ingested": "2026-12-15T22:42:59.517135+00:00",
-   "headline": "Fed's Williams: Data that drove Fed to hike last week was \u2018crystal clear\u2019",
    "channel": "rss",
    "source": "financialjuice"
   }
