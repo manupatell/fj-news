@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-17T16:58:29.125595+00:00",
+ "updated": "2026-12-17T17:01:49.112963+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9899310,
+   "ts": "2026-12-17T17:00:37+00:00",
+   "ingested": "2026-12-17T17:01:49.112477+00:00",
+   "headline": "UK's PM Burnham: Have developed good personal relations with Trump.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899309,
+   "ts": "2026-12-17T17:00:23+00:00",
+   "ingested": "2026-12-17T17:01:49.112494+00:00",
+   "headline": "US 30-yr fixed rate mortgage averages 7.15% in Dec 17 week vs 7.23% prior week - Freddie Mac.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9899307,
    "ts": "2026-12-17T16:58:13+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-16T14:05:03+00:00",
    "ingested": "2026-12-16T14:05:56.576187+00:00",
    "headline": "Fed's Bowman: Data-center investment returns seem centered on a few large firms, some of which have governance questions which will pose additional risk",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896911,
-   "ts": "2026-12-16T14:04:04+00:00",
-   "ingested": "2026-12-16T14:04:16.555793+00:00",
-   "headline": "Fed's Bowman: Concerned about cyber risks from AI",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896910,
-   "ts": "2026-12-16T14:03:42+00:00",
-   "ingested": "2026-12-16T14:04:16.555816+00:00",
-   "headline": "Fed's Bowman: Expect AI adoption to raise productivity, lower inflation pressures\u270e",
    "channel": "rss",
    "source": "financialjuice"
   }
