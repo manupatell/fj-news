@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-17T17:53:29.128760+00:00",
+ "updated": "2026-12-17T18:01:49.116200+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9899377,
+   "ts": "2026-12-17T18:01:04+00:00",
+   "ingested": "2026-12-17T18:01:49.115673+00:00",
+   "headline": "Anthropic: Live translation available in beta on iPhone & Android for Pro, Max, Ultra plans $ANT",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899376,
+   "ts": "2026-12-17T18:00:48+00:00",
+   "ingested": "2026-12-17T18:01:49.115692+00:00",
+   "headline": "Anthropic: Launching Quick Write in beta in the Claude desktop app; available on Free, Pro, Max & Ultra plans, not yet on Team or Enterprise $ANT",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9899342,
    "ts": "2026-12-17T17:22:00+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-16T14:16:02+00:00",
    "ingested": "2026-12-16T14:16:46.540930+00:00",
    "headline": "JPMorgan: Hawkish Fed Seen as Biggest Risk to Equities Amid Market Deleveraging - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896932,
-   "ts": "2026-12-16T14:15:49+00:00",
-   "ingested": "2026-12-16T14:16:46.540941+00:00",
-   "headline": "Micron and Apple expand partnership with American-made memory $AAPL",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896927,
-   "ts": "2026-12-16T14:15:18+00:00",
-   "ingested": "2026-12-16T14:16:46.540951+00:00",
-   "headline": "US Industrial Production MoM Actual -0.1% (Forecast 0.1%, Previous -0.4%)",
    "channel": "rss",
    "source": "financialjuice"
   }
