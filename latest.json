@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-17T12:18:48.174047+00:00",
+ "updated": "2026-12-17T12:22:08.183168+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9898682,
+   "ts": "2026-12-17T12:21:41+00:00",
+   "ingested": "2026-12-17T12:22:08.182633+00:00",
+   "headline": "Sen. Rounds: Seeking timeline of Commerce Department, NVIDIA notifications.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9898681,
    "ts": "2026-12-17T12:17:32+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-15T20:16:11+00:00",
    "ingested": "2026-12-15T22:42:59.517012+00:00",
    "headline": "BoC's Macklem: We do expect to see some slowing in Q4; number of reasons to believe growth will then start to pick up again",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895544,
-   "ts": "2026-12-15T20:14:57+00:00",
-   "ingested": "2026-12-15T22:42:59.517021+00:00",
-   "headline": "BoC's Macklem: Lower gas prices do take some of the inflation risk out",
    "channel": "rss",
    "source": "financialjuice"
   }
