@@ -1,7 +1,63 @@
 {
- "updated": "2026-12-17T15:30:09.083910+00:00",
+ "updated": "2026-12-17T15:31:49.092671+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9899152,
+   "ts": "2026-12-17T15:30:58+00:00",
+   "ingested": "2026-12-17T15:31:49.092034+00:00",
+   "headline": "BoE Gov. Bailey: I haven't seen energy inflation passing through.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899151,
+   "ts": "2026-12-17T15:30:53+00:00",
+   "ingested": "2026-12-17T15:31:49.092050+00:00",
+   "headline": "BoE Gov. Bailey: Lower inflation peak due to energy prices",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899150,
+   "ts": "2026-12-17T15:30:37+00:00",
+   "ingested": "2026-12-17T15:31:49.092065+00:00",
+   "headline": "BoE Gov. Bailey: can\u2019t rule out that we\u2019ll have to raise rates",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899149,
+   "ts": "2026-12-17T15:30:37+00:00",
+   "ingested": "2026-12-17T15:31:49.092077+00:00",
+   "headline": "BoE Gov. Bailey: Evidence did not justify a back-to-back hike.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899145,
+   "ts": "2026-12-17T15:30:24+00:00",
+   "ingested": "2026-12-17T15:31:49.092086+00:00",
+   "headline": "BoE Gov. Bailey: Services inflation strong, watching carefully.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899141,
+   "ts": "2026-12-17T15:30:15+00:00",
+   "ingested": "2026-12-17T15:31:49.092097+00:00",
+   "headline": "US Commerce Secretary Lutnick: Did not know Trump was trading Nvidia stock $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899140,
+   "ts": "2026-12-17T15:30:01+00:00",
+   "ingested": "2026-12-17T15:31:49.092108+00:00",
+   "headline": "EIA Natural Gas Change BCF Actual -55B (Forecast -42B, Previous -23B)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9899139,
    "ts": "2026-12-17T15:29:35+00:00",
@@ -3943,62 +3999,6 @@
    "ts": "2026-12-16T10:00:56+00:00",
    "ingested": "2026-12-16T10:01:45.038517+00:00",
    "headline": "Italian International Trade Balance Actual 0.913B (Forecast -, Previous 2.083B)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896544,
-   "ts": "2026-12-16T10:00:07+00:00",
-   "ingested": "2026-12-16T10:01:45.038528+00:00",
-   "headline": "Eurozone Trade Balance NSA Actual -18.3B (Forecast -, Previous -10.3B)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896533,
-   "ts": "2026-12-16T09:32:32+00:00",
-   "ingested": "2026-12-16T09:58:15.230324+00:00",
-   "headline": "UK average private rents increased by 3.6% in the year to November (3.8% in the 12 months to October) - ONS",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896506,
-   "ts": "2026-12-16T09:30:00+00:00",
-   "ingested": "2026-12-16T09:58:15.230342+00:00",
-   "headline": "UK Manufacturing PMI Flash Actual 51.5 (Forecast 52.9, Previous 53.0)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896505,
-   "ts": "2026-12-16T09:30:00+00:00",
-   "ingested": "2026-12-16T09:58:15.230353+00:00",
-   "headline": "UK Services PMI Flash Actual 50.5 (Forecast 53, Previous 53.3)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896504,
-   "ts": "2026-12-16T09:30:00+00:00",
-   "ingested": "2026-12-16T09:58:15.230363+00:00",
-   "headline": "UK Composite PMI Flash Actual 50.5 (Forecast 52.8, Previous 53.4)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896503,
-   "ts": "2026-12-16T09:23:26+00:00",
-   "ingested": "2026-12-16T09:58:15.230372+00:00",
-   "headline": "US, Ukraine, Russia negotiators to meet Wednesday - RBC Ukraine",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896502,
-   "ts": "2026-12-16T09:20:39+00:00",
-   "ingested": "2026-12-16T09:58:15.230381+00:00",
-   "headline": "US talks to Gulf oil states about unlocking sanctioned tankers.",
    "channel": "rss",
    "source": "financialjuice"
   }
