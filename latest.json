@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-17T18:56:49.179158+00:00",
+ "updated": "2026-12-17T19:03:29.141306+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9899439,
+   "ts": "2026-12-17T19:02:58+00:00",
+   "ingested": "2026-12-17T19:03:29.140821+00:00",
+   "headline": "Treasury debt buyback targets coupons maturing in 2031 - 2033; Treasury receives $4.893B of offers, accepts $897M; accepts 11 of 25 eligible issues",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9899422,
    "ts": "2026-12-17T18:45:03+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-16T14:24:43+00:00",
    "ingested": "2026-12-16T14:25:06.532405+00:00",
    "headline": "Fed's Bowman: I supported last week's rate hike.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896957,
-   "ts": "2026-12-16T14:23:23+00:00",
-   "ingested": "2026-12-16T14:25:06.532421+00:00",
-   "headline": "Fed's Bowman: Important to give energy markets time to adjust.",
    "channel": "rss",
    "source": "financialjuice"
   }
