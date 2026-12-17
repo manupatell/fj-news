@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-17T12:37:08.168906+00:00",
+ "updated": "2026-12-17T12:38:48.180535+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9898716,
+   "ts": "2026-12-17T12:37:06+00:00",
+   "ingested": "2026-12-17T12:38:48.179971+00:00",
+   "headline": "Fed's Hammack: Unemployment rate has remained relatively stable.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9898715,
    "ts": "2026-12-17T12:36:52+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-15T20:19:59+00:00",
    "ingested": "2026-12-15T22:42:59.516959+00:00",
    "headline": "BoC's Macklem, pressed about new PRIMA forecasting tool: Monetary policy is not run by a model",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895562,
-   "ts": "2026-12-15T20:19:06+00:00",
-   "ingested": "2026-12-15T22:42:59.516968+00:00",
-   "headline": "BoC's Macklem: We do take the value of CAD into account when setting monetary policy",
    "channel": "rss",
    "source": "financialjuice"
   }
