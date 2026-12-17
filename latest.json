@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-17T15:28:29.094717+00:00",
+ "updated": "2026-12-17T15:30:09.083910+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9899139,
+   "ts": "2026-12-17T15:29:35+00:00",
+   "ingested": "2026-12-17T15:30:09.083382+00:00",
+   "headline": "US Commerce Secretary Lutnick: Nobody asked me not to put Megaspeed on Commerce Entity List.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899138,
+   "ts": "2026-12-17T15:28:32+00:00",
+   "ingested": "2026-12-17T15:30:09.083402+00:00",
+   "headline": "A hike in February is highly unlikely; the first opportunity for a move would be in March if data confirms trends - ECB Sources",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9899137,
    "ts": "2026-12-17T15:28:11+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-16T09:20:39+00:00",
    "ingested": "2026-12-16T09:58:15.230381+00:00",
    "headline": "US talks to Gulf oil states about unlocking sanctioned tankers.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896486,
-   "ts": "2026-12-16T09:05:08+00:00",
-   "ingested": "2026-12-16T09:58:15.230392+00:00",
-   "headline": "Head of Iran's Army Strategic Studies Centre: Tehran might carry out preemptive operations against US ships enforcing maritime blockade - SNN",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896470,
-   "ts": "2026-12-16T09:00:56+00:00",
-   "ingested": "2026-12-16T09:58:15.230401+00:00",
-   "headline": "Italian HICP Final MoM Actual -0.3% (Forecast -0.3%, Previous -0.3%)",
    "channel": "rss",
    "source": "financialjuice"
   }
