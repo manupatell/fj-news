@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-17T16:16:49.105283+00:00",
+ "updated": "2026-12-17T16:18:29.096540+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9899252,
+   "ts": "2026-12-17T16:17:54+00:00",
+   "ingested": "2026-12-17T16:18:29.096099+00:00",
+   "headline": "US Commerce Secretary Lutnick blames US Treasury Secretary Bessent and USTR Greer for suspending affiliate rule",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9899234,
    "ts": "2026-12-17T16:15:32+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-16T13:52:12+00:00",
    "ingested": "2026-12-16T13:53:45.136071+00:00",
    "headline": "US Commerce Secretary Lutnick asks for retraction of report on Samsung Electronics",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896867,
-   "ts": "2026-12-16T13:50:11+00:00",
-   "ingested": "2026-12-16T13:50:25.193567+00:00",
-   "headline": "Iraqi government says attacks on tankers are an attempt to disrupt oil exports",
    "channel": "rss",
    "source": "financialjuice"
   }
