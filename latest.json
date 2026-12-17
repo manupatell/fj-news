@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-17T23:52:10.676243+00:00",
+ "updated": "2026-12-17T23:57:10.673972+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9899772,
+   "ts": "2026-12-17T23:56:16+00:00",
+   "ingested": "2026-12-17T23:57:10.673564+00:00",
+   "headline": "Japan economy minister kiuchi: hopes BoJ will keep cooperating and communicating closely with government, aim for stable and sustainable 2% inflation target",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899771,
+   "ts": "2026-12-17T23:55:38+00:00",
+   "ingested": "2026-12-17T23:57:10.673577+00:00",
+   "headline": "Japan economy minister Kiuchi: declines to comment on BoJ policy and economic impact",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9899755,
    "ts": "2026-12-17T23:30:38+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-16T16:52:42+00:00",
    "ingested": "2026-12-16T19:51:59.147789+00:00",
    "headline": "UKMTO: Vessel reportedly hit by projectile on December 16th",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897226,
-   "ts": "2026-12-16T16:52:23+00:00",
-   "ingested": "2026-12-16T19:51:59.147798+00:00",
-   "headline": "UKMTO gets report confirming attack on tanker off Djibouti",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897225,
-   "ts": "2026-12-16T16:49:08+00:00",
-   "ingested": "2026-12-16T19:51:59.147808+00:00",
-   "headline": "OpenAI executives have discussed making its IPO filing public as early as late February - The Information",
    "channel": "rss",
    "source": "financialjuice"
   }
