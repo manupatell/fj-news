@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-17T14:46:49.081517+00:00",
+ "updated": "2026-12-17T14:48:29.073994+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9899058,
+   "ts": "2026-12-17T14:47:34+00:00",
+   "ingested": "2026-12-17T14:48:29.073439+00:00",
+   "headline": "US Commerce Secretary Lutnick: Never been involved in BIS probe of any company",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899047,
+   "ts": "2026-12-17T14:46:41+00:00",
+   "ingested": "2026-12-17T14:48:29.073462+00:00",
+   "headline": "US Commerce Secretary Lutnick: Didn't talk to Jensen after Alice was detained $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9899046,
    "ts": "2026-12-17T14:46:33+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-16T05:00:05+00:00",
    "ingested": "2026-12-16T09:58:15.230677+00:00",
    "headline": "India HSBC December manufacturing flash PMI at 56.5, beats forecast 55.9",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896179,
-   "ts": "2026-12-16T05:00:04+00:00",
-   "ingested": "2026-12-16T09:58:15.230686+00:00",
-   "headline": "India HSBC December composite flash PMI at 58.2, surpassing forecast of 56.5",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896178,
-   "ts": "2026-12-16T05:00:04+00:00",
-   "ingested": "2026-12-16T09:58:15.230694+00:00",
-   "headline": "India HSBC December services flash PMI at 57.6, beating forecast 55.8",
    "channel": "rss",
    "source": "financialjuice"
   }
