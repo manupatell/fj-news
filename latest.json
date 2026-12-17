@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-17T23:02:43.280796+00:00",
+ "updated": "2026-12-17T23:07:43.292703+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9899729,
+   "ts": "2026-12-17T23:06:35+00:00",
+   "ingested": "2026-12-17T23:07:43.292309+00:00",
+   "headline": "Samsung Electronics: partners with Nvidia to introduce HDR10+ gaming and HDR10+ adaptive to GeForce Now, launching in H1 2027",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9899714,
    "ts": "2026-12-17T22:52:06+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-16T16:06:12+00:00",
    "ingested": "2026-12-16T19:51:59.147873+00:00",
    "headline": "US launches initiative to monitor how AI is shaping the economy; initial analysis from new 'SI Workforce Hub' shows AI transforming jobs instead of eliminating them - AP.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897152,
-   "ts": "2026-12-16T16:03:28+00:00",
-   "ingested": "2026-12-16T19:51:59.147882+00:00",
-   "headline": "Google: Gemini Titan priced at $6 per mln input tokens, $30 per mln output tokens - Blog $GOOGL",
    "channel": "rss",
    "source": "financialjuice"
   }
