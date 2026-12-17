@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-17T18:26:49.128490+00:00",
+ "updated": "2026-12-17T18:30:09.137381+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9899411,
+   "ts": "2026-12-17T18:28:51+00:00",
+   "ingested": "2026-12-17T18:30:09.136887+00:00",
+   "headline": "Mistral AI launches Mistral 5 Nano and Flash with Nvidia $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9899389,
    "ts": "2026-12-17T18:15:44+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-16T14:18:24+00:00",
    "ingested": "2026-12-16T14:20:06.517894+00:00",
    "headline": "Micron and Apple: 5G modem solution production seen beginning 2028 $AAPL",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896935,
-   "ts": "2026-12-16T14:17:18+00:00",
-   "ingested": "2026-12-16T14:18:26.504548+00:00",
-   "headline": "US Industrial Production YoY Actual 1.8% (Forecast -, Previous 1.70%)",
    "channel": "rss",
    "source": "financialjuice"
   }
