@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-17T04:12:45.749510+00:00",
+ "updated": "2026-12-17T04:22:45.742010+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9898082,
+   "ts": "2026-12-17T04:21:13+00:00",
+   "ingested": "2026-12-17T04:22:45.741346+00:00",
+   "headline": "Drone strike triggers fire at industrial site in Russia's Ryazan region: governor",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9898048,
    "ts": "2026-12-17T03:41:07+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-15T05:50:33+00:00",
    "ingested": "2026-12-15T05:52:08.230642+00:00",
    "headline": "Saudi civil defense: danger has passed in Jazan province",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9894377,
-   "ts": "2026-12-15T05:44:03+00:00",
-   "ingested": "2026-12-15T05:45:28.224022+00:00",
-   "headline": "Saudi Arabia nov CPI rises 0.1% m/m: govt data",
    "channel": "rss",
    "source": "financialjuice"
   }
