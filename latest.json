@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-17T15:15:09.074536+00:00",
+ "updated": "2026-12-17T15:16:49.094356+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9899111,
+   "ts": "2026-12-17T15:16:32+00:00",
+   "ingested": "2026-12-17T15:16:49.093828+00:00",
+   "headline": "US Commerce Secretary Lutnick: We wanted many companies blacklisted, the trade team waited",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899110,
+   "ts": "2026-12-17T15:15:27+00:00",
+   "ingested": "2026-12-17T15:16:49.093846+00:00",
+   "headline": "Crude oil processing in Russia stays at post-Soviet lows in December, at half of nominal refining capacity - Two Industry Sources",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9899094,
    "ts": "2026-12-17T15:13:26+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-16T09:00:00+00:00",
    "ingested": "2026-12-16T09:58:15.230435+00:00",
    "headline": "Eurozone Services PMI Flash Actual 50.9 (Forecast 51.6, Previous 51.4)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896458,
-   "ts": "2026-12-16T09:00:00+00:00",
-   "ingested": "2026-12-16T09:58:15.230444+00:00",
-   "headline": "Eurozone Manufacturing PMI Flash Actual 52.1 (Forecast 52.9, Previous 53.0)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896457,
-   "ts": "2026-12-16T09:00:00+00:00",
-   "ingested": "2026-12-16T09:58:15.230452+00:00",
-   "headline": "Eurozone Composite PMI Flash Actual 51.3 (Forecast 52, Previous 51.9)",
    "channel": "rss",
    "source": "financialjuice"
   }
