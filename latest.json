@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-17T22:34:23.288123+00:00",
+ "updated": "2026-12-17T22:36:03.290122+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9899701,
+   "ts": "2026-12-17T22:35:23+00:00",
+   "ingested": "2026-12-17T22:36:03.289771+00:00",
+   "headline": "Alkaidsemi Shanghai Technologies plans 18.9 million h-shares in global offering",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9899700,
    "ts": "2026-12-17T22:33:38+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-16T16:01:55+00:00",
    "ingested": "2026-12-16T19:51:59.147901+00:00",
    "headline": "Google: Introducing Gemini Titanium, our frontier cybersecurity model with state-of-the-art performance for cyber defense. $GOOGL",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897139,
-   "ts": "2026-12-16T16:01:39+00:00",
-   "ingested": "2026-12-16T19:51:59.147910+00:00",
-   "headline": "French unemployment to rise to 8.5% by mid 2027 - INSEE",
    "channel": "rss",
    "source": "financialjuice"
   }
