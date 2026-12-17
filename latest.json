@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-17T17:18:29.116599+00:00",
+ "updated": "2026-12-17T17:20:09.125445+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9899340,
+   "ts": "2026-12-17T17:19:12+00:00",
+   "ingested": "2026-12-17T17:20:09.124989+00:00",
+   "headline": "US Commerce Secretary Lutnick hearing is over.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9899339,
    "ts": "2026-12-17T17:18:03+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-16T14:15:18+00:00",
    "ingested": "2026-12-16T14:16:46.540971+00:00",
    "headline": "US Capacity Utilization Actual 76.7% (Forecast 76.8%, Previous 76.4%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896924,
-   "ts": "2026-12-16T14:14:42+00:00",
-   "ingested": "2026-12-16T14:15:06.583527+00:00",
-   "headline": "Goldman Sachs: Core PPI Beats Expectations as Energy Drags Headline Lower - FJElite",
    "channel": "rss",
    "source": "financialjuice"
   }
