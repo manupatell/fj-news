@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-17T12:05:28.163344+00:00",
+ "updated": "2026-12-17T12:12:08.177491+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9898656,
+   "ts": "2026-12-17T12:10:37+00:00",
+   "ingested": "2026-12-17T12:12:08.176914+00:00",
+   "headline": "UK's PM Burnham: Government to prioritise investment in domestic AI chip industry at next spending review",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898655,
+   "ts": "2026-12-17T12:10:20+00:00",
+   "ingested": "2026-12-17T12:12:08.176940+00:00",
+   "headline": "UK's PM Burnham's 10-year plan: 2027 spending review will require 'significant re-prioritisation of existing expenditure'; review will be very tight, with 'ruthless focus on driving efficiencies'",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9898653,
    "ts": "2026-12-17T12:05:14+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-15T20:14:49+00:00",
    "ingested": "2026-12-15T22:42:59.517030+00:00",
    "headline": "Lutnick urged by Republican to curb China's remote chip access.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895542,
-   "ts": "2026-12-15T20:13:37+00:00",
-   "ingested": "2026-12-15T22:42:59.517038+00:00",
-   "headline": "BoC's Macklem: Inflation has been too high",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895541,
-   "ts": "2026-12-15T20:13:05+00:00",
-   "ingested": "2026-12-15T22:42:59.517048+00:00",
-   "headline": "BoC's Macklem: Economy has been more resilient than expected; we did get some good inflation data on Monday.",
    "channel": "rss",
    "source": "financialjuice"
   }
