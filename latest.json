@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-17T22:46:03.385364+00:00",
+ "updated": "2026-12-17T22:52:43.282799+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9899714,
+   "ts": "2026-12-17T22:52:06+00:00",
+   "ingested": "2026-12-17T22:52:43.282402+00:00",
+   "headline": "IMF: first review under Bolivia\u2019s 36-month extended fund facility triggers immediate US$214 million disbursement",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899713,
+   "ts": "2026-12-17T22:51:35+00:00",
+   "ingested": "2026-12-17T22:52:43.282416+00:00",
+   "headline": "IMF: executive board completes initial review of 36-month extended fund facility for Bolivia",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9899701,
    "ts": "2026-12-17T22:35:23+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-16T16:03:28+00:00",
    "ingested": "2026-12-16T19:51:59.147882+00:00",
    "headline": "Google: Gemini Titan priced at $6 per mln input tokens, $30 per mln output tokens - Blog $GOOGL",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897141,
-   "ts": "2026-12-16T16:02:11+00:00",
-   "ingested": "2026-12-16T19:51:59.147891+00:00",
-   "headline": "French Economy to grow 0.3% in 4Q/2026 - INSEE",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897140,
-   "ts": "2026-12-16T16:01:55+00:00",
-   "ingested": "2026-12-16T19:51:59.147901+00:00",
-   "headline": "Google: Introducing Gemini Titanium, our frontier cybersecurity model with state-of-the-art performance for cyber defense. $GOOGL",
    "channel": "rss",
    "source": "financialjuice"
   }
