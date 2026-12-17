@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-17T15:53:29.085484+00:00",
+ "updated": "2026-12-17T15:55:09.091700+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9899206,
+   "ts": "2026-12-17T15:54:24+00:00",
+   "ingested": "2026-12-17T15:55:09.091188+00:00",
+   "headline": "US Commerce Secretary Lutnick denies sole responsibility for end-use review rules",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9899205,
    "ts": "2026-12-17T15:52:46+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-16T13:24:00+00:00",
    "ingested": "2026-12-16T13:25:25.129120+00:00",
    "headline": "Chevron and Iraq sign term sheets for West Qurna 2 and Nasiriyah; West Qurna term sheet seeks to boost output to 800k b/d $CVX",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9896816,
-   "ts": "2026-12-16T13:23:09+00:00",
-   "ingested": "2026-12-16T13:23:45.128522+00:00",
-   "headline": "Iraq term sheet with Exxon seeks to boost Majnoon to 970k b/d $XOM",
    "channel": "rss",
    "source": "financialjuice"
   }
