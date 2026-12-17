@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-17T09:00:28.104637+00:00",
+ "updated": "2026-12-17T09:02:08.099764+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9898379,
+   "ts": "2026-12-17T09:00:20+00:00",
+   "ingested": "2026-12-17T09:02:08.099222+00:00",
+   "headline": "German IFO Current Conditions Actual 89.9 (Forecast 89.4, Previous 89.4)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9898378,
+   "ts": "2026-12-17T09:00:10+00:00",
+   "ingested": "2026-12-17T09:02:08.099244+00:00",
+   "headline": "German IFO Business Climate Actual 90.7 (Forecast 90.8, Previous 90.6)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9898377,
    "ts": "2026-12-17T09:00:02+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-15T18:59:16+00:00",
    "ingested": "2026-12-15T22:42:59.517426+00:00",
    "headline": "China's President Xi: China prepared to have AI dialogue with nations",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895433,
-   "ts": "2026-12-15T18:58:59+00:00",
-   "ingested": "2026-12-15T22:42:59.517436+00:00",
-   "headline": "Fed's Williams: Fed is providing a 'pretty clear view' on its thinking on the economy and policy",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9895432,
-   "ts": "2026-12-15T18:57:48+00:00",
-   "ingested": "2026-12-15T22:42:59.517445+00:00",
-   "headline": "Fed's Williams: Fed has a suite of communications tools to share views on policy and outlook",
    "channel": "rss",
    "source": "financialjuice"
   }
