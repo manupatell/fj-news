@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-18T18:00:41.768694+00:00",
+ "updated": "2026-12-18T18:02:21.745424+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9901118,
+   "ts": "2026-12-18T18:01:14+00:00",
+   "ingested": "2026-12-18T18:02:21.744921+00:00",
+   "headline": "US Baker Hughes Oil Rig Count Actual 476 (Forecast -, Previous 472)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9901117,
+   "ts": "2026-12-18T18:01:07+00:00",
+   "ingested": "2026-12-18T18:02:21.744937+00:00",
+   "headline": "US Baker Hughes Total Rig Count Actual 612 (Forecast -, Previous 608)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9901111,
    "ts": "2026-12-18T17:49:29+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-17T12:10:20+00:00",
    "ingested": "2026-12-17T12:12:08.176940+00:00",
    "headline": "UK's PM Burnham's 10-year plan: 2027 spending review will require 'significant re-prioritisation of existing expenditure'; review will be very tight, with 'ruthless focus on driving efficiencies'",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898653,
-   "ts": "2026-12-17T12:05:14+00:00",
-   "ingested": "2026-12-17T12:05:28.162730+00:00",
-   "headline": "UK's PM Burnham: To reset relationship with the EU, reject hard Brexit",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898652,
-   "ts": "2026-12-17T12:04:54+00:00",
-   "ingested": "2026-12-17T12:05:28.162752+00:00",
-   "headline": "Traders boost bets on BoE rate hike in February, price 21bps",
    "channel": "rss",
    "source": "financialjuice"
   }
