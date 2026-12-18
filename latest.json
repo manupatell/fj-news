@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-18T16:03:01.782751+00:00",
+ "updated": "2026-12-18T16:09:41.770568+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9900996,
+   "ts": "2026-12-18T16:08:37+00:00",
+   "ingested": "2026-12-18T16:09:41.770064+00:00",
+   "headline": "GM eases plans to have suppliers pull out of China - Sources $GM",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9900980,
    "ts": "2026-12-18T16:02:07+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T11:30:40+00:00",
    "ingested": "2026-12-17T11:32:08.171545+00:00",
    "headline": "US Senate Panel to Seek Public Testimony From Three Nvidia Directors Overseeing National Security, Export Controls, Nvidia General Counsel Tim Teter, Commerce's Jeffrey Kessler - Committee Aide",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898567,
-   "ts": "2026-12-17T11:30:07+00:00",
-   "ingested": "2026-12-17T11:30:28.154059+00:00",
-   "headline": "Wells Fargo cuts ASML target price to $2200 from $2400.",
    "channel": "rss",
    "source": "financialjuice"
   }
