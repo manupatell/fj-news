@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-18T21:41:00.736269+00:00",
+ "updated": "2026-12-18T21:42:40.767096+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9900869,
+   "ts": "2026-12-18T14:30:35+00:00",
+   "ingested": "2026-12-18T21:42:40.766600+00:00",
+   "headline": "MOO Imbalance",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9901331,
    "ts": "2026-12-18T21:39:46+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T13:57:43+00:00",
    "ingested": "2026-12-17T14:38:19.185523+00:00",
    "headline": "ECB's Lagarde: Wage tracker suggests pay growth of 2.7% in '2026 and 2027",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898900,
-   "ts": "2026-12-17T13:57:20+00:00",
-   "ingested": "2026-12-17T14:38:19.185532+00:00",
-   "headline": "ECB's Lagarde: Will closely monitor wage deals",
    "channel": "rss",
    "source": "financialjuice"
   }
