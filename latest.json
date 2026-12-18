@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-18T09:03:21.536615+00:00",
+ "updated": "2026-12-18T09:10:01.524598+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9900449,
+   "ts": "2026-12-18T09:03:37+00:00",
+   "ingested": "2026-12-18T09:10:01.523995+00:00",
+   "headline": "Eurozone Current Account NSA Actual 8.50B (Forecast -, Previous 27.50B)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9900435,
    "ts": "2026-12-18T09:01:37+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T00:13:04+00:00",
    "ingested": "2026-12-17T00:13:49.383362+00:00",
    "headline": "China PBOC expected to set yuan central rate at 6.7241 per dollar: estimate",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897771,
-   "ts": "2026-12-17T00:11:38+00:00",
-   "ingested": "2026-12-17T00:12:09.380427+00:00",
-   "headline": "Saudi Arabia issues caution over possible threat in eastern province",
    "channel": "rss",
    "source": "financialjuice"
   }
