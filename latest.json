@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-18T11:11:41.558931+00:00",
+ "updated": "2026-12-18T11:15:01.591880+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9900588,
+   "ts": "2026-12-18T11:14:44+00:00",
+   "ingested": "2026-12-18T11:15:01.591378+00:00",
+   "headline": "ECB\u2019s Makhlouf: Stable energy prices could weaken case for tightening.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9900575,
    "ts": "2026-12-18T11:00:49+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T02:35:32+00:00",
    "ingested": "2026-12-17T02:36:05.702379+00:00",
    "headline": "Japan mulls new levy on electric and hybrid vehicles from 27,000 yen to 87,000 yen annually: Nikkei",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897985,
-   "ts": "2026-12-17T02:30:49+00:00",
-   "ingested": "2026-12-17T02:31:05.712608+00:00",
-   "headline": "Saudi-led coalition: destroyed two ballistic missiles launched by Yemen's Houthis towards kingdom's eastern region",
    "channel": "rss",
    "source": "financialjuice"
   }
