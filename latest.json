@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-18T04:52:44.421990+00:00",
+ "updated": "2026-12-18T05:02:44.425580+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9900135,
+   "ts": "2026-12-18T05:01:04+00:00",
+   "ingested": "2026-12-18T05:02:44.425256+00:00",
+   "headline": "Jpmorgan's Dimon tells bank CEOs he targets July for post-quantum encryption readiness, sources say",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9900079,
    "ts": "2026-12-18T03:39:25+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-16T20:10:44+00:00",
    "ingested": "2026-12-16T20:12:09.312080+00:00",
    "headline": "US Treasury Secretary Bessent ends event in Miami.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897476,
-   "ts": "2026-12-16T20:02:03+00:00",
-   "ingested": "2026-12-16T20:03:49.322302+00:00",
-   "headline": "Google: Announcing Gemini Live 1 and Gemini Live Duplex 1. $GOOGL",
    "channel": "rss",
    "source": "financialjuice"
   }
