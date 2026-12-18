@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-18T13:23:51.373065+00:00",
+ "updated": "2026-12-18T13:25:41.415931+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9900771,
+   "ts": "2026-12-18T13:25:19+00:00",
+   "ingested": "2026-12-18T13:25:41.415415+00:00",
+   "headline": "Nvidia asks neoclouds to report export control violations - CNBC $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9900770,
    "ts": "2026-12-18T13:23:04+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T05:30:15+00:00",
    "ingested": "2026-12-17T05:31:05.754818+00:00",
    "headline": "Dutch Unemployment rate SA Actual 4.2% (Forecast -, Previous 4.0%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898162,
-   "ts": "2026-12-17T05:25:51+00:00",
-   "ingested": "2026-12-17T05:26:05.760434+00:00",
-   "headline": "UKMTO: all crew safe and accounted for",
    "channel": "rss",
    "source": "financialjuice"
   }
