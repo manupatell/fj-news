@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-18T05:32:44.424577+00:00",
+ "updated": "2026-12-18T05:37:44.429403+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9900192,
+   "ts": "2026-12-18T05:37:26+00:00",
+   "ingested": "2026-12-18T05:37:44.429111+00:00",
+   "headline": "Three killed, eight wounded in Ukrainian strike on Russia-held Luhansk: Russia-installed official",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9900135,
    "ts": "2026-12-18T05:01:04+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-16T20:21:47+00:00",
    "ingested": "2026-12-16T20:22:09.327606+00:00",
    "headline": "US Air Force releases new plan for the  Sentinel ICBM program, rollout may be delayed 5-years, and cost $185 billion.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897490,
-   "ts": "2026-12-16T20:10:44+00:00",
-   "ingested": "2026-12-16T20:12:09.312080+00:00",
-   "headline": "US Treasury Secretary Bessent ends event in Miami.",
    "channel": "rss",
    "source": "financialjuice"
   }
