@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-18T16:55:21.751557+00:00",
+ "updated": "2026-12-18T16:57:01.791685+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9901040,
+   "ts": "2026-12-18T16:55:16+00:00",
+   "ingested": "2026-12-18T16:57:01.791154+00:00",
+   "headline": "Nvidia board told Congress that they were worried about a future without Huang. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9901039,
    "ts": "2026-12-18T16:54:22+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T12:01:10+00:00",
    "ingested": "2026-12-17T12:02:08.157922+00:00",
    "headline": "BoE's Breeden: An increase as soon as February is possible",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898621,
-   "ts": "2026-12-17T12:00:56+00:00",
-   "ingested": "2026-12-17T12:02:08.157937+00:00",
-   "headline": "BoE MPC: Evidence since November did not justify back-to-back rate hike this month",
    "channel": "rss",
    "source": "financialjuice"
   }
