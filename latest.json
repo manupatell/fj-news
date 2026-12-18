@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-18T15:20:01.744851+00:00",
+ "updated": "2026-12-18T15:30:01.748039+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9900954,
+   "ts": "2026-12-18T15:29:41+00:00",
+   "ingested": "2026-12-18T15:30:01.747502+00:00",
+   "headline": "Anthropic: Investigating elevated errors on requests to Claude Fable 5.2 and Claude Mythos 5.2. $ANT",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9900951,
    "ts": "2026-12-18T15:18:49+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T11:07:32+00:00",
    "ingested": "2026-12-17T11:08:48.135790+00:00",
    "headline": "UKMTO: Has received a report of an incident within the Strait of Hormuz.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898533,
-   "ts": "2026-12-17T10:52:53+00:00",
-   "ingested": "2026-12-17T10:53:48.134134+00:00",
-   "headline": "New York A.G. Letitia James opens probe of NVIDIA - WAPO.",
    "channel": "rss",
    "source": "financialjuice"
   }

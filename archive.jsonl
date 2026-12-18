@@ -30680,3 +30680,4 @@
 {"guid": 9900907, "ts": "2026-12-18T15:00:03+00:00", "ingested": "2026-12-18T15:00:41.751879+00:00", "headline": "US Leading Index Change MoM Actual -0.5% (Forecast -0.1%, Previous -0.3%)", "channel": "rss", "source": "financialjuice"}
 {"guid": 9900950, "ts": "2026-12-18T15:17:57+00:00", "ingested": "2026-12-18T15:18:11.762439+00:00", "headline": "Fear and Greed Index: 40/100 = Fear", "channel": "rss", "source": "financialjuice"}
 {"guid": 9900951, "ts": "2026-12-18T15:18:49+00:00", "ingested": "2026-12-18T15:20:01.744358+00:00", "headline": "Crypto Fear and Greed Index: 10/100 = Extreme Fear", "channel": "rss", "source": "financialjuice"}
+{"guid": 9900954, "ts": "2026-12-18T15:29:41+00:00", "ingested": "2026-12-18T15:30:01.747502+00:00", "headline": "Anthropic: Investigating elevated errors on requests to Claude Fable 5.2 and Claude Mythos 5.2. $ANT", "channel": "rss", "source": "financialjuice"}
