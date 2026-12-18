@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-18T16:27:01.748247+00:00",
+ "updated": "2026-12-18T16:33:41.868212+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9901024,
+   "ts": "2026-12-18T16:33:17+00:00",
+   "ingested": "2026-12-18T16:33:41.867646+00:00",
+   "headline": "Canada working toward expansion of steel, aluminum tariffs.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9901002,
    "ts": "2026-12-18T16:16:05+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T12:00:01+00:00",
    "ingested": "2026-12-17T12:00:28.191756+00:00",
    "headline": "BoE Bank Rate Actual 4% (Forecast 4.25%, Previous 4.00%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898605,
-   "ts": "2026-12-17T11:53:10+00:00",
-   "ingested": "2026-12-17T11:53:48.166647+00:00",
-   "headline": "House of Lords to be abolished under Burnham\u2019s 10-year plan - PA",
    "channel": "rss",
    "source": "financialjuice"
   }
