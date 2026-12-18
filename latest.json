@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-18T23:02:30.735698+00:00",
+ "updated": "2026-12-18T23:04:10.795689+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9901434,
+   "ts": "2026-12-18T23:03:20+00:00",
+   "ingested": "2026-12-18T23:04:10.794909+00:00",
+   "headline": "U.S. SEC: rescinds regulation nms rules 611 and 610(e)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9901406,
    "ts": "2026-12-18T22:42:17+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T14:02:01+00:00",
    "ingested": "2026-12-17T14:38:19.185408+00:00",
    "headline": "Major banks lift 1927 Brent crude price forecast - WSJ survey",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898919,
-   "ts": "2026-12-17T14:01:06+00:00",
-   "ingested": "2026-12-17T14:38:19.185420+00:00",
-   "headline": "ECB's President Lagarde: Gas prices could still increase if supplies are disrupted or winter is cold",
    "channel": "rss",
    "source": "financialjuice"
   }
