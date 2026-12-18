@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-18T08:01:41.534288+00:00",
+ "updated": "2026-12-18T08:06:41.593266+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9900392,
+   "ts": "2026-12-18T08:05:16+00:00",
+   "ingested": "2026-12-18T08:06:41.592497+00:00",
+   "headline": "MUFG to raise yen deposit rate to 0.6% from 0.5% from February 1.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9900377,
    "ts": "2026-12-18T08:00:56+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-16T23:50:40+00:00",
    "ingested": "2026-12-16T23:52:09.391869+00:00",
    "headline": "Foreign Investment Japanese Bonds Actual 728.0B (Forecast -, Previous 1,940.3B)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897741,
-   "ts": "2026-12-16T23:50:07+00:00",
-   "ingested": "2026-12-16T23:52:09.391879+00:00",
-   "headline": "Foreign Investment Japanese Stocks Actual -547.1B (Forecast -, Previous -260.8B)",
    "channel": "rss",
    "source": "financialjuice"
   }
