@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-18T17:15:41.735874+00:00",
+ "updated": "2026-12-18T17:19:01.762979+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9901082,
+   "ts": "2026-12-18T17:17:37+00:00",
+   "ingested": "2026-12-18T17:19:01.762518+00:00",
+   "headline": "Fitch Ratings: Middle East de-escalation to support 2027 economic growth.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9901064,
    "ts": "2026-12-18T17:14:18+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T12:03:03+00:00",
    "ingested": "2026-12-17T12:03:48.162221+00:00",
    "headline": "BoE's Taylor: CPI overshoot overwhelmingly down to energy",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898648,
-   "ts": "2026-12-17T12:02:57+00:00",
-   "ingested": "2026-12-17T12:03:48.162236+00:00",
-   "headline": "BoE's Mann: Small comfort in energy prices as conflict continues",
    "channel": "rss",
    "source": "financialjuice"
   }
