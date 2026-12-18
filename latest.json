@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-18T16:33:41.868212+00:00",
+ "updated": "2026-12-18T16:35:21.730069+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9901026,
+   "ts": "2026-12-18T16:34:39+00:00",
+   "ingested": "2026-12-18T16:35:21.729511+00:00",
+   "headline": "Google: Gemini Helium rolling out today across Gemini API, AI Studio, Antigravity, Gemini app and Google Search. $GOOGL",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9901025,
+   "ts": "2026-12-18T16:33:59+00:00",
+   "ingested": "2026-12-18T16:35:21.729529+00:00",
+   "headline": "Google: Gemini Helium priced at $1.50 per mln input tokens and $7.50 per mln output tokens, with a 1 mln-token context window. $GOOGL",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9901024,
    "ts": "2026-12-18T16:33:17+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-17T12:00:09+00:00",
    "ingested": "2026-12-17T12:02:08.157964+00:00",
    "headline": "BoE MPC Vote Hike Actual 4 (Forecast 5, Previous 9)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898607,
-   "ts": "2026-12-17T12:00:09+00:00",
-   "ingested": "2026-12-17T12:02:08.157978+00:00",
-   "headline": "BoE MPC Vote Unchanged Actual 5 (Forecast 4, Previous 0)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898606,
-   "ts": "2026-12-17T12:00:01+00:00",
-   "ingested": "2026-12-17T12:00:28.191756+00:00",
-   "headline": "BoE Bank Rate Actual 4% (Forecast 4.25%, Previous 4.00%)",
    "channel": "rss",
    "source": "financialjuice"
   }
