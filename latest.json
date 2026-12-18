@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-18T16:45:21.782272+00:00",
+ "updated": "2026-12-18T16:53:41.753500+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9901038,
+   "ts": "2026-12-18T16:53:01+00:00",
+   "ingested": "2026-12-18T16:53:41.752946+00:00",
+   "headline": "ECB's Moulin: Don't see inflation spiral but must be vigilant.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9901026,
    "ts": "2026-12-18T16:34:39+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T12:00:12+00:00",
    "ingested": "2026-12-17T12:02:08.157951+00:00",
    "headline": "BoE MPC Vote Cut Actual 0 (Forecast 0, Previous 0)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898608,
-   "ts": "2026-12-17T12:00:09+00:00",
-   "ingested": "2026-12-17T12:02:08.157964+00:00",
-   "headline": "BoE MPC Vote Hike Actual 4 (Forecast 5, Previous 9)",
    "channel": "rss",
    "source": "financialjuice"
   }
