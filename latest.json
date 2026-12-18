@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-18T22:39:10.779180+00:00",
+ "updated": "2026-12-18T22:42:30.782144+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9901406,
+   "ts": "2026-12-18T22:42:17+00:00",
+   "ingested": "2026-12-18T22:42:30.781557+00:00",
+   "headline": "IMF: enabling disbursement of about $120 million to Honduras",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9901405,
+   "ts": "2026-12-18T22:42:11+00:00",
+   "ingested": "2026-12-18T22:42:30.781574+00:00",
+   "headline": "IMF concludes 2026 Article IV consultation, completes sixth reviews under extended fund and credit facility arrangements for Honduras",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9901372,
    "ts": "2026-12-18T22:08:24+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-17T14:01:06+00:00",
    "ingested": "2026-12-17T14:38:19.185420+00:00",
    "headline": "ECB's President Lagarde: Gas prices could still increase if supplies are disrupted or winter is cold",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898918,
-   "ts": "2026-12-17T14:01:01+00:00",
-   "ingested": "2026-12-17T14:38:19.185431+00:00",
-   "headline": "Goldman Sachs: Marginal AI Positives Accumulate but Supply and Credit Concerns Remain - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898917,
-   "ts": "2026-12-17T14:00:58+00:00",
-   "ingested": "2026-12-17T14:38:19.185442+00:00",
-   "headline": "ECB's President Lagarde: Conflict could keep energy prices higher for longer",
    "channel": "rss",
    "source": "financialjuice"
   }
