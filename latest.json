@@ -1,7 +1,87 @@
 {
- "updated": "2026-12-18T06:56:04.458832+00:00",
+ "updated": "2026-12-18T07:01:04.454381+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9900290,
+   "ts": "2026-12-18T07:00:26+00:00",
+   "ingested": "2026-12-18T07:01:04.453866+00:00",
+   "headline": "Norwegian Unemployment Rate NSA Actual 2% (Forecast -, Previous 2.0%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9900286,
+   "ts": "2026-12-18T07:00:16+00:00",
+   "ingested": "2026-12-18T07:01:04.453878+00:00",
+   "headline": "Swedish Unemployment Rate Actual 7.9% (Forecast -, Previous 7.7%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9900285,
+   "ts": "2026-12-18T07:00:16+00:00",
+   "ingested": "2026-12-18T07:01:04.453887+00:00",
+   "headline": "Swedish Unemployment Rate SA Actual 8.6% (Forecast 8.5%, Previous 8.2%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9900284,
+   "ts": "2026-12-18T07:00:06+00:00",
+   "ingested": "2026-12-18T07:01:04.453896+00:00",
+   "headline": "German PPI MoM Actual 0.4% (Forecast -0.1%, Previous 1.4%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9900283,
+   "ts": "2026-12-18T07:00:06+00:00",
+   "ingested": "2026-12-18T07:01:04.453904+00:00",
+   "headline": "German PPI YoY Actual 8.5% (Forecast 8.1%, Previous 8.1%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9900282,
+   "ts": "2026-12-18T07:00:03+00:00",
+   "ingested": "2026-12-18T07:01:04.453912+00:00",
+   "headline": "UK Retail Sales MoM Actual 0.3% (Forecast -0.3%, Previous 0.7%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9900281,
+   "ts": "2026-12-18T07:00:03+00:00",
+   "ingested": "2026-12-18T07:01:04.453920+00:00",
+   "headline": "UK Core Retail Sales MoM Actual 0.1% (Forecast -0.5%, Previous 0.9%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9900280,
+   "ts": "2026-12-18T07:00:02+00:00",
+   "ingested": "2026-12-18T07:01:04.453927+00:00",
+   "headline": "UK Retail Sales YoY Actual 2.7% (Forecast 2.4%, Previous 2.3%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9900279,
+   "ts": "2026-12-18T07:00:01+00:00",
+   "ingested": "2026-12-18T07:01:04.453935+00:00",
+   "headline": "UK Core Retail Sales YoY Actual 2.9% (Forecast 2.6%, Previous 2.5%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9900278,
+   "ts": "2026-12-18T07:00:00+00:00",
+   "ingested": "2026-12-18T07:01:04.453943+00:00",
+   "headline": "German GfK Consumer Sentiment Actual -31.2 (Forecast -29.8, Previous -30.2)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9900277,
    "ts": "2026-12-18T06:55:24+00:00",
@@ -3919,86 +3999,6 @@
    "ts": "2026-12-16T22:51:05+00:00",
    "ingested": "2026-12-16T22:52:09.345717+00:00",
    "headline": "Colombia president: agreement includes zero reciprocal tariffs for flowers, apparel, palm oil, emeralds, and handicrafts among other products",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897690,
-   "ts": "2026-12-16T22:50:20+00:00",
-   "ingested": "2026-12-16T22:52:09.345727+00:00",
-   "headline": "Colombia president: concluded negotiations for reciprocal trade pact with US",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897677,
-   "ts": "2026-12-16T22:35:59+00:00",
-   "ingested": "2026-12-16T22:37:09.344323+00:00",
-   "headline": "Apollo, Goldman devise innovative structure to back $500 billion Nvidia chip project: the information",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897643,
-   "ts": "2026-12-16T22:17:25+00:00",
-   "ingested": "2026-12-16T22:18:49.337102+00:00",
-   "headline": "IMF on Sierra Leone: executive board finishes fourth review under extended credit and first review under resilience and sustainability facility",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897642,
-   "ts": "2026-12-16T22:17:25+00:00",
-   "ingested": "2026-12-16T22:18:49.337117+00:00",
-   "headline": "IMF on Sierra Leone: enables immediate release of about $76.9 mln, bringing total disbursements under both arrangements to about $231.8 mln",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897637,
-   "ts": "2026-12-16T22:13:14+00:00",
-   "ingested": "2026-12-16T22:13:49.334385+00:00",
-   "headline": "IMF: enables immediate release of about $76.9 mln, total disbursements reach about $231.8 mln under both agreements",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897636,
-   "ts": "2026-12-16T22:12:30+00:00",
-   "ingested": "2026-12-16T22:13:49.334400+00:00",
-   "headline": "IMF: Executive board finishes fourth review under extended credit facility and first review under resilience and sustainability facility",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897635,
-   "ts": "2026-12-16T22:07:08+00:00",
-   "ingested": "2026-12-16T22:08:49.329973+00:00",
-   "headline": "Service restored to most subscribers; efforts underway to gradually restore power to remaining, Saudi state news agency citing energy ministry source",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897634,
-   "ts": "2026-12-16T22:05:43+00:00",
-   "ingested": "2026-12-16T22:07:09.401578+00:00",
-   "headline": "Attack triggers power outage for limited subscribers in area: Saudi state news agency citing energy ministry source",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897633,
-   "ts": "2026-12-16T22:04:37+00:00",
-   "ingested": "2026-12-16T22:05:29.343319+00:00",
-   "headline": "Attack on power generation plant in Saudi Arabia's Jazan causes no casualties: Saudi state news agency citing energy ministry source",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897610,
-   "ts": "2026-12-16T21:47:22+00:00",
-   "ingested": "2026-12-16T21:48:49.335962+00:00",
-   "headline": "US money-market fund assets down $57.63b for week ended Dec. 15 - iMoneyNet",
    "channel": "rss",
    "source": "financialjuice"
   }
