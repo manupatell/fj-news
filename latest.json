@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-18T13:18:21.591707+00:00",
+ "updated": "2026-12-18T13:20:31.437917+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9900768,
+   "ts": "2026-12-18T13:19:49+00:00",
+   "ingested": "2026-12-18T13:20:31.437304+00:00",
+   "headline": "WH Sr. Adviser Hassett: Jobs market suggesting we're close to full employment",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9900767,
+   "ts": "2026-12-18T13:18:36+00:00",
+   "ingested": "2026-12-18T13:20:31.437330+00:00",
+   "headline": "US Senator McCormick: Hearing shows China chip export controls failed",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9900766,
    "ts": "2026-12-18T13:18:01+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-17T05:25:29+00:00",
    "ingested": "2026-12-17T05:26:05.760459+00:00",
    "headline": "UKMTO: report received of an event in Strait of Hormuz on December 16",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898140,
-   "ts": "2026-12-17T05:05:18+00:00",
-   "ingested": "2026-12-17T05:06:05.786959+00:00",
-   "headline": "Russian Defence Ministry: strike vessel carrying military cargo in Black Sea - RIA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897506,
-   "ts": "2026-12-16T20:21:38+00:00",
-   "ingested": "2026-12-17T05:06:05.787017+00:00",
-   "headline": "Thursday FX Options Expiries",
    "channel": "rss",
    "source": "financialjuice"
   }
