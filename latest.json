@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-18T13:37:21.365645+00:00",
+ "updated": "2026-12-18T13:39:01.356447+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9900792,
+   "ts": "2026-12-18T13:38:03+00:00",
+   "ingested": "2026-12-18T13:39:01.355910+00:00",
+   "headline": "Fed's Williams: Monetary policy needs to be more restrictive to balance activity - CNBC",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9900791,
+   "ts": "2026-12-18T13:37:48+00:00",
+   "ingested": "2026-12-18T13:39:01.355930+00:00",
+   "headline": "Iraqi PM Zaidi: No longer any place for armed factions, all fighters to come under popular mobilisation forces, the PMF to obey the commander-in-chief - PM's office",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9900790,
    "ts": "2026-12-18T13:37:07+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-17T07:18:14+00:00",
    "ingested": "2026-12-17T07:36:58.139394+00:00",
    "headline": "China's MofCom: China, US to implement further trade truce.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898290,
-   "ts": "2026-12-17T07:17:47+00:00",
-   "ingested": "2026-12-17T07:36:58.139420+00:00",
-   "headline": "China Foreign Ministry, on US Chinese car ban: Urges US to abide by market economy principles.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898276,
-   "ts": "2026-12-17T07:15:39+00:00",
-   "ingested": "2026-12-17T07:36:58.139439+00:00",
-   "headline": "China MofCom's Huang: China to launch subsidy probes on some EU firms.",
    "channel": "rss",
    "source": "financialjuice"
   }
