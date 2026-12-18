@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-18T06:54:24.490561+00:00",
+ "updated": "2026-12-18T06:56:04.458832+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9900277,
+   "ts": "2026-12-18T06:55:24+00:00",
+   "ingested": "2026-12-18T06:56:04.458518+00:00",
+   "headline": "BoJ's Governor Ueda: Will revise estimated range for neutral rates once we have a little more data.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9900276,
    "ts": "2026-12-18T06:52:46+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-16T21:47:22+00:00",
    "ingested": "2026-12-16T21:48:49.335962+00:00",
    "headline": "US money-market fund assets down $57.63b for week ended Dec. 15 - iMoneyNet",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897605,
-   "ts": "2026-12-16T21:45:04+00:00",
-   "ingested": "2026-12-16T21:45:29.375626+00:00",
-   "headline": "New Zealand Expenditure GDP QoQ Actual 0.6% (Forecast -, Previous 0.4%)",
    "channel": "rss",
    "source": "financialjuice"
   }
