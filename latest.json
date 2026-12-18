@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-18T13:54:01.686364+00:00",
+ "updated": "2026-12-18T14:00:41.687711+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9900827,
+   "ts": "2026-12-18T13:59:47+00:00",
+   "ingested": "2026-12-18T14:00:41.687208+00:00",
+   "headline": "Effective Fed Funds Rate 4.14% December 17 vs 4.14% December 16",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9900826,
    "ts": "2026-12-18T13:52:57+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T09:45:35+00:00",
    "ingested": "2026-12-17T09:47:08.119849+00:00",
    "headline": "NVIDIA fallout prompts probe of FBI, DoJ by key House Democrat",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898443,
-   "ts": "2026-12-17T09:45:05+00:00",
-   "ingested": "2026-12-17T09:45:28.112182+00:00",
-   "headline": "Kremlin: NO black sea safety talks, including with EU, US",
    "channel": "rss",
    "source": "financialjuice"
   }
