@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-18T17:44:01.766176+00:00",
+ "updated": "2026-12-18T17:50:41.753105+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9901111,
+   "ts": "2026-12-18T17:49:29+00:00",
+   "ingested": "2026-12-18T17:50:41.752652+00:00",
+   "headline": "The US adds Megaspeed International Indonesia to the entity list.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9901089,
    "ts": "2026-12-18T17:42:36+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T12:04:54+00:00",
    "ingested": "2026-12-17T12:05:28.162752+00:00",
    "headline": "Traders boost bets on BoE rate hike in February, price 21bps",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898651,
-   "ts": "2026-12-17T12:03:27+00:00",
-   "ingested": "2026-12-17T12:03:48.162184+00:00",
-   "headline": "BoE's Taylor: No case for further hike given current evidence",
    "channel": "rss",
    "source": "financialjuice"
   }
