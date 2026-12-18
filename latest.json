@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-18T21:16:00.765733+00:00",
+ "updated": "2026-12-18T21:17:40.713904+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9901283,
+   "ts": "2026-12-18T21:16:41+00:00",
+   "ingested": "2026-12-18T21:17:40.713358+00:00",
+   "headline": "Trump: Xi and I really didn't talk about Taiwan",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9901282,
+   "ts": "2026-12-18T21:16:28+00:00",
+   "ingested": "2026-12-18T21:17:40.713373+00:00",
+   "headline": "Trump: I would like to talk business with South Korea's Lee.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9901276,
    "ts": "2026-12-18T21:15:11+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-17T13:40:10+00:00",
    "ingested": "2026-12-17T14:38:19.185778+00:00",
    "headline": "Fed's Goolsbee: It feels like the job market is pretty stable - CNBC",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898851,
-   "ts": "2026-12-17T13:36:47+00:00",
-   "ingested": "2026-12-17T14:38:19.185790+00:00",
-   "headline": "Temporary truce between Russia and Ukraine will extend to the black sea, provided that Kyiv does not carry out strikes there - IFX cites Kremlin",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898849,
-   "ts": "2026-12-17T13:36:27+00:00",
-   "ingested": "2026-12-17T14:38:19.185799+00:00",
-   "headline": "Live - ECB Governing Council Press Conference - 17 December 2026",
    "channel": "rss",
    "source": "financialjuice"
   }
