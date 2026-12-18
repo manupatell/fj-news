@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-18T12:31:41.592689+00:00",
+ "updated": "2026-12-18T12:43:21.584672+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9900700,
+   "ts": "2026-12-18T12:42:14+00:00",
+   "ingested": "2026-12-18T12:43:21.584090+00:00",
+   "headline": "BofA Global Research raises Micron price objective to $1,100 from $950.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9900635,
    "ts": "2026-12-18T12:01:09+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T05:03:16+00:00",
    "ingested": "2026-12-17T05:04:25.747723+00:00",
    "headline": "Trump: Legislation would undo DOJ\u2019s meticulous efforts over past two years to safeguard victim identities",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898135,
-   "ts": "2026-12-17T05:03:01+00:00",
-   "ingested": "2026-12-17T05:04:25.747734+00:00",
-   "headline": "Trump: H.R. 185 billion would force DOJ to reveal highly sensitive details about Epstein\u2019s alleged victims without consent",
    "channel": "rss",
    "source": "financialjuice"
   }
