@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-18T07:04:24.453389+00:00",
+ "updated": "2026-12-18T07:07:44.449031+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9900321,
+   "ts": "2026-12-18T07:07:06+00:00",
+   "ingested": "2026-12-18T07:07:44.448522+00:00",
+   "headline": "BoJ Governor Ueda: Inflation will accelerate toward next spring",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9900309,
    "ts": "2026-12-18T07:02:47+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-16T22:55:50+00:00",
    "ingested": "2026-12-16T22:57:09.358716+00:00",
    "headline": "White House: US and Colombia substantially finish negotiation of reciprocal trade pact",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897694,
-   "ts": "2026-12-16T22:53:47+00:00",
-   "ingested": "2026-12-16T22:55:29.373492+00:00",
-   "headline": "Colombia president: 81% of Colombian exports to US exempt from reciprocal tariffs, up from 69%",
    "channel": "rss",
    "source": "financialjuice"
   }
