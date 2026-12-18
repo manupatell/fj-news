@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-18T10:41:41.562683+00:00",
+ "updated": "2026-12-18T10:45:01.560670+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9900553,
+   "ts": "2026-12-18T10:44:12+00:00",
+   "ingested": "2026-12-18T10:45:01.560108+00:00",
+   "headline": "Fitch on global steel demand in 2027: Declining steel consumption in China is likely to be offset by growth in other key markets.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9900551,
    "ts": "2026-12-18T10:30:32+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T01:11:30+00:00",
    "ingested": "2026-12-17T01:13:19.391315+00:00",
    "headline": "Microsoft's Brad Smith: Microsoft pleased to join White House accord on super intelligence",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897825,
-   "ts": "2026-12-17T01:01:09+00:00",
-   "ingested": "2026-12-17T01:02:59.389239+00:00",
-   "headline": "Taiwan stocks climb over 2%",
    "channel": "rss",
    "source": "financialjuice"
   }
