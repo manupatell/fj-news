@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-18T07:56:41.523526+00:00",
+ "updated": "2026-12-18T08:01:41.534288+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9900377,
+   "ts": "2026-12-18T08:00:56+00:00",
+   "ingested": "2026-12-18T08:01:41.533501+00:00",
+   "headline": "Currency Strength Chart: Strongest: AUD, JPY, CHF, CAD, NZD, USD, GBP, EUR - Weakest",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9900361,
    "ts": "2026-12-18T07:45:00+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-16T23:50:07+00:00",
    "ingested": "2026-12-16T23:52:09.391879+00:00",
    "headline": "Foreign Investment Japanese Stocks Actual -547.1B (Forecast -, Previous -260.8B)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897740,
-   "ts": "2026-12-16T23:50:07+00:00",
-   "ingested": "2026-12-16T23:52:09.391887+00:00",
-   "headline": "Japanese Foreign Bond Investment Actual 611.5B (Forecast -, Previous -789.6B)",
    "channel": "rss",
    "source": "financialjuice"
   }
