@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-18T17:39:01.773676+00:00",
+ "updated": "2026-12-18T17:40:41.749751+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9901088,
+   "ts": "2026-12-18T17:40:29+00:00",
+   "ingested": "2026-12-18T17:40:41.749286+00:00",
+   "headline": "Fitch Ratings: Developed Europe 2027 credit performance to be uneven",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9901082,
    "ts": "2026-12-18T17:17:37+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T12:03:20+00:00",
    "ingested": "2026-12-17T12:03:48.162205+00:00",
    "headline": "BoE's Ramsden: Agents' pay survey is encouraging but preliminary",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898649,
-   "ts": "2026-12-17T12:03:03+00:00",
-   "ingested": "2026-12-17T12:03:48.162221+00:00",
-   "headline": "BoE's Taylor: CPI overshoot overwhelmingly down to energy",
    "channel": "rss",
    "source": "financialjuice"
   }
