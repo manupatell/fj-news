@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-18T16:53:41.753500+00:00",
+ "updated": "2026-12-18T16:55:21.751557+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9901039,
+   "ts": "2026-12-18T16:54:22+00:00",
+   "ingested": "2026-12-18T16:55:21.750787+00:00",
+   "headline": "Nvidia\u2019s board tells Congress it had to bring Huang back - NYT. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9901038,
    "ts": "2026-12-18T16:53:01+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T12:00:56+00:00",
    "ingested": "2026-12-17T12:02:08.157937+00:00",
    "headline": "BoE MPC: Evidence since November did not justify back-to-back rate hike this month",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898609,
-   "ts": "2026-12-17T12:00:12+00:00",
-   "ingested": "2026-12-17T12:02:08.157951+00:00",
-   "headline": "BoE MPC Vote Cut Actual 0 (Forecast 0, Previous 0)",
    "channel": "rss",
    "source": "financialjuice"
   }
