@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-18T00:00:30.677651+00:00",
+ "updated": "2026-12-18T00:02:10.678222+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9899794,
+   "ts": "2026-12-18T00:01:02+00:00",
+   "ingested": "2026-12-18T00:02:10.677771+00:00",
+   "headline": "UK government: Foreign Secretary Miliband to visit Berlin Friday for talks with European counterparts, ministers from Saudi Arabia, Pakistan, Egypt, Turkey",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899793,
+   "ts": "2026-12-18T00:01:02+00:00",
+   "ingested": "2026-12-18T00:02:10.677784+00:00",
+   "headline": "UK GfK consumer confidence index -22 in Dec vs -22 in Nov Poll -21",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899792,
+   "ts": "2026-12-18T00:01:02+00:00",
+   "ingested": "2026-12-18T00:02:10.677793+00:00",
+   "headline": "UK vehicle output dropped 16.1% YoY to 55,369 units in November: SMMT",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899791,
+   "ts": "2026-12-18T00:01:02+00:00",
+   "ingested": "2026-12-18T00:02:10.677801+00:00",
+   "headline": "UK GfK major purchases index drops 2 points to -19",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899790,
+   "ts": "2026-12-18T00:01:02+00:00",
+   "ingested": "2026-12-18T00:02:10.677809+00:00",
+   "headline": "UK's Miliband to pursue diplomatic solution to Iran conflict, restore safe navigation through Strait of Hormuz",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9899778,
    "ts": "2026-12-18T00:00:04+00:00",
@@ -3959,46 +3999,6 @@
    "ts": "2026-12-16T17:40:43+00:00",
    "ingested": "2026-12-16T19:51:59.147685+00:00",
    "headline": "The US probes unauthorized drone near Doral after the G20 summit - CBS.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897283,
-   "ts": "2026-12-16T17:40:12+00:00",
-   "ingested": "2026-12-16T19:51:59.147693+00:00",
-   "headline": "Mexico and Arizona sign a pact to boost the semiconductor industry.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897267,
-   "ts": "2026-12-16T17:32:03+00:00",
-   "ingested": "2026-12-16T19:51:59.147701+00:00",
-   "headline": "Jeffries proposes no tax breaks for data centers - Punchbowl.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897264,
-   "ts": "2026-12-16T17:30:07+00:00",
-   "ingested": "2026-12-16T19:51:59.147714+00:00",
-   "headline": "Jeffries releases 'AI Bill of Rights' - Punchbowl; to be transformed into a House Resolution hitting the floor in January, with 10 pillars from AI safety to consumer, worker, student and creator protections.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897234,
-   "ts": "2026-12-16T16:59:41+00:00",
-   "ingested": "2026-12-16T19:51:59.147723+00:00",
-   "headline": "Iran's IRGC claims 4 oil tankers hit mines in Hormuz on Wednesday - Tasnim.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897233,
-   "ts": "2026-12-16T16:59:27+00:00",
-   "ingested": "2026-12-16T19:51:59.147731+00:00",
-   "headline": "The DOJ is investigating a possible breach - Forbes",
    "channel": "rss",
    "source": "financialjuice"
   }
