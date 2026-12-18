@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-18T21:47:40.731760+00:00",
+ "updated": "2026-12-18T21:49:20.715320+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9901354,
+   "ts": "2026-12-18T21:48:41+00:00",
+   "ingested": "2026-12-18T21:49:20.714810+00:00",
+   "headline": "Trump and South Korea's President Lee end remarks to reporters in Florida",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9901339,
    "ts": "2026-12-18T21:46:09+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T13:59:06+00:00",
    "ingested": "2026-12-17T14:38:19.185474+00:00",
    "headline": "Fitch affirms Japan at \u2018A\u2019; Outlook Stable",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898905,
-   "ts": "2026-12-17T13:58:36+00:00",
-   "ingested": "2026-12-17T14:38:19.185483+00:00",
-   "headline": "ECB's Lagarde: Outlook highly uncertain",
    "channel": "rss",
    "source": "financialjuice"
   }
