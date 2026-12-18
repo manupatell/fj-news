@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-18T10:48:21.558329+00:00",
+ "updated": "2026-12-18T10:56:41.553847+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9900570,
+   "ts": "2026-12-18T10:55:04+00:00",
+   "ingested": "2026-12-18T10:56:41.553236+00:00",
+   "headline": "Morgan Stanley cuts Micron target price to $1000.00 from $1080.00",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9900557,
    "ts": "2026-12-18T10:46:45+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T01:18:42+00:00",
    "ingested": "2026-12-17T01:20:09.400614+00:00",
    "headline": "China\u2019s official yuan midpoint set stronger than expected for first time since March",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897840,
-   "ts": "2026-12-17T01:12:01+00:00",
-   "ingested": "2026-12-17T01:13:19.391301+00:00",
-   "headline": "Microsoft's Brad Smith: committed to enforcing accord and collaborating with task force and members",
    "channel": "rss",
    "source": "financialjuice"
   }
