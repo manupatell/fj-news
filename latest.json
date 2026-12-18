@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-18T13:39:01.356447+00:00",
+ "updated": "2026-12-18T13:40:41.378806+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9900797,
+   "ts": "2026-12-18T13:40:22+00:00",
+   "ingested": "2026-12-18T13:40:41.378221+00:00",
+   "headline": "Fed's Williams: Still expecting strong AI investment in 2027",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9900796,
+   "ts": "2026-12-18T13:40:09+00:00",
+   "ingested": "2026-12-18T13:40:41.378237+00:00",
+   "headline": "Fed's Williams: Not surprising to see volatility around AI investment",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9900795,
+   "ts": "2026-12-18T13:39:54+00:00",
+   "ingested": "2026-12-18T13:40:41.378250+00:00",
+   "headline": "Fed's Williams: Expect much of the near-term AI investment to continue",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9900794,
+   "ts": "2026-12-18T13:39:39+00:00",
+   "ingested": "2026-12-18T13:40:41.378261+00:00",
+   "headline": "Fed's Williams: AI to raise productivity and the neutral rate",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9900793,
+   "ts": "2026-12-18T13:39:23+00:00",
+   "ingested": "2026-12-18T13:40:41.378272+00:00",
+   "headline": "Fed's Williams: There is a great deal of uncertainty around AI investment outlook",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9900792,
    "ts": "2026-12-18T13:38:03+00:00",
@@ -3959,46 +3999,6 @@
    "ts": "2026-12-17T09:00:02+00:00",
    "ingested": "2026-12-17T09:00:28.104061+00:00",
    "headline": "Norwegian Key Policy Rate Actual 4.5% (Forecast 4.5%, Previous 4.50%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898329,
-   "ts": "2026-12-17T08:01:51+00:00",
-   "ingested": "2026-12-17T08:02:08.082090+00:00",
-   "headline": "Currency Strength Chart: Strongest: AUD, CAD, EUR, JPY, GBP, USD, CHF, NZD- Weakest",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898328,
-   "ts": "2026-12-17T08:00:34+00:00",
-   "ingested": "2026-12-17T08:02:08.082115+00:00",
-   "headline": "Swiss Government sees 2026 GDP (sport event adj) growth at 1.7% (previous forecast was 1.7%).",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898312,
-   "ts": "2026-12-17T07:45:00+00:00",
-   "ingested": "2026-12-17T07:45:28.079706+00:00",
-   "headline": "French Business Climate Mfg Actual 105 (Forecast 103.5, Previous 104)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898311,
-   "ts": "2026-12-17T07:45:00+00:00",
-   "ingested": "2026-12-17T07:45:28.079729+00:00",
-   "headline": "French Business Climate Overall Actual 95 (Forecast 96, Previous 95)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898291,
-   "ts": "2026-12-17T07:18:14+00:00",
-   "ingested": "2026-12-17T07:36:58.139394+00:00",
-   "headline": "China's MofCom: China, US to implement further trade truce.",
    "channel": "rss",
    "source": "financialjuice"
   }
