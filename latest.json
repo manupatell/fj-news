@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-18T21:36:00.717881+00:00",
+ "updated": "2026-12-18T21:37:40.793713+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9901328,
+   "ts": "2026-12-18T21:37:21+00:00",
+   "ingested": "2026-12-18T21:37:40.793179+00:00",
+   "headline": "Trump: Chips 'made in Taiwan, you know, they're made in China\u2019",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9901327,
+   "ts": "2026-12-18T21:36:34+00:00",
+   "ingested": "2026-12-18T21:37:40.793197+00:00",
+   "headline": "Trump: I speak with Nvidia's Huang through representatives. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9901325,
    "ts": "2026-12-18T21:34:52+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-17T13:55:44+00:00",
    "ingested": "2026-12-17T14:38:19.185561+00:00",
    "headline": "US Sentiment: Relief Rally Poised to Continue ahead of MU Earnings - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898896,
-   "ts": "2026-12-17T13:55:03+00:00",
-   "ingested": "2026-12-17T14:38:19.185571+00:00",
-   "headline": "ECB's Lagarde: ECB ready to move ahead with digital euro preparations",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898895,
-   "ts": "2026-12-17T13:54:40+00:00",
-   "ingested": "2026-12-17T14:38:19.185580+00:00",
-   "headline": "ECB's Lagarde reiterates call for temporary, tailored energy support",
    "channel": "rss",
    "source": "financialjuice"
   }
