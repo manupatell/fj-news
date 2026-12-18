@@ -1,7 +1,151 @@
 {
- "updated": "2026-12-18T02:52:44.414726+00:00",
+ "updated": "2026-12-18T02:54:24.394938+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9900028,
+   "ts": "2026-12-18T02:54:13+00:00",
+   "ingested": "2026-12-18T02:54:24.394293+00:00",
+   "headline": "BOJ: will conduct monetary policy as appropriate to sustainably and stably achieve price target",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9900027,
+   "ts": "2026-12-18T02:54:09+00:00",
+   "ingested": "2026-12-18T02:54:24.394306+00:00",
+   "headline": "oj: stabilising core inflation near 2% is crucial to avoid risk of inflation overshoot",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9900026,
+   "ts": "2026-12-18T02:53:53+00:00",
+   "ingested": "2026-12-18T02:54:24.394317+00:00",
+   "headline": "BOJ: will consider timing, pace of policy changes in assessing likelihood of baseline scenario and risks to outlook",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9900025,
+   "ts": "2026-12-18T02:53:43+00:00",
+   "ingested": "2026-12-18T02:54:24.394324+00:00",
+   "headline": "BOJ: accommodative financial conditions likely to persist after policy rate shift",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9900024,
+   "ts": "2026-12-18T02:53:36+00:00",
+   "ingested": "2026-12-18T02:54:24.394332+00:00",
+   "headline": "BoJ Rate Decision Actual 1.5% (Forecast 1.5%, Previous 1.25%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9900023,
+   "ts": "2026-12-18T02:53:31+00:00",
+   "ingested": "2026-12-18T02:54:24.394339+00:00",
+   "headline": "BoJ: companies' funding demand rises, financial institutions maintain proactive lending stance",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9900022,
+   "ts": "2026-12-18T02:53:27+00:00",
+   "ingested": "2026-12-18T02:54:24.394347+00:00",
+   "headline": "Boj: Japan's economy likely to keep moderate growth",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9900021,
+   "ts": "2026-12-18T02:53:25+00:00",
+   "ingested": "2026-12-18T02:54:24.394354+00:00",
+   "headline": "BOJ: real interest rates stay low, mostly in short-term range",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9900020,
+   "ts": "2026-12-18T02:53:23+00:00",
+   "ingested": "2026-12-18T02:54:24.394360+00:00",
+   "headline": "BOJ board members Asada, Sato opposed decision on rates",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9900019,
+   "ts": "2026-12-18T02:53:23+00:00",
+   "ingested": "2026-12-18T02:54:24.394368+00:00",
+   "headline": "South Korea government approves $7.6 billion transfer to US for Texas power plant investment",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9900018,
+   "ts": "2026-12-18T02:53:21+00:00",
+   "ingested": "2026-12-18T02:54:24.394376+00:00",
+   "headline": "BOJ: plans to continue hiking interest rates amid economic, price, financial changes",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9900017,
+   "ts": "2026-12-18T02:53:19+00:00",
+   "ingested": "2026-12-18T02:54:24.394383+00:00",
+   "headline": "boj: japan's economy improving moderately despite some vulnerabilities",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9900016,
+   "ts": "2026-12-18T02:53:18+00:00",
+   "ingested": "2026-12-18T02:54:24.394389+00:00",
+   "headline": "BoJ: financial conditions remain accommodative",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9900015,
+   "ts": "2026-12-18T02:53:12+00:00",
+   "ingested": "2026-12-18T02:54:24.394396+00:00",
+   "headline": "BOJ sets rate policy with 7-2 split vote",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9900014,
+   "ts": "2026-12-18T02:53:12+00:00",
+   "ingested": "2026-12-18T02:54:24.394402+00:00",
+   "headline": "BoJ lifts short-term interest rate target to 1.5%, highest since 1995",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9900013,
+   "ts": "2026-12-18T02:53:12+00:00",
+   "ingested": "2026-12-18T02:54:24.394409+00:00",
+   "headline": "Dollar/yen last slips 0.32% to 161",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9900012,
+   "ts": "2026-12-18T02:53:08+00:00",
+   "ingested": "2026-12-18T02:54:24.394417+00:00",
+   "headline": "BoJ lifts short-term interest rate target, first time delivering three hikes in a year since 1989",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9900011,
+   "ts": "2026-12-18T02:53:06+00:00",
+   "ingested": "2026-12-18T02:54:24.394424+00:00",
+   "headline": "BoJ lifts short-term interest rate target to 1.50% from 1.25%, highest since 1995",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9899991,
    "ts": "2026-12-18T02:21:26+00:00",
@@ -3855,150 +3999,6 @@
    "ts": "2026-12-16T19:36:55+00:00",
    "ingested": "2026-12-16T19:51:59.147421+00:00",
    "headline": "US Treasury Secretary Bessent suggests stocks also have dropped over Fed concerns",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897448,
-   "ts": "2026-12-16T19:36:22+00:00",
-   "ingested": "2026-12-16T19:51:59.147431+00:00",
-   "headline": "US Treasury's Bessent: Not worried about near-term tax hikes from Democrats due to Trump's veto",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897447,
-   "ts": "2026-12-16T19:35:17+00:00",
-   "ingested": "2026-12-16T19:51:59.147440+00:00",
-   "headline": "US Treasury Secretary Bessent: Market is voting against the Democratic agenda",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897446,
-   "ts": "2026-12-16T19:34:25+00:00",
-   "ingested": "2026-12-16T19:51:59.147448+00:00",
-   "headline": "NYMEX Nat Gas Jan Futures at $3.8970/MMBTU",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897445,
-   "ts": "2026-12-16T19:33:44+00:00",
-   "ingested": "2026-12-16T19:51:59.147456+00:00",
-   "headline": "NYMEX diesel Dec. Futures at $3.2417 a gallon",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897444,
-   "ts": "2026-12-16T19:33:18+00:00",
-   "ingested": "2026-12-16T19:51:59.147464+00:00",
-   "headline": "NYMEX gasoline Dec, Futures at $2.4068 a gallon",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897433,
-   "ts": "2026-12-16T19:32:19+00:00",
-   "ingested": "2026-12-16T19:51:59.147472+00:00",
-   "headline": "NYMEX WTI crude Jan. futures settle at $78.34",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897432,
-   "ts": "2026-12-16T19:31:16+00:00",
-   "ingested": "2026-12-16T19:51:59.147481+00:00",
-   "headline": "Bessent: US growth not just in AI this year, it's balanced",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897428,
-   "ts": "2026-12-16T19:30:18+00:00",
-   "ingested": "2026-12-16T19:51:59.147490+00:00",
-   "headline": "US Treasury Secretary Bessent: US will end up with 3% economic growth for 2026",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897427,
-   "ts": "2026-12-16T19:29:50+00:00",
-   "ingested": "2026-12-16T19:51:59.147499+00:00",
-   "headline": "US Treasury Secretary Bessent: Iran war is 'short-term action for long-term gain'",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897426,
-   "ts": "2026-12-16T19:27:32+00:00",
-   "ingested": "2026-12-16T19:51:59.147508+00:00",
-   "headline": "US Treasury Secretary Bessent: G20 to be held in Edinburgh next year",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897425,
-   "ts": "2026-12-16T19:25:49+00:00",
-   "ingested": "2026-12-16T19:51:59.147517+00:00",
-   "headline": "US Treasury Secretary Bessent: G7 under US to keep focus on growing out of debt",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897407,
-   "ts": "2026-12-16T19:03:50+00:00",
-   "ingested": "2026-12-16T19:51:59.147526+00:00",
-   "headline": "Canada's PM Carney: There are no zero-tariff US trade deals with other nations.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897404,
-   "ts": "2026-12-16T19:03:01+00:00",
-   "ingested": "2026-12-16T19:51:59.147534+00:00",
-   "headline": "Lawmakers call for probe into Commerce Sec. Lutnick.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897403,
-   "ts": "2026-12-16T19:02:47+00:00",
-   "ingested": "2026-12-16T19:51:59.147543+00:00",
-   "headline": "Canada's PM Carney: There will be more talks between the two sides.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897387,
-   "ts": "2026-12-16T19:01:50+00:00",
-   "ingested": "2026-12-16T19:51:59.147553+00:00",
-   "headline": "Canadian PM Carney: Canadian and US officials have had detailed talks on a potential trade deal.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897386,
-   "ts": "2026-12-16T19:01:37+00:00",
-   "ingested": "2026-12-16T19:51:59.147561+00:00",
-   "headline": "WATCH LIVE: US Treasury Secretary Bessent Speaks",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897380,
-   "ts": "2026-12-16T18:53:13+00:00",
-   "ingested": "2026-12-16T19:51:59.147569+00:00",
-   "headline": "DOJ: Investigating the incident, no service disruptions",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897379,
-   "ts": "2026-12-16T18:52:54+00:00",
-   "ingested": "2026-12-16T19:51:59.147578+00:00",
-   "headline": "DOJ: The legacy system was being decommissioned and is now offline",
    "channel": "rss",
    "source": "financialjuice"
   }
