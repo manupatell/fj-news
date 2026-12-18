@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-18T02:16:04.379396+00:00",
+ "updated": "2026-12-18T02:22:44.406909+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9899991,
+   "ts": "2026-12-18T02:21:26+00:00",
+   "ingested": "2026-12-18T02:22:44.406606+00:00",
+   "headline": "Dollar/yen extends losses, last down 0.25% at 161.110",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9899990,
    "ts": "2026-12-18T02:04:38+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-16T18:52:54+00:00",
    "ingested": "2026-12-16T19:51:59.147578+00:00",
    "headline": "DOJ: The legacy system was being decommissioned and is now offline",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897368,
-   "ts": "2026-12-16T18:45:25+00:00",
-   "ingested": "2026-12-16T19:51:59.147588+00:00",
-   "headline": "Venezuela's PDVSA Head Hector Obregon: Venezuela has exported an average of 22 million barrels of oil per month this year",
    "channel": "rss",
    "source": "financialjuice"
   }
