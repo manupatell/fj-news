@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-18T20:19:20.682852+00:00",
+ "updated": "2026-12-18T20:21:00.689760+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9901239,
+   "ts": "2026-12-18T20:20:46+00:00",
+   "ingested": "2026-12-18T20:21:00.689276+00:00",
+   "headline": "French government survives all no-confidence votes, 2027 budget is passed",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9901238,
    "ts": "2026-12-18T20:19:02+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T13:15:03+00:00",
    "ingested": "2026-12-17T13:15:28.188449+00:00",
    "headline": "ECB Deposit Rate Actual 2.75% (Forecast 2.75%, Previous 2.50%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898757,
-   "ts": "2026-12-17T13:15:02+00:00",
-   "ingested": "2026-12-17T13:15:28.188470+00:00",
-   "headline": "ECB Interest Rate Actual 2.9% (Forecast 2.9%, Previous 2.65%)",
    "channel": "rss",
    "source": "financialjuice"
   }
