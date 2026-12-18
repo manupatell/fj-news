@@ -1,7 +1,71 @@
 {
- "updated": "2026-12-18T02:54:24.394938+00:00",
+ "updated": "2026-12-18T02:56:04.396172+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9900036,
+   "ts": "2026-12-18T02:55:36+00:00",
+   "ingested": "2026-12-18T02:56:04.395647+00:00",
+   "headline": "BOJ: risk underlying inflation could exceed 2% from multiple price pressures",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9900035,
+   "ts": "2026-12-18T02:55:25+00:00",
+   "ingested": "2026-12-18T02:56:04.395661+00:00",
+   "headline": "BOJ: companies' conduct increasingly favors boosting wages and prices, with multiple factors potentially pushing prices higher",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9900034,
+   "ts": "2026-12-18T02:55:23+00:00",
+   "ingested": "2026-12-18T02:56:04.395671+00:00",
+   "headline": "BOJ's Sato considered both upside and downside uncertainties in economic activity, prices increased recently",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9900033,
+   "ts": "2026-12-18T02:55:10+00:00",
+   "ingested": "2026-12-18T02:56:04.395681+00:00",
+   "headline": "BOJ: must stay alert to risks like Middle East conflict, AI progress, FX swings and effects on Japan's economy, prices",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9900032,
+   "ts": "2026-12-18T02:54:53+00:00",
+   "ingested": "2026-12-18T02:56:04.395688+00:00",
+   "headline": "BOJ's Asada considered desirable to maintain guidance for money market operations",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9900031,
+   "ts": "2026-12-18T02:54:34+00:00",
+   "ingested": "2026-12-18T02:56:04.395697+00:00",
+   "headline": "BOJ: risk of medium- to long-term inflation expectations rising and core CPI inflation exceeding 2% price stability target",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9900030,
+   "ts": "2026-12-18T02:54:34+00:00",
+   "ingested": "2026-12-18T02:56:04.395704+00:00",
+   "headline": "BoJ: expect to continue hiking interest rates amid economic conditions",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9900029,
+   "ts": "2026-12-18T02:54:20+00:00",
+   "ingested": "2026-12-18T02:56:04.395717+00:00",
+   "headline": "BOJ\u2019s Asada considered: to further assess cumulative impact of past rate hikes on economic activity, prices emerging with time lag",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9900028,
    "ts": "2026-12-18T02:54:13+00:00",
@@ -3935,70 +3999,6 @@
    "ts": "2026-12-16T19:43:52+00:00",
    "ingested": "2026-12-16T19:51:59.147330+00:00",
    "headline": "Brent crude futures settle at $86.18/bbl, up $3.01, 3.62%",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897456,
-   "ts": "2026-12-16T19:43:46+00:00",
-   "ingested": "2026-12-16T19:51:59.147339+00:00",
-   "headline": "US Treasury's Bessent: If something happens, American AI companies tell us.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897455,
-   "ts": "2026-12-16T19:42:51+00:00",
-   "ingested": "2026-12-16T19:51:59.147348+00:00",
-   "headline": "US Treasury Secretary Bessent on outages: As you patch, there can be a glitch.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897454,
-   "ts": "2026-12-16T19:42:32+00:00",
-   "ingested": "2026-12-16T19:51:59.147375+00:00",
-   "headline": "US Pacific Command: Launches not an immediate threat to US or allies.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897453,
-   "ts": "2026-12-16T19:42:07+00:00",
-   "ingested": "2026-12-16T19:51:59.147385+00:00",
-   "headline": "US Treasury's Bessent: Not worried about debt, financial stability problems stemming from AI.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897452,
-   "ts": "2026-12-16T19:41:55+00:00",
-   "ingested": "2026-12-16T19:51:59.147395+00:00",
-   "headline": "US Pacific Command: Aware of North Korea missile launches. Consulting with allies, partners on DPRK missile launches.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897451,
-   "ts": "2026-12-16T19:41:31+00:00",
-   "ingested": "2026-12-16T19:51:59.147404+00:00",
-   "headline": "US Treasury Secretary Bessent on AI slowdown: Thought it could even be healthy.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897450,
-   "ts": "2026-12-16T19:40:48+00:00",
-   "ingested": "2026-12-16T19:51:59.147413+00:00",
-   "headline": "US Treasury Secretary Bessent: Could have a slowdown in AI build-out",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897449,
-   "ts": "2026-12-16T19:36:55+00:00",
-   "ingested": "2026-12-16T19:51:59.147421+00:00",
-   "headline": "US Treasury Secretary Bessent suggests stocks also have dropped over Fed concerns",
    "channel": "rss",
    "source": "financialjuice"
   }
