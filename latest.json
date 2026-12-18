@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-18T01:12:29.530327+00:00",
+ "updated": "2026-12-18T01:15:49.517653+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9899845,
+   "ts": "2026-12-18T01:14:02+00:00",
+   "ingested": "2026-12-18T01:15:49.517289+00:00",
+   "headline": "China ministry of industry and information technology: 10 departments issue guide for national humanoid robot industry standard",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9899834,
    "ts": "2026-12-18T01:00:48+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-16T18:20:43+00:00",
    "ingested": "2026-12-16T19:51:59.147617+00:00",
    "headline": "Fitch Ratings: US default activity eases in November, but credit risk builds for 2027",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897334,
-   "ts": "2026-12-16T18:19:00+00:00",
-   "ingested": "2026-12-16T19:51:59.147626+00:00",
-   "headline": "Fitch Ratings: US private credit default rate declined to 5.8% in November 2026",
    "channel": "rss",
    "source": "financialjuice"
   }
