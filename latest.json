@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-18T01:17:29.601088+00:00",
+ "updated": "2026-12-18T01:22:29.533666+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9899863,
+   "ts": "2026-12-18T01:21:27+00:00",
+   "ingested": "2026-12-18T01:22:29.533362+00:00",
+   "headline": "China central bank injects 246.5 billion yuan via overnight reverse repos at 1.25%: statement",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9899850,
    "ts": "2026-12-18T01:15:56+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-16T18:43:54+00:00",
    "ingested": "2026-12-16T19:51:59.147597+00:00",
    "headline": "US Treasury Secretary Bessent to speak at Miami forum at 2 pm - Treasury",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897336,
-   "ts": "2026-12-16T18:20:53+00:00",
-   "ingested": "2026-12-16T19:51:59.147607+00:00",
-   "headline": "US Senate Majority Leader Thune on Iran war funding restrictions: We don't have a path forward",
    "channel": "rss",
    "source": "financialjuice"
   }
