@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-18T17:12:01.808160+00:00",
+ "updated": "2026-12-18T17:15:41.735874+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9901064,
+   "ts": "2026-12-18T17:14:18+00:00",
+   "ingested": "2026-12-18T17:15:41.735409+00:00",
+   "headline": "Quebec asks banks to prevent bond deal clashes with hyperscalers.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9901062,
    "ts": "2026-12-18T17:11:30+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T12:02:57+00:00",
    "ingested": "2026-12-17T12:03:48.162236+00:00",
    "headline": "BoE's Mann: Small comfort in energy prices as conflict continues",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898646,
-   "ts": "2026-12-17T12:02:43+00:00",
-   "ingested": "2026-12-17T12:03:48.162253+00:00",
-   "headline": "BoE's Mann: Research on central bank credibility shows high risk of breaching threshold for de-anchoring of inflation",
    "channel": "rss",
    "source": "financialjuice"
   }
