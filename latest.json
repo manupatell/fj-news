@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-18T09:10:01.524598+00:00",
+ "updated": "2026-12-18T09:11:41.571626+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9900450,
+   "ts": "2026-12-18T09:10:02+00:00",
+   "ingested": "2026-12-18T09:11:41.571079+00:00",
+   "headline": "UBS global research expects BoE to hike rates by 25 bps in February 2027 vs prior forecast of rates on hold.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9900449,
    "ts": "2026-12-18T09:03:37+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T00:21:12+00:00",
    "ingested": "2026-12-17T00:22:09.394102+00:00",
    "headline": "Saudi Arabia: danger has passed in eastern province",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897772,
-   "ts": "2026-12-17T00:13:04+00:00",
-   "ingested": "2026-12-17T00:13:49.383362+00:00",
-   "headline": "China PBOC expected to set yuan central rate at 6.7241 per dollar: estimate",
    "channel": "rss",
    "source": "financialjuice"
   }
