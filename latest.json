@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-18T13:22:11.375371+00:00",
+ "updated": "2026-12-18T13:23:51.373065+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9900770,
+   "ts": "2026-12-18T13:23:04+00:00",
+   "ingested": "2026-12-18T13:23:51.372613+00:00",
+   "headline": "WH Sr. Adviser Hassett: China 2025 rare-earths threat risked us 20% GDP drop",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9900769,
    "ts": "2026-12-18T13:20:25+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T05:25:51+00:00",
    "ingested": "2026-12-17T05:26:05.760434+00:00",
    "headline": "UKMTO: all crew safe and accounted for",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898161,
-   "ts": "2026-12-17T05:25:42+00:00",
-   "ingested": "2026-12-17T05:26:05.760448+00:00",
-   "headline": "UKMTO: the master reported tanker hit by unknown projectile while transiting outbound through the strait",
    "channel": "rss",
    "source": "financialjuice"
   }
