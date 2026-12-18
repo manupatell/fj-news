@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-18T06:12:44.448089+00:00",
+ "updated": "2026-12-18T06:16:04.429680+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9900229,
+   "ts": "2026-12-18T06:15:17+00:00",
+   "ingested": "2026-12-18T06:16:04.429357+00:00",
+   "headline": "Saudi Energy 5110.SE: HSBC lifts target price to SAR 15.9 from SAR 15.6",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9900211,
    "ts": "2026-12-18T06:01:04+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-16T20:59:19+00:00",
    "ingested": "2026-12-16T21:00:29.312383+00:00",
    "headline": "EU weighs excluding Japan, South Korea auto parts from EV incentives - Nikkei.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897536,
-   "ts": "2026-12-16T20:53:22+00:00",
-   "ingested": "2026-12-16T20:53:49.314051+00:00",
-   "headline": "SpaceX is developing in-house AI chip with Broadcom. Plans to use TSMC to manufacture the chip - Sources. $SPCX $AVGO $TSM",
    "channel": "rss",
    "source": "financialjuice"
   }
