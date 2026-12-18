@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-18T07:01:04.454381+00:00",
+ "updated": "2026-12-18T07:02:44.447837+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9900292,
+   "ts": "2026-12-18T07:02:02+00:00",
+   "ingested": "2026-12-18T07:02:44.447364+00:00",
+   "headline": "Bank of France cuts 2026 GDP growth forecast to 0.2% from 0.4%, cuts 2027 view to 0.5% from 0.9%",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9900291,
+   "ts": "2026-12-18T07:01:55+00:00",
+   "ingested": "2026-12-18T07:02:44.447377+00:00",
+   "headline": "Bank of France raises 2027 inflation forecast to 2.9% from 1.9% previously; sees 2026 inflation at 2.5%",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9900290,
    "ts": "2026-12-18T07:00:26+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-16T22:52:33+00:00",
    "ingested": "2026-12-16T22:53:49.364932+00:00",
    "headline": "Colombia president: exports worth nearly $2.1 billion to be exempt from 12.5% tariff",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897692,
-   "ts": "2026-12-16T22:51:21+00:00",
-   "ingested": "2026-12-16T22:52:09.345699+00:00",
-   "headline": "Taiwan Semiconductor Manufacturing Company Limited: TSMC unveils plan to build and operate advanced semiconductor fab in Texas",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897691,
-   "ts": "2026-12-16T22:51:05+00:00",
-   "ingested": "2026-12-16T22:52:09.345717+00:00",
-   "headline": "Colombia president: agreement includes zero reciprocal tariffs for flowers, apparel, palm oil, emeralds, and handicrafts among other products",
    "channel": "rss",
    "source": "financialjuice"
   }
