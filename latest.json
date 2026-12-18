@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-18T21:59:20.790625+00:00",
+ "updated": "2026-12-18T22:02:40.755317+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9901358,
+   "ts": "2026-12-18T22:02:03+00:00",
+   "ingested": "2026-12-18T22:02:40.754738+00:00",
+   "headline": "IMF on Congo: board finished fourth ECF and third RSF reviews, allowing new disbursements of about $755 million",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9901357,
+   "ts": "2026-12-18T22:01:44+00:00",
+   "ingested": "2026-12-18T22:02:40.754757+00:00",
+   "headline": "IMF: board completes review of ECF and RSF, approves increased access to tackle Ebola outbreak in the Democratic Republic of the Congo",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9901354,
    "ts": "2026-12-18T21:48:41+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-17T14:00:43+00:00",
    "ingested": "2026-12-17T14:38:19.185452+00:00",
    "headline": "Fitch Ratings: Expect Japan's fiscal policy to turn more expansionary",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898907,
-   "ts": "2026-12-17T14:00:21+00:00",
-   "ingested": "2026-12-17T14:38:19.185462+00:00",
-   "headline": "Effective fed funds rate 4.14% Dec. 16th vs 4.14% Dec. 15th",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898906,
-   "ts": "2026-12-17T13:59:06+00:00",
-   "ingested": "2026-12-17T14:38:19.185474+00:00",
-   "headline": "Fitch affirms Japan at \u2018A\u2019; Outlook Stable",
    "channel": "rss",
    "source": "financialjuice"
   }
