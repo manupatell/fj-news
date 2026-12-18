@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-18T10:00:01.580269+00:00",
+ "updated": "2026-12-18T10:01:41.540592+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9900505,
+   "ts": "2026-12-18T10:01:12+00:00",
+   "ingested": "2026-12-18T10:01:41.539930+00:00",
+   "headline": "ECB's Kazimir: ECB's measured approach is working, policy is doing its job",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9900504,
+   "ts": "2026-12-18T10:00:58+00:00",
+   "ingested": "2026-12-18T10:01:41.539945+00:00",
+   "headline": "Bundesbank lifts German inflation forecasts, sees inflation picking up to 3.2% in 2027 from 2.7% in 2026",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9900503,
+   "ts": "2026-12-18T10:00:45+00:00",
+   "ingested": "2026-12-18T10:01:41.539958+00:00",
+   "headline": "Bundesbank sees Germany growing 0.4% in Q4 2026, 0.3% in Q1 2027; growth driven by Govt spending, rising exports and a recovery in private domestic demand",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9900502,
+   "ts": "2026-12-18T10:00:37+00:00",
+   "ingested": "2026-12-18T10:01:41.539967+00:00",
+   "headline": "Bundesbank: German economic growth seen resilient, at 1.1% next year and 1.0% in 2028",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9900501,
+   "ts": "2026-12-18T10:00:01+00:00",
+   "ingested": "2026-12-18T10:01:41.539977+00:00",
+   "headline": "Eurozone Construction Output MoM Actual -0.4% (Forecast -, Previous 0.10%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9900500,
    "ts": "2026-12-18T09:58:58+00:00",
@@ -3959,46 +3999,6 @@
    "ts": "2026-12-17T00:30:05+00:00",
    "ingested": "2026-12-17T00:30:29.380298+00:00",
    "headline": "Australia Nov participation rate rises 66.5%, s/adj (Poll: 66.7%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897787,
-   "ts": "2026-12-17T00:30:04+00:00",
-   "ingested": "2026-12-17T00:30:29.380311+00:00",
-   "headline": "Australian Unemployment Rate Actual 4.8% (Forecast 4.9%, Previous 4.9%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897792,
-   "ts": "2026-12-17T00:30:04+00:00",
-   "ingested": "2026-12-17T00:30:29.380321+00:00",
-   "headline": "Australia November jobs increase 17.9k seasonally adjusted vs poll 25k",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897786,
-   "ts": "2026-12-17T00:30:04+00:00",
-   "ingested": "2026-12-17T00:30:29.380331+00:00",
-   "headline": "Australian Full Time Employment Chg. Actual -41.8k (Forecast -, Previous -2.9k)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897791,
-   "ts": "2026-12-17T00:30:04+00:00",
-   "ingested": "2026-12-17T00:30:29.380339+00:00",
-   "headline": "Australia Nov unemployment rate rises 4.8%, seasonally adjusted (Poll: 4.9%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897790,
-   "ts": "2026-12-17T00:30:04+00:00",
-   "ingested": "2026-12-17T00:30:29.380349+00:00",
-   "headline": "Australia November full-time employment drops 41.8k seasonally adjusted",
    "channel": "rss",
    "source": "financialjuice"
   }
