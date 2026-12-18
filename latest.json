@@ -1,7 +1,55 @@
 {
- "updated": "2026-12-18T14:54:01.707841+00:00",
+ "updated": "2026-12-18T15:00:41.752480+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9900907,
+   "ts": "2026-12-18T15:00:03+00:00",
+   "ingested": "2026-12-18T15:00:41.751879+00:00",
+   "headline": "US Leading Index Change MoM Actual -0.5% (Forecast -0.1%, Previous -0.3%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9900906,
+   "ts": "2026-12-18T15:00:01+00:00",
+   "ingested": "2026-12-18T15:00:41.751895+00:00",
+   "headline": "University Michigan 5 Yr Inflation Final Actual 3.2% (Forecast 3.2%, Previous 3.2%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9900905,
+   "ts": "2026-12-18T15:00:01+00:00",
+   "ingested": "2026-12-18T15:00:41.751908+00:00",
+   "headline": "University Michigan Expectations Final Actual 58.7 (Forecast 58.6, Previous 58.8)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9900904,
+   "ts": "2026-12-18T15:00:00+00:00",
+   "ingested": "2026-12-18T15:00:41.751919+00:00",
+   "headline": "University Michigan 1 Yr Inflation Final Actual 3.5% (Forecast 3.4%, Previous 3.5%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9900903,
+   "ts": "2026-12-18T15:00:00+00:00",
+   "ingested": "2026-12-18T15:00:41.751929+00:00",
+   "headline": "University Michigan Sentiment Final Actual 56.4 (Forecast 55.8, Previous 55.7)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9900902,
+   "ts": "2026-12-18T15:00:00+00:00",
+   "ingested": "2026-12-18T15:00:41.751939+00:00",
+   "headline": "University Michigan Conditions Final Actual 52.9 (Forecast 50.8, Previous 50.8)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9900876,
    "ts": "2026-12-18T14:33:36+00:00",
@@ -3951,54 +3999,6 @@
    "ts": "2026-12-17T10:25:36+00:00",
    "ingested": "2026-12-17T10:27:08.133397+00:00",
    "headline": "MUF: EUR/GBP - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898492,
-   "ts": "2026-12-17T10:24:48+00:00",
-   "ingested": "2026-12-17T10:25:28.126938+00:00",
-   "headline": "Wells Fargo cuts Micron Technology to equal weight from overweight; cuts target price to $860 from $1400",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898491,
-   "ts": "2026-12-17T10:20:53+00:00",
-   "ingested": "2026-12-17T10:22:08.123751+00:00",
-   "headline": "Taiwan studies expand export control on high-end chips, servers.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898490,
-   "ts": "2026-12-17T10:20:23+00:00",
-   "ingested": "2026-12-17T10:22:08.123773+00:00",
-   "headline": "Kazakhstan Energy Ministry: Kazakhstan 2026 oil output seen at 95 million tons.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898483,
-   "ts": "2026-12-17T10:14:56+00:00",
-   "ingested": "2026-12-17T10:15:28.132478+00:00",
-   "headline": "Iran: 2 tankers engaged in oil transfer hit mines in Hormuz",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898464,
-   "ts": "2026-12-17T10:00:10+00:00",
-   "ingested": "2026-12-17T10:00:28.120757+00:00",
-   "headline": "Eurozone Labour Costs YoY Actual 3.5% (Forecast -, Previous 3.1%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898463,
-   "ts": "2026-12-17T10:00:02+00:00",
-   "ingested": "2026-12-17T10:00:28.120779+00:00",
-   "headline": "Eurozone CPI MoM Final Actual -0.6% (Forecast -0.6%, Previous 0.5%)",
    "channel": "rss",
    "source": "financialjuice"
   }
