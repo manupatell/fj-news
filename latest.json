@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-18T13:20:31.437917+00:00",
+ "updated": "2026-12-18T13:22:11.375371+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9900769,
+   "ts": "2026-12-18T13:20:25+00:00",
+   "ingested": "2026-12-18T13:22:11.374904+00:00",
+   "headline": "WH Sr. Adviser Hassett: Natural for growth to slow some when employment is at max",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9900768,
    "ts": "2026-12-18T13:19:49+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T05:25:42+00:00",
    "ingested": "2026-12-17T05:26:05.760448+00:00",
    "headline": "UKMTO: the master reported tanker hit by unknown projectile while transiting outbound through the strait",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898160,
-   "ts": "2026-12-17T05:25:29+00:00",
-   "ingested": "2026-12-17T05:26:05.760459+00:00",
-   "headline": "UKMTO: report received of an event in Strait of Hormuz on December 16",
    "channel": "rss",
    "source": "financialjuice"
   }
