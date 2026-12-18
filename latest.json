@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-18T07:37:44.483713+00:00",
+ "updated": "2026-12-18T07:40:01.559176+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9900359,
+   "ts": "2026-12-18T07:38:37+00:00",
+   "ingested": "2026-12-18T07:40:01.558563+00:00",
+   "headline": "ECB's Rehn: We'll know in early 2027 if second-round effects are emerging.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9900358,
    "ts": "2026-12-18T07:37:04+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-16T23:01:28+00:00",
    "ingested": "2026-12-16T23:02:09.363889+00:00",
    "headline": "US Senate approves prohibition on Chinese vehicles through at least 2042",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897700,
-   "ts": "2026-12-16T22:57:23+00:00",
-   "ingested": "2026-12-16T22:58:49.356887+00:00",
-   "headline": "White House: Colombia committed to simplifying regulatory approvals for US pharma and medical device exports",
    "channel": "rss",
    "source": "financialjuice"
   }
