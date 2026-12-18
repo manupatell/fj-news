@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-18T22:02:40.755317+00:00",
+ "updated": "2026-12-18T22:08:40.726945+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9901372,
+   "ts": "2026-12-18T22:08:24+00:00",
+   "ingested": "2026-12-18T22:08:40.726422+00:00",
+   "headline": "US appeals court rejects Trump administration's effort to overturn ruling stopping it from barring international students at Harvard",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9901358,
    "ts": "2026-12-18T22:02:03+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T14:00:58+00:00",
    "ingested": "2026-12-17T14:38:19.185442+00:00",
    "headline": "ECB's President Lagarde: Conflict could keep energy prices higher for longer",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898916,
-   "ts": "2026-12-17T14:00:43+00:00",
-   "ingested": "2026-12-17T14:38:19.185452+00:00",
-   "headline": "Fitch Ratings: Expect Japan's fiscal policy to turn more expansionary",
    "channel": "rss",
    "source": "financialjuice"
   }
