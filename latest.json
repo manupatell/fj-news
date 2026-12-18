@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-18T03:06:04.406718+00:00",
+ "updated": "2026-12-18T03:14:24.393718+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9900055,
+   "ts": "2026-12-18T03:14:09+00:00",
+   "ingested": "2026-12-18T03:14:24.393282+00:00",
+   "headline": "US Southcom: operation kills three narco-terrorists",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9900054,
+   "ts": "2026-12-18T03:13:37+00:00",
+   "ingested": "2026-12-18T03:14:24.393296+00:00",
+   "headline": "US Southcom: joint task force western hemisphere carried out lethal strike on fast vessel along narco-trafficking routes in Caribbean",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9900053,
    "ts": "2026-12-18T03:05:00+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-16T20:00:28+00:00",
    "ingested": "2026-12-16T20:02:09.324280+00:00",
    "headline": "UKMTO: Received a time-late report of an incident near the port of Basra",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897471,
-   "ts": "2026-12-16T19:53:04+00:00",
-   "ingested": "2026-12-16T19:53:49.319158+00:00",
-   "headline": "US Treasury Secretary Bessent: The dollar will still be world's reserve currency in 25 years.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897470,
-   "ts": "2026-12-16T19:52:12+00:00",
-   "ingested": "2026-12-16T19:53:49.319172+00:00",
-   "headline": "US Treasury Secretary Bessent repeats criticism of AI firms for poor public relations.",
    "channel": "rss",
    "source": "financialjuice"
   }
