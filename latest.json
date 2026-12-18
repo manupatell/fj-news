@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-18T15:11:01.716712+00:00",
+ "updated": "2026-12-18T15:18:11.762923+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9900950,
+   "ts": "2026-12-18T15:17:57+00:00",
+   "ingested": "2026-12-18T15:18:11.762439+00:00",
+   "headline": "Fear and Greed Index: 40/100 = Fear",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9900907,
    "ts": "2026-12-18T15:00:03+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T10:49:14+00:00",
    "ingested": "2026-12-17T10:50:28.144925+00:00",
    "headline": "Ukraine General Staff: Forces attacked Russia's Ryazan oil refinery, damaging two processing units.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898493,
-   "ts": "2026-12-17T10:25:36+00:00",
-   "ingested": "2026-12-17T10:27:08.133397+00:00",
-   "headline": "MUF: EUR/GBP - FJElite",
    "channel": "rss",
    "source": "financialjuice"
   }
