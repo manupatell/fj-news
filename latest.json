@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-18T13:42:21.681542+00:00",
+ "updated": "2026-12-18T13:44:01.680928+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9900802,
+   "ts": "2026-12-18T13:43:30+00:00",
+   "ingested": "2026-12-18T13:44:01.680394+00:00",
+   "headline": "Fed's Williams: Do not think markets are signaling recession fears",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9900801,
+   "ts": "2026-12-18T13:43:02+00:00",
+   "ingested": "2026-12-18T13:44:01.680411+00:00",
+   "headline": "Fed's Williams: Uncertainty around AI is creating market volatility",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9900800,
    "ts": "2026-12-18T13:41:29+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-17T09:13:49+00:00",
    "ingested": "2026-12-17T09:15:28.114019+00:00",
    "headline": "Iran's navy says a tanker struck a naval mine East of Strait of Hormuz this morning - Fars News",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898397,
-   "ts": "2026-12-17T09:02:39+00:00",
-   "ingested": "2026-12-17T09:08:48.148541+00:00",
-   "headline": "New Zealand Annual Trade Bal. Actual -7.52B (Forecast -, Previous -7.52B)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898383,
-   "ts": "2026-12-17T09:00:36+00:00",
-   "ingested": "2026-12-17T09:03:48.101336+00:00",
-   "headline": "German IFO Expectations Actual 91.5 (Forecast 92, Previous 91.9)",
    "channel": "rss",
    "source": "financialjuice"
   }
