@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-18T09:51:41.536610+00:00",
+ "updated": "2026-12-18T09:56:41.535960+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9900497,
+   "ts": "2026-12-18T09:55:36+00:00",
+   "ingested": "2026-12-18T09:56:41.535432+00:00",
+   "headline": "ECB Rehn: not seen clear signs of high energy prices spreading to other prices, wages.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9900450,
    "ts": "2026-12-18T09:10:02+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T00:30:01+00:00",
    "ingested": "2026-12-17T00:30:29.380366+00:00",
    "headline": "Australian Employment Change Actual 17.9k (Forecast 20k, Previous -43.5k)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897784,
-   "ts": "2026-12-17T00:21:12+00:00",
-   "ingested": "2026-12-17T00:22:09.394102+00:00",
-   "headline": "Saudi Arabia: danger has passed in eastern province",
    "channel": "rss",
    "source": "financialjuice"
   }
