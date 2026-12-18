@@ -1,7 +1,55 @@
 {
- "updated": "2026-12-17T23:57:10.673972+00:00",
+ "updated": "2026-12-18T00:00:30.677651+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9899778,
+   "ts": "2026-12-18T00:00:04+00:00",
+   "ingested": "2026-12-18T00:00:30.677158+00:00",
+   "headline": "New Zealand business confidence at 54.3% in December vs 57% in previous survey: ANZ Bank survey",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899777,
+   "ts": "2026-12-18T00:00:03+00:00",
+   "ingested": "2026-12-18T00:00:30.677175+00:00",
+   "headline": "New Zealand business activity outlook slips to 45.7% in December from 49.6% in prior survey: ANZ",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899776,
+   "ts": "2026-12-18T00:00:03+00:00",
+   "ingested": "2026-12-18T00:00:30.677187+00:00",
+   "headline": "Japan Nov Nationwide core CPI rises 2.6% year/year, government source says",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899775,
+   "ts": "2026-12-18T00:00:00+00:00",
+   "ingested": "2026-12-18T00:00:30.677196+00:00",
+   "headline": "NBNZ Own Activity Actual 45.7 (Forecast -, Previous 49.6)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899774,
+   "ts": "2026-12-18T00:00:00+00:00",
+   "ingested": "2026-12-18T00:00:30.677207+00:00",
+   "headline": "NBNZ Business Outlook Actual 54.3 (Forecast -, Previous 57.0)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9899773,
+   "ts": "2026-12-17T23:59:09+00:00",
+   "ingested": "2026-12-18T00:00:30.677217+00:00",
+   "headline": "Japan economy minister Kiuchi: decided to have deputy attend today's BoJ meeting",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9899772,
    "ts": "2026-12-17T23:56:16+00:00",
@@ -3951,54 +3999,6 @@
    "ts": "2026-12-16T16:59:27+00:00",
    "ingested": "2026-12-16T19:51:59.147731+00:00",
    "headline": "The DOJ is investigating a possible breach - Forbes",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897232,
-   "ts": "2026-12-16T16:58:12+00:00",
-   "ingested": "2026-12-16T19:51:59.147739+00:00",
-   "headline": "The DOJ hit in AI-powered cyberattack wave - Forbes",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897231,
-   "ts": "2026-12-16T16:56:09+00:00",
-   "ingested": "2026-12-16T19:51:59.147750+00:00",
-   "headline": "JPMorgan and BofA's portion of the funding will be guaranteed by Nippon Export and Investment Insurance to minimize risk of losses - Nikkei $BAC $JPM",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897230,
-   "ts": "2026-12-16T16:55:53+00:00",
-   "ingested": "2026-12-16T19:51:59.147760+00:00",
-   "headline": "Financing is expected to be split evenly among the American lenders and the state-backed Japan bank for international cooperation - Nikkei $BAC $JPM",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897229,
-   "ts": "2026-12-16T16:55:36+00:00",
-   "ingested": "2026-12-16T19:51:59.147772+00:00",
-   "headline": "Both companies to part in lending for 2 semiconductor plants in New York State under $550 bln in US investments that Japan pledged under tariff deal- Nikkei $BAC $JPM",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897228,
-   "ts": "2026-12-16T16:55:06+00:00",
-   "ingested": "2026-12-16T19:51:59.147781+00:00",
-   "headline": "JPMorgan and BofA to finance $21bn Japan-backed chip fabs in New York - Nikkei $BAC $JPM",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897227,
-   "ts": "2026-12-16T16:52:42+00:00",
-   "ingested": "2026-12-16T19:51:59.147789+00:00",
-   "headline": "UKMTO: Vessel reportedly hit by projectile on December 16th",
    "channel": "rss",
    "source": "financialjuice"
   }
