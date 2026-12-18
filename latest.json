@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-18T16:57:01.791685+00:00",
+ "updated": "2026-12-18T17:02:01.834612+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9901047,
+   "ts": "2026-12-18T17:01:23+00:00",
+   "ingested": "2026-12-18T17:02:01.834010+00:00",
+   "headline": "OpenAI introduces ChatGPT for marketing",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9901046,
+   "ts": "2026-12-18T17:01:13+00:00",
+   "ingested": "2026-12-18T17:02:01.834028+00:00",
+   "headline": "Microsoft: To update technical guidance and mobilize field and partner ecosystem under move to post-quantum cryptography. $MSFT",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9901045,
+   "ts": "2026-12-18T17:00:59+00:00",
+   "ingested": "2026-12-18T17:02:01.834042+00:00",
+   "headline": "Microsoft: Accelerating target to transition critical products and services to hybrid cryptography to end-2027 from 2029. $MSFT",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9901044,
+   "ts": "2026-12-18T17:00:47+00:00",
+   "ingested": "2026-12-18T17:02:01.834055+00:00",
+   "headline": "Microsoft joins Post-Quantum Cryptography Alliance to form industry standard for changing cryptographic algorithms without rewriting applications. $MSFT",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9901043,
+   "ts": "2026-12-18T17:00:33+00:00",
+   "ingested": "2026-12-18T17:02:01.834065+00:00",
+   "headline": "Microsoft accelerates effort to ward off AI-assisted hacking. $MSFT",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9901040,
    "ts": "2026-12-18T16:55:16+00:00",
@@ -3959,46 +3999,6 @@
    "ts": "2026-12-17T12:02:16+00:00",
    "ingested": "2026-12-17T12:03:48.162284+00:00",
    "headline": "BoE's Ramsden: At least one more increase in Bank Rate probably needed, possibly as soon as February",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898629,
-   "ts": "2026-12-17T12:01:56+00:00",
-   "ingested": "2026-12-17T12:02:08.157855+00:00",
-   "headline": "BoE's Bailey: February MPR is a good chance to consider the decision in more depth.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898628,
-   "ts": "2026-12-17T12:01:40+00:00",
-   "ingested": "2026-12-17T12:02:08.157876+00:00",
-   "headline": "BoE's Breeden: I judge that slack remains in the jobs market",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898627,
-   "ts": "2026-12-17T12:01:33+00:00",
-   "ingested": "2026-12-17T12:02:08.157894+00:00",
-   "headline": "BoE's Pill: Complicates shift to conditional approach in 2027",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898626,
-   "ts": "2026-12-17T12:01:17+00:00",
-   "ingested": "2026-12-17T12:02:08.157908+00:00",
-   "headline": "BoE's Greene: 4% CPI would still affect inflation expectations",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898622,
-   "ts": "2026-12-17T12:01:10+00:00",
-   "ingested": "2026-12-17T12:02:08.157922+00:00",
-   "headline": "BoE's Breeden: An increase as soon as February is possible",
    "channel": "rss",
    "source": "financialjuice"
   }
