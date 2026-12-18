@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-18T01:57:29.525353+00:00",
+ "updated": "2026-12-18T02:06:04.377921+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9899990,
+   "ts": "2026-12-18T02:04:38+00:00",
+   "ingested": "2026-12-18T02:06:04.377567+00:00",
+   "headline": "South Korea government approves $7.6 billion transfer to US for Texas power plant investment: industry ministry",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9899863,
    "ts": "2026-12-18T01:21:27+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-16T18:45:25+00:00",
    "ingested": "2026-12-16T19:51:59.147588+00:00",
    "headline": "Venezuela's PDVSA Head Hector Obregon: Venezuela has exported an average of 22 million barrels of oil per month this year",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9897363,
-   "ts": "2026-12-16T18:43:54+00:00",
-   "ingested": "2026-12-16T19:51:59.147597+00:00",
-   "headline": "US Treasury Secretary Bessent to speak at Miami forum at 2 pm - Treasury",
    "channel": "rss",
    "source": "financialjuice"
   }
