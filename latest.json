@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-19T03:29:46.924703+00:00",
+ "updated": "2026-12-19T03:33:06.911988+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9901646,
+   "ts": "2026-12-19T03:31:38+00:00",
+   "ingested": "2026-12-19T03:33:06.911616+00:00",
+   "headline": "FAA officials privately urge Alaska to assume some air traffic responsibilities - NYT",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9901645,
    "ts": "2026-12-19T03:19:04+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T14:08:44+00:00",
    "ingested": "2026-12-17T14:38:19.185280+00:00",
    "headline": "ECB's Lagarde: Stocktaking of ops framework would be a good opportunity",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898943,
-   "ts": "2026-12-17T14:08:18+00:00",
-   "ingested": "2026-12-17T14:38:19.185289+00:00",
-   "headline": "ECB's Lagarde: Will come back to the MRR",
    "channel": "rss",
    "source": "financialjuice"
   }
