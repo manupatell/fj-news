@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-19T04:53:06.932789+00:00",
+ "updated": "2026-12-19T04:56:26.934192+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9901688,
+   "ts": "2026-12-19T04:54:54+00:00",
+   "ingested": "2026-12-19T04:56:26.933732+00:00",
+   "headline": "US State Department spokesman: used powers to notify Congress of 13 arms sales cases to 4 nations worth $7.775 billion",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9901646,
    "ts": "2026-12-19T03:31:38+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T14:09:24+00:00",
    "ingested": "2026-12-17T14:38:19.185270+00:00",
    "headline": "Japan Finmin Katayama: Discussed global economy, Ukraine at G7 finance meeting",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898944,
-   "ts": "2026-12-17T14:08:44+00:00",
-   "ingested": "2026-12-17T14:38:19.185280+00:00",
-   "headline": "ECB's Lagarde: Stocktaking of ops framework would be a good opportunity",
    "channel": "rss",
    "source": "financialjuice"
   }
