@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-19T15:32:07.536166+00:00",
+ "updated": "2026-12-19T15:42:07.525625+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9901905,
+   "ts": "2026-12-19T15:41:14+00:00",
+   "ingested": "2026-12-19T15:42:07.525214+00:00",
+   "headline": "Scores wounded, killed in Bangladesh security forces clash with supporters of ex-leader Hasina: AP",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9901886,
    "ts": "2026-12-19T14:40:29+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T14:16:14+00:00",
    "ingested": "2026-12-17T14:38:19.185169+00:00",
    "headline": "ECB's Lagarde: Deepening dialogue with banks on cybersecurity",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898958,
-   "ts": "2026-12-17T14:16:00+00:00",
-   "ingested": "2026-12-17T14:38:19.185180+00:00",
-   "headline": "ECB's Lagarde: AI impact on cybersecurity is high on our radar screen",
    "channel": "rss",
    "source": "financialjuice"
   }
