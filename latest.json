@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-19T18:17:23.977141+00:00",
+ "updated": "2026-12-19T18:19:03.982823+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9901940,
+   "ts": "2026-12-19T18:18:39+00:00",
+   "ingested": "2026-12-19T18:19:03.982147+00:00",
+   "headline": "Saudi-led coalition: vessels entered Yemeni territorial waters without permits, breaching UN verification mechanism",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9901938,
+   "ts": "2026-12-19T18:17:23+00:00",
+   "ingested": "2026-12-19T18:19:03.982165+00:00",
+   "headline": "Saudi-led coalition: dealt with three vessels transporting resources to Ras Isa port, accused of smuggling",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9901936,
    "ts": "2026-12-19T18:16:20+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-17T14:24:23+00:00",
    "ingested": "2026-12-17T14:38:19.185084+00:00",
    "headline": "US Commerce Secretary Lutnick: I expect Alice Huang to soon be indicted.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898984,
-   "ts": "2026-12-17T14:24:07+00:00",
-   "ingested": "2026-12-17T14:38:19.185095+00:00",
-   "headline": "US Commerce Secretary Lutnick: Grew export enforcement staffing by 50%",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898983,
-   "ts": "2026-12-17T14:24:03+00:00",
-   "ingested": "2026-12-17T14:38:19.185104+00:00",
-   "headline": "ECB's President Lagarde: The neutral rate is elusive.",
    "channel": "rss",
    "source": "financialjuice"
   }
