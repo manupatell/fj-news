@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-19T18:50:43.992106+00:00",
+ "updated": "2026-12-19T18:52:24.010309+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9901944,
+   "ts": "2026-12-19T18:51:14+00:00",
+   "ingested": "2026-12-19T18:52:24.009691+00:00",
+   "headline": "Yemen's Houthis: all Saudi Red Sea ports may be attacked after Ras Isa port strike",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9901943,
    "ts": "2026-12-19T18:50:03+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T14:24:37+00:00",
    "ingested": "2026-12-17T14:38:19.185065+00:00",
    "headline": "US Commerce Secretary Lutnick: Alice Huang indictment coming very very soon.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898986,
-   "ts": "2026-12-17T14:24:30+00:00",
-   "ingested": "2026-12-17T14:38:19.185074+00:00",
-   "headline": "ECB's President Lagarde: Economic growth may well be close to potential",
    "channel": "rss",
    "source": "financialjuice"
   }
