@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-19T13:20:27.491959+00:00",
+ "updated": "2026-12-19T13:25:27.493237+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9901858,
+   "ts": "2026-12-19T13:25:09+00:00",
+   "ingested": "2026-12-19T13:25:27.492844+00:00",
+   "headline": "Ukrainian military hits Ilsky oil refinery in Russia's Krasnodar region: Ukrainian general staff",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9901837,
    "ts": "2026-12-19T12:40:10+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T14:11:58+00:00",
    "ingested": "2026-12-17T14:38:19.185229+00:00",
    "headline": "Japan Finmin Katayama: No change to Japan, US commitments on forex",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898950,
-   "ts": "2026-12-17T14:11:41+00:00",
-   "ingested": "2026-12-17T14:38:19.185241+00:00",
-   "headline": "ECB's President Lagarde: Seeing some indirect, second-round effects; still to crosscheck assumptions on second-round effects partly embedded in projections",
    "channel": "rss",
    "source": "financialjuice"
   }
