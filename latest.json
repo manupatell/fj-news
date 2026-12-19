@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-19T15:52:07.535638+00:00",
+ "updated": "2026-12-19T15:57:07.553933+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9901909,
+   "ts": "2026-12-19T15:56:20+00:00",
+   "ingested": "2026-12-19T15:57:07.553507+00:00",
+   "headline": "Five killed, more than 50 injured in clashes in Bangladesh's Gopalganj and Madaripur: police and doctors",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9901908,
    "ts": "2026-12-19T15:51:56+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T14:21:15+00:00",
    "ingested": "2026-12-17T14:38:19.185145+00:00",
    "headline": "Japan's Fin. Min. Katayama: Global economy resilient despite various risks",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898978,
-   "ts": "2026-12-17T14:20:56+00:00",
-   "ingested": "2026-12-17T14:38:19.185160+00:00",
-   "headline": "Micron to invest $25 billion in Marcy, New York, for first US HBM advanced packaging site, production from 2031; pilot line at Wolfspeed facility by 2028 $MU",
    "channel": "rss",
    "source": "financialjuice"
   }
