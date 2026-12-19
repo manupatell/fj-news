@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-19T03:08:06.912504+00:00",
+ "updated": "2026-12-19T03:16:26.918380+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9901637,
+   "ts": "2026-12-19T03:15:32+00:00",
+   "ingested": "2026-12-19T03:16:26.918009+00:00",
+   "headline": "Korea President Lee requested progress from Trump on nuclear-powered submarines, nuclear energy: S.Korea official",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9901617,
    "ts": "2026-12-19T02:27:30+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T14:07:23+00:00",
    "ingested": "2026-12-17T14:38:19.185317+00:00",
    "headline": "ECB's President Lagarde: We're really under a cloud of uncertainty",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898939,
-   "ts": "2026-12-17T14:07:07+00:00",
-   "ingested": "2026-12-17T14:38:19.185327+00:00",
-   "headline": "ECB's President Lagarde: Strong sense in governing council of uncertainty",
    "channel": "rss",
    "source": "financialjuice"
   }
