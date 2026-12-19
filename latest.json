@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-19T03:18:06.918491+00:00",
+ "updated": "2026-12-19T03:19:46.908177+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9901645,
+   "ts": "2026-12-19T03:19:04+00:00",
+   "ingested": "2026-12-19T03:19:46.907757+00:00",
+   "headline": "Trump reaffirms willingness to hold dialogue with North Korea: S.Korea official",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9901644,
+   "ts": "2026-12-19T03:18:23+00:00",
+   "ingested": "2026-12-19T03:19:46.907779+00:00",
+   "headline": "Trump, South Korea president Lee agree to continue talks on addressing rising trade deficit: South Korea official",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9901638,
    "ts": "2026-12-19T03:16:55+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-17T14:08:18+00:00",
    "ingested": "2026-12-17T14:38:19.185289+00:00",
    "headline": "ECB's Lagarde: Will come back to the MRR",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898942,
-   "ts": "2026-12-17T14:07:52+00:00",
-   "ingested": "2026-12-17T14:38:19.185298+00:00",
-   "headline": "Ecb's Lagarde: Should stick to a measured approach",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898941,
-   "ts": "2026-12-17T14:07:42+00:00",
-   "ingested": "2026-12-17T14:38:19.185307+00:00",
-   "headline": "ECB's President Lagarde: Shouldn't commit to any particular path",
    "channel": "rss",
    "source": "financialjuice"
   }
