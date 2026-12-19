@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-19T01:41:26.880819+00:00",
+ "updated": "2026-12-19T01:46:26.887319+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9901529,
+   "ts": "2026-12-19T01:46:13+00:00",
+   "ingested": "2026-12-19T01:46:26.886789+00:00",
+   "headline": "Anthropic delays next major pretraining run by six weeks for security and alignment",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9901528,
+   "ts": "2026-12-19T01:45:59+00:00",
+   "ingested": "2026-12-19T01:46:26.886812+00:00",
+   "headline": "Anthropic introduces training adjustments to decelerate progress in public large language models",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9901527,
+   "ts": "2026-12-19T01:45:53+00:00",
+   "ingested": "2026-12-19T01:46:26.886829+00:00",
+   "headline": "Anthropic plans to block pretraining research in next Opus model for large language models",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9901526,
+   "ts": "2026-12-19T01:45:48+00:00",
+   "ingested": "2026-12-19T01:46:26.886845+00:00",
+   "headline": "Anthropic: expanding protections on Claude use for AI research",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9901451,
    "ts": "2026-12-18T23:27:47+00:00",
@@ -3967,38 +3999,6 @@
    "ts": "2026-12-17T14:05:25+00:00",
    "ingested": "2026-12-17T14:38:19.185356+00:00",
    "headline": "Micron and Wolfspeed announce $600 million strategic collaboration $MU",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898935,
-   "ts": "2026-12-17T14:05:00+00:00",
-   "ingested": "2026-12-17T14:38:19.185369+00:00",
-   "headline": "Sen. Scott asks Lutnick when the State Department first warned of Megaspeed's China access to US chips; asks about delays in placing restrictions $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898934,
-   "ts": "2026-12-17T14:04:33+00:00",
-   "ingested": "2026-12-17T14:38:19.185378+00:00",
-   "headline": "ECB's President Lagarde: Easing financial conditions offsetting prior tightening",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898933,
-   "ts": "2026-12-17T14:04:27+00:00",
-   "ingested": "2026-12-17T14:38:19.185387+00:00",
-   "headline": "WATCH LIVE: US Commerce Secretary Lutnick Speaks",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898932,
-   "ts": "2026-12-17T14:03:00+00:00",
-   "ingested": "2026-12-17T14:38:19.185398+00:00",
-   "headline": "Supermicro Computer: Announces petascale all-flash storage server for all data centers",
    "channel": "rss",
    "source": "financialjuice"
   }
