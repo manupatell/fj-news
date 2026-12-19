@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-19T17:59:03.976021+00:00",
+ "updated": "2026-12-19T18:00:43.991605+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9901929,
+   "ts": "2026-12-19T17:58:56+00:00",
+   "ingested": "2026-12-19T18:00:43.990868+00:00",
+   "headline": "Anthropic: probing problem with Apple sign-in on Claude iOS app",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9901928,
    "ts": "2026-12-19T17:57:41+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T14:22:29+00:00",
    "ingested": "2026-12-17T14:38:19.185124+00:00",
    "headline": "Putin: Russia and Belarus to hold military drills in 2027 - IFX",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898980,
-   "ts": "2026-12-17T14:21:54+00:00",
-   "ingested": "2026-12-17T14:38:19.185135+00:00",
-   "headline": "Micron: The Marcy site is expected to create about 18,000 jobs, including 3,000 Micron jobs $MU",
    "channel": "rss",
    "source": "financialjuice"
   }
