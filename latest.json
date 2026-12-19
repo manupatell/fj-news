@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-19T20:19:04.020574+00:00",
+ "updated": "2026-12-19T20:20:44.067705+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9901961,
+   "ts": "2026-12-19T20:19:18+00:00",
+   "ingested": "2026-12-19T20:20:44.067086+00:00",
+   "headline": "UAE president congratulates Eisenkot on becoming Israel's new prime minister: UAE state news agency",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9901960,
    "ts": "2026-12-19T20:18:07+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T14:27:04+00:00",
    "ingested": "2026-12-17T14:38:19.185026+00:00",
    "headline": "US Commerce Secretary Lutnick: I got a text from Huang complaining about licenses. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898990,
-   "ts": "2026-12-17T14:26:46+00:00",
-   "ingested": "2026-12-17T14:38:19.185036+00:00",
-   "headline": "ECB's President Lagarde: Cutoff date for projections was November 2027",
    "channel": "rss",
    "source": "financialjuice"
   }
