@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-19T21:05:44.050322+00:00",
+ "updated": "2026-12-19T21:10:44.042669+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9901971,
+   "ts": "2026-12-19T21:09:24+00:00",
+   "ingested": "2026-12-19T21:10:44.042064+00:00",
+   "headline": "North Korean leader Kim Jong Un delivers key address at plenary meeting, KCNA says",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9901967,
    "ts": "2026-12-19T20:55:02+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T14:28:52+00:00",
    "ingested": "2026-12-17T14:38:19.185006+00:00",
    "headline": "US Commerce Secretary Lutnick: We will make all communications with Nvidia and Huang available to the committee. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898992,
-   "ts": "2026-12-17T14:27:25+00:00",
-   "ingested": "2026-12-17T14:38:19.185016+00:00",
-   "headline": "US Commerce Secretary Lutnick: Huang said lost $40b of sales due to licenses $NVDA",
    "channel": "rss",
    "source": "financialjuice"
   }
