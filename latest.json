@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-19T02:18:06.893902+00:00",
+ "updated": "2026-12-19T02:28:06.892913+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9901617,
+   "ts": "2026-12-19T02:27:30+00:00",
+   "ingested": "2026-12-19T02:28:06.892490+00:00",
+   "headline": "FAA: ground stop at California's LAX airport amid partial radar failure at SCT",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9901531,
    "ts": "2026-12-19T01:46:25+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T14:07:07+00:00",
    "ingested": "2026-12-17T14:38:19.185327+00:00",
    "headline": "ECB's President Lagarde: Strong sense in governing council of uncertainty",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898938,
-   "ts": "2026-12-17T14:06:20+00:00",
-   "ingested": "2026-12-17T14:38:19.185337+00:00",
-   "headline": "Credit Agricole: AI Deals Lift Asian Sentiment as AUD and NOK Outperform - FJElite",
    "channel": "rss",
    "source": "financialjuice"
   }
