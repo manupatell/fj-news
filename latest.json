@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-19T01:46:26.887319+00:00",
+ "updated": "2026-12-19T01:48:06.886437+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9901531,
+   "ts": "2026-12-19T01:46:25+00:00",
+   "ingested": "2026-12-19T01:48:06.885952+00:00",
+   "headline": "Anthropic limits model progress beyond Claude Opus 5.5 in large language model research",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9901530,
+   "ts": "2026-12-19T01:46:21+00:00",
+   "ingested": "2026-12-19T01:48:06.885974+00:00",
+   "headline": "Anthropic: Blocked LLM research will revert to earlier Claude models in Anthropic apps",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9901529,
    "ts": "2026-12-19T01:46:13+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-17T14:06:20+00:00",
    "ingested": "2026-12-17T14:38:19.185337+00:00",
    "headline": "Credit Agricole: AI Deals Lift Asian Sentiment as AUD and NOK Outperform - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898937,
-   "ts": "2026-12-17T14:06:02+00:00",
-   "ingested": "2026-12-17T14:38:19.185347+00:00",
-   "headline": "Wolfspeed: pact includes $200m equity investment $MU",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898936,
-   "ts": "2026-12-17T14:05:25+00:00",
-   "ingested": "2026-12-17T14:38:19.185356+00:00",
-   "headline": "Micron and Wolfspeed announce $600 million strategic collaboration $MU",
    "channel": "rss",
    "source": "financialjuice"
   }
