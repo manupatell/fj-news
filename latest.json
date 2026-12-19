@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-19T14:18:47.495427+00:00",
+ "updated": "2026-12-19T14:28:47.507621+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9901878,
+   "ts": "2026-12-19T14:27:21+00:00",
+   "ingested": "2026-12-19T14:28:47.507179+00:00",
+   "headline": "Romanian Defence Ministry: F-16 pilot downs drone breaching national airspace",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9901871,
    "ts": "2026-12-19T13:57:57+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T14:14:16+00:00",
    "ingested": "2026-12-17T14:38:19.185190+00:00",
    "headline": "ECB's President Lagarde: Weakening Euro has an impact on inflation",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898954,
-   "ts": "2026-12-17T14:14:02+00:00",
-   "ingested": "2026-12-17T14:38:19.185199+00:00",
-   "headline": "ECB's Lagarde: Not fixated on any particular FX rate",
    "channel": "rss",
    "source": "financialjuice"
   }
