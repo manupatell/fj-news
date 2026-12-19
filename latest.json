@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-19T06:08:06.953834+00:00",
+ "updated": "2026-12-19T06:16:27.004733+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9901719,
+   "ts": "2026-12-19T06:15:05+00:00",
+   "ingested": "2026-12-19T06:16:27.004367+00:00",
+   "headline": "Saudi civil defense issues warning over potential hazard in Jazan province",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9901688,
    "ts": "2026-12-19T04:54:54+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T14:09:40+00:00",
    "ingested": "2026-12-17T14:38:19.185261+00:00",
    "headline": "ECB's Lagarde: Financing conditions have eased in the most recent weeks",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898945,
-   "ts": "2026-12-17T14:09:24+00:00",
-   "ingested": "2026-12-17T14:38:19.185270+00:00",
-   "headline": "Japan Finmin Katayama: Discussed global economy, Ukraine at G7 finance meeting",
    "channel": "rss",
    "source": "financialjuice"
   }
