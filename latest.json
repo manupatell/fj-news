@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-19T15:42:07.525625+00:00",
+ "updated": "2026-12-19T15:52:07.535638+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9901908,
+   "ts": "2026-12-19T15:51:56+00:00",
+   "ingested": "2026-12-19T15:52:07.535249+00:00",
+   "headline": "IRGC navy: four tankers ablaze after explosions in Strait of Hormuz since Saturday morning - Iranian state media",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9901905,
    "ts": "2026-12-19T15:41:14+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T14:20:56+00:00",
    "ingested": "2026-12-17T14:38:19.185160+00:00",
    "headline": "Micron to invest $25 billion in Marcy, New York, for first US HBM advanced packaging site, production from 2031; pilot line at Wolfspeed facility by 2028 $MU",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898959,
-   "ts": "2026-12-17T14:16:14+00:00",
-   "ingested": "2026-12-17T14:38:19.185169+00:00",
-   "headline": "ECB's Lagarde: Deepening dialogue with banks on cybersecurity",
    "channel": "rss",
    "source": "financialjuice"
   }
