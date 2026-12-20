@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-20T22:41:25.852861+00:00",
+ "updated": "2026-12-20T22:46:25.849262+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9902445,
+   "ts": "2026-12-20T22:44:59+00:00",
+   "ingested": "2026-12-20T22:46:25.848886+00:00",
+   "headline": "Saudiled coalition: marine pier at Saudi Arabia's Jazan port targeted by Yemen's Houthis",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9902439,
    "ts": "2026-12-20T22:05:24+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T14:50:05+00:00",
    "ingested": "2026-12-17T14:51:49.072696+00:00",
    "headline": "ECB forecasts assume an exchange rate of $1.15 in 2026.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899067,
-   "ts": "2026-12-17T14:49:51+00:00",
-   "ingested": "2026-12-17T14:50:09.068016+00:00",
-   "headline": "ECB forecasts assume a 2029 oil price of $71.2/barrel",
    "channel": "rss",
    "source": "financialjuice"
   }
