@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-20T14:14:04.613617+00:00",
+ "updated": "2026-12-20T14:19:04.623331+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9902301,
+   "ts": "2026-12-20T14:18:23+00:00",
+   "ingested": "2026-12-20T14:19:04.622747+00:00",
+   "headline": "One killed, three injured in unknown gunfire after Hezbollah rally in Beirut: security sources",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9902298,
    "ts": "2026-12-20T14:03:03+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T14:44:40+00:00",
    "ingested": "2026-12-17T14:45:09.081849+00:00",
    "headline": "US Commerce Secretary Lutnick gives Dell as an example of mid-stream packager of chips. $DELL",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899034,
-   "ts": "2026-12-17T14:43:53+00:00",
-   "ingested": "2026-12-17T14:45:09.081866+00:00",
-   "headline": "US Commerce Secretary Lutnick: Unlikely chips went directly from Nvidia to Megaspeed",
    "channel": "rss",
    "source": "financialjuice"
   }
