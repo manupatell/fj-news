@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-20T11:00:44.565646+00:00",
+ "updated": "2026-12-20T11:04:04.561544+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9902219,
+   "ts": "2026-12-20T11:02:15+00:00",
+   "ingested": "2026-12-20T11:04:04.560809+00:00",
+   "headline": "OpenAI encounters tougher lender demands as concerns about its future rise - FT",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9902166,
    "ts": "2026-12-20T06:50:13+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T14:32:19+00:00",
    "ingested": "2026-12-17T14:38:19.184915+00:00",
    "headline": "ECB's President Lagarde: We haven't debated opening liquidity operations to NBFIs",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899003,
-   "ts": "2026-12-17T14:32:06+00:00",
-   "ingested": "2026-12-17T14:38:19.184948+00:00",
-   "headline": "US Commerce Secretary Lutnick: Nvidia did what it was supposed to do on Megaspeed; it was BIS that found Megaspeed and Alice Huang and interviewed her.",
    "channel": "rss",
    "source": "financialjuice"
   }
