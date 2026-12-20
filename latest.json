@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-20T23:54:45.892380+00:00",
+ "updated": "2026-12-20T23:56:25.884138+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9902475,
+   "ts": "2026-12-20T23:54:59+00:00",
+   "ingested": "2026-12-20T23:56:25.883808+00:00",
+   "headline": "OpenAI: no sign eim1 independently breached containment, harmed others, or tried to share sensitive data without permission",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9902474,
    "ts": "2026-12-20T23:52:58+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T14:56:04+00:00",
    "ingested": "2026-12-17T14:56:49.069536+00:00",
    "headline": "US Commerce Secretary Lutnick: Red flags were waving on Megaspeed in June 2025, that was when Megaspeed was put on the no-sale list",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899074,
-   "ts": "2026-12-17T14:54:26+00:00",
-   "ingested": "2026-12-17T14:55:09.067290+00:00",
-   "headline": "US Commerce Secretary Lutnick: Vote on blacklist was pushed due to Xi visit",
    "channel": "rss",
    "source": "financialjuice"
   }
