@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-20T11:04:04.561544+00:00",
+ "updated": "2026-12-20T11:12:24.562292+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9902221,
+   "ts": "2026-12-20T11:12:00+00:00",
+   "ingested": "2026-12-20T11:12:24.561537+00:00",
+   "headline": "Iran's Mehr News Agency: Two cars explode in Safadasht west of Tehran, cause unclear",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9902219,
    "ts": "2026-12-20T11:02:15+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T14:32:34+00:00",
    "ingested": "2026-12-17T14:38:19.184905+00:00",
    "headline": "JPMorgan rolling out new AI platform to wealth advisors - CNBC. $JPM",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899005,
-   "ts": "2026-12-17T14:32:19+00:00",
-   "ingested": "2026-12-17T14:38:19.184915+00:00",
-   "headline": "ECB's President Lagarde: We haven't debated opening liquidity operations to NBFIs",
    "channel": "rss",
    "source": "financialjuice"
   }
