@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-20T06:46:25.300522+00:00",
+ "updated": "2026-12-20T06:51:25.334061+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9902166,
+   "ts": "2026-12-20T06:50:13+00:00",
+   "ingested": "2026-12-20T06:51:25.333717+00:00",
+   "headline": "Gas firm in Jeddah hit by drone from Yemen's Houthi: Saudi-led coalition",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9902157,
    "ts": "2026-12-20T06:15:35+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T14:32:06+00:00",
    "ingested": "2026-12-17T14:38:19.184948+00:00",
    "headline": "US Commerce Secretary Lutnick: Nvidia did what it was supposed to do on Megaspeed; it was BIS that found Megaspeed and Alice Huang and interviewed her.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899002,
-   "ts": "2026-12-17T14:31:55+00:00",
-   "ingested": "2026-12-17T14:38:19.184960+00:00",
-   "headline": "ECB's Lagarde: Seeing a few more banks coming to the MRO and LTRO",
    "channel": "rss",
    "source": "financialjuice"
   }
