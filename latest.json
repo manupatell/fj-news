@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-20T12:25:44.590218+00:00",
+ "updated": "2026-12-20T12:27:24.591791+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9902251,
+   "ts": "2026-12-20T12:26:46+00:00",
+   "ingested": "2026-12-20T12:27:24.591151+00:00",
+   "headline": "Hezbollah chief Naim Qassem calls for ousting of US ambassador from Lebanon",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9902245,
    "ts": "2026-12-20T12:15:29+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T14:36:29+00:00",
    "ingested": "2026-12-17T14:38:19.184857+00:00",
    "headline": "ECB's President Lagarde ends press conference.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899022,
-   "ts": "2026-12-17T14:35:51+00:00",
-   "ingested": "2026-12-17T14:38:19.184871+00:00",
-   "headline": "US Commerce Secretary Lutnick: Bessent was wrong to say he refused to put Megaspeed on the export control blacklist.",
    "channel": "rss",
    "source": "financialjuice"
   }
