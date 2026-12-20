@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-20T13:05:44.605775+00:00",
+ "updated": "2026-12-20T13:15:44.609796+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9902278,
+   "ts": "2026-12-20T13:15:32+00:00",
+   "ingested": "2026-12-20T13:15:44.609205+00:00",
+   "headline": "Ukrainian military: railway section of Crimean bridge hit, transport halted",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9902272,
    "ts": "2026-12-20T13:04:33+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T14:41:49+00:00",
    "ingested": "2026-12-17T14:43:29.121567+00:00",
    "headline": "US Commerce Secretary Lutnick: Smuggled chips are selling for more money now in China",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899026,
-   "ts": "2026-12-17T14:38:58+00:00",
-   "ingested": "2026-12-17T14:40:09.077687+00:00",
-   "headline": "US Commerce Secretary Lutnick: Did not delay rule restricting China's ability to access US chips in foreign data centers; published it so it could go through quickly.",
    "channel": "rss",
    "source": "financialjuice"
   }
