@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-20T13:59:04.610681+00:00",
+ "updated": "2026-12-20T14:04:04.611636+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9902298,
+   "ts": "2026-12-20T14:03:03+00:00",
+   "ingested": "2026-12-20T14:04:04.611038+00:00",
+   "headline": "Several injured in shooting near Hezbollah protesters as rally ends, security sources say",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9902293,
    "ts": "2026-12-20T13:58:53+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T14:43:53+00:00",
    "ingested": "2026-12-17T14:45:09.081866+00:00",
    "headline": "US Commerce Secretary Lutnick: Unlikely chips went directly from Nvidia to Megaspeed",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899033,
-   "ts": "2026-12-17T14:43:39+00:00",
-   "ingested": "2026-12-17T14:45:09.081879+00:00",
-   "headline": "US Commerce Secretary Lutnick: Believe billions in Nvidia advanced chips got smuggled into China $NVDA",
    "channel": "rss",
    "source": "financialjuice"
   }
