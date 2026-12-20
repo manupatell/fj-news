@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-20T12:57:24.602471+00:00",
+ "updated": "2026-12-20T13:02:24.615754+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9902266,
+   "ts": "2026-12-20T13:01:00+00:00",
+   "ingested": "2026-12-20T13:02:24.615160+00:00",
+   "headline": "Two oil tankers hit by drones in ship-to-ship transfer zone at Iraq's Basra ports: security and port sources",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9902251,
    "ts": "2026-12-20T12:26:46+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T14:37:39+00:00",
    "ingested": "2026-12-17T14:38:19.184844+00:00",
    "headline": "US Commerce Secretary Lutnick: State Department cable was spreading BIS statement",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899023,
-   "ts": "2026-12-17T14:36:29+00:00",
-   "ingested": "2026-12-17T14:38:19.184857+00:00",
-   "headline": "ECB's President Lagarde ends press conference.",
    "channel": "rss",
    "source": "financialjuice"
   }
