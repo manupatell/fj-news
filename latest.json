@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-20T13:02:24.615754+00:00",
+ "updated": "2026-12-20T13:05:44.605775+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9902272,
+   "ts": "2026-12-20T13:04:33+00:00",
+   "ingested": "2026-12-20T13:05:44.605181+00:00",
+   "headline": "Iraq\u2019s joint border security operations room to be led by commander-in-chief of armed forces; army to head field operations, prime minister\u2019s office says",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9902271,
+   "ts": "2026-12-20T13:03:59+00:00",
+   "ingested": "2026-12-20T13:05:44.605210+00:00",
+   "headline": "Iraq agrees to set up joint operations room to oversee security across all international borders, including Kurdistan region: PM's office",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9902266,
    "ts": "2026-12-20T13:01:00+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-17T14:38:58+00:00",
    "ingested": "2026-12-17T14:40:09.077687+00:00",
    "headline": "US Commerce Secretary Lutnick: Did not delay rule restricting China's ability to access US chips in foreign data centers; published it so it could go through quickly.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899025,
-   "ts": "2026-12-17T14:37:52+00:00",
-   "ingested": "2026-12-17T14:38:19.184826+00:00",
-   "headline": "US Commerce Secretary Lutnick takes credit for warning on chip diversion",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899024,
-   "ts": "2026-12-17T14:37:39+00:00",
-   "ingested": "2026-12-17T14:38:19.184844+00:00",
-   "headline": "US Commerce Secretary Lutnick: State Department cable was spreading BIS statement",
    "channel": "rss",
    "source": "financialjuice"
   }
