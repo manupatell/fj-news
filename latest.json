@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-20T18:54:10.666034+00:00",
+ "updated": "2026-12-20T19:02:30.709111+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9902396,
+   "ts": "2026-12-20T19:01:47+00:00",
+   "ingested": "2026-12-20T19:02:30.708682+00:00",
+   "headline": "Ukraine\u2019s Zelenskiy: thanks to Canada for move enabling about $3.15 billion in backing for Ukraine\u2019s 2027 budget",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9902382,
    "ts": "2026-12-20T18:23:12+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T14:49:36+00:00",
    "ingested": "2026-12-17T14:50:09.068033+00:00",
    "headline": "ECB's adverse scenario sees 2027 inflation at 3.7%",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899065,
-   "ts": "2026-12-17T14:49:34+00:00",
-   "ingested": "2026-12-17T14:50:09.068046+00:00",
-   "headline": "ECB forecasts assume a 2028 oil price of $73.8/barrel",
    "channel": "rss",
    "source": "financialjuice"
   }
