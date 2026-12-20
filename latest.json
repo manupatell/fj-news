@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-20T23:53:05.873216+00:00",
+ "updated": "2026-12-20T23:54:45.892380+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9902474,
+   "ts": "2026-12-20T23:52:58+00:00",
+   "ingested": "2026-12-20T23:54:45.892007+00:00",
+   "headline": "OpenAI: We paused agents\u2019 activity and found no proof the incident impacted anyone beyond OpenAI",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9902473,
    "ts": "2026-12-20T23:52:37+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T14:54:26+00:00",
    "ingested": "2026-12-17T14:55:09.067290+00:00",
    "headline": "US Commerce Secretary Lutnick: Vote on blacklist was pushed due to Xi visit",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899073,
-   "ts": "2026-12-17T14:53:58+00:00",
-   "ingested": "2026-12-17T14:55:09.067306+00:00",
-   "headline": "US Commerce Secretary Lutnick: State Department sent note saying it wanted to blacklist Megaspeed.",
    "channel": "rss",
    "source": "financialjuice"
   }
