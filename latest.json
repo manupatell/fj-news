@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-20T11:12:24.562292+00:00",
+ "updated": "2026-12-20T11:15:44.555872+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9902222,
+   "ts": "2026-12-20T11:15:30+00:00",
+   "ingested": "2026-12-20T11:15:44.555257+00:00",
+   "headline": "Iran's Mehr News Agency: car blasts cause casualties",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9902221,
    "ts": "2026-12-20T11:12:00+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T14:33:28+00:00",
    "ingested": "2026-12-17T14:38:19.184895+00:00",
    "headline": "US Commerce Secretary Lutnick denies that he stood in the way of Trump taking action against suspected diversions of Nvidia chips. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899015,
-   "ts": "2026-12-17T14:32:34+00:00",
-   "ingested": "2026-12-17T14:38:19.184905+00:00",
-   "headline": "JPMorgan rolling out new AI platform to wealth advisors - CNBC. $JPM",
    "channel": "rss",
    "source": "financialjuice"
   }
