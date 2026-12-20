@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-20T12:05:44.584602+00:00",
+ "updated": "2026-12-20T12:15:44.580583+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9902245,
+   "ts": "2026-12-20T12:15:29+00:00",
+   "ingested": "2026-12-20T12:15:44.579888+00:00",
+   "headline": "Trump: it is comprehensive and highly accurate, currently temporarily classified but to be declassified at right time",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9902244,
+   "ts": "2026-12-20T12:14:59+00:00",
+   "ingested": "2026-12-20T12:15:44.579904+00:00",
+   "headline": "Trump: we have provided a report on election fraud and overseas election interference in a timely manner",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9902222,
    "ts": "2026-12-20T11:15:30+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-17T14:35:51+00:00",
    "ingested": "2026-12-17T14:38:19.184871+00:00",
    "headline": "US Commerce Secretary Lutnick: Bessent was wrong to say he refused to put Megaspeed on the export control blacklist.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899021,
-   "ts": "2026-12-17T14:35:45+00:00",
-   "ingested": "2026-12-17T14:38:19.184882+00:00",
-   "headline": "US Commerce Secretary Lutnick: US Treasury Secretary Bessent was wrong about Megaspeed and Blacklist",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899020,
-   "ts": "2026-12-17T14:33:28+00:00",
-   "ingested": "2026-12-17T14:38:19.184895+00:00",
-   "headline": "US Commerce Secretary Lutnick denies that he stood in the way of Trump taking action against suspected diversions of Nvidia chips. $NVDA",
    "channel": "rss",
    "source": "financialjuice"
   }
