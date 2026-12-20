@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-20T13:35:44.618841+00:00",
+ "updated": "2026-12-20T13:44:04.609951+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9902283,
+   "ts": "2026-12-20T13:43:14+00:00",
+   "ingested": "2026-12-20T13:44:04.609461+00:00",
+   "headline": "Saudi Civil Defense issues warning of possible threat in Jazan region",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9902278,
    "ts": "2026-12-20T13:15:32+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T14:42:05+00:00",
    "ingested": "2026-12-17T14:43:29.121557+00:00",
    "headline": "US Commerce Secretary Lutnick: Smuggled chips worth more in China due to our rules",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899027,
-   "ts": "2026-12-17T14:41:49+00:00",
-   "ingested": "2026-12-17T14:43:29.121567+00:00",
-   "headline": "US Commerce Secretary Lutnick: Smuggled chips are selling for more money now in China",
    "channel": "rss",
    "source": "financialjuice"
   }
