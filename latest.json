@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-20T17:56:00.660803+00:00",
+ "updated": "2026-12-20T17:57:40.691191+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9902373,
+   "ts": "2026-12-20T17:55:53+00:00",
+   "ingested": "2026-12-20T17:57:40.690786+00:00",
+   "headline": "No Saudi confirmation of Houthi claim",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9902372,
    "ts": "2026-12-20T17:55:31+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T14:49:31+00:00",
    "ingested": "2026-12-17T14:50:09.068058+00:00",
    "headline": "ECB forecasts assume EUR/USD exchange rate of $1.10 in 2027, 2028 and 2029.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899063,
-   "ts": "2026-12-17T14:49:16+00:00",
-   "ingested": "2026-12-17T14:50:09.068067+00:00",
-   "headline": "ECB forecasts assume a 2027 oil price of $83/barrel",
    "channel": "rss",
    "source": "financialjuice"
   }
