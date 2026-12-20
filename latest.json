@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-20T21:56:10.739771+00:00",
+ "updated": "2026-12-20T22:06:10.724554+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9902439,
+   "ts": "2026-12-20T22:05:24+00:00",
+   "ingested": "2026-12-20T22:06:10.724069+00:00",
+   "headline": "ChinaAMC FTSE Hong Kong Growth ETF HKD: announces adjustments to index methodology for FTSE Hong Kong Core Growth Net Tax Index",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9902396,
    "ts": "2026-12-20T19:01:47+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T14:49:51+00:00",
    "ingested": "2026-12-17T14:50:09.068016+00:00",
    "headline": "ECB forecasts assume a 2029 oil price of $71.2/barrel",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899066,
-   "ts": "2026-12-17T14:49:36+00:00",
-   "ingested": "2026-12-17T14:50:09.068033+00:00",
-   "headline": "ECB's adverse scenario sees 2027 inflation at 3.7%",
    "channel": "rss",
    "source": "financialjuice"
   }
