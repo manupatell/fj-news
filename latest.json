@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-20T15:25:44.666183+00:00",
+ "updated": "2026-12-20T15:30:44.639376+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9902336,
+   "ts": "2026-12-20T15:29:15+00:00",
+   "ingested": "2026-12-20T15:30:44.638765+00:00",
+   "headline": "Pakistan foreign ministry: strongly condemns attack in Iran's Sistan and Balochistan province that killed 4 Pakistanis, injured 2 seriously",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9902327,
    "ts": "2026-12-20T14:54:12+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T14:46:41+00:00",
    "ingested": "2026-12-17T14:48:29.073462+00:00",
    "headline": "US Commerce Secretary Lutnick: Didn't talk to Jensen after Alice was detained $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899046,
-   "ts": "2026-12-17T14:46:33+00:00",
-   "ingested": "2026-12-17T14:46:49.081065+00:00",
-   "headline": "US Commerce Secretary Lutnick: I learned commerce was investigating Megaspeed for chip smuggling from the New York Times.",
    "channel": "rss",
    "source": "financialjuice"
   }
