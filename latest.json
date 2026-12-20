@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-20T14:49:04.634882+00:00",
+ "updated": "2026-12-20T14:55:44.622940+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9902327,
+   "ts": "2026-12-20T14:54:12+00:00",
+   "ingested": "2026-12-20T14:55:44.622445+00:00",
+   "headline": "Lebanese army detains suspected gunman after Beirut Hezbollah rally incident",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9902301,
    "ts": "2026-12-20T14:18:23+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T14:46:33+00:00",
    "ingested": "2026-12-17T14:46:49.081065+00:00",
    "headline": "US Commerce Secretary Lutnick: I learned commerce was investigating Megaspeed for chip smuggling from the New York Times.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899035,
-   "ts": "2026-12-17T14:44:40+00:00",
-   "ingested": "2026-12-17T14:45:09.081849+00:00",
-   "headline": "US Commerce Secretary Lutnick gives Dell as an example of mid-stream packager of chips. $DELL",
    "channel": "rss",
    "source": "financialjuice"
   }
