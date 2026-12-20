@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-20T06:14:45.282095+00:00",
+ "updated": "2026-12-20T06:16:25.286563+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9902157,
+   "ts": "2026-12-20T06:15:35+00:00",
+   "ingested": "2026-12-20T06:16:25.286081+00:00",
+   "headline": "Senate also approves nominations to SEC and CFTC",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9902096,
    "ts": "2026-12-20T03:04:53+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T14:31:55+00:00",
    "ingested": "2026-12-17T14:38:19.184960+00:00",
    "headline": "ECB's Lagarde: Seeing a few more banks coming to the MRO and LTRO",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899001,
-   "ts": "2026-12-17T14:31:25+00:00",
-   "ingested": "2026-12-17T14:38:19.184971+00:00",
-   "headline": "US Commerce Secretary Lutnick: We are doing a good job stopping smuggling to China.",
    "channel": "rss",
    "source": "financialjuice"
   }
