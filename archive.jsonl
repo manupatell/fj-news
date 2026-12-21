@@ -30858,3 +30858,4 @@
 {"guid": 9902508, "ts": "2026-12-21T00:39:00+00:00", "ingested": "2026-12-21T00:39:45.889805+00:00", "headline": "UKMTO: no casualties or environmental damage reported", "channel": "rss", "source": "financialjuice"}
 {"guid": 9902518, "ts": "2026-12-21T01:00:16+00:00", "ingested": "2026-12-21T01:02:01.234524+00:00", "headline": "PBoC Interest Rate 1 Yr Actual 3.00% (Forecast 3%, Previous 3.00%)", "channel": "rss", "source": "financialjuice"}
 {"guid": 9902519, "ts": "2026-12-21T01:00:16+00:00", "ingested": "2026-12-21T01:02:01.234511+00:00", "headline": "PBoC Interest Rate 5 Yr Actual 3.50% (Forecast 3.5%, Previous 3.50%)", "channel": "rss", "source": "financialjuice"}
+{"guid": 9902535, "ts": "2026-12-21T01:22:13+00:00", "ingested": "2026-12-21T01:23:41.217704+00:00", "headline": "China cbank injects 396 billion yuan via overnight reverse repos at 1.25%: statement", "channel": "rss", "source": "financialjuice"}
