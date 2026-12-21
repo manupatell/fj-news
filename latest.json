@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-21T19:33:46.931835+00:00",
+ "updated": "2026-12-21T19:43:46.894179+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9903582,
+   "ts": "2026-12-21T19:43:15+00:00",
+   "ingested": "2026-12-21T19:43:46.893536+00:00",
+   "headline": "US Officials: The US moves to boost refining by 40,000 barrels per day.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9903577,
    "ts": "2026-12-21T19:32:22+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T18:28:51+00:00",
    "ingested": "2026-12-17T18:30:09.136887+00:00",
    "headline": "Mistral AI launches Mistral 5 Nano and Flash with Nvidia $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899389,
-   "ts": "2026-12-17T18:15:44+00:00",
-   "ingested": "2026-12-17T18:16:49.145712+00:00",
-   "headline": "Fitch Ratings: North American private credit conditions weaken modestly in Q3 2026",
    "channel": "rss",
    "source": "financialjuice"
   }
