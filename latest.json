@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-21T13:45:44.581291+00:00",
+ "updated": "2026-12-21T13:47:24.618431+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9903220,
+   "ts": "2026-12-21T13:47:00+00:00",
+   "ingested": "2026-12-21T13:47:24.617741+00:00",
+   "headline": "OpenAI to offer select customers access to unreleased AI models; unreleased GPT-Ada model better at chip design, offers early access to Shopify, Mazda, Epic Games.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903219,
+   "ts": "2026-12-21T13:45:59+00:00",
+   "ingested": "2026-12-21T13:47:24.617763+00:00",
+   "headline": "OpenAI: Unreleased GPT-Ada model better at chip design.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9903209,
    "ts": "2026-12-21T13:34:01+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-17T15:52:29+00:00",
    "ingested": "2026-12-17T15:53:29.084916+00:00",
    "headline": "US Commerce Secretary Lutnick: Don't think Jensen Huang should be indicted. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899203,
-   "ts": "2026-12-17T15:51:56+00:00",
-   "ingested": "2026-12-17T15:53:29.084956+00:00",
-   "headline": "US Commerce Secretary Lutnick: I don't think Huang knew Megaspeed was smuggling.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899202,
-   "ts": "2026-12-17T15:51:53+00:00",
-   "ingested": "2026-12-17T15:53:29.084974+00:00",
-   "headline": "Binance: Target single-use addresses for eligible cold-wallet operations by the end of March 2027",
    "channel": "rss",
    "source": "financialjuice"
   }
