@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-21T14:04:04.590722+00:00",
+ "updated": "2026-12-21T14:10:44.597254+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9903254,
+   "ts": "2026-12-21T14:09:36+00:00",
+   "ingested": "2026-12-21T14:10:44.596581+00:00",
+   "headline": "Russia's Deputy PM Novak: Russian gas exports seen rising to 155 bcm in 2026",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9903253,
    "ts": "2026-12-21T14:03:19+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T16:01:42+00:00",
    "ingested": "2026-12-17T16:03:29.136832+00:00",
    "headline": "US Commerce Secretary Lutnick: Rule blocking us data centers from serving Chinese customers remotely should be published in the next couple of weeks",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899211,
-   "ts": "2026-12-17T16:00:15+00:00",
-   "ingested": "2026-12-17T16:01:49.109712+00:00",
-   "headline": "Kansas City Fed Manufacturing Actual 20 (Forecast -, Previous 23)",
    "channel": "rss",
    "source": "financialjuice"
   }
