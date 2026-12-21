@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-21T20:33:46.905282+00:00",
+ "updated": "2026-12-21T20:35:26.916767+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9903622,
+   "ts": "2026-12-21T20:34:49+00:00",
+   "ingested": "2026-12-21T20:35:26.916169+00:00",
+   "headline": "OpenAI launches GPT-6.2 Cyber for exploit finding and patching.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9903614,
    "ts": "2026-12-21T20:21:59+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T18:45:03+00:00",
    "ingested": "2026-12-17T18:46:49.162100+00:00",
    "headline": "Nvidia is seeking commitments of multiple years from cloud computing companies to use its latest Vera Rubin 200 chips under new model $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899421,
-   "ts": "2026-12-17T18:44:23+00:00",
-   "ingested": "2026-12-17T18:45:09.140541+00:00",
-   "headline": "Nvidia proposes new revenue-sharing terms to cloud providers $NVDA",
    "channel": "rss",
    "source": "financialjuice"
   }
