@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-21T08:22:07.172229+00:00",
+ "updated": "2026-12-21T08:32:07.126732+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9902892,
+   "ts": "2026-12-21T08:31:04+00:00",
+   "ingested": "2026-12-21T08:32:07.126155+00:00",
+   "headline": "Attack on Sunday on Saudi Jazan port caused limited fire that was controlled - SPA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9902865,
    "ts": "2026-12-21T08:01:01+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T15:34:53+00:00",
    "ingested": "2026-12-17T15:35:09.080332+00:00",
    "headline": "Putin: Russia is open to dialogue and restoring ties",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899170,
-   "ts": "2026-12-17T15:34:27+00:00",
-   "ingested": "2026-12-17T15:35:09.080349+00:00",
-   "headline": "US Commerce Secretary Lutnick blames Bessent and Greer on Entity List, China.",
    "channel": "rss",
    "source": "financialjuice"
   }
