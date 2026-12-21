@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-21T13:47:24.618431+00:00",
+ "updated": "2026-12-21T13:49:04.592110+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9903221,
+   "ts": "2026-12-21T13:47:17+00:00",
+   "ingested": "2026-12-21T13:49:04.591438+00:00",
+   "headline": "OpenAI, Anthropic float multi-million dollar deals for unreleased frontier AI - Axios.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9903220,
    "ts": "2026-12-21T13:47:00+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T15:52:46+00:00",
    "ingested": "2026-12-17T15:53:29.084899+00:00",
    "headline": "US Commerce Secretary Lutnick: Don't know if Jensen Huang put national security at risk",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899204,
-   "ts": "2026-12-17T15:52:29+00:00",
-   "ingested": "2026-12-17T15:53:29.084916+00:00",
-   "headline": "US Commerce Secretary Lutnick: Don't think Jensen Huang should be indicted. $NVDA",
    "channel": "rss",
    "source": "financialjuice"
   }
