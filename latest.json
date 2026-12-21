@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-21T21:02:06.956508+00:00",
+ "updated": "2026-12-21T21:03:46.919143+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9903651,
+   "ts": "2026-12-21T21:03:06+00:00",
+   "ingested": "2026-12-21T21:03:46.918504+00:00",
+   "headline": "US Energy Department to use Defense Production Act funding to expand capacity at seven refineries across five states - Statement",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903645,
+   "ts": "2026-12-21T21:00:16+00:00",
+   "ingested": "2026-12-21T21:03:46.918525+00:00",
+   "headline": "S. Korean PPI MoM Actual -0.4% (Forecast -, Previous -0.1%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903644,
+   "ts": "2026-12-21T21:00:15+00:00",
+   "ingested": "2026-12-21T21:03:46.918542+00:00",
+   "headline": "S. Korean PPI YoY Actual 6.6% (Forecast -, Previous 7.2% ,Revision 7.3%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9903643,
    "ts": "2026-12-21T20:51:26+00:00",
@@ -3975,30 +3999,6 @@
    "ts": "2026-12-17T19:38:51+00:00",
    "ingested": "2026-12-17T19:40:09.221491+00:00",
    "headline": "Claude: Launches enterprise frontier safeguards with zero data retention in beta.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899477,
-   "ts": "2026-12-17T19:38:17+00:00",
-   "ingested": "2026-12-17T19:38:29.158873+00:00",
-   "headline": "Claude: Companies building products on Claude can now offer their eligible customers zero data retention",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899476,
-   "ts": "2026-12-17T19:33:03+00:00",
-   "ingested": "2026-12-17T19:33:29.144118+00:00",
-   "headline": "Meta plans to grow WhatsApp offerings - The Information. $META",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899473,
-   "ts": "2026-12-17T19:32:22+00:00",
-   "ingested": "2026-12-17T19:33:29.144134+00:00",
-   "headline": "Meta plans enterprise version of Muse in 1H 2027 - The Information. $META",
    "channel": "rss",
    "source": "financialjuice"
   }
