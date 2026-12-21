@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-21T20:42:06.908720+00:00",
+ "updated": "2026-12-21T20:48:46.951877+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9903636,
+   "ts": "2026-12-21T20:47:50+00:00",
+   "ingested": "2026-12-21T20:48:46.951299+00:00",
+   "headline": "Michael Burry: I sold Nvidia calls, has no position currently. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903627,
+   "ts": "2026-12-21T20:47:25+00:00",
+   "ingested": "2026-12-21T20:48:46.951319+00:00",
+   "headline": "Tuesday FX Option Expiries",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9903623,
    "ts": "2026-12-21T20:41:38+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-17T19:31:00+00:00",
    "ingested": "2026-12-17T19:31:49.139462+00:00",
    "headline": "NYMEX gasoline January futures settle at $2.4621 a gallon",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899468,
-   "ts": "2026-12-17T19:30:54+00:00",
-   "ingested": "2026-12-17T19:31:49.139474+00:00",
-   "headline": "NYMEX WTI crude futures settle at $81.51 a barrel, up $3.17, 4.05%",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899439,
-   "ts": "2026-12-17T19:02:58+00:00",
-   "ingested": "2026-12-17T19:03:29.140821+00:00",
-   "headline": "Treasury debt buyback targets coupons maturing in 2031 - 2033; Treasury receives $4.893B of offers, accepts $897M; accepts 11 of 25 eligible issues",
    "channel": "rss",
    "source": "financialjuice"
   }
