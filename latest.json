@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-21T11:49:04.548014+00:00",
+ "updated": "2026-12-21T11:50:44.556419+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9903101,
+   "ts": "2026-12-21T11:49:39+00:00",
+   "ingested": "2026-12-21T11:50:44.555785+00:00",
+   "headline": "ECB's Pereira: Inflation has risen more than expected, although second-round effects remain contained.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9903100,
    "ts": "2026-12-21T11:48:42+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T15:49:15+00:00",
    "ingested": "2026-12-17T15:50:09.117182+00:00",
    "headline": "US Commerce Secretary Lutnick: Nobody asked him not to put Megaspeed on the Commerce entity list.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899195,
-   "ts": "2026-12-17T15:48:27+00:00",
-   "ingested": "2026-12-17T15:50:09.117193+00:00",
-   "headline": "US Commerce Secretary Lutnick: Wouldn't know who is on Megaspeed's no-sell list",
    "channel": "rss",
    "source": "financialjuice"
   }
