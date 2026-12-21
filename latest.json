@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-21T14:10:44.597254+00:00",
+ "updated": "2026-12-21T14:17:24.598454+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9903260,
+   "ts": "2026-12-21T14:16:43+00:00",
+   "ingested": "2026-12-21T14:17:24.597821+00:00",
+   "headline": "EU Commission Spokesperson: EU, UK agree to two-year flexibility for trade in EVs and batteries to avoid tariffs",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9903254,
    "ts": "2026-12-21T14:09:36+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T16:05:08+00:00",
    "ingested": "2026-12-17T16:06:49.090884+00:00",
    "headline": "US Commerce Secretary Lutnick: I never stopped anybody from being on the trade blacklist",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899218,
-   "ts": "2026-12-17T16:01:42+00:00",
-   "ingested": "2026-12-17T16:03:29.136832+00:00",
-   "headline": "US Commerce Secretary Lutnick: Rule blocking us data centers from serving Chinese customers remotely should be published in the next couple of weeks",
    "channel": "rss",
    "source": "financialjuice"
   }
