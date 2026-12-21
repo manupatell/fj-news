@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-21T06:10:27.108350+00:00",
+ "updated": "2026-12-21T06:15:27.075261+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9902768,
+   "ts": "2026-12-21T06:11:18+00:00",
+   "ingested": "2026-12-21T06:15:27.074742+00:00",
+   "headline": "Dutch Consumer Confidence Adjusted Actual -31 (Forecast -, Previous -32)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9902728,
    "ts": "2026-12-21T05:30:03+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T15:33:43+00:00",
    "ingested": "2026-12-17T15:35:09.080361+00:00",
    "headline": "US Commerce Secretary Lutnick admits megaspeed entities kept getting Nvidia chips $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899152,
-   "ts": "2026-12-17T15:30:58+00:00",
-   "ingested": "2026-12-17T15:31:49.092034+00:00",
-   "headline": "BoE Gov. Bailey: I haven't seen energy inflation passing through.",
    "channel": "rss",
    "source": "financialjuice"
   }
