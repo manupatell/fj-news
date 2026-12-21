@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-21T08:32:07.126732+00:00",
+ "updated": "2026-12-21T08:37:07.117040+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9902906,
+   "ts": "2026-12-21T08:35:40+00:00",
+   "ingested": "2026-12-21T08:37:07.116460+00:00",
+   "headline": "Malaysia tells data centers to screen clients for US compliance",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9902892,
    "ts": "2026-12-21T08:31:04+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T15:38:00+00:00",
    "ingested": "2026-12-17T15:38:29.095888+00:00",
    "headline": "Senate Banking on Export Control Probe: Will subpoena if necessary to conduct oversight",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899171,
-   "ts": "2026-12-17T15:34:53+00:00",
-   "ingested": "2026-12-17T15:35:09.080332+00:00",
-   "headline": "Putin: Russia is open to dialogue and restoring ties",
    "channel": "rss",
    "source": "financialjuice"
   }
