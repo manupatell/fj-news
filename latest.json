@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-21T14:17:24.598454+00:00",
+ "updated": "2026-12-21T14:20:44.602157+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9903271,
+   "ts": "2026-12-21T14:19:01+00:00",
+   "ingested": "2026-12-21T14:20:44.601472+00:00",
+   "headline": "MUFG: Yields still the top threat to AI sentiment - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9903260,
    "ts": "2026-12-21T14:16:43+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T16:11:56+00:00",
    "ingested": "2026-12-17T16:13:29.091144+00:00",
    "headline": "US Energy Secretary Wright: Any deal to send China crude oil would be  business deals, not government to government",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899226,
-   "ts": "2026-12-17T16:05:08+00:00",
-   "ingested": "2026-12-17T16:06:49.090884+00:00",
-   "headline": "US Commerce Secretary Lutnick: I never stopped anybody from being on the trade blacklist",
    "channel": "rss",
    "source": "financialjuice"
   }
