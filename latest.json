@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-21T14:00:44.590993+00:00",
+ "updated": "2026-12-21T14:04:04.590722+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9903253,
+   "ts": "2026-12-21T14:03:19+00:00",
+   "ingested": "2026-12-21T14:04:04.590035+00:00",
+   "headline": "AT&T, T-Mobile and Verizon joint venture names AST SpaceMobile as first strategic direct-to-device satellite partner. $T $TMUS",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903248,
+   "ts": "2026-12-21T14:02:26+00:00",
+   "ingested": "2026-12-21T14:04:04.590054+00:00",
+   "headline": "Meta to begin capping staff AI usage in January - The Information. $META",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9903245,
    "ts": "2026-12-21T14:00:32+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-17T16:00:15+00:00",
    "ingested": "2026-12-17T16:01:49.109712+00:00",
    "headline": "Kansas City Fed Manufacturing Actual 20 (Forecast -, Previous 23)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899210,
-   "ts": "2026-12-17T15:58:05+00:00",
-   "ingested": "2026-12-17T15:58:29.091510+00:00",
-   "headline": "Kansas City Fed Composite Index Actual 14 (Forecast 14, Previous 18)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899209,
-   "ts": "2026-12-17T15:57:23+00:00",
-   "ingested": "2026-12-17T15:58:29.091526+00:00",
-   "headline": "US Commerce Secretary Lutnick denies son sold Nvidia stock after smuggling briefing $NVDA",
    "channel": "rss",
    "source": "financialjuice"
   }
