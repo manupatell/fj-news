@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-21T22:34:06.945668+00:00",
+ "updated": "2026-12-21T22:42:26.991657+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9903751,
+   "ts": "2026-12-21T22:41:48+00:00",
+   "ingested": "2026-12-21T22:42:26.991119+00:00",
+   "headline": "Senegalese government party: IMF has approved loan program to disburse $365 million",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9903750,
    "ts": "2026-12-21T22:33:17+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T20:02:18+00:00",
    "ingested": "2026-12-17T20:03:29.169481+00:00",
    "headline": "US Energy Secretary Wright: President Trump would 'love to see' more US, Venezuelan and Western Hemisphere oil going to China.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899503,
-   "ts": "2026-12-17T20:01:55+00:00",
-   "ingested": "2026-12-17T20:03:29.169493+00:00",
-   "headline": "Musk: SpaceX shares to be distributed a few days before Christmas. $SPCX",
    "channel": "rss",
    "source": "financialjuice"
   }
