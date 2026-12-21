@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-21T13:49:04.592110+00:00",
+ "updated": "2026-12-21T13:50:44.593003+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9903240,
+   "ts": "2026-12-21T13:50:21+00:00",
+   "ingested": "2026-12-21T13:50:44.592318+00:00",
+   "headline": "OpenAI debuts GPT-Ada through Voyager, offering select customers unreleased models, for chip design, software engineering, animation, game development, robotics",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903239,
+   "ts": "2026-12-21T13:50:08+00:00",
+   "ingested": "2026-12-21T13:50:44.592338+00:00",
+   "headline": "OpenAI: GPT-Ada meets critical threshold for cybersecurity, high thresholds for biological and chemical capabilities and AI self-improvement.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9903221,
    "ts": "2026-12-21T13:47:17+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-17T15:56:27+00:00",
    "ingested": "2026-12-17T15:56:49.852707+00:00",
    "headline": "House passes bill to ban Chinese cars from the US market.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899206,
-   "ts": "2026-12-17T15:54:24+00:00",
-   "ingested": "2026-12-17T15:55:09.091188+00:00",
-   "headline": "US Commerce Secretary Lutnick denies sole responsibility for end-use review rules",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899205,
-   "ts": "2026-12-17T15:52:46+00:00",
-   "ingested": "2026-12-17T15:53:29.084899+00:00",
-   "headline": "US Commerce Secretary Lutnick: Don't know if Jensen Huang put national security at risk",
    "channel": "rss",
    "source": "financialjuice"
   }
