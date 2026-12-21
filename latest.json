@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-21T18:40:06.944298+00:00",
+ "updated": "2026-12-21T18:45:06.885366+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9903535,
+   "ts": "2026-12-21T18:44:40+00:00",
+   "ingested": "2026-12-21T18:45:06.884781+00:00",
+   "headline": "SpaceX distributes one Class A share to each of 9.2 mln Trump Accounts for American children as of Dec 17 - Website. $SPCX",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9903533,
    "ts": "2026-12-21T18:34:41+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T17:18:03+00:00",
    "ingested": "2026-12-17T17:18:29.116128+00:00",
    "headline": "US AG Blanche: Not aware of any immediate Alice Huang charges.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899322,
-   "ts": "2026-12-17T17:16:44+00:00",
-   "ingested": "2026-12-17T17:18:29.116144+00:00",
-   "headline": "US Senator Tim Scott: Will propose codifying the affiliates rule.",
    "channel": "rss",
    "source": "financialjuice"
   }
