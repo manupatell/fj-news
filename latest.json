@@ -1,7 +1,199 @@
 {
- "updated": "2026-12-21T15:11:04.623217+00:00",
+ "updated": "2026-12-21T18:40:06.944298+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9903533,
+   "ts": "2026-12-21T18:34:41+00:00",
+   "ingested": "2026-12-21T18:40:06.943331+00:00",
+   "headline": "Nvidia's Huang sent end of year note to staff Monday, told staff Nvidia to step up effort to protect tech - NYT. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903532,
+   "ts": "2026-12-21T18:33:54+00:00",
+   "ingested": "2026-12-21T18:40:06.943357+00:00",
+   "headline": "Nvidia's Huang sent end of year note to staff Monday - NYT. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903511,
+   "ts": "2026-12-21T18:06:29+00:00",
+   "ingested": "2026-12-21T18:40:06.943379+00:00",
+   "headline": "Sunday's explosion near Iran's capital was security-related, the two people killed worked for a private science-based firm- local governor cited by Iranian state media",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903499,
+   "ts": "2026-12-21T17:49:38+00:00",
+   "ingested": "2026-12-21T18:40:06.943395+00:00",
+   "headline": "US revokes visas for those acting on behalf of China.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903493,
+   "ts": "2026-12-21T17:46:54+00:00",
+   "ingested": "2026-12-21T18:40:06.943410+00:00",
+   "headline": "Attack targeted Iranian elements - Axios",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903490,
+   "ts": "2026-12-21T17:44:30+00:00",
+   "ingested": "2026-12-21T18:40:06.943424+00:00",
+   "headline": "US forces conducted the strike in Iraq on Monday - Axios.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903432,
+   "ts": "2026-12-21T16:43:40+00:00",
+   "ingested": "2026-12-21T18:40:06.943437+00:00",
+   "headline": "House has not yet passed AI chip export controls bill",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903430,
+   "ts": "2026-12-21T16:42:19+00:00",
+   "ingested": "2026-12-21T18:40:06.943450+00:00",
+   "headline": "JPMorgan to open blockchain payment system to Japanese banks - Nikkei. $JPM",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903429,
+   "ts": "2026-12-21T16:33:54+00:00",
+   "ingested": "2026-12-21T18:40:06.943467+00:00",
+   "headline": "Turkey's Erdogan: Excluding Turkey from 'Made in Europe' rules will lead to more problems for Europe, Turkey will have to retaliate",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903428,
+   "ts": "2026-12-21T16:33:22+00:00",
+   "ingested": "2026-12-21T18:40:06.943478+00:00",
+   "headline": "US 6-Month Bill Auction",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903425,
+   "ts": "2026-12-21T16:32:48+00:00",
+   "ingested": "2026-12-21T18:40:06.943490+00:00",
+   "headline": "US 3-Month Bill Auction",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903413,
+   "ts": "2026-12-21T16:31:42+00:00",
+   "ingested": "2026-12-21T18:40:06.943504+00:00",
+   "headline": "US 6-Month Bill High Yield Actual 4.5% (Forecast -, Previous 4.435%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903412,
+   "ts": "2026-12-21T16:31:42+00:00",
+   "ingested": "2026-12-21T18:40:06.943519+00:00",
+   "headline": "US 6-Month Bill Bid-to-Cover Actual 2.69 (Forecast -, Previous 2.760)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903411,
+   "ts": "2026-12-21T16:31:40+00:00",
+   "ingested": "2026-12-21T18:40:06.943532+00:00",
+   "headline": "US 3-Month Bill High Yield Actual 4.345% (Forecast -, Previous 4.280%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903410,
+   "ts": "2026-12-21T16:31:40+00:00",
+   "ingested": "2026-12-21T18:40:06.943545+00:00",
+   "headline": "US 3-Month Bill Bid-to-Cover Actual 2.82 (Forecast -, Previous 2.720)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903408,
+   "ts": "2026-12-21T16:25:50+00:00",
+   "ingested": "2026-12-21T18:40:06.943559+00:00",
+   "headline": "Israel's PM Eisenkot: There are many steps that must be taken on Iran",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903407,
+   "ts": "2026-12-21T16:24:10+00:00",
+   "ingested": "2026-12-21T18:40:06.943572+00:00",
+   "headline": "Israel's PM Eisenkot: Will do all to stop Iran obtaining nuclear arms",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903406,
+   "ts": "2026-12-21T16:21:33+00:00",
+   "ingested": "2026-12-21T18:40:06.943585+00:00",
+   "headline": "Israel's PM Eisenkot: Iran to be main topic in meeting with Trump.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903395,
+   "ts": "2026-12-21T16:15:52+00:00",
+   "ingested": "2026-12-21T18:40:06.943597+00:00",
+   "headline": "Fed bids for 6-Month bills total $7.1 bln",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903394,
+   "ts": "2026-12-21T16:15:34+00:00",
+   "ingested": "2026-12-21T18:40:06.943609+00:00",
+   "headline": "Fed bids for 3-Month bills total $8.2 bln",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903359,
+   "ts": "2026-12-21T15:41:03+00:00",
+   "ingested": "2026-12-21T18:40:06.943633+00:00",
+   "headline": "Stocks of Crude oil in the US Strategic Petroleum Reserve fell to 259.4 mln barrels last week, the lowest level on record.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903341,
+   "ts": "2026-12-21T15:18:56+00:00",
+   "ingested": "2026-12-21T18:40:06.943646+00:00",
+   "headline": "Fear & Greed Index: 40/100 - Fear",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903340,
+   "ts": "2026-12-21T15:17:50+00:00",
+   "ingested": "2026-12-21T18:40:06.943660+00:00",
+   "headline": "Crypto Fear & Greed Index: 14/100 - Extreme Fear",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903319,
+   "ts": "2026-12-21T15:14:12+00:00",
+   "ingested": "2026-12-21T18:40:06.943676+00:00",
+   "headline": "US House to vote Monday on export control legislation in bid to crack down on Chinese access to sensitive American technology.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9903299,
    "ts": "2026-12-21T15:00:21+00:00",
@@ -3807,198 +3999,6 @@
    "ts": "2026-12-17T17:16:44+00:00",
    "ingested": "2026-12-17T17:18:29.116144+00:00",
    "headline": "US Senator Tim Scott: Will propose codifying the affiliates rule.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899319,
-   "ts": "2026-12-17T17:09:48+00:00",
-   "ingested": "2026-12-17T17:10:09.112649+00:00",
-   "headline": "US Commerce Secretary Lutnick: US Treasury Secretary Bessent is in charge of export control policy, and he is an implementer.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899318,
-   "ts": "2026-12-17T17:09:14+00:00",
-   "ingested": "2026-12-17T17:10:09.112665+00:00",
-   "headline": "US Commerce Secretary Lutnick: Trump, Bessent, and Greer lead China export controls.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899317,
-   "ts": "2026-12-17T17:08:33+00:00",
-   "ingested": "2026-12-17T17:10:09.112677+00:00",
-   "headline": "US Commerce Secretary Lutnick: Jensen Huang was no fan of my actions. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899316,
-   "ts": "2026-12-17T17:04:47+00:00",
-   "ingested": "2026-12-17T17:05:09.111065+00:00",
-   "headline": "lawmakers write tech firms including Meta and SpaceXAI - Politico. $SPCX $META",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899315,
-   "ts": "2026-12-17T17:04:13+00:00",
-   "ingested": "2026-12-17T17:05:09.111080+00:00",
-   "headline": "OpenAI, Google, and Meta queried over AI threat to privacy - Politico. $GOOGL $META",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899314,
-   "ts": "2026-12-17T17:03:40+00:00",
-   "ingested": "2026-12-17T17:05:09.111095+00:00",
-   "headline": "US Commerce Secretary Lutnick: You can't let Nvidia and AMD off the hook. They must know where their chips are. $NVDA $AMD",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899310,
-   "ts": "2026-12-17T17:00:37+00:00",
-   "ingested": "2026-12-17T17:01:49.112477+00:00",
-   "headline": "UK's PM Burnham: Have developed good personal relations with Trump.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899309,
-   "ts": "2026-12-17T17:00:23+00:00",
-   "ingested": "2026-12-17T17:01:49.112494+00:00",
-   "headline": "US 30-yr fixed rate mortgage averages 7.15% in Dec 17 week vs 7.23% prior week - Freddie Mac.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899307,
-   "ts": "2026-12-17T16:58:13+00:00",
-   "ingested": "2026-12-17T16:58:29.125082+00:00",
-   "headline": "Israeli FM Lapid visited Abu Dhabi, met with Emirati FM - Axios.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899306,
-   "ts": "2026-12-17T16:57:42+00:00",
-   "ingested": "2026-12-17T16:58:29.125098+00:00",
-   "headline": "Fitch Ratings: Rising AI use could pressure European banks' deposit costs",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899305,
-   "ts": "2026-12-17T16:49:14+00:00",
-   "ingested": "2026-12-17T16:50:09.109223+00:00",
-   "headline": "UK's PM Burnham: The UK state is quite bloated at the national level.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899290,
-   "ts": "2026-12-17T16:45:58+00:00",
-   "ingested": "2026-12-17T16:46:49.152309+00:00",
-   "headline": "US Commerce Secretary Lutnick: If China ever attacks Taiwan, we are in big trouble.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899283,
-   "ts": "2026-12-17T16:39:30+00:00",
-   "ingested": "2026-12-17T16:40:09.103896+00:00",
-   "headline": "US Commerce Secretary Lutnick: Never asked staff to delay, narrow, or discontinue probe or enforcement action involving Megaspeed",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899279,
-   "ts": "2026-12-17T16:32:55+00:00",
-   "ingested": "2026-12-17T16:33:29.092764+00:00",
-   "headline": "Traders add to BoE rate bets; favor three 25bps hikes next year.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899268,
-   "ts": "2026-12-17T16:31:53+00:00",
-   "ingested": "2026-12-17T16:33:29.092779+00:00",
-   "headline": "US 4-Week Bill High Yield Actual 4.135% (Forecast -, Previous 4.105%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899267,
-   "ts": "2026-12-17T16:31:53+00:00",
-   "ingested": "2026-12-17T16:33:29.092791+00:00",
-   "headline": "US 4-Week Bill Bid-to-Cover Actual 2.94 (Forecast -, Previous 2.920)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899263,
-   "ts": "2026-12-17T16:30:12+00:00",
-   "ingested": "2026-12-17T16:31:49.107994+00:00",
-   "headline": "US Commerce Secretary Lutnick: Don't know if Jensen Huang was aligned with Alice Huang on smuggling. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899262,
-   "ts": "2026-12-17T16:29:32+00:00",
-   "ingested": "2026-12-17T16:30:09.115589+00:00",
-   "headline": "US Commerce Secretary Lutnick: Sure, Jensen Huang should be investigated $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899261,
-   "ts": "2026-12-17T16:29:03+00:00",
-   "ingested": "2026-12-17T16:30:09.115607+00:00",
-   "headline": "UKMTO: Received multiple reports from verified sources of an incident within the Fujairah anchorage in the UAE.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899260,
-   "ts": "2026-12-17T16:24:35+00:00",
-   "ingested": "2026-12-17T16:25:09.140824+00:00",
-   "headline": "Grok Build: Introducing Grok build for Android",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899259,
-   "ts": "2026-12-17T16:22:40+00:00",
-   "ingested": "2026-12-17T16:23:29.095996+00:00",
-   "headline": "US Commerce Secretary Lutnick: Didn't blacklist Megaspeed because of active probe",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899258,
-   "ts": "2026-12-17T16:19:30+00:00",
-   "ingested": "2026-12-17T16:20:09.112167+00:00",
-   "headline": "US Commerce Secretary Lutnick: I think China blocked H200s at the border. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899257,
-   "ts": "2026-12-17T16:19:20+00:00",
-   "ingested": "2026-12-17T16:20:09.112184+00:00",
-   "headline": "US Commerce Secretary Lutnick: Not sure 127,000 H200s ever made it into China $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899252,
-   "ts": "2026-12-17T16:17:54+00:00",
-   "ingested": "2026-12-17T16:18:29.096099+00:00",
-   "headline": "US Commerce Secretary Lutnick blames US Treasury Secretary Bessent and USTR Greer for suspending affiliate rule",
    "channel": "rss",
    "source": "financialjuice"
   }
