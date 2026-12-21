@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-21T00:31:25.937500+00:00",
+ "updated": "2026-12-21T00:33:05.893462+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9902499,
+   "ts": "2026-12-21T00:30:35+00:00",
+   "ingested": "2026-12-21T00:33:05.893073+00:00",
+   "headline": "Australian Housing Credit Actual 0.4% (Forecast -, Previous 0.4%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9902498,
+   "ts": "2026-12-21T00:30:35+00:00",
+   "ingested": "2026-12-21T00:33:05.893087+00:00",
+   "headline": "Australian Private Sector Credit Actual 0.6% (Forecast 0.4%, Previous 0.4%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9902497,
    "ts": "2026-12-21T00:30:13+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-17T15:13:26+00:00",
    "ingested": "2026-12-17T15:15:09.074038+00:00",
    "headline": "Charles Schwab: Took thinkorswim desktop offline after identifying activity warranting review in routine security monitoring; expects to begin restoring access as early as today $SCHW",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899093,
-   "ts": "2026-12-17T15:10:24+00:00",
-   "ingested": "2026-12-17T15:11:49.079436+00:00",
-   "headline": "US net international migration negative for the first time in 72 years",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899092,
-   "ts": "2026-12-17T15:09:16+00:00",
-   "ingested": "2026-12-17T15:10:09.081442+00:00",
-   "headline": "US Commerce Secretary Lutnick: some NVIDIA chip licenses approved over objections $NVDA",
    "channel": "rss",
    "source": "financialjuice"
   }
