@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-21T14:20:44.602157+00:00",
+ "updated": "2026-12-21T14:25:44.624632+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9903272,
+   "ts": "2026-12-21T14:23:57+00:00",
+   "ingested": "2026-12-21T14:25:44.623984+00:00",
+   "headline": "Credit Agricole on USD - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9903271,
    "ts": "2026-12-21T14:19:01+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T16:14:39+00:00",
    "ingested": "2026-12-17T16:15:09.092330+00:00",
    "headline": "US Commerce Secretary Lutnick: Staff never talked to me about megaspeed, smuggling",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899227,
-   "ts": "2026-12-17T16:11:56+00:00",
-   "ingested": "2026-12-17T16:13:29.091144+00:00",
-   "headline": "US Energy Secretary Wright: Any deal to send China crude oil would be  business deals, not government to government",
    "channel": "rss",
    "source": "financialjuice"
   }
