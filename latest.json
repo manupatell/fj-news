@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-21T07:57:07.106777+00:00",
+ "updated": "2026-12-21T08:02:07.116965+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9902865,
+   "ts": "2026-12-21T08:01:01+00:00",
+   "ingested": "2026-12-21T08:02:07.116344+00:00",
+   "headline": "Currency Strength Chart: Strongest: AUD, NZD, EUR, CHF, CAD, JPY, USD, GBP - Weakest",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9902768,
    "ts": "2026-12-21T06:11:18+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T15:34:27+00:00",
    "ingested": "2026-12-17T15:35:09.080349+00:00",
    "headline": "US Commerce Secretary Lutnick blames Bessent and Greer on Entity List, China.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899169,
-   "ts": "2026-12-17T15:33:43+00:00",
-   "ingested": "2026-12-17T15:35:09.080361+00:00",
-   "headline": "US Commerce Secretary Lutnick admits megaspeed entities kept getting Nvidia chips $NVDA",
    "channel": "rss",
    "source": "financialjuice"
   }
