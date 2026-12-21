@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-21T04:52:07.066320+00:00",
+ "updated": "2026-12-21T04:53:47.077223+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9902683,
+   "ts": "2026-12-21T04:52:11+00:00",
+   "ingested": "2026-12-21T04:53:47.076706+00:00",
+   "headline": "Japan plans over 150 trillion yen budget for next fiscal year, combined with this year's supplementary budget: TBS reports",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9902632,
    "ts": "2026-12-21T02:59:55+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T15:30:15+00:00",
    "ingested": "2026-12-17T15:31:49.092097+00:00",
    "headline": "US Commerce Secretary Lutnick: Did not know Trump was trading Nvidia stock $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899140,
-   "ts": "2026-12-17T15:30:01+00:00",
-   "ingested": "2026-12-17T15:31:49.092108+00:00",
-   "headline": "EIA Natural Gas Change BCF Actual -55B (Forecast -42B, Previous -23B)",
    "channel": "rss",
    "source": "financialjuice"
   }
