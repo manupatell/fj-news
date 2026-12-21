@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-21T01:33:41.243481+00:00",
+ "updated": "2026-12-21T01:37:01.232957+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9902546,
+   "ts": "2026-12-21T01:36:40+00:00",
+   "ingested": "2026-12-21T01:37:01.232576+00:00",
+   "headline": "South Korea defence ministry: no talks with US on US troop withdrawal from South Korea",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9902535,
    "ts": "2026-12-21T01:22:13+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T15:28:11+00:00",
    "ingested": "2026-12-17T15:28:29.094231+00:00",
    "headline": "Majority of ECB policymakers see scope for further rate hike if inflation develops as expected - ECB Sources",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899136,
-   "ts": "2026-12-17T15:23:50+00:00",
-   "ingested": "2026-12-17T15:25:09.079817+00:00",
-   "headline": "US Commerce Secretary Lutnick: Chinese compute is based on Biden-approved chips",
    "channel": "rss",
    "source": "financialjuice"
   }
