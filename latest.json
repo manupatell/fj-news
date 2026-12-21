@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-21T05:05:27.069876+00:00",
+ "updated": "2026-12-21T05:13:47.078894+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9902711,
+   "ts": "2026-12-21T05:12:42+00:00",
+   "ingested": "2026-12-21T05:13:47.078380+00:00",
+   "headline": "Russian defence ministry: strike vessel carrying military cargo in Black Sea",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9902709,
    "ts": "2026-12-21T05:04:03+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T15:30:53+00:00",
    "ingested": "2026-12-17T15:31:49.092050+00:00",
    "headline": "BoE Gov. Bailey: Lower inflation peak due to energy prices",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899150,
-   "ts": "2026-12-17T15:30:37+00:00",
-   "ingested": "2026-12-17T15:31:49.092065+00:00",
-   "headline": "BoE Gov. Bailey: can\u2019t rule out that we\u2019ll have to raise rates",
    "channel": "rss",
    "source": "financialjuice"
   }
