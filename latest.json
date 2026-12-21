@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-21T20:48:46.951877+00:00",
+ "updated": "2026-12-21T20:52:06.927340+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9903643,
+   "ts": "2026-12-21T20:51:26+00:00",
+   "ingested": "2026-12-21T20:52:06.926650+00:00",
+   "headline": "RBNZ's Governor Breman: GDP data shows recovery is weaker than expected.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903642,
+   "ts": "2026-12-21T20:51:07+00:00",
+   "ingested": "2026-12-21T20:52:06.926673+00:00",
+   "headline": "RBNZ's Governor Breman: I still expect to see inflation slow in 2027.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903641,
+   "ts": "2026-12-21T20:50:51+00:00",
+   "ingested": "2026-12-21T20:52:06.926692+00:00",
+   "headline": "RBNZ's Governor Breman: Sustained NZ$ weakness may impact inflation.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903640,
+   "ts": "2026-12-21T20:50:40+00:00",
+   "ingested": "2026-12-21T20:52:06.926709+00:00",
+   "headline": "RBNZ's Breman: Gradual tightening still appropriate",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9903636,
    "ts": "2026-12-21T20:47:50+00:00",
@@ -3967,38 +3999,6 @@
    "ts": "2026-12-17T19:32:22+00:00",
    "ingested": "2026-12-17T19:33:29.144134+00:00",
    "headline": "Meta plans enterprise version of Muse in 1H 2027 - The Information. $META",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899472,
-   "ts": "2026-12-17T19:32:04+00:00",
-   "ingested": "2026-12-17T19:33:29.144146+00:00",
-   "headline": "Meta plans enterprise version of its Muse assistant - The Information. $META",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899471,
-   "ts": "2026-12-17T19:31:53+00:00",
-   "ingested": "2026-12-17T19:33:29.144157+00:00",
-   "headline": "NYMEX Nat Gas January futures settle at $3.6070/MMBTU.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899470,
-   "ts": "2026-12-17T19:31:11+00:00",
-   "ingested": "2026-12-17T19:31:49.139447+00:00",
-   "headline": "NYMEX diesel January futures settle at $3.3443 a gallon",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899469,
-   "ts": "2026-12-17T19:31:00+00:00",
-   "ingested": "2026-12-17T19:31:49.139462+00:00",
-   "headline": "NYMEX gasoline January futures settle at $2.4621 a gallon",
    "channel": "rss",
    "source": "financialjuice"
   }
