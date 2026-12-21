@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-21T21:47:26.929275+00:00",
+ "updated": "2026-12-21T21:50:46.933208+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9903705,
+   "ts": "2026-12-21T21:50:10+00:00",
+   "ingested": "2026-12-21T21:50:46.932614+00:00",
+   "headline": "European Commission: EU regrets the adoption by the US Congress of the MATCH Act.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9903693,
    "ts": "2026-12-21T21:46:23+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T19:55:35+00:00",
    "ingested": "2026-12-17T19:56:49.195157+00:00",
    "headline": "Trump on meeting with China's Xi: Guardrails would prevent violating rules and regulations.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899497,
-   "ts": "2026-12-17T19:55:14+00:00",
-   "ingested": "2026-12-17T19:56:49.195169+00:00",
-   "headline": "Trump: If China doesn't do AI guardrails, we don't want to.",
    "channel": "rss",
    "source": "financialjuice"
   }
