@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-21T21:03:46.919143+00:00",
+ "updated": "2026-12-21T21:07:06.921577+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9903654,
+   "ts": "2026-12-21T21:06:28+00:00",
+   "ingested": "2026-12-21T21:07:06.920929+00:00",
+   "headline": "North Korea's Kim Jong Un: Country's nuclear response readiness is very satisfactory - KCNA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903653,
+   "ts": "2026-12-21T21:06:00+00:00",
+   "ingested": "2026-12-21T21:07:06.920952+00:00",
+   "headline": "North Korea's Kim Jong Un: No change in military and foreign policy set out at Party Congress - KCNA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903652,
+   "ts": "2026-12-21T21:05:27+00:00",
+   "ingested": "2026-12-21T21:07:06.920970+00:00",
+   "headline": "North Korea's Kim Jong Un: Party decides on additional measures to strengthen nuclear posture - KCNA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9903651,
    "ts": "2026-12-21T21:03:06+00:00",
@@ -3975,30 +3999,6 @@
    "ts": "2026-12-17T19:44:14+00:00",
    "ingested": "2026-12-17T19:45:09.179546+00:00",
    "headline": "Trump: Lutnick defended himself very well.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899480,
-   "ts": "2026-12-17T19:42:34+00:00",
-   "ingested": "2026-12-17T19:43:29.172155+00:00",
-   "headline": "Brent crude futures settle at $89.66/bbl, up $3.48, 4.04%",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899479,
-   "ts": "2026-12-17T19:39:58+00:00",
-   "ingested": "2026-12-17T19:40:09.221474+00:00",
-   "headline": "WATCH LIVE: Trump Speaks",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899478,
-   "ts": "2026-12-17T19:38:51+00:00",
-   "ingested": "2026-12-17T19:40:09.221491+00:00",
-   "headline": "Claude: Launches enterprise frontier safeguards with zero data retention in beta.",
    "channel": "rss",
    "source": "financialjuice"
   }
