@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-21T19:30:26.892553+00:00",
+ "updated": "2026-12-21T19:32:06.886943+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9903575,
+   "ts": "2026-12-21T19:31:55+00:00",
+   "ingested": "2026-12-21T19:32:06.886232+00:00",
+   "headline": "NYMEX gasoline January futures settle at $2.4704 a gallon",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903574,
+   "ts": "2026-12-21T19:31:49+00:00",
+   "ingested": "2026-12-21T19:32:06.886255+00:00",
+   "headline": "NYMEX diesel January futures settle at $3.3242 a gallon",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903573,
+   "ts": "2026-12-21T19:31:45+00:00",
+   "ingested": "2026-12-21T19:32:06.886276+00:00",
+   "headline": "NYMEX WTI crude January futures settle at $81.94 a barrel, up 69 cents, 0.85%",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903572,
+   "ts": "2026-12-21T19:31:38+00:00",
+   "ingested": "2026-12-21T19:32:06.886301+00:00",
+   "headline": "Anthropic introduces Claude Opus 5.6 and Claude Sonnet 5.6; implements stronger safeguards on both to prevent misuse or accelerating AI progress beyond human control. $ANT",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903571,
+   "ts": "2026-12-21T19:31:31+00:00",
+   "ingested": "2026-12-21T19:32:06.886320+00:00",
+   "headline": "Anthropic prices Sonnet 5.6 at $2 per mln input tokens and $10 per mln output tokens. $ANT",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9903568,
    "ts": "2026-12-21T19:19:26+00:00",
@@ -3959,46 +3999,6 @@
    "ts": "2026-12-17T18:07:32+00:00",
    "ingested": "2026-12-17T18:08:29.154601+00:00",
    "headline": "Iran claims vessel hit mine, caught fire in Eastern Hormuz - IRNA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899377,
-   "ts": "2026-12-17T18:01:04+00:00",
-   "ingested": "2026-12-17T18:01:49.115673+00:00",
-   "headline": "Anthropic: Live translation available in beta on iPhone & Android for Pro, Max, Ultra plans $ANT",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899376,
-   "ts": "2026-12-17T18:00:48+00:00",
-   "ingested": "2026-12-17T18:01:49.115692+00:00",
-   "headline": "Anthropic: Launching Quick Write in beta in the Claude desktop app; available on Free, Pro, Max & Ultra plans, not yet on Team or Enterprise $ANT",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899342,
-   "ts": "2026-12-17T17:22:00+00:00",
-   "ingested": "2026-12-17T17:23:29.114595+00:00",
-   "headline": "Microsoft withheld Copilot figure after seat growth slowed sharply; ended September with ~38m paid seats for Copilot - The Information.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899341,
-   "ts": "2026-12-17T17:21:46+00:00",
-   "ingested": "2026-12-17T17:23:29.114611+00:00",
-   "headline": "US State Department takes some systems offline following 'potential security incident' - Internal Memo.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899340,
-   "ts": "2026-12-17T17:19:12+00:00",
-   "ingested": "2026-12-17T17:20:09.124989+00:00",
-   "headline": "US Commerce Secretary Lutnick hearing is over.",
    "channel": "rss",
    "source": "financialjuice"
   }
