@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-21T14:52:34.677552+00:00",
+ "updated": "2026-12-21T15:02:44.640513+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9903299,
+   "ts": "2026-12-21T15:00:21+00:00",
+   "ingested": "2026-12-21T15:02:44.639862+00:00",
+   "headline": "Eurozone Consumer Confidence Flash Actual -16.1 (Forecast -16.6, Previous -16.9)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9903276,
    "ts": "2026-12-21T14:31:33+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T16:17:54+00:00",
    "ingested": "2026-12-17T16:18:29.096099+00:00",
    "headline": "US Commerce Secretary Lutnick blames US Treasury Secretary Bessent and USTR Greer for suspending affiliate rule",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899234,
-   "ts": "2026-12-17T16:15:32+00:00",
-   "ingested": "2026-12-17T16:16:49.104759+00:00",
-   "headline": "Fed bids for 4-week bills total $8.2 bln",
    "channel": "rss",
    "source": "financialjuice"
   }
