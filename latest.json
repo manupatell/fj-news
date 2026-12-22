@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-22T04:57:04.311704+00:00",
+ "updated": "2026-12-22T05:00:24.304273+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9904123,
+   "ts": "2026-12-22T05:00:03+00:00",
+   "ingested": "2026-12-22T05:00:24.303744+00:00",
+   "headline": "November electrified vehicle market share reaches 77% of new registrations in EU, Britain, EFTA: ACEA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904122,
+   "ts": "2026-12-22T05:00:02+00:00",
+   "ingested": "2026-12-22T05:00:24.303768+00:00",
+   "headline": "Passenger car registrations in EU, Britain and EFTA rise 7.3% yoy in November, up 6.1% ytd: ACEA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9904121,
    "ts": "2026-12-22T04:56:00+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-18T01:00:48+00:00",
    "ingested": "2026-12-18T01:02:19.579465+00:00",
    "headline": "Taiwan overnight interbank rate starts at 0.930% (previous session open 0.805%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899808,
-   "ts": "2026-12-18T00:14:35+00:00",
-   "ingested": "2026-12-18T00:15:30.687434+00:00",
-   "headline": "China PBOC likely to set yuan midpoint at 6.7015 per dollar: estimate",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899807,
-   "ts": "2026-12-18T00:12:30+00:00",
-   "ingested": "2026-12-18T00:13:50.680133+00:00",
-   "headline": "IMF: agreements with Jordan to provide about $130 million under fund and about $158 million under facility",
    "channel": "rss",
    "source": "financialjuice"
   }
