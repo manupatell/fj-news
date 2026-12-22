@@ -31044,3 +31044,6 @@
 {"guid": 9904238, "ts": "2026-12-22T06:26:10+00:00", "ingested": "2026-12-22T06:27:24.326345+00:00", "headline": "US Index Futures Implied Volatility", "channel": "rss", "source": "financialjuice"}
 {"guid": 9904239, "ts": "2026-12-22T06:26:25+00:00", "ingested": "2026-12-22T06:27:24.326330+00:00", "headline": "FX Implied Volatility", "channel": "rss", "source": "financialjuice"}
 {"guid": 9904240, "ts": "2026-12-22T06:26:54+00:00", "ingested": "2026-12-22T06:27:24.326311+00:00", "headline": "Commodities Implied Volatility", "channel": "rss", "source": "financialjuice"}
+{"guid": 9904242, "ts": "2026-12-22T06:31:09+00:00", "ingested": "2026-12-22T06:32:24.325530+00:00", "headline": "Intel plans Q2 2027 mass production of Crescent Island AI chip, wins China commitments for over 2 million chips, can supply 500,000+ annually - Sources", "channel": "rss", "source": "financialjuice"}
+{"guid": 9904243, "ts": "2026-12-22T06:31:36+00:00", "ingested": "2026-12-22T06:32:24.325508+00:00", "headline": "Fed Interest Rate Probabilities", "channel": "rss", "source": "financialjuice"}
+{"guid": 9904244, "ts": "2026-12-22T06:32:00+00:00", "ingested": "2026-12-22T06:32:24.325488+00:00", "headline": "ECB Interest Rate Probabilities", "channel": "rss", "source": "financialjuice"}
