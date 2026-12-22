@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-22T01:20:24.248714+00:00",
+ "updated": "2026-12-22T01:22:04.258478+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9903897,
+   "ts": "2026-12-22T01:21:30+00:00",
+   "ingested": "2026-12-22T01:22:04.257832+00:00",
+   "headline": "executive board also considers corrective steps already implemented and future promises by authorities",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903896,
+   "ts": "2026-12-22T01:20:44+00:00",
+   "ingested": "2026-12-22T01:22:04.257868+00:00",
+   "headline": "IMF: positive assessment of Senegal program performance under 2020 policy coordination instrument can no longer be maintained",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903895,
+   "ts": "2026-12-22T01:20:17+00:00",
+   "ingested": "2026-12-22T01:22:04.257895+00:00",
+   "headline": "IMF on Senegal: Executive board approves waivers for missed performance criteria due to corrective measures",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9903894,
    "ts": "2026-12-22T01:19:51+00:00",
@@ -3975,30 +3999,6 @@
    "ts": "2026-12-17T22:35:23+00:00",
    "ingested": "2026-12-17T22:36:03.289771+00:00",
    "headline": "Alkaidsemi Shanghai Technologies plans 18.9 million h-shares in global offering",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899700,
-   "ts": "2026-12-17T22:33:38+00:00",
-   "ingested": "2026-12-17T22:34:23.287724+00:00",
-   "headline": "Claude: certified queries and live sharing in Claude data now broadly accessible - website",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899676,
-   "ts": "2026-12-17T22:05:42+00:00",
-   "ingested": "2026-12-17T22:06:03.260883+00:00",
-   "headline": "Saudi civil defence: danger has passed in Najran province",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899675,
-   "ts": "2026-12-17T22:04:36+00:00",
-   "ingested": "2026-12-17T22:06:03.260899+00:00",
-   "headline": "Arca: Frontier's members Stripe, Shopify, Workday, Anthropic and others to buy about 170,771 tonnes of permanent CO2 removal from Carbon for $84 million",
    "channel": "rss",
    "source": "financialjuice"
   }
