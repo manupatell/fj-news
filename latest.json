@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-22T16:34:27.545041+00:00",
+ "updated": "2026-12-22T16:36:07.541098+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9904917,
+   "ts": "2026-12-22T16:34:29+00:00",
+   "ingested": "2026-12-22T16:36:07.540434+00:00",
+   "headline": "BofA's Moynihan: Labor market in good shape despite effects of AI.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9904916,
    "ts": "2026-12-22T16:33:51+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-18T09:10:02+00:00",
    "ingested": "2026-12-18T09:11:41.571079+00:00",
    "headline": "UBS global research expects BoE to hike rates by 25 bps in February 2027 vs prior forecast of rates on hold.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900449,
-   "ts": "2026-12-18T09:03:37+00:00",
-   "ingested": "2026-12-18T09:10:01.523995+00:00",
-   "headline": "Eurozone Current Account NSA Actual 8.50B (Forecast -, Previous 27.50B)",
    "channel": "rss",
    "source": "financialjuice"
   }
