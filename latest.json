@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-22T08:12:08.162242+00:00",
+ "updated": "2026-12-22T08:15:28.156204+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9904350,
+   "ts": "2026-12-22T08:14:34+00:00",
+   "ingested": "2026-12-22T08:15:28.155719+00:00",
+   "headline": "Iraqi Security Media Cell: Oil tanker attacked by unknown projectile in Basra port - State News Agency",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9904332,
    "ts": "2026-12-22T08:00:52+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-18T03:39:25+00:00",
    "ingested": "2026-12-18T03:41:04.405063+00:00",
    "headline": "China finance ministry offers 3-year bonds at 1.0289% yield: traders",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900056,
-   "ts": "2026-12-18T03:14:32+00:00",
-   "ingested": "2026-12-18T03:16:04.417576+00:00",
-   "headline": "US Southcom: confirmed intelligence reveals vessel's active role in drug trafficking",
    "channel": "rss",
    "source": "financialjuice"
   }
