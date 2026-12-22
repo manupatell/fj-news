@@ -1,7 +1,119 @@
 {
- "updated": "2026-12-22T00:19:06.972907+00:00",
+ "updated": "2026-12-22T01:02:06.767266+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9903872,
+   "ts": "2026-12-22T01:00:37+00:00",
+   "ingested": "2026-12-22T01:02:06.766545+00:00",
+   "headline": "Taiwan overnight interbank rate starts at 0.930% (vs 0.930% at previous session open)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903871,
+   "ts": "2026-12-22T01:00:22+00:00",
+   "ingested": "2026-12-22T01:02:06.766569+00:00",
+   "headline": "LG Electronics broadens automotive software partnership with Google",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903853,
+   "ts": "2026-12-22T00:30:04+00:00",
+   "ingested": "2026-12-22T01:02:06.766589+00:00",
+   "headline": "RBA members saw significant risks on both sides of inflation and unemployment forecasts",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903852,
+   "ts": "2026-12-22T00:30:04+00:00",
+   "ingested": "2026-12-22T01:02:06.766606+00:00",
+   "headline": "RBA board judged financial conditions restrictive, cash rate clearly above neutral estimates",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903851,
+   "ts": "2026-12-22T00:30:03+00:00",
+   "ingested": "2026-12-22T01:02:06.766622+00:00",
+   "headline": "RBA: members had some confidence cash rate would reduce inflation, but assessment remains uncertain",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903850,
+   "ts": "2026-12-22T00:30:03+00:00",
+   "ingested": "2026-12-22T01:02:06.766637+00:00",
+   "headline": "RBA board to adopt forward-looking stance, prepared to modify policy in either direction if required",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903849,
+   "ts": "2026-12-22T00:30:03+00:00",
+   "ingested": "2026-12-22T01:02:06.766651+00:00",
+   "headline": "RBA: foresees plausible 2027 scenarios requiring tighter or looser policy",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903848,
+   "ts": "2026-12-22T00:30:03+00:00",
+   "ingested": "2026-12-22T01:02:06.766665+00:00",
+   "headline": "RBA: house prices dropping quicker than expected, present modest extra risk to economy",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903847,
+   "ts": "2026-12-22T00:30:03+00:00",
+   "ingested": "2026-12-22T01:02:06.766679+00:00",
+   "headline": "RBA: policy must stay restrictive to ensure inflation declines",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903846,
+   "ts": "2026-12-22T00:30:03+00:00",
+   "ingested": "2026-12-22T01:02:06.766694+00:00",
+   "headline": "RBA: Aussie dollar broadly aligned with fundamentals, acting as typical shock absorber",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903845,
+   "ts": "2026-12-22T00:30:03+00:00",
+   "ingested": "2026-12-22T01:02:06.766711+00:00",
+   "headline": "Rba: business credit very strong, data center financing made up one-fifth of growth this year",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903844,
+   "ts": "2026-12-22T00:30:03+00:00",
+   "ingested": "2026-12-22T01:02:06.766726+00:00",
+   "headline": "RBA: Market pricing for rate reductions indicates participants saw policy as sufficiently restrictive",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903843,
+   "ts": "2026-12-22T00:30:03+00:00",
+   "ingested": "2026-12-22T01:02:06.766741+00:00",
+   "headline": "RBA: inflation risks may stay above target longer than forecast",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903842,
+   "ts": "2026-12-22T00:30:03+00:00",
+   "ingested": "2026-12-22T01:02:06.766754+00:00",
+   "headline": "RBA: economy risk might slow faster amid housing market downturn",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9903840,
    "ts": "2026-12-22T00:17:27+00:00",
@@ -3887,118 +3999,6 @@
    "ts": "2026-12-17T22:02:41+00:00",
    "ingested": "2026-12-17T22:04:23.262800+00:00",
    "headline": "Saudi Arabia warns of possible threat in Najran province",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899661,
-   "ts": "2026-12-17T22:02:34+00:00",
-   "ingested": "2026-12-17T22:04:23.262809+00:00",
-   "headline": "LFL: disabled in-store and distribution center systems",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899656,
-   "ts": "2026-12-17T22:01:53+00:00",
-   "ingested": "2026-12-17T22:02:43.300852+00:00",
-   "headline": "Lfl reports unauthorized access to IT environment on Nov. 27",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899655,
-   "ts": "2026-12-17T22:01:19+00:00",
-   "ingested": "2026-12-17T22:02:43.300870+00:00",
-   "headline": "Fitch revises outlook on New American Funding LLC\u2019s US RMBS servicer to stable: affirms ratings",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899647,
-   "ts": "2026-12-17T21:51:40+00:00",
-   "ingested": "2026-12-17T21:52:43.265707+00:00",
-   "headline": "Micron has made advanced payments to ASML for litho tools $MU",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899632,
-   "ts": "2026-12-17T21:46:24+00:00",
-   "ingested": "2026-12-17T21:47:43.263349+00:00",
-   "headline": "FTC and DOJ seek to clear uncertainty about reporting requirements for 'significant technology and talent transfers'.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899626,
-   "ts": "2026-12-17T21:45:10+00:00",
-   "ingested": "2026-12-17T21:47:43.263362+00:00",
-   "headline": "New Zealand Imports Actual 8.70B (Forecast -, Previous 9.72B ,Revision 9.71B)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899625,
-   "ts": "2026-12-17T21:45:09+00:00",
-   "ingested": "2026-12-17T21:47:43.263371+00:00",
-   "headline": "New Zealand Exports Actual 7.36B (Forecast -, Previous 6.95B ,Revision 6.87B)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899627,
-   "ts": "2026-12-17T21:45:09+00:00",
-   "ingested": "2026-12-17T21:47:43.263379+00:00",
-   "headline": "New Zealand Trade Balance Actual -1,341.0M (Forecast -, Previous -2,772.0M)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899624,
-   "ts": "2026-12-17T21:45:09+00:00",
-   "ingested": "2026-12-17T21:47:43.263386+00:00",
-   "headline": "New Zealand Food Price Index Actual 0.5% (Forecast -, Previous -0.4%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899610,
-   "ts": "2026-12-17T21:20:06+00:00",
-   "ingested": "2026-12-17T21:21:03.261725+00:00",
-   "headline": "Micron: Demand in pc, consumer markets declining $MU",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899609,
-   "ts": "2026-12-17T21:19:44+00:00",
-   "ingested": "2026-12-17T21:21:03.261739+00:00",
-   "headline": "Micron: Remaining performance obligations, or RPO, total about $172 billion at the end of fiscal Q1 $MU",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899591,
-   "ts": "2026-12-17T21:15:29+00:00",
-   "ingested": "2026-12-17T21:16:03.249132+00:00",
-   "headline": "$NKE Nike Q2 2027 Earnings",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899584,
-   "ts": "2026-12-17T21:14:54+00:00",
-   "ingested": "2026-12-17T21:16:03.249144+00:00",
-   "headline": "Micron still sees tight supply-demand conditions in 2027, 2028 $MU",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899583,
-   "ts": "2026-12-17T21:12:38+00:00",
-   "ingested": "2026-12-17T21:13:03.304915+00:00",
-   "headline": "Micron: Industry data center demand projection for DRAM has strengthened above prior estimates for both calendar 2027 and 2028 $MU",
    "channel": "rss",
    "source": "financialjuice"
   }
