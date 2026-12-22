@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-22T04:18:44.304538+00:00",
+ "updated": "2026-12-22T04:20:24.323452+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9904102,
+   "ts": "2026-12-22T04:19:25+00:00",
+   "ingested": "2026-12-22T04:20:24.322882+00:00",
+   "headline": "IMF country report on Senegal: residual financing gap for 2026 is forecast at 3.8% of GDP despite multilateral budget aid, unidentified gaps average about 3.9% of GDP over 2027-29",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904101,
+   "ts": "2026-12-22T04:18:47+00:00",
+   "ingested": "2026-12-22T04:20:24.322902+00:00",
+   "headline": "Israeli military: interceptor fired at decoy",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9904100,
    "ts": "2026-12-22T04:17:27+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-18T00:01:02+00:00",
    "ingested": "2026-12-18T00:02:10.677793+00:00",
    "headline": "UK vehicle output dropped 16.1% YoY to 55,369 units in November: SMMT",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899791,
-   "ts": "2026-12-18T00:01:02+00:00",
-   "ingested": "2026-12-18T00:02:10.677801+00:00",
-   "headline": "UK GfK major purchases index drops 2 points to -19",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899790,
-   "ts": "2026-12-18T00:01:02+00:00",
-   "ingested": "2026-12-18T00:02:10.677809+00:00",
-   "headline": "UK's Miliband to pursue diplomatic solution to Iran conflict, restore safe navigation through Strait of Hormuz",
    "channel": "rss",
    "source": "financialjuice"
   }
