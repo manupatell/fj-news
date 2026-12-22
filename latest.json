@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-22T13:08:28.240959+00:00",
+ "updated": "2026-12-22T13:13:28.310517+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9904651,
+   "ts": "2026-12-22T13:12:22+00:00",
+   "ingested": "2026-12-22T13:13:28.309965+00:00",
+   "headline": "Mastercard SpendingPulse: US holiday retail sales rise 5.7%, fueled by strong tech spending.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9904650,
    "ts": "2026-12-22T13:06:40+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-18T06:41:17+00:00",
    "ingested": "2026-12-18T06:42:44.440582+00:00",
    "headline": "CitiGroup sets 12-month bitcoin target at $72,597.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900261,
-   "ts": "2026-12-18T06:40:08+00:00",
-   "ingested": "2026-12-18T06:41:04.449153+00:00",
-   "headline": "BoJ's Governor Ueda: No specific pace of rate hike in mind.",
    "channel": "rss",
    "source": "financialjuice"
   }
