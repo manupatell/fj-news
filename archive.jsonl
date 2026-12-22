@@ -31121,3 +31121,5 @@
 {"guid": 9904969, "ts": "2026-12-22T17:32:05+00:00", "ingested": "2026-12-22T17:32:47.546611+00:00", "headline": "Trump: Very close to closing out Iran", "channel": "rss", "source": "financialjuice"}
 {"guid": 9905004, "ts": "2026-12-22T18:01:19+00:00", "ingested": "2026-12-22T18:02:47.557010+00:00", "headline": "Treasury WI 20 Yr yield 5.439% before $13 billion auction", "channel": "rss", "source": "financialjuice"}
 {"guid": 9905005, "ts": "2026-12-22T18:01:42+00:00", "ingested": "2026-12-22T18:02:47.556998+00:00", "headline": "US 20-Year Bond High Yield Actual 5.44% (Forecast -, Previous 5.459%)", "channel": "rss", "source": "financialjuice"}
+{"guid": 9905006, "ts": "2026-12-22T18:02:02+00:00", "ingested": "2026-12-22T18:04:27.559492+00:00", "headline": "US 20-Year Bond Bid-to-Cover Actual 2.800 (Forecast -, Previous 2.630)", "channel": "rss", "source": "financialjuice"}
+{"guid": 9905011, "ts": "2026-12-22T18:02:59+00:00", "ingested": "2026-12-22T18:04:27.559472+00:00", "headline": "US 20 Yr Note Auction", "channel": "rss", "source": "financialjuice"}

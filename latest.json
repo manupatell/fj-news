@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-22T18:02:47.557605+00:00",
+ "updated": "2026-12-22T18:04:27.560051+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9905011,
+   "ts": "2026-12-22T18:02:59+00:00",
+   "ingested": "2026-12-22T18:04:27.559472+00:00",
+   "headline": "US 20 Yr Note Auction",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9905006,
+   "ts": "2026-12-22T18:02:02+00:00",
+   "ingested": "2026-12-22T18:04:27.559492+00:00",
+   "headline": "US 20-Year Bond Bid-to-Cover Actual 2.800 (Forecast -, Previous 2.630)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9905005,
    "ts": "2026-12-22T18:01:42+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-18T10:44:12+00:00",
    "ingested": "2026-12-18T10:45:01.560108+00:00",
    "headline": "Fitch on global steel demand in 2027: Declining steel consumption in China is likely to be offset by growth in other key markets.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900551,
-   "ts": "2026-12-18T10:30:32+00:00",
-   "ingested": "2026-12-18T10:31:41.558924+00:00",
-   "headline": "ECB's Kazaks: Weaker euro adds to medium-term inflation story.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900550,
-   "ts": "2026-12-18T10:30:24+00:00",
-   "ingested": "2026-12-18T10:31:41.558937+00:00",
-   "headline": "ECB's Kazaks: Second-round wage effects remain a risk.",
    "channel": "rss",
    "source": "financialjuice"
   }
