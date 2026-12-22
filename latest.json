@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-22T23:34:47.523076+00:00",
+ "updated": "2026-12-22T23:36:27.530257+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9905326,
+   "ts": "2026-12-22T23:36:15+00:00",
+   "ingested": "2026-12-22T23:36:27.529711+00:00",
+   "headline": "GTCR nears agreement to acquire Applied Systems, sources say",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9905325,
+   "ts": "2026-12-22T23:35:58+00:00",
+   "ingested": "2026-12-22T23:36:27.529725+00:00",
+   "headline": "Israel's Eisenkot: had a very productive meeting, covered many issues",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9905324,
+   "ts": "2026-12-22T23:35:34+00:00",
+   "ingested": "2026-12-22T23:36:27.529735+00:00",
+   "headline": "Israel's Eisenkot thanks Trump for US support of Israel's security",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9905323,
    "ts": "2026-12-22T23:33:45+00:00",
@@ -3975,30 +3999,6 @@
    "ts": "2026-12-18T13:43:30+00:00",
    "ingested": "2026-12-18T13:44:01.680394+00:00",
    "headline": "Fed's Williams: Do not think markets are signaling recession fears",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900801,
-   "ts": "2026-12-18T13:43:02+00:00",
-   "ingested": "2026-12-18T13:44:01.680411+00:00",
-   "headline": "Fed's Williams: Uncertainty around AI is creating market volatility",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900800,
-   "ts": "2026-12-18T13:41:29+00:00",
-   "ingested": "2026-12-18T13:42:21.680971+00:00",
-   "headline": "Fed's Williams: Doesn't have further comment about retirement date",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900799,
-   "ts": "2026-12-18T13:40:52+00:00",
-   "ingested": "2026-12-18T13:42:21.680987+00:00",
-   "headline": "Fed's Williams: Expect the US to grow by about 2.5% next year",
    "channel": "rss",
    "source": "financialjuice"
   }
