@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-22T19:42:07.580518+00:00",
+ "updated": "2026-12-22T19:47:07.590208+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9905107,
+   "ts": "2026-12-22T19:46:47+00:00",
+   "ingested": "2026-12-22T19:47:07.589609+00:00",
+   "headline": "Brent crude futures settle at $93.90/bbl, up $3.29, 3.63%",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9905106,
    "ts": "2026-12-22T19:41:29+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-18T12:42:14+00:00",
    "ingested": "2026-12-18T12:43:21.584090+00:00",
    "headline": "BofA Global Research raises Micron price objective to $1,100 from $950.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900635,
-   "ts": "2026-12-18T12:01:09+00:00",
-   "ingested": "2026-12-18T12:01:41.586521+00:00",
-   "headline": "ECB\u2019s Wunsch: More tightening may be needed to hit 2% goal.",
    "channel": "rss",
    "source": "financialjuice"
   }
