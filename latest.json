@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-22T04:12:04.286411+00:00",
+ "updated": "2026-12-22T04:17:04.300905+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9904090,
+   "ts": "2026-12-22T04:16:25+00:00",
+   "ingested": "2026-12-22T04:17:04.300349+00:00",
+   "headline": "IMF, World Bank debt assessment on Senegal: authorities committed to pursue debt treatment restoring sustainability and closing financing gaps",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9904084,
    "ts": "2026-12-22T04:11:42+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-18T00:00:04+00:00",
    "ingested": "2026-12-18T00:00:30.677158+00:00",
    "headline": "New Zealand business confidence at 54.3% in December vs 57% in previous survey: ANZ Bank survey",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899777,
-   "ts": "2026-12-18T00:00:03+00:00",
-   "ingested": "2026-12-18T00:00:30.677175+00:00",
-   "headline": "New Zealand business activity outlook slips to 45.7% in December from 49.6% in prior survey: ANZ",
    "channel": "rss",
    "source": "financialjuice"
   }
