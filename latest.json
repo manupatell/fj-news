@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-22T06:25:44.558811+00:00",
+ "updated": "2026-12-22T06:27:24.326868+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9904240,
+   "ts": "2026-12-22T06:26:54+00:00",
+   "ingested": "2026-12-22T06:27:24.326311+00:00",
+   "headline": "Commodities Implied Volatility",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904239,
+   "ts": "2026-12-22T06:26:25+00:00",
+   "ingested": "2026-12-22T06:27:24.326330+00:00",
+   "headline": "FX Implied Volatility",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904238,
+   "ts": "2026-12-22T06:26:10+00:00",
+   "ingested": "2026-12-22T06:27:24.326345+00:00",
+   "headline": "US Index Futures Implied Volatility",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9904236,
    "ts": "2026-12-22T06:25:14+00:00",
@@ -3975,30 +3999,6 @@
    "ts": "2026-12-18T02:53:43+00:00",
    "ingested": "2026-12-18T02:54:24.394324+00:00",
    "headline": "BOJ: accommodative financial conditions likely to persist after policy rate shift",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900024,
-   "ts": "2026-12-18T02:53:36+00:00",
-   "ingested": "2026-12-18T02:54:24.394332+00:00",
-   "headline": "BoJ Rate Decision Actual 1.5% (Forecast 1.5%, Previous 1.25%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900023,
-   "ts": "2026-12-18T02:53:31+00:00",
-   "ingested": "2026-12-18T02:54:24.394339+00:00",
-   "headline": "BoJ: companies' funding demand rises, financial institutions maintain proactive lending stance",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900022,
-   "ts": "2026-12-18T02:53:27+00:00",
-   "ingested": "2026-12-18T02:54:24.394347+00:00",
-   "headline": "Boj: Japan's economy likely to keep moderate growth",
    "channel": "rss",
    "source": "financialjuice"
   }
