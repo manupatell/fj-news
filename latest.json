@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-22T23:38:07.527073+00:00",
+ "updated": "2026-12-22T23:39:47.535224+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9905330,
+   "ts": "2026-12-22T23:38:46+00:00",
+   "ingested": "2026-12-22T23:39:47.534633+00:00",
+   "headline": "Trump: Handling of Hamas will be up to Eisenkot",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9905329,
    "ts": "2026-12-22T23:37:53+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-18T14:32:06+00:00",
    "ingested": "2026-12-18T14:32:21.715748+00:00",
    "headline": "China's Foreign Ministry: We're strongly dissatisfied with and firmly oppose Japan's revised security documents, and have lodged solemn representations.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900866,
-   "ts": "2026-12-18T14:23:14+00:00",
-   "ingested": "2026-12-18T14:24:01.696668+00:00",
-   "headline": "US House has enough votes to pass Chinese car ban; voting continues.",
    "channel": "rss",
    "source": "financialjuice"
   }
