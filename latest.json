@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-22T03:48:44.278911+00:00",
+ "updated": "2026-12-22T03:53:44.295512+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9904070,
+   "ts": "2026-12-22T03:52:20+00:00",
+   "ingested": "2026-12-22T03:53:44.294974+00:00",
+   "headline": "Israeli military: sirens blare near Arab al-Aramshe in northern Israel",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9903938,
    "ts": "2026-12-22T01:56:31+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-18T00:00:00+00:00",
    "ingested": "2026-12-18T00:00:30.677207+00:00",
    "headline": "NBNZ Business Outlook Actual 54.3 (Forecast -, Previous 57.0)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899773,
-   "ts": "2026-12-17T23:59:09+00:00",
-   "ingested": "2026-12-18T00:00:30.677217+00:00",
-   "headline": "Japan economy minister Kiuchi: decided to have deputy attend today's BoJ meeting",
    "channel": "rss",
    "source": "financialjuice"
   }
