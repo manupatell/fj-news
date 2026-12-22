@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-22T01:18:44.233045+00:00",
+ "updated": "2026-12-22T01:20:24.248714+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9903894,
+   "ts": "2026-12-22T01:19:51+00:00",
+   "ingested": "2026-12-22T01:20:24.248170+00:00",
+   "headline": "IMF executive board reviews Senegal's misreporting under policy coordination instrument",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9903893,
    "ts": "2026-12-22T01:18:17+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T22:04:36+00:00",
    "ingested": "2026-12-17T22:06:03.260899+00:00",
    "headline": "Arca: Frontier's members Stripe, Shopify, Workday, Anthropic and others to buy about 170,771 tonnes of permanent CO2 removal from Carbon for $84 million",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899674,
-   "ts": "2026-12-17T22:02:48+00:00",
-   "ingested": "2026-12-17T22:04:23.262780+00:00",
-   "headline": "Saudi civil defense issues warning of possible threat in Najran region",
    "channel": "rss",
    "source": "financialjuice"
   }
