@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-22T01:30:24.240862+00:00",
+ "updated": "2026-12-22T01:32:04.275960+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9903910,
+   "ts": "2026-12-22T01:31:37+00:00",
+   "ingested": "2026-12-22T01:32:04.275372+00:00",
+   "headline": "IMF on Senegal: approving immediate release of about $365.6 million",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903909,
+   "ts": "2026-12-22T01:31:36+00:00",
+   "ingested": "2026-12-22T01:32:04.275430+00:00",
+   "headline": "IMF on Senegal: pact permits immediate disbursement of about $365.6 million for budget financing",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903908,
+   "ts": "2026-12-22T01:31:06+00:00",
+   "ingested": "2026-12-22T01:32:04.275454+00:00",
+   "headline": "IMF on Senegal: growth forecast to ease to 3.5% in 2026",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9903906,
    "ts": "2026-12-22T01:29:53+00:00",
@@ -3975,30 +3999,6 @@
    "ts": "2026-12-17T23:56:16+00:00",
    "ingested": "2026-12-17T23:57:10.673564+00:00",
    "headline": "Japan economy minister kiuchi: hopes BoJ will keep cooperating and communicating closely with government, aim for stable and sustainable 2% inflation target",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899771,
-   "ts": "2026-12-17T23:55:38+00:00",
-   "ingested": "2026-12-17T23:57:10.673577+00:00",
-   "headline": "Japan economy minister Kiuchi: declines to comment on BoJ policy and economic impact",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899755,
-   "ts": "2026-12-17T23:30:38+00:00",
-   "ingested": "2026-12-17T23:32:10.663775+00:00",
-   "headline": "Japan core CPI climbs at fastest rate since November 2025",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899752,
-   "ts": "2026-12-17T23:30:14+00:00",
-   "ingested": "2026-12-17T23:30:30.677244+00:00",
-   "headline": "Japan Nov nationwide core-core CPI excluding fresh food, energy prices rises 2.2% yr/yr: govt",
    "channel": "rss",
    "source": "financialjuice"
   }
