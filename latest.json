@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-22T16:26:07.541042+00:00",
+ "updated": "2026-12-22T16:32:47.561525+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9904905,
+   "ts": "2026-12-22T16:32:05+00:00",
+   "ingested": "2026-12-22T16:32:47.560789+00:00",
+   "headline": "US 52-Week Bill Bid-to-Cover Actual 3.250 (Forecast -, Previous 3.040)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904904,
+   "ts": "2026-12-22T16:31:47+00:00",
+   "ingested": "2026-12-22T16:32:47.560801+00:00",
+   "headline": "US 52-Week Bill High Yield Actual 4.515% (Forecast -, Previous 4.365%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9904886,
    "ts": "2026-12-22T16:15:47+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-18T09:01:37+00:00",
    "ingested": "2026-12-18T09:03:21.535994+00:00",
    "headline": "ECB sees wage growth at 2.7% in 3q 2027, 2.5% in 4q 2027",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900434,
-   "ts": "2026-12-18T09:01:13+00:00",
-   "ingested": "2026-12-18T09:01:41.520036+00:00",
-   "headline": "Italian Industrial Sales MoM Actual 0.5% (Forecast -, Previous 3.0%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900433,
-   "ts": "2026-12-18T09:00:30+00:00",
-   "ingested": "2026-12-18T09:01:41.520050+00:00",
-   "headline": "Eurozone Current Account Actual 2.594B (Forecast -, Previous 12.500B)",
    "channel": "rss",
    "source": "financialjuice"
   }
