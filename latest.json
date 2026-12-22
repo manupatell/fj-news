@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-22T00:02:26.968141+00:00",
+ "updated": "2026-12-22T00:04:06.964647+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9903831,
+   "ts": "2026-12-22T00:03:55+00:00",
+   "ingested": "2026-12-22T00:04:06.963996+00:00",
+   "headline": "Anthropic: considering red-teaming policy by asking researchers to explore advancing AI R&D capabilities without violating rules",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903830,
+   "ts": "2026-12-22T00:03:01+00:00",
+   "ingested": "2026-12-22T00:04:06.964022+00:00",
+   "headline": "Anthropic: hope experience aids other AI developers weighing similar delays and policymakers debating legislation",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9903823,
    "ts": "2026-12-22T00:02:11+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-17T21:10:22+00:00",
    "ingested": "2026-12-17T21:11:23.303367+00:00",
    "headline": "Mercor CEO: We\u2019re ending sales to China this month",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899565,
-   "ts": "2026-12-17T21:02:19+00:00",
-   "ingested": "2026-12-17T21:03:03.247500+00:00",
-   "headline": "Micron Q1 2027 Earnings",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899560,
-   "ts": "2026-12-17T20:48:42+00:00",
-   "ingested": "2026-12-17T20:49:43.268478+00:00",
-   "headline": "US Senators probe 'favored' SpaceX treatment in broadband program. $SPCX",
    "channel": "rss",
    "source": "financialjuice"
   }
