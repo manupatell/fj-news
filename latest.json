@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-22T00:17:26.977983+00:00",
+ "updated": "2026-12-22T00:19:06.972907+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9903840,
+   "ts": "2026-12-22T00:17:27+00:00",
+   "ingested": "2026-12-22T00:19:06.972298+00:00",
+   "headline": "China PBOC likely to set yuan midpoint at 6.7026 per dollar: estimate",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9903832,
    "ts": "2026-12-22T00:06:28+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T21:12:38+00:00",
    "ingested": "2026-12-17T21:13:03.304915+00:00",
    "headline": "Micron: Industry data center demand projection for DRAM has strengthened above prior estimates for both calendar 2027 and 2028 $MU",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899582,
-   "ts": "2026-12-17T21:12:19+00:00",
-   "ingested": "2026-12-17T21:13:03.304930+00:00",
-   "headline": "Micron: Continuing to monitor export control licensing, data center regulations & financing, consumer market weakness, which impacted demand outlook $MU",
    "channel": "rss",
    "source": "financialjuice"
   }
