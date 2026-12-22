@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-22T09:13:48.174637+00:00",
+ "updated": "2026-12-22T09:17:08.169140+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9904421,
+   "ts": "2026-12-22T09:10:47+00:00",
+   "ingested": "2026-12-22T09:17:08.168607+00:00",
+   "headline": "Italian PPI YoY Actual 15.2% (Forecast -, Previous 16.0%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904420,
+   "ts": "2026-12-22T09:10:44+00:00",
+   "ingested": "2026-12-22T09:17:08.168636+00:00",
+   "headline": "Italian PPI MoM Actual 0.3% (Forecast -, Previous 1.6%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9904419,
    "ts": "2026-12-22T09:02:27+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-18T06:01:04+00:00",
    "ingested": "2026-12-18T06:02:44.489352+00:00",
    "headline": "Russian Defence Ministry: vessel with military cargo struck in Black Sea",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900193,
-   "ts": "2026-12-18T05:44:35+00:00",
-   "ingested": "2026-12-18T05:46:04.440859+00:00",
-   "headline": "Dollar/yen extends losses, last down 0.43% at 160.820",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900192,
-   "ts": "2026-12-18T05:37:26+00:00",
-   "ingested": "2026-12-18T05:37:44.429111+00:00",
-   "headline": "Three killed, eight wounded in Ukrainian strike on Russia-held Luhansk: Russia-installed official",
    "channel": "rss",
    "source": "financialjuice"
   }
