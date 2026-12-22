@@ -1,7 +1,55 @@
 {
- "updated": "2026-12-22T06:32:24.326072+00:00",
+ "updated": "2026-12-22T06:34:04.329506+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9904255,
+   "ts": "2026-12-22T06:33:44+00:00",
+   "ingested": "2026-12-22T06:34:04.328838+00:00",
+   "headline": "SNB Interest Rate Probabilities",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904254,
+   "ts": "2026-12-22T06:33:28+00:00",
+   "ingested": "2026-12-22T06:34:04.328858+00:00",
+   "headline": "RBNZ Interest Rate Probabilities",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904253,
+   "ts": "2026-12-22T06:33:09+00:00",
+   "ingested": "2026-12-22T06:34:04.328872+00:00",
+   "headline": "RBA Interest Rate Probabilities",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904252,
+   "ts": "2026-12-22T06:32:52+00:00",
+   "ingested": "2026-12-22T06:34:04.328885+00:00",
+   "headline": "BoJ Interest Rate Probabilities",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904251,
+   "ts": "2026-12-22T06:32:35+00:00",
+   "ingested": "2026-12-22T06:34:04.328897+00:00",
+   "headline": "BoC Interest Rate Probabilities",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904245,
+   "ts": "2026-12-22T06:32:17+00:00",
+   "ingested": "2026-12-22T06:34:04.328908+00:00",
+   "headline": "BoE Interest Rate Probabilities",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9904244,
    "ts": "2026-12-22T06:32:00+00:00",
@@ -3951,54 +3999,6 @@
    "ts": "2026-12-18T02:55:23+00:00",
    "ingested": "2026-12-18T02:56:04.395671+00:00",
    "headline": "BOJ's Sato considered both upside and downside uncertainties in economic activity, prices increased recently",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900033,
-   "ts": "2026-12-18T02:55:10+00:00",
-   "ingested": "2026-12-18T02:56:04.395681+00:00",
-   "headline": "BOJ: must stay alert to risks like Middle East conflict, AI progress, FX swings and effects on Japan's economy, prices",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900032,
-   "ts": "2026-12-18T02:54:53+00:00",
-   "ingested": "2026-12-18T02:56:04.395688+00:00",
-   "headline": "BOJ's Asada considered desirable to maintain guidance for money market operations",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900031,
-   "ts": "2026-12-18T02:54:34+00:00",
-   "ingested": "2026-12-18T02:56:04.395697+00:00",
-   "headline": "BOJ: risk of medium- to long-term inflation expectations rising and core CPI inflation exceeding 2% price stability target",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900030,
-   "ts": "2026-12-18T02:54:34+00:00",
-   "ingested": "2026-12-18T02:56:04.395704+00:00",
-   "headline": "BoJ: expect to continue hiking interest rates amid economic conditions",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900029,
-   "ts": "2026-12-18T02:54:20+00:00",
-   "ingested": "2026-12-18T02:56:04.395717+00:00",
-   "headline": "BOJ\u2019s Asada considered: to further assess cumulative impact of past rate hikes on economic activity, prices emerging with time lag",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900028,
-   "ts": "2026-12-18T02:54:13+00:00",
-   "ingested": "2026-12-18T02:54:24.394293+00:00",
-   "headline": "BOJ: will conduct monetary policy as appropriate to sustainably and stably achieve price target",
    "channel": "rss",
    "source": "financialjuice"
   }
