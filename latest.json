@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-22T01:23:44.242369+00:00",
+ "updated": "2026-12-22T01:30:24.240862+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9903906,
+   "ts": "2026-12-22T01:29:53+00:00",
+   "ingested": "2026-12-22T01:30:24.240262+00:00",
+   "headline": "IMF: executive board approves $2 billion extended credit facility for Senegal",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903905,
+   "ts": "2026-12-22T01:29:28+00:00",
+   "ingested": "2026-12-22T01:30:24.240285+00:00",
+   "headline": "South Korea finance ministry prepared to implement measures to stabilize stock, bond, forex markets",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903904,
+   "ts": "2026-12-22T01:29:27+00:00",
+   "ingested": "2026-12-22T01:30:24.240303+00:00",
+   "headline": "South Korea finance ministry forecasts 2027 GDP expansion at 3.9%, up from 2.2% previously",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903903,
+   "ts": "2026-12-22T01:29:27+00:00",
+   "ingested": "2026-12-22T01:30:24.240318+00:00",
+   "headline": "South Korea finance ministry plans gradual removal of nationwide fuel price caps next year",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9903902,
+   "ts": "2026-12-22T01:29:27+00:00",
+   "ingested": "2026-12-22T01:30:24.240333+00:00",
+   "headline": "South Korea finance ministry to prioritize economic policy on tackling inequality",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9903901,
    "ts": "2026-12-22T01:23:15+00:00",
@@ -3959,46 +3999,6 @@
    "ts": "2026-12-17T23:30:14+00:00",
    "ingested": "2026-12-17T23:30:30.677244+00:00",
    "headline": "Japan Nov nationwide core-core CPI excluding fresh food, energy prices rises 2.2% yr/yr: govt",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899751,
-   "ts": "2026-12-17T23:30:05+00:00",
-   "ingested": "2026-12-17T23:30:30.677259+00:00",
-   "headline": "Japan Nov nationwide core CPI rises 2.6% yr/yr: govt (Poll: 2.6%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899750,
-   "ts": "2026-12-17T23:30:05+00:00",
-   "ingested": "2026-12-17T23:30:30.677268+00:00",
-   "headline": "Japan Nov CPI excluding fresh food, energy rises 2.2% yr/yr: govt",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899749,
-   "ts": "2026-12-17T23:30:05+00:00",
-   "ingested": "2026-12-17T23:30:30.677277+00:00",
-   "headline": "Japan Nov Nationwide overall CPI rises 2.5% yr/yr: govt",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899748,
-   "ts": "2026-12-17T23:30:03+00:00",
-   "ingested": "2026-12-17T23:30:30.677285+00:00",
-   "headline": "Japanese Core CPI Nationwide YoY Actual 2.6% (Forecast 2.6%, Previous 2.2%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899747,
-   "ts": "2026-12-17T23:30:03+00:00",
-   "ingested": "2026-12-17T23:30:30.677293+00:00",
-   "headline": "Japanese CPI Overall Nationwide Actual 2.5% (Forecast 2.5%, Previous 2.3%)",
    "channel": "rss",
    "source": "financialjuice"
   }
