@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-22T08:25:28.154975+00:00",
+ "updated": "2026-12-22T08:35:28.161348+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9904382,
+   "ts": "2026-12-22T08:33:49+00:00",
+   "ingested": "2026-12-22T08:35:28.160883+00:00",
+   "headline": "ECB's Kazaks: Another hike needed as things stand, but price path key.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9904350,
    "ts": "2026-12-22T08:14:34+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-18T05:01:04+00:00",
    "ingested": "2026-12-18T05:02:44.425256+00:00",
    "headline": "Jpmorgan's Dimon tells bank CEOs he targets July for post-quantum encryption readiness, sources say",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900079,
-   "ts": "2026-12-18T03:39:25+00:00",
-   "ingested": "2026-12-18T03:41:04.405063+00:00",
-   "headline": "China finance ministry offers 3-year bonds at 1.0289% yield: traders",
    "channel": "rss",
    "source": "financialjuice"
   }
