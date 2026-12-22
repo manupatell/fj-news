@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-22T04:40:24.308263+00:00",
+ "updated": "2026-12-22T04:50:24.299234+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9904118,
+   "ts": "2026-12-22T04:49:16+00:00",
+   "ingested": "2026-12-22T04:50:24.298709+00:00",
+   "headline": "Russian military strikes cargo ship carrying military supplies in Black Sea: Russian newswires cite defence ministry",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9904102,
    "ts": "2026-12-22T04:19:25+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-18T00:01:02+00:00",
    "ingested": "2026-12-18T00:02:10.677784+00:00",
    "headline": "UK GfK consumer confidence index -22 in Dec vs -22 in Nov Poll -21",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899792,
-   "ts": "2026-12-18T00:01:02+00:00",
-   "ingested": "2026-12-18T00:02:10.677793+00:00",
-   "headline": "UK vehicle output dropped 16.1% YoY to 55,369 units in November: SMMT",
    "channel": "rss",
    "source": "financialjuice"
   }
