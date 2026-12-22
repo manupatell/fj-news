@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-22T01:52:04.254507+00:00",
+ "updated": "2026-12-22T01:57:04.259527+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9903938,
+   "ts": "2026-12-22T01:56:31+00:00",
+   "ingested": "2026-12-22T01:57:04.259026+00:00",
+   "headline": "Oasis Management to initiate tender offers for three Japanese REITs valued at about 274 billion yen, Nikkei says",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9903910,
    "ts": "2026-12-22T01:31:37+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-17T23:59:09+00:00",
    "ingested": "2026-12-18T00:00:30.677217+00:00",
    "headline": "Japan economy minister Kiuchi: decided to have deputy attend today's BoJ meeting",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899772,
-   "ts": "2026-12-17T23:56:16+00:00",
-   "ingested": "2026-12-17T23:57:10.673564+00:00",
-   "headline": "Japan economy minister kiuchi: hopes BoJ will keep cooperating and communicating closely with government, aim for stable and sustainable 2% inflation target",
    "channel": "rss",
    "source": "financialjuice"
   }
