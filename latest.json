@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-22T22:46:27.522956+00:00",
+ "updated": "2026-12-22T22:53:07.512201+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9905285,
+   "ts": "2026-12-22T22:52:22+00:00",
+   "ingested": "2026-12-22T22:53:07.511638+00:00",
+   "headline": "Rubio and Brazilian foreign minister agree US will reinstate Brazil's ambassador visa to Washington",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9905284,
+   "ts": "2026-12-22T22:51:48+00:00",
+   "ingested": "2026-12-22T22:53:07.511654+00:00",
+   "headline": "Rubio and Brazilian foreign minister agree Brazil will grant agrement and issue visa for U.S. ambassador-designate: statement",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9905270,
    "ts": "2026-12-22T22:35:29+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-18T13:39:39+00:00",
    "ingested": "2026-12-18T13:40:41.378261+00:00",
    "headline": "Fed's Williams: AI to raise productivity and the neutral rate",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900793,
-   "ts": "2026-12-18T13:39:23+00:00",
-   "ingested": "2026-12-18T13:40:41.378272+00:00",
-   "headline": "Fed's Williams: There is a great deal of uncertainty around AI investment outlook",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900792,
-   "ts": "2026-12-18T13:38:03+00:00",
-   "ingested": "2026-12-18T13:39:01.355910+00:00",
-   "headline": "Fed's Williams: Monetary policy needs to be more restrictive to balance activity - CNBC",
    "channel": "rss",
    "source": "financialjuice"
   }
