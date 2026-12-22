@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-22T12:53:28.254241+00:00",
+ "updated": "2026-12-22T13:00:08.234484+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9904634,
+   "ts": "2026-12-22T12:59:56+00:00",
+   "ingested": "2026-12-22T13:00:08.233949+00:00",
+   "headline": "Secured Overnight Financing Rate 4.17% Dec. 21 vs 4.18% Dec. 18.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904633,
+   "ts": "2026-12-22T12:59:27+00:00",
+   "ingested": "2026-12-22T13:00:08.233975+00:00",
+   "headline": "Iran's IRGC claims 4 tankers caught fire in Hormuz today - IRNA.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9904577,
    "ts": "2026-12-22T12:03:05+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-18T06:38:55+00:00",
    "ingested": "2026-12-18T06:39:24.435442+00:00",
    "headline": "BoJ's Governor Ueda: Need to be mindful of various upside price risks.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900259,
-   "ts": "2026-12-18T06:36:24+00:00",
-   "ingested": "2026-12-18T06:37:44.438800+00:00",
-   "headline": "BoJ's Governor Ueda: BoJ will consider adjustment timing, pace while looking at likelihood of achieving economic, price outlook baseline scenario as well as risks to those outlook.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900258,
-   "ts": "2026-12-18T06:35:11+00:00",
-   "ingested": "2026-12-18T06:36:04.468358+00:00",
-   "headline": "BoJ's Governor Ueda: Japan's financial conditions have been accommodative.",
    "channel": "rss",
    "source": "financialjuice"
   }
