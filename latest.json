@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-22T15:59:27.527140+00:00",
+ "updated": "2026-12-22T16:01:07.535567+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9904870,
+   "ts": "2026-12-22T16:00:44+00:00",
+   "ingested": "2026-12-22T16:01:07.534844+00:00",
+   "headline": "us to sell $90 bln 4-week bills on December 24th, to settle on December 29th",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9904831,
    "ts": "2026-12-22T15:18:49+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-18T08:00:56+00:00",
    "ingested": "2026-12-18T08:01:41.533501+00:00",
    "headline": "Currency Strength Chart: Strongest: AUD, JPY, CHF, CAD, NZD, USD, GBP, EUR - Weakest",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900361,
-   "ts": "2026-12-18T07:45:00+00:00",
-   "ingested": "2026-12-18T07:46:41.531267+00:00",
-   "headline": "French PPI YoY Actual 7.8% (Forecast -, Previous 8.2%)",
    "channel": "rss",
    "source": "financialjuice"
   }
