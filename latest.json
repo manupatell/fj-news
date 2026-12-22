@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-22T23:24:47.534412+00:00",
+ "updated": "2026-12-22T23:33:07.529889+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9905311,
+   "ts": "2026-12-22T23:31:26+00:00",
+   "ingested": "2026-12-22T23:33:07.529289+00:00",
+   "headline": "Australia's ACCC sees Australian east coast facing 4 PJ deficit to 18 PJ excess for Q2",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9905309,
    "ts": "2026-12-22T23:23:56+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-18T13:40:09+00:00",
    "ingested": "2026-12-18T13:40:41.378237+00:00",
    "headline": "Fed's Williams: Not surprising to see volatility around AI investment",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900795,
-   "ts": "2026-12-18T13:39:54+00:00",
-   "ingested": "2026-12-18T13:40:41.378250+00:00",
-   "headline": "Fed's Williams: Expect much of the near-term AI investment to continue",
    "channel": "rss",
    "source": "financialjuice"
   }
