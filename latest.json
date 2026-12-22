@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-22T11:15:08.207305+00:00",
+ "updated": "2026-12-22T11:18:28.205456+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9904521,
+   "ts": "2026-12-22T11:17:01+00:00",
+   "ingested": "2026-12-22T11:18:28.204876+00:00",
+   "headline": "EU Spokesperson: The EU is ready to take necessary steps to protect its interest in light of us match act.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9904448,
    "ts": "2026-12-22T09:32:40+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-18T06:34:23+00:00",
    "ingested": "2026-12-18T06:36:04.468372+00:00",
    "headline": "BoJ's Governor Ueda: We need to keep paying attention to impact of middle east situation, AI development, Forex moves on Japan's economy, prices.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900256,
-   "ts": "2026-12-18T06:33:57+00:00",
-   "ingested": "2026-12-18T06:34:24.436263+00:00",
-   "headline": "BoJ's Governor Ueda: Underlying inflation is consistent with price goal.",
    "channel": "rss",
    "source": "financialjuice"
   }
