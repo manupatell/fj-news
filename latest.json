@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-22T17:16:07.544726+00:00",
+ "updated": "2026-12-22T17:17:47.565053+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9904952,
+   "ts": "2026-12-22T17:16:23+00:00",
+   "ingested": "2026-12-22T17:17:47.564354+00:00",
+   "headline": "Meta can't use Section 230 against ad deception suit. $META",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9904946,
    "ts": "2026-12-22T17:05:26+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-18T10:00:58+00:00",
    "ingested": "2026-12-18T10:01:41.539945+00:00",
    "headline": "Bundesbank lifts German inflation forecasts, sees inflation picking up to 3.2% in 2027 from 2.7% in 2026",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900503,
-   "ts": "2026-12-18T10:00:45+00:00",
-   "ingested": "2026-12-18T10:01:41.539958+00:00",
-   "headline": "Bundesbank sees Germany growing 0.4% in Q4 2026, 0.3% in Q1 2027; growth driven by Govt spending, rising exports and a recovery in private domestic demand",
    "channel": "rss",
    "source": "financialjuice"
   }
