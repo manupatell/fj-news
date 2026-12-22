@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-22T21:24:47.503190+00:00",
+ "updated": "2026-12-22T21:29:47.494325+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9905191,
+   "ts": "2026-12-22T21:28:16+00:00",
+   "ingested": "2026-12-22T21:29:47.493620+00:00",
+   "headline": "UKMTO gets a report of an incident involving a bulk carrier and forces.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9905174,
    "ts": "2026-12-22T21:13:33+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-18T13:18:36+00:00",
    "ingested": "2026-12-18T13:20:31.437330+00:00",
    "headline": "US Senator McCormick: Hearing shows China chip export controls failed",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900766,
-   "ts": "2026-12-18T13:18:01+00:00",
-   "ingested": "2026-12-18T13:18:21.591218+00:00",
-   "headline": "White House NEC Director Hassett: Trailing 6-month top-line CPI was only 1.9%",
    "channel": "rss",
    "source": "financialjuice"
   }
