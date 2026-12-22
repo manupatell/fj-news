@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-22T21:01:27.496617+00:00",
+ "updated": "2026-12-22T21:04:47.484494+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9905171,
+   "ts": "2026-12-22T21:03:40+00:00",
+   "ingested": "2026-12-22T21:04:47.483728+00:00",
+   "headline": "Nvidia chips went to Iran via China and Southeast Asia - NYT. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9905156,
    "ts": "2026-12-22T21:01:05+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-18T13:17:16+00:00",
    "ingested": "2026-12-18T13:18:21.591232+00:00",
    "headline": "White House NEC Director Hassett: Lots of good news on forward-looking inflation",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900746,
-   "ts": "2026-12-18T13:15:43+00:00",
-   "ingested": "2026-12-18T13:16:41.596206+00:00",
-   "headline": "WH Sr. Adviser Hassett: There's an argument for the Fed holding, cutting or hiking",
    "channel": "rss",
    "source": "financialjuice"
   }
