@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-22T16:14:27.518217+00:00",
+ "updated": "2026-12-22T16:16:07.573272+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9904886,
+   "ts": "2026-12-22T16:15:47+00:00",
+   "ingested": "2026-12-22T16:16:07.572520+00:00",
+   "headline": "Fed bids for 52-Week bills total $4.7 bln",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9904876,
    "ts": "2026-12-22T16:02:43+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-18T09:00:30+00:00",
    "ingested": "2026-12-18T09:01:41.520050+00:00",
    "headline": "Eurozone Current Account Actual 2.594B (Forecast -, Previous 12.500B)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900392,
-   "ts": "2026-12-18T08:05:16+00:00",
-   "ingested": "2026-12-18T08:06:41.592497+00:00",
-   "headline": "MUFG to raise yen deposit rate to 0.6% from 0.5% from February 1.",
    "channel": "rss",
    "source": "financialjuice"
   }
