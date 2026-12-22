@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-22T05:15:24.348885+00:00",
+ "updated": "2026-12-22T05:23:44.311603+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9904169,
+   "ts": "2026-12-22T05:23:11+00:00",
+   "ingested": "2026-12-22T05:23:44.310934+00:00",
+   "headline": "China commerce ministry: Beijing will firmly respond with countermeasures if U.S. maintains export curbs",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904168,
+   "ts": "2026-12-22T05:23:11+00:00",
+   "ingested": "2026-12-22T05:23:44.310960+00:00",
+   "headline": "China\u2019s commerce ministry on US export control act: if US persists, China will firmly adopt countermeasures",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904167,
+   "ts": "2026-12-22T05:22:59+00:00",
+   "ingested": "2026-12-22T05:23:44.310978+00:00",
+   "headline": "China commerce ministry: strongly urges U.S. to immediately halt improper export control measures",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904166,
+   "ts": "2026-12-22T05:22:49+00:00",
+   "ingested": "2026-12-22T05:23:44.310998+00:00",
+   "headline": "China's commerce ministry on US export controls: urges US to immediately end 'wrong practices' and cooperate with China to implement leaders' consensus",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9904147,
    "ts": "2026-12-22T05:14:04+00:00",
@@ -3967,38 +3999,6 @@
    "ts": "2026-12-18T02:53:08+00:00",
    "ingested": "2026-12-18T02:54:24.394417+00:00",
    "headline": "BoJ lifts short-term interest rate target, first time delivering three hikes in a year since 1989",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900011,
-   "ts": "2026-12-18T02:53:06+00:00",
-   "ingested": "2026-12-18T02:54:24.394424+00:00",
-   "headline": "BoJ lifts short-term interest rate target to 1.50% from 1.25%, highest since 1995",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899991,
-   "ts": "2026-12-18T02:21:26+00:00",
-   "ingested": "2026-12-18T02:22:44.406606+00:00",
-   "headline": "Dollar/yen extends losses, last down 0.25% at 161.110",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899990,
-   "ts": "2026-12-18T02:04:38+00:00",
-   "ingested": "2026-12-18T02:06:04.377567+00:00",
-   "headline": "South Korea government approves $7.6 billion transfer to US for Texas power plant investment: industry ministry",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899863,
-   "ts": "2026-12-18T01:21:27+00:00",
-   "ingested": "2026-12-18T01:22:29.533362+00:00",
-   "headline": "China central bank injects 246.5 billion yuan via overnight reverse repos at 1.25%: statement",
    "channel": "rss",
    "source": "financialjuice"
   }
