@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-22T23:56:27.526442+00:00",
+ "updated": "2026-12-22T23:59:47.537422+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9905356,
+   "ts": "2026-12-22T23:59:32+00:00",
+   "ingested": "2026-12-22T23:59:47.536893+00:00",
+   "headline": "BOJ minutes: many members said central bank must communicate to markets to avoid sparking worry it might reconsider pace of its ETF sales soon",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9905355,
    "ts": "2026-12-22T23:55:54+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-18T16:02:07+00:00",
    "ingested": "2026-12-18T16:03:01.782236+00:00",
    "headline": "OpenAI: Introducing GPT-Live-1.2 with full-duplex video",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900977,
-   "ts": "2026-12-18T15:56:36+00:00",
-   "ingested": "2026-12-18T15:58:01.727367+00:00",
-   "headline": "The EU and the UK expected to agree a two-year delay to the post-Brexit EV trade deal to avoid tariffs - Sources",
    "channel": "rss",
    "source": "financialjuice"
   }
