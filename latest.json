@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-22T22:26:27.515054+00:00",
+ "updated": "2026-12-22T22:31:27.528000+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9905256,
+   "ts": "2026-12-22T22:30:16+00:00",
+   "ingested": "2026-12-22T22:31:27.527295+00:00",
+   "headline": "Iraq forms second panel to identify those responsible for ship attacks: orders report within 24 hours - statement",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9905255,
+   "ts": "2026-12-22T22:29:38+00:00",
+   "ingested": "2026-12-22T22:31:27.527311+00:00",
+   "headline": "Iraq creates panel led by pro-Iranian Hadi al-Amiri to oversee attacks on ships carrying Iraqi oil, visit Iran: statement",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9905254,
    "ts": "2026-12-22T22:26:00+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-18T13:37:07+00:00",
    "ingested": "2026-12-18T13:37:21.365058+00:00",
    "headline": "Fed's Williams: Current outlook does imply higher rates",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900789,
-   "ts": "2026-12-18T13:36:58+00:00",
-   "ingested": "2026-12-18T13:37:21.365074+00:00",
-   "headline": "Fed's Williams: The 'new thing' for inflation is demand factors",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900788,
-   "ts": "2026-12-18T13:35:48+00:00",
-   "ingested": "2026-12-18T13:37:21.365087+00:00",
-   "headline": "Fed's Williams: Expects easing energy and tariff factors will help cool inflation - CNBC",
    "channel": "rss",
    "source": "financialjuice"
   }
