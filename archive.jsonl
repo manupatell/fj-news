@@ -31247,3 +31247,4 @@
 {"guid": 9906272, "ts": "2026-12-23T15:30:01+00:00", "ingested": "2026-12-23T15:31:04.357833+00:00", "headline": "EIA Crude Oil Inventories Actual 0.828M (Forecast -1M, Previous -2.074M)", "channel": "rss", "source": "financialjuice"}
 {"guid": 9906273, "ts": "2026-12-23T15:30:01+00:00", "ingested": "2026-12-23T15:31:04.357823+00:00", "headline": "EIA Gasoline Inventories Actual 0.877M (Forecast 2M, Previous 3.109M)", "channel": "rss", "source": "financialjuice"}
 {"guid": 9906274, "ts": "2026-12-23T15:30:02+00:00", "ingested": "2026-12-23T15:31:04.357810+00:00", "headline": "EIA Distillate Inventories Actual 1.661M (Forecast 1M, Previous 0.637M)", "channel": "rss", "source": "financialjuice"}
+{"guid": 9906275, "ts": "2026-12-23T15:30:37+00:00", "ingested": "2026-12-23T15:34:24.333300+00:00", "headline": "EIA Crude Cushing Inventories  Actual 1.218M (Forecast -, Previous -0.257M)", "channel": "rss", "source": "financialjuice"}
