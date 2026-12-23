@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-23T19:06:04.392812+00:00",
+ "updated": "2026-12-23T19:14:24.382993+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9906509,
+   "ts": "2026-12-23T19:13:18+00:00",
+   "ingested": "2026-12-23T19:14:24.382585+00:00",
+   "headline": "SpaceX acknowledges deliberately capping speed of Starlink-based communications in Ukraine; slowdowns came in two phases during this fall - WSJ $SPCX",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9906501,
    "ts": "2026-12-23T18:55:22+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-19T13:57:57+00:00",
    "ingested": "2026-12-19T13:58:47.487670+00:00",
    "headline": "Yemen's Houthis: hit al Madaya power station in Saudi Arabia's Jazan region for second time; no Saudi confirmation",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9901862,
-   "ts": "2026-12-19T13:32:32+00:00",
-   "ingested": "2026-12-19T13:33:47.510478+00:00",
-   "headline": "Colombia's congress approves tax reform law, weakened by significant changes to government's initial plan",
    "channel": "rss",
    "source": "financialjuice"
   }
