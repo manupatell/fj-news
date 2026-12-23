@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-23T12:00:21.022100+00:00",
+ "updated": "2026-12-23T12:05:21.025314+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9905998,
+   "ts": "2026-12-23T12:00:19+00:00",
+   "ingested": "2026-12-23T12:05:21.024771+00:00",
+   "headline": "US MBA 30-Yr Mortgage Rate Actual 7.30% (Forecast -, Previous 7.32%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9905997,
    "ts": "2026-12-23T12:00:00+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-18T19:31:12+00:00",
    "ingested": "2026-12-18T19:32:40.689421+00:00",
    "headline": "NYMEX diesel January futures settle at $3.3316 a gallon",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9901195,
-   "ts": "2026-12-18T19:31:02+00:00",
-   "ingested": "2026-12-18T19:32:40.689432+00:00",
-   "headline": "NYMEX WTI crude January futures settle at $81.25 a barrel, down 26 cents, 0.32%",
    "channel": "rss",
    "source": "financialjuice"
   }
