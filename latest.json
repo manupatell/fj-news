@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-23T20:42:44.414655+00:00",
+ "updated": "2026-12-23T20:53:22.222837+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9906586,
+   "ts": "2026-12-23T20:51:43+00:00",
+   "ingested": "2026-12-23T20:53:22.222030+00:00",
+   "headline": "US Treasury's Bessent: US and China have agreed to a six-month extension of the Busan agreement to July 10th, 2027.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9906570,
    "ts": "2026-12-23T20:20:55+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-19T18:17:23+00:00",
    "ingested": "2026-12-19T18:19:03.982165+00:00",
    "headline": "Saudi-led coalition: dealt with three vessels transporting resources to Ras Isa port, accused of smuggling",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9901936,
-   "ts": "2026-12-19T18:16:20+00:00",
-   "ingested": "2026-12-19T18:17:23.976505+00:00",
-   "headline": "Saudi-led coalition: unauthorized vessels entering Yemeni ports will face consequences",
    "channel": "rss",
    "source": "financialjuice"
   }
