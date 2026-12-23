@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-23T22:03:22.250055+00:00",
+ "updated": "2026-12-23T22:05:02.258735+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9906659,
+   "ts": "2026-12-23T22:04:49+00:00",
+   "ingested": "2026-12-23T22:05:02.258024+00:00",
+   "headline": "Veritone offers 70.38 million shares of common stock by selling shareholders: SEC filing",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9906654,
    "ts": "2026-12-23T22:02:29+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-20T11:12:00+00:00",
    "ingested": "2026-12-20T11:12:24.561537+00:00",
    "headline": "Iran's Mehr News Agency: Two cars explode in Safadasht west of Tehran, cause unclear",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902219,
-   "ts": "2026-12-20T11:02:15+00:00",
-   "ingested": "2026-12-20T11:04:04.560809+00:00",
-   "headline": "OpenAI encounters tougher lender demands as concerns about its future rise - FT",
    "channel": "rss",
    "source": "financialjuice"
   }
