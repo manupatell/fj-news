@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-23T18:52:44.386569+00:00",
+ "updated": "2026-12-23T18:54:24.378692+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9906499,
+   "ts": "2026-12-23T18:53:48+00:00",
+   "ingested": "2026-12-23T18:54:24.378304+00:00",
+   "headline": "Israel and US agree after meeting to resume discussions at the Israeli-American Strategic Forum on Iran - Israel's N12 News",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9906498,
    "ts": "2026-12-23T18:51:31+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-19T13:25:09+00:00",
    "ingested": "2026-12-19T13:25:27.492844+00:00",
    "headline": "Ukrainian military hits Ilsky oil refinery in Russia's Krasnodar region: Ukrainian general staff",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9901837,
-   "ts": "2026-12-19T12:40:10+00:00",
-   "ingested": "2026-12-19T12:40:27.473298+00:00",
-   "headline": "Yemen's Houthis say they struck three power plants in Saudi Arabia's Jazan region, no Saudi confirmation",
    "channel": "rss",
    "source": "financialjuice"
   }
