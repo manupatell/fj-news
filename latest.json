@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-23T07:35:04.107174+00:00",
+ "updated": "2026-12-23T07:40:04.094276+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9905776,
+   "ts": "2026-12-23T07:38:35+00:00",
+   "ingested": "2026-12-23T07:40:04.093579+00:00",
+   "headline": "Japan to reduce 2-year JGB issuance from January.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9905775,
    "ts": "2026-12-23T07:33:30+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-18T17:01:13+00:00",
    "ingested": "2026-12-18T17:02:01.834028+00:00",
    "headline": "Microsoft: To update technical guidance and mobilize field and partner ecosystem under move to post-quantum cryptography. $MSFT",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9901045,
-   "ts": "2026-12-18T17:00:59+00:00",
-   "ingested": "2026-12-18T17:02:01.834042+00:00",
-   "headline": "Microsoft: Accelerating target to transition critical products and services to hybrid cryptography to end-2027 from 2029. $MSFT",
    "channel": "rss",
    "source": "financialjuice"
   }
