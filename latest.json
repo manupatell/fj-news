@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-23T23:41:42.274497+00:00",
+ "updated": "2026-12-23T23:51:42.284265+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9906762,
+   "ts": "2026-12-23T23:50:22+00:00",
+   "ingested": "2026-12-23T23:51:42.283506+00:00",
+   "headline": "Foreign Investment Japanese Stocks Actual 248.8B (Forecast -, Previous -547.1B)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9906761,
+   "ts": "2026-12-23T23:50:22+00:00",
+   "ingested": "2026-12-23T23:51:42.283521+00:00",
+   "headline": "Japanese Foreign Bond Investment Actual -1,361.7B (Forecast -, Previous 611.5B ,Revision 621.7B)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9906763,
+   "ts": "2026-12-23T23:50:04+00:00",
+   "ingested": "2026-12-23T23:51:42.283533+00:00",
+   "headline": "fy2027 japan government bond sales to reach 168.5 trillion yen, steady with fy2026 initial budget: sources",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9906760,
+   "ts": "2026-12-23T23:50:02+00:00",
+   "ingested": "2026-12-23T23:51:42.283543+00:00",
+   "headline": "Japanese Service PPI Actual 3.7% (Forecast 4%, Previous 4.2%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9906742,
    "ts": "2026-12-23T23:39:55+00:00",
@@ -3967,38 +3999,6 @@
    "ts": "2026-12-20T13:15:32+00:00",
    "ingested": "2026-12-20T13:15:44.609205+00:00",
    "headline": "Ukrainian military: railway section of Crimean bridge hit, transport halted",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902272,
-   "ts": "2026-12-20T13:04:33+00:00",
-   "ingested": "2026-12-20T13:05:44.605181+00:00",
-   "headline": "Iraq\u2019s joint border security operations room to be led by commander-in-chief of armed forces; army to head field operations, prime minister\u2019s office says",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902271,
-   "ts": "2026-12-20T13:03:59+00:00",
-   "ingested": "2026-12-20T13:05:44.605210+00:00",
-   "headline": "Iraq agrees to set up joint operations room to oversee security across all international borders, including Kurdistan region: PM's office",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902266,
-   "ts": "2026-12-20T13:01:00+00:00",
-   "ingested": "2026-12-20T13:02:24.615160+00:00",
-   "headline": "Two oil tankers hit by drones in ship-to-ship transfer zone at Iraq's Basra ports: security and port sources",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902251,
-   "ts": "2026-12-20T12:26:46+00:00",
-   "ingested": "2026-12-20T12:27:24.591151+00:00",
-   "headline": "Hezbollah chief Naim Qassem calls for ousting of US ambassador from Lebanon",
    "channel": "rss",
    "source": "financialjuice"
   }
