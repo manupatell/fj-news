@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-23T20:55:02.227077+00:00",
+ "updated": "2026-12-23T20:58:22.232865+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9906589,
+   "ts": "2026-12-23T20:57:12+00:00",
+   "ingested": "2026-12-23T20:58:22.232093+00:00",
+   "headline": "OpenAI's Sam Altman: OpenAI's commitment to safety does not depend on whether or how governments regulate AI",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9906588,
    "ts": "2026-12-23T20:53:33+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-19T18:50:03+00:00",
    "ingested": "2026-12-19T18:50:43.991499+00:00",
    "headline": "Yemen's Houthis issue evacuation alert for Saudi Arabia's Jeddah port",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9901940,
-   "ts": "2026-12-19T18:18:39+00:00",
-   "ingested": "2026-12-19T18:19:03.982147+00:00",
-   "headline": "Saudi-led coalition: vessels entered Yemeni territorial waters without permits, breaching UN verification mechanism",
    "channel": "rss",
    "source": "financialjuice"
   }
