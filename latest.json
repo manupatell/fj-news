@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-23T00:43:07.558982+00:00",
+ "updated": "2026-12-23T00:48:07.568769+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9905393,
+   "ts": "2026-12-23T00:46:52+00:00",
+   "ingested": "2026-12-23T00:48:07.568127+00:00",
+   "headline": "ASIC: corporate site and Moneysmart to stay accessible",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9905392,
+   "ts": "2026-12-23T00:46:39+00:00",
+   "ingested": "2026-12-23T00:48:07.568141+00:00",
+   "headline": "ASIC: recognise temporary suspension of services could impact timely lodgement and annual review compliance",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9905376,
    "ts": "2026-12-23T00:22:54+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-18T16:16:05+00:00",
    "ingested": "2026-12-18T16:16:21.769456+00:00",
    "headline": "Edison: QatarEnergy extends force majeure until early May 2027; 51 LNG cargoes (6.4 bcm) affected since April 2026, over 80% replaced as of December 18th.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900997,
-   "ts": "2026-12-18T16:10:38+00:00",
-   "ingested": "2026-12-18T16:11:21.775893+00:00",
-   "headline": "Google launches Gemini Helium AI model that can cut coding costs - CNBC",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900996,
-   "ts": "2026-12-18T16:08:37+00:00",
-   "ingested": "2026-12-18T16:09:41.770064+00:00",
-   "headline": "GM eases plans to have suppliers pull out of China - Sources $GM",
    "channel": "rss",
    "source": "financialjuice"
   }
