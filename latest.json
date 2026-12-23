@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-23T13:20:21.055651+00:00",
+ "updated": "2026-12-23T13:25:21.049411+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9906101,
+   "ts": "2026-12-23T13:24:49+00:00",
+   "ingested": "2026-12-23T13:25:21.048832+00:00",
+   "headline": "Two oil tankers attacked off Basra port - Iraq's State News Agency citing Security Information Service",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9906071,
    "ts": "2026-12-23T12:59:52+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-18T19:43:17+00:00",
    "ingested": "2026-12-18T19:44:20.728133+00:00",
    "headline": "Brent crude futures settle at $90.02/bbl, up 36 cents, 0.4%",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9901198,
-   "ts": "2026-12-18T19:32:08+00:00",
-   "ingested": "2026-12-18T19:32:40.689392+00:00",
-   "headline": "NYMEX Nat Gas January futures settle at $3.5710/mmbtu",
    "channel": "rss",
    "source": "financialjuice"
   }
