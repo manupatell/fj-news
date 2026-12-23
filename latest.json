@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-23T19:39:24.399933+00:00",
+ "updated": "2026-12-23T19:44:24.424667+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9906538,
+   "ts": "2026-12-23T19:42:53+00:00",
+   "ingested": "2026-12-23T19:44:24.424260+00:00",
+   "headline": "Brent crude futures settle at $90.65/bbl, down $3.25, 3.46%",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9906536,
    "ts": "2026-12-23T19:38:11+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-19T18:14:36+00:00",
    "ingested": "2026-12-19T18:15:43.980779+00:00",
    "headline": "Saudi-led coalition: targeted Yemen's Ras Isa port used by Houthis",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9901929,
-   "ts": "2026-12-19T17:58:56+00:00",
-   "ingested": "2026-12-19T18:00:43.990868+00:00",
-   "headline": "Anthropic: probing problem with Apple sign-in on Claude iOS app",
    "channel": "rss",
    "source": "financialjuice"
   }
