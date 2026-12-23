@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-23T17:56:04.407338+00:00",
+ "updated": "2026-12-23T18:01:04.374807+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9906434,
+   "ts": "2026-12-23T18:00:53+00:00",
+   "ingested": "2026-12-23T18:01:04.374234+00:00",
+   "headline": "US Baker Hughes Oil Rig Count Actual 477 (Forecast -, Previous 476)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9906433,
+   "ts": "2026-12-23T18:00:53+00:00",
+   "ingested": "2026-12-23T18:01:04.374246+00:00",
+   "headline": "US Baker Hughes Total Rig Count Actual 614 (Forecast -, Previous 612)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9906432,
+   "ts": "2026-12-23T18:00:39+00:00",
+   "ingested": "2026-12-23T18:01:04.374255+00:00",
+   "headline": "WI 5 Yr tips yield about 2.725% before $24 billion auction",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9906427,
+   "ts": "2026-12-23T17:59:21+00:00",
+   "ingested": "2026-12-23T18:01:04.374263+00:00",
+   "headline": "Libya's NOC Chairman: Hamada oil field operations resumed.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9906422,
    "ts": "2026-12-23T17:45:38+00:00",
@@ -3967,38 +3999,6 @@
    "ts": "2026-12-19T01:45:53+00:00",
    "ingested": "2026-12-19T01:46:26.886829+00:00",
    "headline": "Anthropic plans to block pretraining research in next Opus model for large language models",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9901526,
-   "ts": "2026-12-19T01:45:48+00:00",
-   "ingested": "2026-12-19T01:46:26.886845+00:00",
-   "headline": "Anthropic: expanding protections on Claude use for AI research",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9901451,
-   "ts": "2026-12-18T23:27:47+00:00",
-   "ingested": "2026-12-18T23:29:10.753272+00:00",
-   "headline": "Oracle-OpenAI data center gas pipeline postponed by three months",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9901434,
-   "ts": "2026-12-18T23:03:20+00:00",
-   "ingested": "2026-12-18T23:04:10.794909+00:00",
-   "headline": "U.S. SEC: rescinds regulation nms rules 611 and 610(e)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9901406,
-   "ts": "2026-12-18T22:42:17+00:00",
-   "ingested": "2026-12-18T22:42:30.781557+00:00",
-   "headline": "IMF: enabling disbursement of about $120 million to Honduras",
    "channel": "rss",
    "source": "financialjuice"
   }
