@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-23T23:51:42.284265+00:00",
+ "updated": "2026-12-23T23:56:42.281309+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9906765,
+   "ts": "2026-12-23T23:51:04+00:00",
+   "ingested": "2026-12-23T23:56:42.280685+00:00",
+   "headline": "Japanese Foreign Stock Investment Actual -12.7B (Forecast -, Previous 793.9B ,Revision 793.7B)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9906764,
+   "ts": "2026-12-23T23:51:04+00:00",
+   "ingested": "2026-12-23T23:56:42.280703+00:00",
+   "headline": "Foreign Investment Japanese Bonds Actual -198.0B (Forecast -, Previous 728.0B ,Revision 730.9B)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9906762,
    "ts": "2026-12-23T23:50:22+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-20T13:53:04+00:00",
    "ingested": "2026-12-20T13:54:04.604361+00:00",
    "headline": "UKMTO reports incident 22.5nm south of Al Faw, Iraq",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902283,
-   "ts": "2026-12-20T13:43:14+00:00",
-   "ingested": "2026-12-20T13:44:04.609461+00:00",
-   "headline": "Saudi Civil Defense issues warning of possible threat in Jazan region",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902278,
-   "ts": "2026-12-20T13:15:32+00:00",
-   "ingested": "2026-12-20T13:15:44.609205+00:00",
-   "headline": "Ukrainian military: railway section of Crimean bridge hit, transport halted",
    "channel": "rss",
    "source": "financialjuice"
   }
