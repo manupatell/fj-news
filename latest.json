@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-23T08:18:24.120710+00:00",
+ "updated": "2026-12-23T08:22:00.997457+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9905808,
+   "ts": "2026-12-23T08:20:20+00:00",
+   "ingested": "2026-12-23T08:22:00.996863+00:00",
+   "headline": "Japan said to use 3.9% rate to calculate debt-servicing costs.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9905792,
    "ts": "2026-12-23T08:01:09+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-18T17:17:37+00:00",
    "ingested": "2026-12-18T17:19:01.762518+00:00",
    "headline": "Fitch Ratings: Middle East de-escalation to support 2027 economic growth.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9901064,
-   "ts": "2026-12-18T17:14:18+00:00",
-   "ingested": "2026-12-18T17:15:41.735409+00:00",
-   "headline": "Quebec asks banks to prevent bond deal clashes with hyperscalers.",
    "channel": "rss",
    "source": "financialjuice"
   }
