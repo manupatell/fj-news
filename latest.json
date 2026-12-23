@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-23T18:34:24.463284+00:00",
+ "updated": "2026-12-23T18:36:04.376801+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9906479,
+   "ts": "2026-12-23T18:34:33+00:00",
+   "ingested": "2026-12-23T18:36:04.376428+00:00",
+   "headline": "US money-market fund assets up $54.1b for week ended Dec. 22 - iMoneyNet",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9906477,
    "ts": "2026-12-23T18:32:52+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-19T06:15:05+00:00",
    "ingested": "2026-12-19T06:16:27.004367+00:00",
    "headline": "Saudi civil defense issues warning over potential hazard in Jazan province",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9901688,
-   "ts": "2026-12-19T04:54:54+00:00",
-   "ingested": "2026-12-19T04:56:26.933732+00:00",
-   "headline": "US State Department spokesman: used powers to notify Congress of 13 arms sales cases to 4 nations worth $7.775 billion",
    "channel": "rss",
    "source": "financialjuice"
   }
