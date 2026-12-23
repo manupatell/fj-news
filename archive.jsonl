@@ -31267,3 +31267,5 @@
 {"guid": 9906432, "ts": "2026-12-23T18:00:39+00:00", "ingested": "2026-12-23T18:01:04.374255+00:00", "headline": "WI 5 Yr tips yield about 2.725% before $24 billion auction", "channel": "rss", "source": "financialjuice"}
 {"guid": 9906433, "ts": "2026-12-23T18:00:53+00:00", "ingested": "2026-12-23T18:01:04.374246+00:00", "headline": "US Baker Hughes Total Rig Count Actual 614 (Forecast -, Previous 612)", "channel": "rss", "source": "financialjuice"}
 {"guid": 9906434, "ts": "2026-12-23T18:00:53+00:00", "ingested": "2026-12-23T18:01:04.374234+00:00", "headline": "US Baker Hughes Oil Rig Count Actual 477 (Forecast -, Previous 476)", "channel": "rss", "source": "financialjuice"}
+{"guid": 9906439, "ts": "2026-12-23T18:03:12+00:00", "ingested": "2026-12-23T18:04:24.378915+00:00", "headline": "US 5-Year TIPS High Yield Actual 2.712% (Forecast -, Previous 2.367%)", "channel": "rss", "source": "financialjuice"}
+{"guid": 9906440, "ts": "2026-12-23T18:03:28+00:00", "ingested": "2026-12-23T18:04:24.378901+00:00", "headline": "US 5-Year TIPS Bid-to-Cover Actual 2.62 (Forecast -, Previous 2.410)", "channel": "rss", "source": "financialjuice"}
