@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-23T06:51:44.091358+00:00",
+ "updated": "2026-12-23T07:01:44.115645+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9905742,
+   "ts": "2026-12-23T07:00:52+00:00",
+   "ingested": "2026-12-23T07:01:44.115076+00:00",
+   "headline": "Japan to cap long-term and super-long bond issuance at current levels in fiscal 2027 - Sources.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9905740,
+   "ts": "2026-12-23T07:00:03+00:00",
+   "ingested": "2026-12-23T07:01:44.115120+00:00",
+   "headline": "German Imports Prices MoM Actual -0.3% (Forecast -, Previous 1.8%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9905739,
+   "ts": "2026-12-23T07:00:03+00:00",
+   "ingested": "2026-12-23T07:01:44.115138+00:00",
+   "headline": "German Import Prices YoY Actual 11.3% (Forecast -, Previous 12.2%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9905738,
+   "ts": "2026-12-23T07:00:02+00:00",
+   "ingested": "2026-12-23T07:01:44.115154+00:00",
+   "headline": "Swedish PPI MoM Actual 2.7% (Forecast -, Previous 0.9%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9905737,
+   "ts": "2026-12-23T07:00:01+00:00",
+   "ingested": "2026-12-23T07:01:44.115168+00:00",
+   "headline": "Swedish PPI YoY Actual 13.5% (Forecast -, Previous 11.8%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9905700,
    "ts": "2026-12-23T06:19:53+00:00",
@@ -3959,46 +3999,6 @@
    "ts": "2026-12-18T17:00:33+00:00",
    "ingested": "2026-12-18T17:02:01.834065+00:00",
    "headline": "Microsoft accelerates effort to ward off AI-assisted hacking. $MSFT",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9901040,
-   "ts": "2026-12-18T16:55:16+00:00",
-   "ingested": "2026-12-18T16:57:01.791154+00:00",
-   "headline": "Nvidia board told Congress that they were worried about a future without Huang. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9901039,
-   "ts": "2026-12-18T16:54:22+00:00",
-   "ingested": "2026-12-18T16:55:21.750787+00:00",
-   "headline": "Nvidia\u2019s board tells Congress it had to bring Huang back - NYT. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9901038,
-   "ts": "2026-12-18T16:53:01+00:00",
-   "ingested": "2026-12-18T16:53:41.752946+00:00",
-   "headline": "ECB's Moulin: Don't see inflation spiral but must be vigilant.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9901026,
-   "ts": "2026-12-18T16:34:39+00:00",
-   "ingested": "2026-12-18T16:35:21.729511+00:00",
-   "headline": "Google: Gemini Helium rolling out today across Gemini API, AI Studio, Antigravity, Gemini app and Google Search. $GOOGL",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9901025,
-   "ts": "2026-12-18T16:33:59+00:00",
-   "ingested": "2026-12-18T16:35:21.729529+00:00",
-   "headline": "Google: Gemini Helium priced at $1.50 per mln input tokens and $7.50 per mln output tokens, with a 1 mln-token context window. $GOOGL",
    "channel": "rss",
    "source": "financialjuice"
   }
