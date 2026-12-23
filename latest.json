@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-23T21:46:42.250573+00:00",
+ "updated": "2026-12-23T21:50:02.258824+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9906646,
+   "ts": "2026-12-23T21:48:26+00:00",
+   "ingested": "2026-12-23T21:50:02.258036+00:00",
+   "headline": "Trump: Taking out more oil from the Hormuz Strait than before the war",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9906633,
    "ts": "2026-12-23T21:45:57+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-20T06:50:13+00:00",
    "ingested": "2026-12-20T06:51:25.333717+00:00",
    "headline": "Gas firm in Jeddah hit by drone from Yemen's Houthi: Saudi-led coalition",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902157,
-   "ts": "2026-12-20T06:15:35+00:00",
-   "ingested": "2026-12-20T06:16:25.286081+00:00",
-   "headline": "Senate also approves nominations to SEC and CFTC",
    "channel": "rss",
    "source": "financialjuice"
   }
