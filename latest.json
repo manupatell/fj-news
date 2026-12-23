@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-23T18:32:44.383924+00:00",
+ "updated": "2026-12-23T18:34:24.463284+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9906477,
+   "ts": "2026-12-23T18:32:52+00:00",
+   "ingested": "2026-12-23T18:34:24.462864+00:00",
+   "headline": "BoC Meeting Minutes: Prices for non-energy producer goods, imports remain elevated.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9906476,
+   "ts": "2026-12-23T18:32:39+00:00",
+   "ingested": "2026-12-23T18:34:24.462878+00:00",
+   "headline": "BoC Meeting Minutes: Members were prepared to assess incoming information before considering further adjustments to monetary policy.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9906467,
    "ts": "2026-12-23T18:32:27+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-19T04:54:54+00:00",
    "ingested": "2026-12-19T04:56:26.933732+00:00",
    "headline": "US State Department spokesman: used powers to notify Congress of 13 arms sales cases to 4 nations worth $7.775 billion",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9901646,
-   "ts": "2026-12-19T03:31:38+00:00",
-   "ingested": "2026-12-19T03:33:06.911616+00:00",
-   "headline": "FAA officials privately urge Alaska to assume some air traffic responsibilities - NYT",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9901645,
-   "ts": "2026-12-19T03:19:04+00:00",
-   "ingested": "2026-12-19T03:19:46.907757+00:00",
-   "headline": "Trump reaffirms willingness to hold dialogue with North Korea: S.Korea official",
    "channel": "rss",
    "source": "financialjuice"
   }
