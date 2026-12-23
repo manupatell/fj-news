@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-23T20:14:24.392916+00:00",
+ "updated": "2026-12-23T20:22:44.444341+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9906570,
+   "ts": "2026-12-23T20:20:55+00:00",
+   "ingested": "2026-12-23T20:22:44.443922+00:00",
+   "headline": "Thursday FX Option Expiries",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9906538,
    "ts": "2026-12-23T19:42:53+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-19T18:16:20+00:00",
    "ingested": "2026-12-19T18:17:23.976505+00:00",
    "headline": "Saudi-led coalition: unauthorized vessels entering Yemeni ports will face consequences",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9901935,
-   "ts": "2026-12-19T18:14:36+00:00",
-   "ingested": "2026-12-19T18:15:43.980779+00:00",
-   "headline": "Saudi-led coalition: targeted Yemen's Ras Isa port used by Houthis",
    "channel": "rss",
    "source": "financialjuice"
   }
