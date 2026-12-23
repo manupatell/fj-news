@@ -31242,3 +31242,4 @@
 {"guid": 9906236, "ts": "2026-12-23T15:00:00+00:00", "ingested": "2026-12-23T15:04:24.368801+00:00", "headline": "US New Home Sales - Units Actual 0.562M (Forecast 0.65M, Previous 0.701M)", "channel": "rss", "source": "financialjuice"}
 {"guid": 9906254, "ts": "2026-12-23T15:03:00+00:00", "ingested": "2026-12-23T15:04:24.368785+00:00", "headline": "French presidential election first round set for April 11 - Elysee", "channel": "rss", "source": "financialjuice"}
 {"guid": 9906268, "ts": "2026-12-23T15:18:03+00:00", "ingested": "2026-12-23T15:19:24.318695+00:00", "headline": "Crypto Fear & Greed Index: 10/100 - Extreme Fear", "channel": "rss", "source": "financialjuice"}
+{"guid": 9906269, "ts": "2026-12-23T15:19:25+00:00", "ingested": "2026-12-23T15:21:05.037615+00:00", "headline": "Fear & Greed Index: 52/100 - Neutral", "channel": "rss", "source": "financialjuice"}
