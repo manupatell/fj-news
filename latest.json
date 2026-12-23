@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-23T06:13:24.069118+00:00",
+ "updated": "2026-12-23T06:20:04.085364+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9905699,
+   "ts": "2026-12-23T06:19:04+00:00",
+   "ingested": "2026-12-23T06:20:04.084899+00:00",
+   "headline": "Japan government expects food sales tax cut to lower consumer inflation by 1.5 percentage points in fy2027.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9905393,
    "ts": "2026-12-23T00:46:52+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-18T16:33:17+00:00",
    "ingested": "2026-12-18T16:33:41.867646+00:00",
    "headline": "Canada working toward expansion of steel, aluminum tariffs.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9901002,
-   "ts": "2026-12-18T16:16:05+00:00",
-   "ingested": "2026-12-18T16:16:21.769456+00:00",
-   "headline": "Edison: QatarEnergy extends force majeure until early May 2027; 51 LNG cargoes (6.4 bcm) affected since April 2026, over 80% replaced as of December 18th.",
    "channel": "rss",
    "source": "financialjuice"
   }
