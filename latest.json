@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-23T17:14:24.355619+00:00",
+ "updated": "2026-12-23T17:16:04.360199+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9906378,
+   "ts": "2026-12-23T17:15:06+00:00",
+   "ingested": "2026-12-23T17:16:04.359743+00:00",
+   "headline": "US Senator Blumenthal sends letters to CEOs of Meta, Google, OpenAI and SpaceX, warning against whistleblower retaliation. $META $GOOGL $SPCX",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9906377,
    "ts": "2026-12-23T17:13:25+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-18T21:48:41+00:00",
    "ingested": "2026-12-18T21:49:20.714810+00:00",
    "headline": "Trump and South Korea's President Lee end remarks to reporters in Florida",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9901339,
-   "ts": "2026-12-18T21:46:09+00:00",
-   "ingested": "2026-12-18T21:47:40.731228+00:00",
-   "headline": "Trump: We want to help South Korea, but it has to be a fair deal",
    "channel": "rss",
    "source": "financialjuice"
   }
