@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-23T06:20:04.085364+00:00",
+ "updated": "2026-12-23T06:21:44.085213+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9905700,
+   "ts": "2026-12-23T06:19:53+00:00",
+   "ingested": "2026-12-23T06:21:44.084798+00:00",
+   "headline": "Japan government raises fy2027 real growth forecast to 1.4% from 1.1% in July.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9905699,
    "ts": "2026-12-23T06:19:04+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-18T16:33:59+00:00",
    "ingested": "2026-12-18T16:35:21.729529+00:00",
    "headline": "Google: Gemini Helium priced at $1.50 per mln input tokens and $7.50 per mln output tokens, with a 1 mln-token context window. $GOOGL",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9901024,
-   "ts": "2026-12-18T16:33:17+00:00",
-   "ingested": "2026-12-18T16:33:41.867646+00:00",
-   "headline": "Canada working toward expansion of steel, aluminum tariffs.",
    "channel": "rss",
    "source": "financialjuice"
   }
