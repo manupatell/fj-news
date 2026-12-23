@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-23T20:58:22.232865+00:00",
+ "updated": "2026-12-23T21:01:42.220809+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9906590,
+   "ts": "2026-12-23T21:00:18+00:00",
+   "ingested": "2026-12-23T21:01:42.220009+00:00",
+   "headline": "OpenAI's Altman: Eventually, agency will have to place limits on AI.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9906589,
    "ts": "2026-12-23T20:57:12+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-19T18:51:14+00:00",
    "ingested": "2026-12-19T18:52:24.009691+00:00",
    "headline": "Yemen's Houthis: all Saudi Red Sea ports may be attacked after Ras Isa port strike",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9901943,
-   "ts": "2026-12-19T18:50:03+00:00",
-   "ingested": "2026-12-19T18:50:43.991499+00:00",
-   "headline": "Yemen's Houthis issue evacuation alert for Saudi Arabia's Jeddah port",
    "channel": "rss",
    "source": "financialjuice"
   }
