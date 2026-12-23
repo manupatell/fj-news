@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-23T07:53:24.118042+00:00",
+ "updated": "2026-12-23T08:01:44.114437+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9905792,
+   "ts": "2026-12-23T08:01:09+00:00",
+   "ingested": "2026-12-23T08:01:44.113753+00:00",
+   "headline": "Currency Strength Chart: Strongest: USD, JPY, CHF, EUR, AUD, CAD, GBP, NZD - Weakest",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9905791,
+   "ts": "2026-12-23T08:00:00+00:00",
+   "ingested": "2026-12-23T08:01:44.113774+00:00",
+   "headline": "Spanish GDP YoY Actual 2.7% (Forecast 2.7%, Previous 2.7%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9905790,
+   "ts": "2026-12-23T08:00:00+00:00",
+   "ingested": "2026-12-23T08:01:44.113791+00:00",
+   "headline": "Spanish GDP QoQ Actual 0.7% (Forecast 0.6%, Previous 0.6%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9905777,
    "ts": "2026-12-23T07:41:36+00:00",
@@ -3975,30 +3999,6 @@
    "ts": "2026-12-18T17:14:18+00:00",
    "ingested": "2026-12-18T17:15:41.735409+00:00",
    "headline": "Quebec asks banks to prevent bond deal clashes with hyperscalers.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9901062,
-   "ts": "2026-12-18T17:11:30+00:00",
-   "ingested": "2026-12-18T17:12:01.807623+00:00",
-   "headline": "Senate Democratic Leader Schumer: We'll explore strong AI guardrails in first 6 months",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9901061,
-   "ts": "2026-12-18T17:03:56+00:00",
-   "ingested": "2026-12-18T17:05:21.802993+00:00",
-   "headline": "Amazon taps Zipline for first drone delivery partnership - Axios\n$AMZN",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9901047,
-   "ts": "2026-12-18T17:01:23+00:00",
-   "ingested": "2026-12-18T17:02:01.834010+00:00",
-   "headline": "OpenAI introduces ChatGPT for marketing",
    "channel": "rss",
    "source": "financialjuice"
   }
