@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-23T11:50:21.027171+00:00",
+ "updated": "2026-12-23T12:00:21.022100+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9905997,
+   "ts": "2026-12-23T12:00:00+00:00",
+   "ingested": "2026-12-23T12:00:21.021582+00:00",
+   "headline": "US MBA Mortgage Applications Actual -6% (Forecast -, Previous -0.9%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9905895,
    "ts": "2026-12-23T09:35:43+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-18T19:31:02+00:00",
    "ingested": "2026-12-18T19:32:40.689432+00:00",
    "headline": "NYMEX WTI crude January futures settle at $81.25 a barrel, down 26 cents, 0.32%",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9901156,
-   "ts": "2026-12-18T18:42:43+00:00",
-   "ingested": "2026-12-18T18:44:01.802203+00:00",
-   "headline": "Saudi-led coalition: Yemen's Houthis attacked electricity distribution station in Jazan",
    "channel": "rss",
    "source": "financialjuice"
   }
