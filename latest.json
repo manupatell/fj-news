@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-23T22:00:02.244681+00:00",
+ "updated": "2026-12-23T22:03:22.250055+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9906654,
+   "ts": "2026-12-23T22:02:29+00:00",
+   "ingested": "2026-12-23T22:03:22.249314+00:00",
+   "headline": "Trump signs US agriculture bill into law",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9906646,
    "ts": "2026-12-23T21:48:26+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-20T11:02:15+00:00",
    "ingested": "2026-12-20T11:04:04.560809+00:00",
    "headline": "OpenAI encounters tougher lender demands as concerns about its future rise - FT",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902166,
-   "ts": "2026-12-20T06:50:13+00:00",
-   "ingested": "2026-12-20T06:51:25.333717+00:00",
-   "headline": "Gas firm in Jeddah hit by drone from Yemen's Houthi: Saudi-led coalition",
    "channel": "rss",
    "source": "financialjuice"
   }
