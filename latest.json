@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-23T08:32:00.967536+00:00",
+ "updated": "2026-12-23T08:33:40.970225+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9905826,
+   "ts": "2026-12-23T08:33:22+00:00",
+   "ingested": "2026-12-23T08:33:40.969567+00:00",
+   "headline": "ECB's Simkus: I don't think this is the end of rate hikes.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9905808,
    "ts": "2026-12-23T08:20:20+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-18T17:40:29+00:00",
    "ingested": "2026-12-18T17:40:41.749286+00:00",
    "headline": "Fitch Ratings: Developed Europe 2027 credit performance to be uneven",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9901082,
-   "ts": "2026-12-18T17:17:37+00:00",
-   "ingested": "2026-12-18T17:19:01.762518+00:00",
-   "headline": "Fitch Ratings: Middle East de-escalation to support 2027 economic growth.",
    "channel": "rss",
    "source": "financialjuice"
   }
