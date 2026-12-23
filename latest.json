@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-23T19:27:44.391665+00:00",
+ "updated": "2026-12-23T19:32:44.417569+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9906526,
+   "ts": "2026-12-23T19:31:35+00:00",
+   "ingested": "2026-12-23T19:32:44.417080+00:00",
+   "headline": "NYMEX Nat Gas Jan. futures settle at $3.5430/MMBTU",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9906525,
+   "ts": "2026-12-23T19:31:09+00:00",
+   "ingested": "2026-12-23T19:32:44.417095+00:00",
+   "headline": "NYMEX diesel Jan. futures settle at $3.2865 a gallon",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9906524,
+   "ts": "2026-12-23T19:31:04+00:00",
+   "ingested": "2026-12-23T19:32:44.417105+00:00",
+   "headline": "NYMEX gasoline Jan. futures settle at $2.4771 a gallon",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9906523,
+   "ts": "2026-12-23T19:30:57+00:00",
+   "ingested": "2026-12-23T19:32:44.417114+00:00",
+   "headline": "NYMEX WTI crude futures settle at $81.29 a barrel, down $3.05, 3.62%",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9906522,
    "ts": "2026-12-23T19:26:16+00:00",
@@ -3967,38 +3999,6 @@
    "ts": "2026-12-19T17:57:41+00:00",
    "ingested": "2026-12-19T17:59:03.975318+00:00",
    "headline": "Anthropic: certain users unable to log in with Apple on Claude iOS app",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9901909,
-   "ts": "2026-12-19T15:56:20+00:00",
-   "ingested": "2026-12-19T15:57:07.553507+00:00",
-   "headline": "Five killed, more than 50 injured in clashes in Bangladesh's Gopalganj and Madaripur: police and doctors",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9901908,
-   "ts": "2026-12-19T15:51:56+00:00",
-   "ingested": "2026-12-19T15:52:07.535249+00:00",
-   "headline": "IRGC navy: four tankers ablaze after explosions in Strait of Hormuz since Saturday morning - Iranian state media",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9901905,
-   "ts": "2026-12-19T15:41:14+00:00",
-   "ingested": "2026-12-19T15:42:07.525214+00:00",
-   "headline": "Scores wounded, killed in Bangladesh security forces clash with supporters of ex-leader Hasina: AP",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9901886,
-   "ts": "2026-12-19T14:40:29+00:00",
-   "ingested": "2026-12-19T14:42:07.495630+00:00",
-   "headline": "Iran blocks vessel traffic in Strait of Hormuz until Sunday morning due to high winds and rough seas: state media",
    "channel": "rss",
    "source": "financialjuice"
   }
