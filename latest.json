@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-23T19:14:24.382993+00:00",
+ "updated": "2026-12-23T19:24:24.398030+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9906521,
+   "ts": "2026-12-23T19:23:48+00:00",
+   "ingested": "2026-12-23T19:24:24.397601+00:00",
+   "headline": "Zelenskiy: Ukraine has proposed to Trump administration extending Ukraine-Russia ceasefire beyond January 8 - Axios",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9906509,
    "ts": "2026-12-23T19:13:18+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-19T14:27:21+00:00",
    "ingested": "2026-12-19T14:28:47.507179+00:00",
    "headline": "Romanian Defence Ministry: F-16 pilot downs drone breaching national airspace",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9901871,
-   "ts": "2026-12-19T13:57:57+00:00",
-   "ingested": "2026-12-19T13:58:47.487670+00:00",
-   "headline": "Yemen's Houthis: hit al Madaya power station in Saudi Arabia's Jazan region for second time; no Saudi confirmation",
    "channel": "rss",
    "source": "financialjuice"
   }
