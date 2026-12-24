@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-24T03:54:10.809432+00:00",
+ "updated": "2026-12-24T03:59:10.798305+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9907018,
+   "ts": "2026-12-24T03:58:08+00:00",
+   "ingested": "2026-12-24T03:59:10.797871+00:00",
+   "headline": "boj sees developments around al as key factor in timing and pace of monetary adjustment",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9907017,
    "ts": "2026-12-24T03:52:24+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-21T05:03:12+00:00",
    "ingested": "2026-12-21T05:03:47.064822+00:00",
    "headline": "EU to review free trade agreements to eliminate hidden obstacles: FT",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902683,
-   "ts": "2026-12-21T04:52:11+00:00",
-   "ingested": "2026-12-21T04:53:47.076706+00:00",
-   "headline": "Japan plans over 150 trillion yen budget for next fiscal year, combined with this year's supplementary budget: TBS reports",
    "channel": "rss",
    "source": "financialjuice"
   }
