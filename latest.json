@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-24T18:31:41.548440+00:00",
+ "updated": "2026-12-24T18:33:21.537599+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9907642,
+   "ts": "2026-12-24T18:31:39+00:00",
+   "ingested": "2026-12-24T18:33:21.537097+00:00",
+   "headline": "NYMEX Nat Gas January futures settle at $3.4440/MMBTU",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907641,
+   "ts": "2026-12-24T18:31:33+00:00",
+   "ingested": "2026-12-24T18:33:21.537111+00:00",
+   "headline": "NYMEX diesel January futures settle at $3.1600 a gallon",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9907640,
    "ts": "2026-12-24T18:31:24+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-21T17:44:30+00:00",
    "ingested": "2026-12-21T18:40:06.943424+00:00",
    "headline": "US forces conducted the strike in Iraq on Monday - Axios.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903432,
-   "ts": "2026-12-21T16:43:40+00:00",
-   "ingested": "2026-12-21T18:40:06.943437+00:00",
-   "headline": "House has not yet passed AI chip export controls bill",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903430,
-   "ts": "2026-12-21T16:42:19+00:00",
-   "ingested": "2026-12-21T18:40:06.943450+00:00",
-   "headline": "JPMorgan to open blockchain payment system to Japanese banks - Nikkei. $JPM",
    "channel": "rss",
    "source": "financialjuice"
   }
