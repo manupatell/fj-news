@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-24T15:01:41.490566+00:00",
+ "updated": "2026-12-24T15:03:21.471672+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9907506,
+   "ts": "2026-12-24T15:01:42+00:00",
+   "ingested": "2026-12-24T15:03:21.470867+00:00",
+   "headline": "US 4-Week Bill High Yield Actual 4.165% (Forecast -, Previous 4.135%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907505,
+   "ts": "2026-12-24T15:01:42+00:00",
+   "ingested": "2026-12-24T15:03:21.470880+00:00",
+   "headline": "US 4-Week Bill Bid-to-Cover Actual 2.89 (Forecast -, Previous 2.940)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9907495,
    "ts": "2026-12-24T14:48:15+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-21T14:31:33+00:00",
    "ingested": "2026-12-21T14:32:24.593982+00:00",
    "headline": "Trump: Iran is losing badly and desperate to surrender, or make a deal - Truth Social",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903273,
-   "ts": "2026-12-21T14:26:13+00:00",
-   "ingested": "2026-12-21T14:27:24.600923+00:00",
-   "headline": "Deutsche Bank's US Eco Forecasts - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903272,
-   "ts": "2026-12-21T14:23:57+00:00",
-   "ingested": "2026-12-21T14:25:44.623984+00:00",
-   "headline": "Credit Agricole on USD - FJElite",
    "channel": "rss",
    "source": "financialjuice"
   }
