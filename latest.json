@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-24T03:52:30.840369+00:00",
+ "updated": "2026-12-24T03:54:10.809432+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9907017,
+   "ts": "2026-12-24T03:52:24+00:00",
+   "ingested": "2026-12-24T03:54:10.808971+00:00",
+   "headline": "BoJ Governor Ueda: AI could significantly affect labor market",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9907016,
    "ts": "2026-12-24T03:51:23+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-21T04:52:11+00:00",
    "ingested": "2026-12-21T04:53:47.076706+00:00",
    "headline": "Japan plans over 150 trillion yen budget for next fiscal year, combined with this year's supplementary budget: TBS reports",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902632,
-   "ts": "2026-12-21T02:59:55+00:00",
-   "ingested": "2026-12-21T03:00:21.335027+00:00",
-   "headline": "South Korea presidential office: no connection between central bank move and nation's credit rating",
    "channel": "rss",
    "source": "financialjuice"
   }
