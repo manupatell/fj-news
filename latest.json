@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-24T01:15:08.899373+00:00",
+ "updated": "2026-12-24T01:21:48.885554+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9906839,
+   "ts": "2026-12-24T01:21:27+00:00",
+   "ingested": "2026-12-24T01:21:48.884924+00:00",
+   "headline": "China sets yuan mid-point at strongest level since July 11, 2022, according to PBOC",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9906838,
+   "ts": "2026-12-24T01:21:25+00:00",
+   "ingested": "2026-12-24T01:21:48.884939+00:00",
+   "headline": "China cbank pumps 58.5 bln yuan via overnight reverse repos at 1.25%, statement says",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9906824,
    "ts": "2026-12-24T01:13:46+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-20T17:55:31+00:00",
    "ingested": "2026-12-20T17:56:00.660352+00:00",
    "headline": "Yemen's Houthis: Attack on pumping station along east-west pipeline in Riyadh region",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902371,
-   "ts": "2026-12-20T17:55:13+00:00",
-   "ingested": "2026-12-20T17:56:00.660367+00:00",
-   "headline": "Yemen's Houthis: attack on Jizan port",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902370,
-   "ts": "2026-12-20T17:54:42+00:00",
-   "ingested": "2026-12-20T17:56:00.660380+00:00",
-   "headline": "Yemen\u2019s Houthis: attack on gas firm in Saudi Arabia\u2019s Jeddah",
    "channel": "rss",
    "source": "financialjuice"
   }
