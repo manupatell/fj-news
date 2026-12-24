@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-24T10:29:08.478396+00:00",
+ "updated": "2026-12-24T10:37:28.523362+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9907294,
+   "ts": "2026-12-24T10:36:52+00:00",
+   "ingested": "2026-12-24T10:37:28.522832+00:00",
+   "headline": "South Korea's NPS extends strategic FX hedging with BoK through 2027.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9907241,
    "ts": "2026-12-24T09:16:34+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-21T13:47:17+00:00",
    "ingested": "2026-12-21T13:49:04.591438+00:00",
    "headline": "OpenAI, Anthropic float multi-million dollar deals for unreleased frontier AI - Axios.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903220,
-   "ts": "2026-12-21T13:47:00+00:00",
-   "ingested": "2026-12-21T13:47:24.617741+00:00",
-   "headline": "OpenAI to offer select customers access to unreleased AI models; unreleased GPT-Ada model better at chip design, offers early access to Shopify, Mazda, Epic Games.",
    "channel": "rss",
    "source": "financialjuice"
   }
