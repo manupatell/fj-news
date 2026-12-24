@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-24T05:41:00.848752+00:00",
+ "updated": "2026-12-24T05:42:40.844486+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9907104,
+   "ts": "2026-12-24T05:41:16+00:00",
+   "ingested": "2026-12-24T05:42:40.844003+00:00",
+   "headline": "Saudi October imports decline 4.8%: government data",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907103,
+   "ts": "2026-12-24T05:40:57+00:00",
+   "ingested": "2026-12-24T05:42:40.844024+00:00",
+   "headline": "Saudi Oct non-oil exports, including re-exports, decline 12.0%: govt data",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9907102,
    "ts": "2026-12-24T05:40:46+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-21T11:48:42+00:00",
    "ingested": "2026-12-21T11:49:04.547325+00:00",
    "headline": "UKMTO gets report of incident 8NM North of Sohar, Oman.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903069,
-   "ts": "2026-12-21T11:23:55+00:00",
-   "ingested": "2026-12-21T11:25:44.541107+00:00",
-   "headline": "EU talks on \u2018made in Europe\u2019 rules and car emissions collapse - FT.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903068,
-   "ts": "2026-12-21T11:23:12+00:00",
-   "ingested": "2026-12-21T11:24:04.544469+00:00",
-   "headline": "Fitch Ratings: French budget adoption reduces uncertainty, but fiscal challenges have grown.",
    "channel": "rss",
    "source": "financialjuice"
   }
