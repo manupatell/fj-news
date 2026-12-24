@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-24T05:02:30.837410+00:00",
+ "updated": "2026-12-24T05:07:30.890372+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9907080,
+   "ts": "2026-12-24T05:06:56+00:00",
+   "ingested": "2026-12-24T05:07:30.889916+00:00",
+   "headline": "S.Korea President Lee: autonomy of public institution's work not defined by location",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9907056,
    "ts": "2026-12-24T05:02:02+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-21T08:35:40+00:00",
    "ingested": "2026-12-21T08:37:07.116460+00:00",
    "headline": "Malaysia tells data centers to screen clients for US compliance",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902892,
-   "ts": "2026-12-21T08:31:04+00:00",
-   "ingested": "2026-12-21T08:32:07.126155+00:00",
-   "headline": "Attack on Sunday on Saudi Jazan port caused limited fire that was controlled - SPA",
    "channel": "rss",
    "source": "financialjuice"
   }
