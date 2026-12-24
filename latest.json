@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-24T02:13:28.901570+00:00",
+ "updated": "2026-12-24T02:15:08.893011+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9906960,
+   "ts": "2026-12-24T02:13:46+00:00",
+   "ingested": "2026-12-24T02:15:08.892351+00:00",
+   "headline": "OpenAI: enhancing automated controls to spot case condition deviations and respond",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9906959,
    "ts": "2026-12-24T02:13:00+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-21T00:30:11+00:00",
    "ingested": "2026-12-21T00:31:25.937095+00:00",
    "headline": "Australia November private-sector credit rises 0.6% m/m, seasonally adjusted: central bank",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902492,
-   "ts": "2026-12-21T00:16:39+00:00",
-   "ingested": "2026-12-21T00:18:05.884630+00:00",
-   "headline": "China PBOC likely to set yuan midpoint at 6.7104 per dollar: estimate",
    "channel": "rss",
    "source": "financialjuice"
   }
