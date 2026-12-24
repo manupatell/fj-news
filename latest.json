@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-24T17:43:21.532311+00:00",
+ "updated": "2026-12-24T17:45:01.529787+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9907607,
+   "ts": "2026-12-24T17:44:03+00:00",
+   "ingested": "2026-12-24T17:45:01.529338+00:00",
+   "headline": "UKMTO: Received report of incident 19nm northeast of Oman's Khasab",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9907605,
    "ts": "2026-12-24T17:42:05+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-21T16:31:40+00:00",
    "ingested": "2026-12-21T18:40:06.943532+00:00",
    "headline": "US 3-Month Bill High Yield Actual 4.345% (Forecast -, Previous 4.280%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903410,
-   "ts": "2026-12-21T16:31:40+00:00",
-   "ingested": "2026-12-21T18:40:06.943545+00:00",
-   "headline": "US 3-Month Bill Bid-to-Cover Actual 2.82 (Forecast -, Previous 2.720)",
    "channel": "rss",
    "source": "financialjuice"
   }
