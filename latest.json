@@ -1,7 +1,55 @@
 {
- "updated": "2026-12-24T13:44:48.525198+00:00",
+ "updated": "2026-12-24T14:51:31.517751+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9907495,
+   "ts": "2026-12-24T14:48:15+00:00",
+   "ingested": "2026-12-24T14:51:31.516867+00:00",
+   "headline": "Pentagon: AI is accelerating the speed and scale of cyber threats.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907480,
+   "ts": "2026-12-24T14:45:35+00:00",
+   "ingested": "2026-12-24T14:51:31.516883+00:00",
+   "headline": "Fed bids for 4-week bills total $6.9 bln.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907465,
+   "ts": "2026-12-24T14:21:38+00:00",
+   "ingested": "2026-12-24T14:51:31.516898+00:00",
+   "headline": "Michael Burry buys Broadcom, says it is 'natural winner' as Nvidia's reign fades - CNBC. $AVGO $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907455,
+   "ts": "2026-12-24T14:04:19+00:00",
+   "ingested": "2026-12-24T14:51:31.516910+00:00",
+   "headline": "Nvidia and SpaceX have joined the industry group frontier model forum as new members - The Information. $NVDA $SPCX",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907454,
+   "ts": "2026-12-24T14:03:45+00:00",
+   "ingested": "2026-12-24T14:51:31.516921+00:00",
+   "headline": "Frontier Model Forum is developing an AI incident reporting framework - The Information.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907442,
+   "ts": "2026-12-24T13:59:38+00:00",
+   "ingested": "2026-12-24T14:51:31.516930+00:00",
+   "headline": "Effective Fed Funds Rate 4.14% Dec. 23 vs 4.14% Dec. 22",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9907436,
    "ts": "2026-12-24T13:37:33+00:00",
@@ -3951,54 +3999,6 @@
    "ts": "2026-12-21T14:23:57+00:00",
    "ingested": "2026-12-21T14:25:44.623984+00:00",
    "headline": "Credit Agricole on USD - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903271,
-   "ts": "2026-12-21T14:19:01+00:00",
-   "ingested": "2026-12-21T14:20:44.601472+00:00",
-   "headline": "MUFG: Yields still the top threat to AI sentiment - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903260,
-   "ts": "2026-12-21T14:16:43+00:00",
-   "ingested": "2026-12-21T14:17:24.597821+00:00",
-   "headline": "EU Commission Spokesperson: EU, UK agree to two-year flexibility for trade in EVs and batteries to avoid tariffs",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903254,
-   "ts": "2026-12-21T14:09:36+00:00",
-   "ingested": "2026-12-21T14:10:44.596581+00:00",
-   "headline": "Russia's Deputy PM Novak: Russian gas exports seen rising to 155 bcm in 2026",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903253,
-   "ts": "2026-12-21T14:03:19+00:00",
-   "ingested": "2026-12-21T14:04:04.590035+00:00",
-   "headline": "AT&T, T-Mobile and Verizon joint venture names AST SpaceMobile as first strategic direct-to-device satellite partner. $T $TMUS",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903248,
-   "ts": "2026-12-21T14:02:26+00:00",
-   "ingested": "2026-12-21T14:04:04.590054+00:00",
-   "headline": "Meta to begin capping staff AI usage in January - The Information. $META",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903245,
-   "ts": "2026-12-21T14:00:32+00:00",
-   "ingested": "2026-12-21T14:00:44.590289+00:00",
-   "headline": "Amazon strikes first AI shopping assistant deal with instinct. $AMZN",
    "channel": "rss",
    "source": "financialjuice"
   }
