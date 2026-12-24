@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-24T00:26:42.297212+00:00",
+ "updated": "2026-12-24T00:28:22.286511+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9906784,
+   "ts": "2026-12-24T00:27:35+00:00",
+   "ingested": "2026-12-24T00:28:22.285840+00:00",
+   "headline": "Saudi civil defence issues warning of possible threat in eastern province",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9906783,
    "ts": "2026-12-24T00:25:19+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-20T13:55:31+00:00",
    "ingested": "2026-12-20T13:55:44.610337+00:00",
    "headline": "Elenskiy: Ukraine expects to get 9.8 billion euro EU tranche this week, majority to defense",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902291,
-   "ts": "2026-12-20T13:53:36+00:00",
-   "ingested": "2026-12-20T13:54:04.604337+00:00",
-   "headline": "UKMTO reports no casualties at this time",
    "channel": "rss",
    "source": "financialjuice"
   }
