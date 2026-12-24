@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-24T03:47:30.807440+00:00",
+ "updated": "2026-12-24T03:49:10.840245+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9907009,
+   "ts": "2026-12-24T03:47:59+00:00",
+   "ingested": "2026-12-24T03:49:10.839738+00:00",
+   "headline": "BoJ governor Ueda: Bank will implement monetary policy suitably while assessing AI's impact on wider economy",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9907006,
    "ts": "2026-12-24T03:47:14+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-21T00:38:40+00:00",
    "ingested": "2026-12-21T00:39:45.889818+00:00",
    "headline": "UkMto: tanker master reports bow hit by unidentified projectile, fire extinguished",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902499,
-   "ts": "2026-12-21T00:30:35+00:00",
-   "ingested": "2026-12-21T00:33:05.893073+00:00",
-   "headline": "Australian Housing Credit Actual 0.4% (Forecast -, Previous 0.4%)",
    "channel": "rss",
    "source": "financialjuice"
   }
