@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-24T02:00:08.886846+00:00",
+ "updated": "2026-12-24T02:01:48.904641+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9906907,
+   "ts": "2026-12-24T02:01:38+00:00",
+   "ingested": "2026-12-24T02:01:48.903947+00:00",
+   "headline": "China ministry of transport launches second special maritime traffic enforcement round in waters east of Taiwan: CCTV",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9906906,
+   "ts": "2026-12-24T02:01:16+00:00",
+   "ingested": "2026-12-24T02:01:48.903959+00:00",
+   "headline": "no immediate Saudi response on Houthis' statement",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9906905,
+   "ts": "2026-12-24T02:01:00+00:00",
+   "ingested": "2026-12-24T02:01:48.903969+00:00",
+   "headline": "Yemen's Houthis say they struck Riyadh oil refinery",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9906872,
+   "ts": "2026-12-24T02:00:10+00:00",
+   "ingested": "2026-12-24T02:01:48.903979+00:00",
+   "headline": "Yemen's Houthis: Attack on distillation tower at Saudi Arabia's Yanbu refinery",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9906871,
    "ts": "2026-12-24T01:59:17+00:00",
@@ -3967,38 +3999,6 @@
    "ts": "2026-12-20T23:25:08+00:00",
    "ingested": "2026-12-20T23:26:25.867301+00:00",
    "headline": "Saudi civil defense issues warning of possible threat in Jazan province",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902463,
-   "ts": "2026-12-20T23:25:07+00:00",
-   "ingested": "2026-12-20T23:26:25.867309+00:00",
-   "headline": "UKMTO reports incident in Strait of Hormuz",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902445,
-   "ts": "2026-12-20T22:44:59+00:00",
-   "ingested": "2026-12-20T22:46:25.848886+00:00",
-   "headline": "Saudiled coalition: marine pier at Saudi Arabia's Jazan port targeted by Yemen's Houthis",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902439,
-   "ts": "2026-12-20T22:05:24+00:00",
-   "ingested": "2026-12-20T22:06:10.724069+00:00",
-   "headline": "ChinaAMC FTSE Hong Kong Growth ETF HKD: announces adjustments to index methodology for FTSE Hong Kong Core Growth Net Tax Index",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902396,
-   "ts": "2026-12-20T19:01:47+00:00",
-   "ingested": "2026-12-20T19:02:30.708682+00:00",
-   "headline": "Ukraine\u2019s Zelenskiy: thanks to Canada for move enabling about $3.15 billion in backing for Ukraine\u2019s 2027 budget",
    "channel": "rss",
    "source": "financialjuice"
   }
