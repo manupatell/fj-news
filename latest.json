@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-24T03:35:50.787958+00:00",
+ "updated": "2026-12-24T03:44:10.826757+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9907000,
+   "ts": "2026-12-24T03:43:43+00:00",
+   "ingested": "2026-12-24T03:44:10.826293+00:00",
+   "headline": "BoJ governor Ueda: Japan's economy has rebounded moderately",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9906960,
    "ts": "2026-12-24T02:13:46+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-21T00:30:13+00:00",
    "ingested": "2026-12-21T00:31:25.937081+00:00",
    "headline": "Australia November housing credit rises 0.4% month on month, seasonally adjusted: central bank",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902496,
-   "ts": "2026-12-21T00:30:11+00:00",
-   "ingested": "2026-12-21T00:31:25.937095+00:00",
-   "headline": "Australia November private-sector credit rises 0.6% m/m, seasonally adjusted: central bank",
    "channel": "rss",
    "source": "financialjuice"
   }
