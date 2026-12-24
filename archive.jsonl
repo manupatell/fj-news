@@ -31376,3 +31376,4 @@
 {"guid": 9907087, "ts": "2026-12-24T05:30:02+00:00", "ingested": "2026-12-24T05:31:00.840736+00:00", "headline": "Dutch GDP YoY Final NSA Actual 2.2% (Forecast 2.1%, Previous 2.1%)", "channel": "rss", "source": "financialjuice"}
 {"guid": 9907088, "ts": "2026-12-24T05:30:03+00:00", "ingested": "2026-12-24T05:31:00.840719+00:00", "headline": "Dutch GDP QoQ Final SA Actual 0.7% (Forecast 0.6%, Previous 0.6%)", "channel": "rss", "source": "financialjuice"}
 {"guid": 9907089, "ts": "2026-12-24T05:30:04+00:00", "ingested": "2026-12-24T05:31:00.840699+00:00", "headline": "Dutch final Q3 GDP rises 0.7% q/q SA: CBS", "channel": "rss", "source": "financialjuice"}
+{"guid": 9907093, "ts": "2026-12-24T05:31:48+00:00", "ingested": "2026-12-24T05:32:40.842141+00:00", "headline": "Dutch final Q3 GDP rises 2.2% y/y NSA: CBS", "channel": "rss", "source": "financialjuice"}
