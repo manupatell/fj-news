@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-24T18:16:41.525524+00:00",
+ "updated": "2026-12-24T18:26:41.523294+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9907635,
+   "ts": "2026-12-24T18:25:22+00:00",
+   "ingested": "2026-12-24T18:26:41.522814+00:00",
+   "headline": "New York Gov. Hochul signs law extending 'moratorium' on certain data centers through 2027",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9907608,
    "ts": "2026-12-24T17:45:01+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-21T16:31:42+00:00",
    "ingested": "2026-12-21T18:40:06.943504+00:00",
    "headline": "US 6-Month Bill High Yield Actual 4.5% (Forecast -, Previous 4.435%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903412,
-   "ts": "2026-12-21T16:31:42+00:00",
-   "ingested": "2026-12-21T18:40:06.943519+00:00",
-   "headline": "US 6-Month Bill Bid-to-Cover Actual 2.69 (Forecast -, Previous 2.760)",
    "channel": "rss",
    "source": "financialjuice"
   }
