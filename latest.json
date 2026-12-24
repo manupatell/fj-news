@@ -1,7 +1,79 @@
 {
- "updated": "2026-12-24T23:22:09.084028+00:00",
+ "updated": "2026-12-24T23:30:29.095541+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9907749,
+   "ts": "2026-12-24T23:30:06+00:00",
+   "ingested": "2026-12-24T23:30:29.094915+00:00",
+   "headline": "Japanese Unemployment Rate Actual 2.5% (Forecast 2.4%, Previous 2.4%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907748,
+   "ts": "2026-12-24T23:30:05+00:00",
+   "ingested": "2026-12-24T23:30:29.094932+00:00",
+   "headline": "Tokyo area December CPI excluding fresh food, energy prices rises 2.6% yr/yr: govt",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907747,
+   "ts": "2026-12-24T23:30:05+00:00",
+   "ingested": "2026-12-24T23:30:29.094944+00:00",
+   "headline": "Tokyo area December overall CPI rises 3.1% year on year: govt",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907746,
+   "ts": "2026-12-24T23:30:05+00:00",
+   "ingested": "2026-12-24T23:30:29.094955+00:00",
+   "headline": "Japan Nov seasonally adjusted unemployment rate 2.5%: govt (Poll: 2.4%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907745,
+   "ts": "2026-12-24T23:30:03+00:00",
+   "ingested": "2026-12-24T23:30:29.094965+00:00",
+   "headline": "Tokyo area December core CPI rises 3.1% yr/yr, govt: Poll forecast 3.2%",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907744,
+   "ts": "2026-12-24T23:30:03+00:00",
+   "ingested": "2026-12-24T23:30:29.094975+00:00",
+   "headline": "Japan Nov jobs-applicants ratio rises to 1.20 from 1.19 in Oct: govt",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907743,
+   "ts": "2026-12-24T23:30:03+00:00",
+   "ingested": "2026-12-24T23:30:29.094985+00:00",
+   "headline": "Tokyo CPI Overall Actual 3.1% (Forecast 3.1%, Previous 2.8%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907742,
+   "ts": "2026-12-24T23:30:02+00:00",
+   "ingested": "2026-12-24T23:30:29.094994+00:00",
+   "headline": "Tokyo Core CPI YoY Actual 3.1% (Forecast 3.2%, Previous 2.9%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907741,
+   "ts": "2026-12-24T23:30:00+00:00",
+   "ingested": "2026-12-24T23:30:29.095004+00:00",
+   "headline": "Japanese Jobs/Applicants Ratio Actual 1.2 (Forecast 1.19, Previous 1.19)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9907739,
    "ts": "2026-12-24T23:01:14+00:00",
@@ -3927,78 +3999,6 @@
    "ts": "2026-12-21T20:21:59+00:00",
    "ingested": "2026-12-21T20:23:46.907009+00:00",
    "headline": "Meta launches Muse Network for agent-to-agent collaboration. $META",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903598,
-   "ts": "2026-12-21T20:03:03+00:00",
-   "ingested": "2026-12-21T20:03:46.897576+00:00",
-   "headline": "DeepSeek model can break into some web apps in less than five minutes - The Information, citing evaluation from Thoughtful.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903583,
-   "ts": "2026-12-21T19:43:36+00:00",
-   "ingested": "2026-12-21T19:45:26.894881+00:00",
-   "headline": "Brent crude futures settle at $90.61/bbl, up 59 cents, 0.66%.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903582,
-   "ts": "2026-12-21T19:43:15+00:00",
-   "ingested": "2026-12-21T19:43:46.893536+00:00",
-   "headline": "US Officials: The US moves to boost refining by 40,000 barrels per day.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903577,
-   "ts": "2026-12-21T19:32:22+00:00",
-   "ingested": "2026-12-21T19:33:46.931166+00:00",
-   "headline": "NYMEX Nat Gas January futures settle at $3.4990/MMBTU",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903575,
-   "ts": "2026-12-21T19:31:55+00:00",
-   "ingested": "2026-12-21T19:32:06.886232+00:00",
-   "headline": "NYMEX gasoline January futures settle at $2.4704 a gallon",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903574,
-   "ts": "2026-12-21T19:31:49+00:00",
-   "ingested": "2026-12-21T19:32:06.886255+00:00",
-   "headline": "NYMEX diesel January futures settle at $3.3242 a gallon",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903573,
-   "ts": "2026-12-21T19:31:45+00:00",
-   "ingested": "2026-12-21T19:32:06.886276+00:00",
-   "headline": "NYMEX WTI crude January futures settle at $81.94 a barrel, up 69 cents, 0.85%",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903572,
-   "ts": "2026-12-21T19:31:38+00:00",
-   "ingested": "2026-12-21T19:32:06.886301+00:00",
-   "headline": "Anthropic introduces Claude Opus 5.6 and Claude Sonnet 5.6; implements stronger safeguards on both to prevent misuse or accelerating AI progress beyond human control. $ANT",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903571,
-   "ts": "2026-12-21T19:31:31+00:00",
-   "ingested": "2026-12-21T19:32:06.886320+00:00",
-   "headline": "Anthropic prices Sonnet 5.6 at $2 per mln input tokens and $10 per mln output tokens. $ANT",
    "channel": "rss",
    "source": "financialjuice"
   }
