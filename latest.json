@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-24T04:54:10.869350+00:00",
+ "updated": "2026-12-24T05:02:30.837410+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9907056,
+   "ts": "2026-12-24T05:02:02+00:00",
+   "ingested": "2026-12-24T05:02:30.836919+00:00",
+   "headline": "US eyes $45 billion gain from EU ban on Russian LNG: FT",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9907048,
    "ts": "2026-12-24T04:32:39+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-21T08:31:04+00:00",
    "ingested": "2026-12-21T08:32:07.126155+00:00",
    "headline": "Attack on Sunday on Saudi Jazan port caused limited fire that was controlled - SPA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902865,
-   "ts": "2026-12-21T08:01:01+00:00",
-   "ingested": "2026-12-21T08:02:07.116344+00:00",
-   "headline": "Currency Strength Chart: Strongest: AUD, NZD, EUR, CHF, CAD, JPY, USD, GBP - Weakest",
    "channel": "rss",
    "source": "financialjuice"
   }
