@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-24T16:25:01.506776+00:00",
+ "updated": "2026-12-24T16:35:01.504442+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9907570,
+   "ts": "2026-12-24T16:34:08+00:00",
+   "ingested": "2026-12-24T16:35:01.503700+00:00",
+   "headline": "Rubio and South Korea's FM discussed trilateral cooperation with Japan.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9907555,
    "ts": "2026-12-24T16:14:43+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-21T15:41:03+00:00",
    "ingested": "2026-12-21T18:40:06.943633+00:00",
    "headline": "Stocks of Crude oil in the US Strategic Petroleum Reserve fell to 259.4 mln barrels last week, the lowest level on record.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903341,
-   "ts": "2026-12-21T15:18:56+00:00",
-   "ingested": "2026-12-21T18:40:06.943646+00:00",
-   "headline": "Fear & Greed Index: 40/100 - Fear",
    "channel": "rss",
    "source": "financialjuice"
   }
