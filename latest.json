@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-24T01:50:08.940358+00:00",
+ "updated": "2026-12-24T02:00:08.886846+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9906871,
+   "ts": "2026-12-24T01:59:17+00:00",
+   "ingested": "2026-12-24T02:00:08.886125+00:00",
+   "headline": "Yemen's Houthis: Attack on power station in Saudi capital Riyadh",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9906869,
    "ts": "2026-12-24T01:49:14+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-20T19:01:47+00:00",
    "ingested": "2026-12-20T19:02:30.708682+00:00",
    "headline": "Ukraine\u2019s Zelenskiy: thanks to Canada for move enabling about $3.15 billion in backing for Ukraine\u2019s 2027 budget",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902382,
-   "ts": "2026-12-20T18:23:12+00:00",
-   "ingested": "2026-12-20T18:24:10.660819+00:00",
-   "headline": "Week Ahead Sentiment: PCE Data Only Major Event - FJElite",
    "channel": "rss",
    "source": "financialjuice"
   }
