@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-24T00:16:42.284521+00:00",
+ "updated": "2026-12-24T00:21:42.296604+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9906782,
+   "ts": "2026-12-24T00:21:25+00:00",
+   "ingested": "2026-12-24T00:21:42.295976+00:00",
+   "headline": "China PBOC likely to fix yuan midpoint at 6.7036 per dollar: estimate",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9906765,
    "ts": "2026-12-23T23:51:04+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-20T13:53:17+00:00",
    "ingested": "2026-12-20T13:54:04.604351+00:00",
    "headline": "Ukmto: tanker hit by unidentified projectile, sustaining damage",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902289,
-   "ts": "2026-12-20T13:53:04+00:00",
-   "ingested": "2026-12-20T13:54:04.604361+00:00",
-   "headline": "UKMTO reports incident 22.5nm south of Al Faw, Iraq",
    "channel": "rss",
    "source": "financialjuice"
   }
