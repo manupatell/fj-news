@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-24T04:22:30.807977+00:00",
+ "updated": "2026-12-24T04:24:10.831533+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9907041,
+   "ts": "2026-12-24T04:23:51+00:00",
+   "ingested": "2026-12-24T04:24:10.831072+00:00",
+   "headline": "China's housing ministry: to boost sale of finished homes - state media",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907040,
+   "ts": "2026-12-24T04:22:47+00:00",
+   "ingested": "2026-12-24T04:24:10.831094+00:00",
+   "headline": "China's housing ministry: to boost affordable housing supply via property acquisitions, renovations, redevelopment and new construction -state media",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9907039,
    "ts": "2026-12-24T04:21:59+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-21T05:30:03+00:00",
    "ingested": "2026-12-21T05:30:27.067671+00:00",
    "headline": "Dutch December consumer confidence drops to -31 points after -32 in November: CBS",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902711,
-   "ts": "2026-12-21T05:12:42+00:00",
-   "ingested": "2026-12-21T05:13:47.078380+00:00",
-   "headline": "Russian defence ministry: strike vessel carrying military cargo in Black Sea",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902709,
-   "ts": "2026-12-21T05:04:03+00:00",
-   "ingested": "2026-12-21T05:05:27.069353+00:00",
-   "headline": "Maros Sefcovic tells FT Brussels aims to prevent a \u20ac1bn-a-day shortfall with other nations like China",
    "channel": "rss",
    "source": "financialjuice"
   }
