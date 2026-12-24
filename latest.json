@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-24T19:30:01.569305+00:00",
+ "updated": "2026-12-24T19:31:41.565102+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9907682,
+   "ts": "2026-12-24T19:31:04+00:00",
+   "ingested": "2026-12-24T19:31:41.564434+00:00",
+   "headline": "US Treasury Secretary Bessent: The Strait of Hormuz is open for all except Iran.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9907681,
    "ts": "2026-12-24T19:29:50+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-21T18:44:40+00:00",
    "ingested": "2026-12-21T18:45:06.884781+00:00",
    "headline": "SpaceX distributes one Class A share to each of 9.2 mln Trump Accounts for American children as of Dec 17 - Website. $SPCX",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903533,
-   "ts": "2026-12-21T18:34:41+00:00",
-   "ingested": "2026-12-21T18:40:06.943331+00:00",
-   "headline": "Nvidia's Huang sent end of year note to staff Monday, told staff Nvidia to step up effort to protect tech - NYT. $NVDA",
    "channel": "rss",
    "source": "financialjuice"
   }
