@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-24T03:44:10.826757+00:00",
+ "updated": "2026-12-24T03:45:50.830260+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9907005,
+   "ts": "2026-12-24T03:45:25+00:00",
+   "ingested": "2026-12-24T03:45:50.829586+00:00",
+   "headline": "BoJ governor Ueda: strong global AI demand boosting Japan\u2019s exports, corporate profits",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9907000,
    "ts": "2026-12-24T03:43:43+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-21T00:30:35+00:00",
    "ingested": "2026-12-21T00:33:05.893087+00:00",
    "headline": "Australian Private Sector Credit Actual 0.6% (Forecast 0.4%, Previous 0.4%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902497,
-   "ts": "2026-12-21T00:30:13+00:00",
-   "ingested": "2026-12-21T00:31:25.937081+00:00",
-   "headline": "Australia November housing credit rises 0.4% month on month, seasonally adjusted: central bank",
    "channel": "rss",
    "source": "financialjuice"
   }
