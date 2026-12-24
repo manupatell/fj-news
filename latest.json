@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-24T18:33:21.537599+00:00",
+ "updated": "2026-12-24T18:35:01.559002+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9907653,
+   "ts": "2026-12-24T18:33:28+00:00",
+   "ingested": "2026-12-24T18:35:01.558524+00:00",
+   "headline": "Total money market funds rose by $13.45b for week ended Dec. 23rd - ICI",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9907642,
    "ts": "2026-12-24T18:31:39+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-21T17:46:54+00:00",
    "ingested": "2026-12-21T18:40:06.943410+00:00",
    "headline": "Attack targeted Iranian elements - Axios",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903490,
-   "ts": "2026-12-21T17:44:30+00:00",
-   "ingested": "2026-12-21T18:40:06.943424+00:00",
-   "headline": "US forces conducted the strike in Iraq on Monday - Axios.",
    "channel": "rss",
    "source": "financialjuice"
   }
