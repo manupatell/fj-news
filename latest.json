@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-24T02:10:08.902890+00:00",
+ "updated": "2026-12-24T02:11:48.909538+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9906957,
+   "ts": "2026-12-24T02:10:44+00:00",
+   "ingested": "2026-12-24T02:11:48.908897+00:00",
+   "headline": "OpenAI: have closed all known unauthorized links tied to incident",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9906956,
+   "ts": "2026-12-24T02:10:37+00:00",
+   "ingested": "2026-12-24T02:11:48.908911+00:00",
+   "headline": "OpenAI is also enhancing controls and detection to better tackle deliberate insider misuse",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9906955,
+   "ts": "2026-12-24T02:10:04+00:00",
+   "ingested": "2026-12-24T02:11:48.908922+00:00",
+   "headline": "OpenAI: this is an internal security incident, no evidence of impact beyond OpenAI",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9906954,
    "ts": "2026-12-24T02:09:48+00:00",
@@ -3975,30 +3999,6 @@
    "ts": "2026-12-21T00:00:02+00:00",
    "ingested": "2026-12-21T00:01:25.897437+00:00",
    "headline": "S. Korea Dec 1-20 trade surplus provisional $28.76 billion: customs agency",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902476,
-   "ts": "2026-12-21T00:00:02+00:00",
-   "ingested": "2026-12-21T00:01:25.897446+00:00",
-   "headline": "S.Korea Dec 1-20 imports rise 27.8% y/y: customs agency",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902475,
-   "ts": "2026-12-20T23:54:59+00:00",
-   "ingested": "2026-12-20T23:56:25.883808+00:00",
-   "headline": "OpenAI: no sign eim1 independently breached containment, harmed others, or tried to share sensitive data without permission",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902474,
-   "ts": "2026-12-20T23:52:58+00:00",
-   "ingested": "2026-12-20T23:54:45.892007+00:00",
-   "headline": "OpenAI: We paused agents\u2019 activity and found no proof the incident impacted anyone beyond OpenAI",
    "channel": "rss",
    "source": "financialjuice"
   }
