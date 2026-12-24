@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-24T01:41:48.903026+00:00",
+ "updated": "2026-12-24T01:50:08.940358+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9906869,
+   "ts": "2026-12-24T01:49:14+00:00",
+   "ingested": "2026-12-24T01:50:08.939684+00:00",
+   "headline": "Saudi-led coalition: shrapnel from intercepted missile caused no injuries",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9906868,
+   "ts": "2026-12-24T01:48:29+00:00",
+   "ingested": "2026-12-24T01:50:08.939703+00:00",
+   "headline": "Saudi-led coalition says it intercepted ballistic missile launched by Yemen's Houthis toward kingdom's eastern province",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9906839,
    "ts": "2026-12-24T01:21:27+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-20T18:23:12+00:00",
    "ingested": "2026-12-20T18:24:10.660819+00:00",
    "headline": "Week Ahead Sentiment: PCE Data Only Major Event - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902373,
-   "ts": "2026-12-20T17:55:53+00:00",
-   "ingested": "2026-12-20T17:57:40.690786+00:00",
-   "headline": "No Saudi confirmation of Houthi claim",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902372,
-   "ts": "2026-12-20T17:55:31+00:00",
-   "ingested": "2026-12-20T17:56:00.660352+00:00",
-   "headline": "Yemen's Houthis: Attack on pumping station along east-west pipeline in Riyadh region",
    "channel": "rss",
    "source": "financialjuice"
   }
