@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-24T02:05:08.897226+00:00",
+ "updated": "2026-12-24T02:08:28.893712+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9906952,
+   "ts": "2026-12-24T02:07:50+00:00",
+   "ingested": "2026-12-24T02:08:28.893079+00:00",
+   "headline": "China jan-nov outbound direct investment in dollar terms declines 3.4% y/y to $152.84 billion: commerce ministry",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9906951,
    "ts": "2026-12-24T02:04:44+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-20T23:42:17+00:00",
    "ingested": "2026-12-20T23:43:05.918043+00:00",
    "headline": "Saudi civil defense: danger over in Riyadh province",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902465,
-   "ts": "2026-12-20T23:25:34+00:00",
-   "ingested": "2026-12-20T23:26:25.867288+00:00",
-   "headline": "UKMTO: master of bulk carrier reports hit by unidentified projectile on starboard quarter, fire ignited",
    "channel": "rss",
    "source": "financialjuice"
   }
