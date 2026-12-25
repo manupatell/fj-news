@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-25T00:18:49.148425+00:00",
+ "updated": "2026-12-25T00:23:49.107795+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9907758,
+   "ts": "2026-12-25T00:22:41+00:00",
+   "ingested": "2026-12-25T00:23:49.107299+00:00",
+   "headline": "China PBOC expected to fix yuan midpoint at 6.6754 per dollar: estimate",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9907757,
    "ts": "2026-12-25T00:18:02+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-21T20:50:40+00:00",
    "ingested": "2026-12-21T20:52:06.926709+00:00",
    "headline": "RBNZ's Breman: Gradual tightening still appropriate",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903636,
-   "ts": "2026-12-21T20:47:50+00:00",
-   "ingested": "2026-12-21T20:48:46.951299+00:00",
-   "headline": "Michael Burry: I sold Nvidia calls, has no position currently. $NVDA",
    "channel": "rss",
    "source": "financialjuice"
   }
