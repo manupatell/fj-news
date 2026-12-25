@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-25T09:44:46.953492+00:00",
+ "updated": "2026-12-25T09:46:26.941563+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9907937,
+   "ts": "2026-12-25T09:45:04+00:00",
+   "ingested": "2026-12-25T09:46:26.940826+00:00",
+   "headline": "Kremlin on Russia's defense ministry accusing Ukraine of multiple ceasefire breaches: ceasefire is effective, hopes future pauses in fighting succeed",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9907935,
    "ts": "2026-12-25T09:03:31+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-21T22:41:48+00:00",
    "ingested": "2026-12-21T22:42:26.991119+00:00",
    "headline": "Senegalese government party: IMF has approved loan program to disburse $365 million",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903750,
-   "ts": "2026-12-21T22:33:17+00:00",
-   "ingested": "2026-12-21T22:34:06.945033+00:00",
-   "headline": "Iraq's Iran-backed Kataib Hezbollah blames US for attack in southern Iraq: statement",
    "channel": "rss",
    "source": "financialjuice"
   }
