@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-25T10:06:26.947409+00:00",
+ "updated": "2026-12-25T10:13:06.992071+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9907946,
+   "ts": "2026-12-25T10:12:55+00:00",
+   "ingested": "2026-12-25T10:13:06.991453+00:00",
+   "headline": "PBoC: to use combination of policy rate, reserve requirement ratio, open market operations to maintain liquidity",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907945,
+   "ts": "2026-12-25T10:12:31+00:00",
+   "ingested": "2026-12-25T10:13:06.991465+00:00",
+   "headline": "PBoC: to keep pursuing moderately loose monetary policy",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9907937,
    "ts": "2026-12-25T09:45:04+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-21T23:07:17+00:00",
    "ingested": "2026-12-21T23:09:06.947965+00:00",
    "headline": "Iran's Revolutionary Guards: Iran targeted Kuwait base and US Patriot missile sites after violation of Iranian airspace - Iranian media",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903752,
-   "ts": "2026-12-21T22:43:17+00:00",
-   "ingested": "2026-12-21T22:44:06.944757+00:00",
-   "headline": "US State Department approves potential $115 mln sale of Mark 41 vertical launching systems to United Kingdom",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903751,
-   "ts": "2026-12-21T22:41:48+00:00",
-   "ingested": "2026-12-21T22:42:26.991119+00:00",
-   "headline": "Senegalese government party: IMF has approved loan program to disburse $365 million",
    "channel": "rss",
    "source": "financialjuice"
   }
