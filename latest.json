@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-25T02:10:43.245801+00:00",
+ "updated": "2026-12-25T02:16:01.974496+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9907846,
+   "ts": "2026-12-25T02:15:25+00:00",
+   "ingested": "2026-12-25T02:16:01.974004+00:00",
+   "headline": "US FDA: Ballerina Farm recalls tomato relish and chunky pear and apple sauce over botulism risk",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9907845,
    "ts": "2026-12-25T02:07:39+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-21T21:05:27+00:00",
    "ingested": "2026-12-21T21:07:06.920970+00:00",
    "headline": "North Korea's Kim Jong Un: Party decides on additional measures to strengthen nuclear posture - KCNA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903651,
-   "ts": "2026-12-21T21:03:06+00:00",
-   "ingested": "2026-12-21T21:03:46.918504+00:00",
-   "headline": "US Energy Department to use Defense Production Act funding to expand capacity at seven refineries across five states - Statement",
    "channel": "rss",
    "source": "financialjuice"
   }
