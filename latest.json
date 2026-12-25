@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-25T12:14:26.989490+00:00",
+ "updated": "2026-12-25T12:19:26.987388+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9907995,
+   "ts": "2026-12-25T12:18:45+00:00",
+   "ingested": "2026-12-25T12:19:26.986739+00:00",
+   "headline": "Finland's foreign minister: summoned Russian ambassador, reiterated demand for explanation over serious airspace violation",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9907991,
    "ts": "2026-12-25T11:53:05+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-22T00:30:03+00:00",
    "ingested": "2026-12-22T01:02:06.766622+00:00",
    "headline": "RBA: members had some confidence cash rate would reduce inflation, but assessment remains uncertain",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903850,
-   "ts": "2026-12-22T00:30:03+00:00",
-   "ingested": "2026-12-22T01:02:06.766637+00:00",
-   "headline": "RBA board to adopt forward-looking stance, prepared to modify policy in either direction if required",
    "channel": "rss",
    "source": "financialjuice"
   }
