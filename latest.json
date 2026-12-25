@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-25T22:34:29.636155+00:00",
+ "updated": "2026-12-25T22:42:49.631006+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9908097,
+   "ts": "2026-12-25T22:41:38+00:00",
+   "ingested": "2026-12-25T22:42:49.630673+00:00",
+   "headline": "Kyiv currently under ballistic missile strike: FT reporter on X",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9908084,
    "ts": "2026-12-25T20:32:21+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-22T01:29:27+00:00",
    "ingested": "2026-12-22T01:30:24.240303+00:00",
    "headline": "South Korea finance ministry forecasts 2027 GDP expansion at 3.9%, up from 2.2% previously",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903903,
-   "ts": "2026-12-22T01:29:27+00:00",
-   "ingested": "2026-12-22T01:30:24.240318+00:00",
-   "headline": "South Korea finance ministry plans gradual removal of nationwide fuel price caps next year",
    "channel": "rss",
    "source": "financialjuice"
   }
