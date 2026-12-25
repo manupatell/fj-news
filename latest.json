@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-25T09:03:06.943749+00:00",
+ "updated": "2026-12-25T09:04:46.951780+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9907935,
+   "ts": "2026-12-25T09:03:31+00:00",
+   "ingested": "2026-12-25T09:04:46.950956+00:00",
+   "headline": "Russian forces respond appropriately to all Ukrainian ceasefire breaches - RIA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9907934,
    "ts": "2026-12-25T09:02:40+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-21T22:33:17+00:00",
    "ingested": "2026-12-21T22:34:06.945033+00:00",
    "headline": "Iraq's Iran-backed Kataib Hezbollah blames US for attack in southern Iraq: statement",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903733,
-   "ts": "2026-12-21T22:29:55+00:00",
-   "ingested": "2026-12-21T22:30:46.943963+00:00",
-   "headline": "Saudi-led coalition: intercepts and destroys two drones launched by Yemen's Houthis toward Riyadh province",
    "channel": "rss",
    "source": "financialjuice"
   }
