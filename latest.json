@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-25T01:42:23.235902+00:00",
+ "updated": "2026-12-25T01:52:23.238804+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9907774,
+   "ts": "2026-12-25T01:51:40+00:00",
+   "ingested": "2026-12-25T01:52:23.238281+00:00",
+   "headline": "Japan finance minister Katayama: FY2027 budget balances investment for economic growth and fiscal sustainability",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9907768,
    "ts": "2026-12-25T01:21:09+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-21T20:51:26+00:00",
    "ingested": "2026-12-21T20:52:06.926650+00:00",
    "headline": "RBNZ's Governor Breman: GDP data shows recovery is weaker than expected.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903642,
-   "ts": "2026-12-21T20:51:07+00:00",
-   "ingested": "2026-12-21T20:52:06.926673+00:00",
-   "headline": "RBNZ's Governor Breman: I still expect to see inflation slow in 2027.",
    "channel": "rss",
    "source": "financialjuice"
   }
