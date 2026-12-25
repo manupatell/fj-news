@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-25T06:24:22.025157+00:00",
+ "updated": "2026-12-25T06:34:22.064844+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9907899,
+   "ts": "2026-12-25T06:33:15+00:00",
+   "ingested": "2026-12-25T06:34:22.064309+00:00",
+   "headline": "Russia: car traffic starts on Crimean bridge under temporary traffic plan this morning",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9907888,
    "ts": "2026-12-25T05:02:45+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-21T21:06:28+00:00",
    "ingested": "2026-12-21T21:07:06.920929+00:00",
    "headline": "North Korea's Kim Jong Un: Country's nuclear response readiness is very satisfactory - KCNA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903653,
-   "ts": "2026-12-21T21:06:00+00:00",
-   "ingested": "2026-12-21T21:07:06.920952+00:00",
-   "headline": "North Korea's Kim Jong Un: No change in military and foreign policy set out at Party Congress - KCNA",
    "channel": "rss",
    "source": "financialjuice"
   }
