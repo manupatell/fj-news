@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-25T13:32:47.039816+00:00",
+ "updated": "2026-12-25T14:47:15.767855+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9908023,
+   "ts": "2026-12-25T14:16:06+00:00",
+   "ingested": "2026-12-25T14:47:15.767333+00:00",
+   "headline": "Russian central bank sets official rouble rate for December 26 at 81.9040 roubles per U.S. dollar (PVS rate - 82.0458)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9908019,
+   "ts": "2026-12-25T13:56:57+00:00",
+   "ingested": "2026-12-25T14:47:15.767355+00:00",
+   "headline": "US European Command: After nearly five years of war, no significant long-range strikes reported by either side since ceasefire started",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9908018,
+   "ts": "2026-12-25T13:56:55+00:00",
+   "ingested": "2026-12-25T14:47:15.767368+00:00",
+   "headline": "US European command: Christmas truce between Russia and Ukraine is holding",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9908011,
    "ts": "2026-12-25T13:28:30+00:00",
@@ -3975,30 +3999,6 @@
    "ts": "2026-12-22T01:17:20+00:00",
    "ingested": "2026-12-22T01:18:44.232550+00:00",
    "headline": "Japan finmin katayama: fy2027 budget should ensure economic growth, deliver solid macro impact",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903872,
-   "ts": "2026-12-22T01:00:37+00:00",
-   "ingested": "2026-12-22T01:02:06.766545+00:00",
-   "headline": "Taiwan overnight interbank rate starts at 0.930% (vs 0.930% at previous session open)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903871,
-   "ts": "2026-12-22T01:00:22+00:00",
-   "ingested": "2026-12-22T01:02:06.766569+00:00",
-   "headline": "LG Electronics broadens automotive software partnership with Google",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903853,
-   "ts": "2026-12-22T00:30:04+00:00",
-   "ingested": "2026-12-22T01:02:06.766589+00:00",
-   "headline": "RBA members saw significant risks on both sides of inflation and unemployment forecasts",
    "channel": "rss",
    "source": "financialjuice"
   }
