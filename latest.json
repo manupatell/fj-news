@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-25T08:53:06.942720+00:00",
+ "updated": "2026-12-25T09:01:26.943023+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9907929,
+   "ts": "2026-12-25T09:00:53+00:00",
+   "ingested": "2026-12-25T09:01:26.942239+00:00",
+   "headline": "Russian Defence Ministry: Russian troops strictly comply with ceasefire",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9907915,
    "ts": "2026-12-25T07:41:01+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-21T21:50:10+00:00",
    "ingested": "2026-12-21T21:50:46.932614+00:00",
    "headline": "European Commission: EU regrets the adoption by the US Congress of the MATCH Act.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903693,
-   "ts": "2026-12-21T21:46:23+00:00",
-   "ingested": "2026-12-21T21:47:26.928670+00:00",
-   "headline": "Kuwait Army: Responding to hostile drone and missile threats",
    "channel": "rss",
    "source": "financialjuice"
   }
