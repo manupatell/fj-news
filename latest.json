@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-25T04:59:22.040133+00:00",
+ "updated": "2026-12-25T05:04:22.012008+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9907888,
+   "ts": "2026-12-25T05:02:45+00:00",
+   "ingested": "2026-12-25T05:04:22.011504+00:00",
+   "headline": "Four people wounded in strikes on Ukraine's Zaporizhzhia over past 24 hours: authorities",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9907846,
    "ts": "2026-12-25T02:15:25+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-21T21:06:00+00:00",
    "ingested": "2026-12-21T21:07:06.920952+00:00",
    "headline": "North Korea's Kim Jong Un: No change in military and foreign policy set out at Party Congress - KCNA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903652,
-   "ts": "2026-12-21T21:05:27+00:00",
-   "ingested": "2026-12-21T21:07:06.920970+00:00",
-   "headline": "North Korea's Kim Jong Un: Party decides on additional measures to strengthen nuclear posture - KCNA",
    "channel": "rss",
    "source": "financialjuice"
   }
