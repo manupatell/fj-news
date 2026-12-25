@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-25T02:04:03.234192+00:00",
+ "updated": "2026-12-25T02:09:03.241229+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9907845,
+   "ts": "2026-12-25T02:07:39+00:00",
+   "ingested": "2026-12-25T02:09:03.240710+00:00",
+   "headline": "Japan finmin Katayama: uncertain if government will maintain new debt issuance near 40 trillion yen in FY2028",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9907844,
    "ts": "2026-12-25T02:02:53+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-21T21:03:06+00:00",
    "ingested": "2026-12-21T21:03:46.918504+00:00",
    "headline": "US Energy Department to use Defense Production Act funding to expand capacity at seven refineries across five states - Statement",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903645,
-   "ts": "2026-12-21T21:00:16+00:00",
-   "ingested": "2026-12-21T21:03:46.918525+00:00",
-   "headline": "S. Korean PPI MoM Actual -0.4% (Forecast -, Previous -0.1%)",
    "channel": "rss",
    "source": "financialjuice"
   }
