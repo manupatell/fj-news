@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-25T14:57:25.701685+00:00",
+ "updated": "2026-12-25T15:04:05.717593+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9908039,
+   "ts": "2026-12-25T15:03:53+00:00",
+   "ingested": "2026-12-25T15:04:05.717089+00:00",
+   "headline": "UKMTO: reports incident 66 nm northeast of Al Jubail, Saudi Arabia (adds distance and direction) Co",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9908035,
    "ts": "2026-12-25T14:56:15+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-22T01:21:57+00:00",
    "ingested": "2026-12-22T01:23:44.241884+00:00",
    "headline": "IMF: Data show public and central government debt reached 120.6% and 111.6% of GDP in Senegal at end-2023",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903897,
-   "ts": "2026-12-22T01:21:30+00:00",
-   "ingested": "2026-12-22T01:22:04.257832+00:00",
-   "headline": "executive board also considers corrective steps already implemented and future promises by authorities",
    "channel": "rss",
    "source": "financialjuice"
   }
