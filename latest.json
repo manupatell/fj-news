@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-25T14:55:45.724124+00:00",
+ "updated": "2026-12-25T14:57:25.701685+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9908035,
+   "ts": "2026-12-25T14:56:15+00:00",
+   "ingested": "2026-12-25T14:57:25.701164+00:00",
+   "headline": "Ukmto: all crew safe, no environmental damage reported",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9908034,
+   "ts": "2026-12-25T14:55:55+00:00",
+   "ingested": "2026-12-25T14:57:25.701180+00:00",
+   "headline": "UKMTO: third party reports tanker hit by unidentified projectile, fire extinguished",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9908033,
+   "ts": "2026-12-25T14:55:36+00:00",
+   "ingested": "2026-12-25T14:57:25.701191+00:00",
+   "headline": "UKMTO: received report of incident near Al Jubail, Saudi Arabia",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9908032,
+   "ts": "2026-12-25T14:55:36+00:00",
+   "ingested": "2026-12-25T14:57:25.701209+00:00",
+   "headline": "All measures will be taken to enforce Hasina\u2019s death sentence: Bangladesh embassy official on her proposed return",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9908031,
    "ts": "2026-12-25T14:53:59+00:00",
@@ -3967,38 +3999,6 @@
    "ts": "2026-12-22T01:21:30+00:00",
    "ingested": "2026-12-22T01:22:04.257832+00:00",
    "headline": "executive board also considers corrective steps already implemented and future promises by authorities",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903896,
-   "ts": "2026-12-22T01:20:44+00:00",
-   "ingested": "2026-12-22T01:22:04.257868+00:00",
-   "headline": "IMF: positive assessment of Senegal program performance under 2020 policy coordination instrument can no longer be maintained",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903895,
-   "ts": "2026-12-22T01:20:17+00:00",
-   "ingested": "2026-12-22T01:22:04.257895+00:00",
-   "headline": "IMF on Senegal: Executive board approves waivers for missed performance criteria due to corrective measures",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903894,
-   "ts": "2026-12-22T01:19:51+00:00",
-   "ingested": "2026-12-22T01:20:24.248170+00:00",
-   "headline": "IMF executive board reviews Senegal's misreporting under policy coordination instrument",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903893,
-   "ts": "2026-12-22T01:18:17+00:00",
-   "ingested": "2026-12-22T01:18:44.232529+00:00",
-   "headline": "Japan finmin Katayama: new bond sales for next fiscal year will be capped to maintain market trust",
    "channel": "rss",
    "source": "financialjuice"
   }
