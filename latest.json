@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-25T01:17:23.237422+00:00",
+ "updated": "2026-12-25T01:22:23.246906+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9907768,
+   "ts": "2026-12-25T01:21:09+00:00",
+   "ingested": "2026-12-25T01:22:23.246396+00:00",
+   "headline": "China central bank injects 18 billion yuan via overnight reverse repos at 1.25%: statement",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9907765,
    "ts": "2026-12-25T01:16:06+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-21T20:51:07+00:00",
    "ingested": "2026-12-21T20:52:06.926673+00:00",
    "headline": "RBNZ's Governor Breman: I still expect to see inflation slow in 2027.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903641,
-   "ts": "2026-12-21T20:50:51+00:00",
-   "ingested": "2026-12-21T20:52:06.926692+00:00",
-   "headline": "RBNZ's Governor Breman: Sustained NZ$ weakness may impact inflation.",
    "channel": "rss",
    "source": "financialjuice"
   }
