@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-26T23:32:02.611888+00:00",
+ "updated": "2026-12-26T23:42:02.538893+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9908361,
+   "ts": "2026-12-26T23:40:45+00:00",
+   "ingested": "2026-12-26T23:42:02.538374+00:00",
+   "headline": "Iraq's S Kataib Hezbollah tells fighters to hold off on actions until new orders issued: statement on Telegram channel",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9908340,
    "ts": "2026-12-26T20:48:06+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-22T01:31:36+00:00",
    "ingested": "2026-12-22T01:32:04.275430+00:00",
    "headline": "IMF on Senegal: pact permits immediate disbursement of about $365.6 million for budget financing",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903908,
-   "ts": "2026-12-22T01:31:06+00:00",
-   "ingested": "2026-12-22T01:32:04.275454+00:00",
-   "headline": "IMF on Senegal: growth forecast to ease to 3.5% in 2026",
    "channel": "rss",
    "source": "financialjuice"
   }
