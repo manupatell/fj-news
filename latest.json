@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-27T04:59:09.001557+00:00",
+ "updated": "2026-12-27T05:00:49.002225+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9908434,
+   "ts": "2026-12-27T04:59:46+00:00",
+   "ingested": "2026-12-27T05:00:49.001621+00:00",
+   "headline": "Kuwait Oct bank lending to private sector rises 6.12% y/y: central bank",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9908433,
    "ts": "2026-12-27T04:58:23+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-22T04:09:34+00:00",
    "ingested": "2026-12-22T04:10:24.283779+00:00",
    "headline": "IMF, World Bank say restoring debt sustainability in Senegal needs fiscal consolidation, improved debt management, new funding and relief",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9904082,
-   "ts": "2026-12-22T04:05:50+00:00",
-   "ingested": "2026-12-22T04:07:04.284011+00:00",
-   "headline": "IMF-World Bank DSA finds Senegal's external debt risk is in distress",
    "channel": "rss",
    "source": "financialjuice"
   }
