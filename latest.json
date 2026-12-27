@@ -1,7 +1,71 @@
 {
- "updated": "2026-12-27T23:50:21.120048+00:00",
+ "updated": "2026-12-27T23:52:01.130494+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9908674,
+   "ts": "2026-12-27T23:51:49+00:00",
+   "ingested": "2026-12-27T23:52:01.130051+00:00",
+   "headline": "Japanese Industrial Output Prelim MoM SA Actual 0.2% (Forecast 1.4%, Previous -1.4%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9908673,
+   "ts": "2026-12-27T23:51:19+00:00",
+   "ingested": "2026-12-27T23:52:01.130066+00:00",
+   "headline": "BoJ summary: one member said risk of delaying rate hike at this meeting is large amid concerns over inflation impact from recent yen decline",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9908672,
+   "ts": "2026-12-27T23:51:19+00:00",
+   "ingested": "2026-12-27T23:52:01.130075+00:00",
+   "headline": "Japan Nov industrial output rises 0.2% m/m: govt (Poll: +1.2%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9908671,
+   "ts": "2026-12-27T23:51:02+00:00",
+   "ingested": "2026-12-27T23:52:01.130085+00:00",
+   "headline": "Bank of Japan December meeting summary of opinions: one member said must monitor currency moves in guiding policy as they are key factors affecting domestic inflation",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9908670,
+   "ts": "2026-12-27T23:50:20+00:00",
+   "ingested": "2026-12-27T23:52:01.130093+00:00",
+   "headline": "Japan manufacturers report December output rise of 2.4% m/m (prev forecast:",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9908669,
+   "ts": "2026-12-27T23:50:17+00:00",
+   "ingested": "2026-12-27T23:52:01.130101+00:00",
+   "headline": "Japan manufacturers report December output rises 2.4% m/m (prev forecast: -1.1%) - govt",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9908668,
+   "ts": "2026-12-27T23:50:17+00:00",
+   "ingested": "2026-12-27T23:52:01.130110+00:00",
+   "headline": "Japan manufacturers report January output up 13.6% m/m: govt",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9908667,
+   "ts": "2026-12-27T23:50:12+00:00",
+   "ingested": "2026-12-27T23:52:01.130123+00:00",
+   "headline": "Japan manufacturers report January output up 13.6% m/m, government says",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9908666,
    "ts": "2026-12-27T23:50:10+00:00",
@@ -3935,70 +3999,6 @@
    "ts": "2026-12-22T07:33:47+00:00",
    "ingested": "2026-12-22T07:35:28.155860+00:00",
    "headline": "South Korea sees limited impact from new US chip laws.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9904296,
-   "ts": "2026-12-22T07:20:20+00:00",
-   "ingested": "2026-12-22T07:33:48.201017+00:00",
-   "headline": "Israel Army Chief: War isn't over, much remains to be done.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9904290,
-   "ts": "2026-12-22T07:04:48+00:00",
-   "ingested": "2026-12-22T07:33:48.201049+00:00",
-   "headline": "ASML: Congressional vote on MATCH Act does not in itself introduce immediate changes to ASML's operations",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9904275,
-   "ts": "2026-12-22T07:00:20+00:00",
-   "ingested": "2026-12-22T07:33:48.201072+00:00",
-   "headline": "UK PSNB ex Banks Actual 8.675B (Forecast -, Previous 17.036B)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9904274,
-   "ts": "2026-12-22T07:00:01+00:00",
-   "ingested": "2026-12-22T07:33:48.201094+00:00",
-   "headline": "UK GDP YoY Actual 1.8% (Forecast 1.9%, Previous 1.9%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9904273,
-   "ts": "2026-12-22T07:00:01+00:00",
-   "ingested": "2026-12-22T07:33:48.201114+00:00",
-   "headline": "UK GDP QoQ Actual 0.6% (Forecast 0.7%, Previous 0.7%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9904272,
-   "ts": "2026-12-22T07:00:01+00:00",
-   "ingested": "2026-12-22T07:33:48.201134+00:00",
-   "headline": "UK Business Investment QoQ Actual 2.41% (Forecast 0.4%, Previous 0.4%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9904271,
-   "ts": "2026-12-22T07:00:00+00:00",
-   "ingested": "2026-12-22T07:33:48.201153+00:00",
-   "headline": "UK Current Account Actual -14.013B (Forecast -18.5B, Previous -19.932B)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9904270,
-   "ts": "2026-12-22T06:56:15+00:00",
-   "ingested": "2026-12-22T07:33:48.201176+00:00",
-   "headline": "Bytedance, Alibaba, Tencent committed to buy Intel chips.",
    "channel": "rss",
    "source": "financialjuice"
   }
