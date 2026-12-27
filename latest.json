@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-27T23:57:01.137075+00:00",
+ "updated": "2026-12-27T23:58:41.128304+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9908687,
+   "ts": "2026-12-27T23:58:20+00:00",
+   "ingested": "2026-12-27T23:58:41.127956+00:00",
+   "headline": "BOJ summary: cabinet office rep says BOJ must consider impact of rate hike on households with mortgages, smaller firms unable to pass on higher costs",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9908686,
+   "ts": "2026-12-27T23:56:56+00:00",
+   "ingested": "2026-12-27T23:58:41.127972+00:00",
+   "headline": "BOJ summary: one member said if economy\u2019s momentum changes, central bank must act swiftly including rate cuts",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9908685,
    "ts": "2026-12-27T23:56:18+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-22T12:59:27+00:00",
    "ingested": "2026-12-22T13:00:08.233975+00:00",
    "headline": "Iran's IRGC claims 4 tankers caught fire in Hormuz today - IRNA.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9904577,
-   "ts": "2026-12-22T12:03:05+00:00",
-   "ingested": "2026-12-22T12:03:28.222230+00:00",
-   "headline": "US agencies to prioritize AI rules enforcement, modernization.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9904521,
-   "ts": "2026-12-22T11:17:01+00:00",
-   "ingested": "2026-12-22T11:18:28.204876+00:00",
-   "headline": "EU Spokesperson: The EU is ready to take necessary steps to protect its interest in light of us match act.",
    "channel": "rss",
    "source": "financialjuice"
   }
