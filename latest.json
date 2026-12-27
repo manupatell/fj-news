@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-27T22:49:26.438996+00:00",
+ "updated": "2026-12-27T22:54:26.428450+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9908654,
+   "ts": "2026-12-27T22:54:16+00:00",
+   "ingested": "2026-12-27T22:54:26.428069+00:00",
+   "headline": "Mistral: relevant authorities conducted an independent investigation",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9908653,
+   "ts": "2026-12-27T22:53:56+00:00",
+   "ingested": "2026-12-27T22:54:26.428081+00:00",
+   "headline": "Mistral: stolen credentials revoked and affected sandbox environments decommissioned",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9908652,
+   "ts": "2026-12-27T22:53:37+00:00",
+   "ingested": "2026-12-27T22:54:26.428090+00:00",
+   "headline": "Mistral: unauthorized third-party access was contained within hours",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9908651,
+   "ts": "2026-12-27T22:53:06+00:00",
+   "ingested": "2026-12-27T22:54:26.428102+00:00",
+   "headline": "Mistral: addressed security incident involving vibe sandboxes used by vibe code and vibe work \u2014 a minor part of infrastructure",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9908640,
    "ts": "2026-12-27T22:37:42+00:00",
@@ -3967,38 +3999,6 @@
    "ts": "2026-12-22T06:32:52+00:00",
    "ingested": "2026-12-22T06:34:04.328885+00:00",
    "headline": "BoJ Interest Rate Probabilities",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9904251,
-   "ts": "2026-12-22T06:32:35+00:00",
-   "ingested": "2026-12-22T06:34:04.328897+00:00",
-   "headline": "BoC Interest Rate Probabilities",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9904245,
-   "ts": "2026-12-22T06:32:17+00:00",
-   "ingested": "2026-12-22T06:34:04.328908+00:00",
-   "headline": "BoE Interest Rate Probabilities",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9904244,
-   "ts": "2026-12-22T06:32:00+00:00",
-   "ingested": "2026-12-22T06:32:24.325488+00:00",
-   "headline": "ECB Interest Rate Probabilities",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9904243,
-   "ts": "2026-12-22T06:31:36+00:00",
-   "ingested": "2026-12-22T06:32:24.325508+00:00",
-   "headline": "Fed Interest Rate Probabilities",
    "channel": "rss",
    "source": "financialjuice"
   }
