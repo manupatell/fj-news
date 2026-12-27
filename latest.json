@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-27T23:53:41.113066+00:00",
+ "updated": "2026-12-27T23:55:21.119357+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9908682,
+   "ts": "2026-12-27T23:54:50+00:00",
+   "ingested": "2026-12-27T23:55:21.118981+00:00",
+   "headline": "BOJ summary: One member said central bank shouldn\u2019t have fixed views on timing, speed of rate hikes",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9908681,
+   "ts": "2026-12-27T23:53:31+00:00",
+   "ingested": "2026-12-27T23:55:21.118995+00:00",
+   "headline": "BOJ summary: one member said focus on whether global rate hike outlooks persist next year",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9908680,
+   "ts": "2026-12-27T23:53:31+00:00",
+   "ingested": "2026-12-27T23:55:21.119005+00:00",
+   "headline": "Japan manufacturers report December output rises 2.4% m/m (prev forecast)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9908679,
    "ts": "2026-12-27T23:53:06+00:00",
@@ -3975,30 +3999,6 @@
    "ts": "2026-12-22T09:10:47+00:00",
    "ingested": "2026-12-22T09:17:08.168607+00:00",
    "headline": "Italian PPI YoY Actual 15.2% (Forecast -, Previous 16.0%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9904420,
-   "ts": "2026-12-22T09:10:44+00:00",
-   "ingested": "2026-12-22T09:17:08.168636+00:00",
-   "headline": "Italian PPI MoM Actual 0.3% (Forecast -, Previous 1.6%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9904419,
-   "ts": "2026-12-22T09:02:27+00:00",
-   "ingested": "2026-12-22T09:03:48.170046+00:00",
-   "headline": "UKMTO gets report of incident 7nm southeast of Khor Fakkan, UAE.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9904382,
-   "ts": "2026-12-22T08:33:49+00:00",
-   "ingested": "2026-12-22T08:35:28.160883+00:00",
-   "headline": "ECB's Kazaks: Another hike needed as things stand, but price path key.",
    "channel": "rss",
    "source": "financialjuice"
   }
