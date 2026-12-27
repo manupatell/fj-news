@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-27T13:31:24.246349+00:00",
+ "updated": "2026-12-27T13:33:04.247441+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9908537,
+   "ts": "2026-12-27T13:31:56+00:00",
+   "ingested": "2026-12-27T13:33:04.246906+00:00",
+   "headline": "Saudi-led coalition: Yemen's Houthis hit transformer at Jeddah power station - post on X",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9908531,
    "ts": "2026-12-27T12:50:56+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-22T05:22:59+00:00",
    "ingested": "2026-12-22T05:23:44.310978+00:00",
    "headline": "China commerce ministry: strongly urges U.S. to immediately halt improper export control measures",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9904166,
-   "ts": "2026-12-22T05:22:49+00:00",
-   "ingested": "2026-12-22T05:23:44.310998+00:00",
-   "headline": "China's commerce ministry on US export controls: urges US to immediately end 'wrong practices' and cooperate with China to implement leaders' consensus",
    "channel": "rss",
    "source": "financialjuice"
   }
