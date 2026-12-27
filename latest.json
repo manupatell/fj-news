@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-27T10:51:06.380485+00:00",
+ "updated": "2026-12-27T11:01:06.431640+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9908504,
+   "ts": "2026-12-27T11:00:03+00:00",
+   "ingested": "2026-12-27T11:01:06.431119+00:00",
+   "headline": "Israel's industrial output rises 1.5% seasonally adjusted in October vs 1.6% decline in September: statistics bureau",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9908491,
    "ts": "2026-12-27T10:00:30+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-22T05:01:32+00:00",
    "ingested": "2026-12-22T05:02:04.306813+00:00",
    "headline": "Anthropic anticipates self-improving AI by next summer: FT",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9904123,
-   "ts": "2026-12-22T05:00:03+00:00",
-   "ingested": "2026-12-22T05:00:24.303744+00:00",
-   "headline": "November electrified vehicle market share reaches 77% of new registrations in EU, Britain, EFTA: ACEA",
    "channel": "rss",
    "source": "financialjuice"
   }
