@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-27T23:36:06.444466+00:00",
+ "updated": "2026-12-27T23:37:46.431070+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9908661,
+   "ts": "2026-12-27T23:36:50+00:00",
+   "ingested": "2026-12-27T23:37:46.430762+00:00",
+   "headline": "Three israeli attacks hit beirut's southern suburbs: two lebanese security sources",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9908655,
    "ts": "2026-12-27T22:54:30+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-22T06:33:28+00:00",
    "ingested": "2026-12-22T06:34:04.328858+00:00",
    "headline": "RBNZ Interest Rate Probabilities",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9904253,
-   "ts": "2026-12-22T06:33:09+00:00",
-   "ingested": "2026-12-22T06:34:04.328872+00:00",
-   "headline": "RBA Interest Rate Probabilities",
    "channel": "rss",
    "source": "financialjuice"
   }
