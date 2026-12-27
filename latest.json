@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-27T04:02:29.028273+00:00",
+ "updated": "2026-12-27T04:04:08.992280+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9908428,
+   "ts": "2026-12-27T04:03:24+00:00",
+   "ingested": "2026-12-27T04:04:08.991700+00:00",
+   "headline": "Lebanon's Hezbollah: chief of staff Abu Issa killed in Israeli strike on Mount Lebanon",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9908370,
    "ts": "2026-12-27T01:30:25+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-22T03:52:20+00:00",
    "ingested": "2026-12-22T03:53:44.294974+00:00",
    "headline": "Israeli military: sirens blare near Arab al-Aramshe in northern Israel",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903938,
-   "ts": "2026-12-22T01:56:31+00:00",
-   "ingested": "2026-12-22T01:57:04.259026+00:00",
-   "headline": "Oasis Management to initiate tender offers for three Japanese REITs valued at about 274 billion yen, Nikkei says",
    "channel": "rss",
    "source": "financialjuice"
   }
