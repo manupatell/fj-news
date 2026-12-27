@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-27T23:52:01.130494+00:00",
+ "updated": "2026-12-27T23:53:41.113066+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9908679,
+   "ts": "2026-12-27T23:53:06+00:00",
+   "ingested": "2026-12-27T23:53:41.112725+00:00",
+   "headline": "One member says must prioritise curbing inflation to stimulate consumption",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9908678,
+   "ts": "2026-12-27T23:52:37+00:00",
+   "ingested": "2026-12-27T23:53:41.112738+00:00",
+   "headline": "BOJ summary: one member said still considerable gap before financial conditions turn restrictive",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9908677,
+   "ts": "2026-12-27T23:52:14+00:00",
+   "ingested": "2026-12-27T23:53:41.112748+00:00",
+   "headline": "Japanese Retail Sales YoY Actual 2.2% (Forecast 2.5%, Previous 3.6%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9908675,
+   "ts": "2026-12-27T23:51:51+00:00",
+   "ingested": "2026-12-27T23:53:41.112756+00:00",
+   "headline": "BoJ summary: one member says it's better to delay rate hikes until consumption rebounds",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9908674,
    "ts": "2026-12-27T23:51:49+00:00",
@@ -3967,38 +3999,6 @@
    "ts": "2026-12-22T08:33:49+00:00",
    "ingested": "2026-12-22T08:35:28.160883+00:00",
    "headline": "ECB's Kazaks: Another hike needed as things stand, but price path key.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9904350,
-   "ts": "2026-12-22T08:14:34+00:00",
-   "ingested": "2026-12-22T08:15:28.155719+00:00",
-   "headline": "Iraqi Security Media Cell: Oil tanker attacked by unknown projectile in Basra port - State News Agency",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9904332,
-   "ts": "2026-12-22T08:00:52+00:00",
-   "ingested": "2026-12-22T08:02:08.164634+00:00",
-   "headline": "Currency Strength Chart: Strongest: JPY, USD, AUD, CAD, CHF, EUR, NZD, GBP - Weakest",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9904329,
-   "ts": "2026-12-22T07:55:54+00:00",
-   "ingested": "2026-12-22T07:57:08.165408+00:00",
-   "headline": "UKMTO gets report of incident near Saudi's Jazan on December 20",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9904313,
-   "ts": "2026-12-22T07:33:47+00:00",
-   "ingested": "2026-12-22T07:35:28.155860+00:00",
-   "headline": "South Korea sees limited impact from new US chip laws.",
    "channel": "rss",
    "source": "financialjuice"
   }
