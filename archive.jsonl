@@ -31707,3 +31707,4 @@
 {"guid": 9909568, "ts": "2026-12-28T18:01:47+00:00", "ingested": "2026-12-28T18:02:42.892790+00:00", "headline": "US 3-Month Bill High Yield Actual 4.365% (Forecast -, Previous 4.345%)", "channel": "rss", "source": "financialjuice"}
 {"guid": 9909569, "ts": "2026-12-28T18:01:48+00:00", "ingested": "2026-12-28T18:02:42.892778+00:00", "headline": "US 5-Year Note High Yield Actual 4.888% (Forecast -, Previous 4.719%)", "channel": "rss", "source": "financialjuice"}
 {"guid": 9909571, "ts": "2026-12-28T18:02:28+00:00", "ingested": "2026-12-28T18:02:42.892745+00:00", "headline": "US 5-Year Note Bid-to-Cover Actual 2.26 (Forecast -, Previous 2.370)", "channel": "rss", "source": "financialjuice"}
+{"guid": 9909573, "ts": "2026-12-28T18:02:48+00:00", "ingested": "2026-12-28T18:04:22.895163+00:00", "headline": "US 5-Year Note Auction", "channel": "rss", "source": "financialjuice"}
