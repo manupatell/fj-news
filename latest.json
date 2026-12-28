@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-28T16:27:42.908814+00:00",
+ "updated": "2026-12-28T16:32:42.860264+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9909498,
+   "ts": "2026-12-28T16:32:13+00:00",
+   "ingested": "2026-12-28T16:32:42.859727+00:00",
+   "headline": "US 2-Year Note Bid-to-Cover Actual 2.47 (Forecast -, Previous 2.650)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909497,
+   "ts": "2026-12-28T16:31:45+00:00",
+   "ingested": "2026-12-28T16:32:42.859742+00:00",
+   "headline": "US 6-Month Bill Bid-to-Cover Actual 3.02 (Forecast -, Previous 2.690)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909496,
+   "ts": "2026-12-28T16:31:45+00:00",
+   "ingested": "2026-12-28T16:32:42.859754+00:00",
+   "headline": "US 6-Month Bill High Yield Actual 4.51% (Forecast -, Previous 4.500%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909495,
+   "ts": "2026-12-28T16:31:44+00:00",
+   "ingested": "2026-12-28T16:32:42.859794+00:00",
+   "headline": "US 2-Year Note High Yield Actual 4.864% (Forecast -, Previous 4.700%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909494,
+   "ts": "2026-12-28T16:30:57+00:00",
+   "ingested": "2026-12-28T16:32:42.859809+00:00",
+   "headline": "Treasury WI 2-year yield about 4.86% before $69 billion auction.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9909477,
    "ts": "2026-12-28T16:16:05+00:00",
@@ -3959,46 +3999,6 @@
    "ts": "2026-12-23T08:01:09+00:00",
    "ingested": "2026-12-23T08:01:44.113753+00:00",
    "headline": "Currency Strength Chart: Strongest: USD, JPY, CHF, EUR, AUD, CAD, GBP, NZD - Weakest",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905791,
-   "ts": "2026-12-23T08:00:00+00:00",
-   "ingested": "2026-12-23T08:01:44.113774+00:00",
-   "headline": "Spanish GDP YoY Actual 2.7% (Forecast 2.7%, Previous 2.7%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905790,
-   "ts": "2026-12-23T08:00:00+00:00",
-   "ingested": "2026-12-23T08:01:44.113791+00:00",
-   "headline": "Spanish GDP QoQ Actual 0.7% (Forecast 0.6%, Previous 0.6%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905777,
-   "ts": "2026-12-23T07:41:36+00:00",
-   "ingested": "2026-12-23T07:43:24.136577+00:00",
-   "headline": "Iran claims two oil tankers hit mines near Hormuz - Press TV.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905776,
-   "ts": "2026-12-23T07:38:35+00:00",
-   "ingested": "2026-12-23T07:40:04.093579+00:00",
-   "headline": "Japan to reduce 2-year JGB issuance from January.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905775,
-   "ts": "2026-12-23T07:33:30+00:00",
-   "ingested": "2026-12-23T07:35:04.106528+00:00",
-   "headline": "Japan to compile second supplementary budget of \u00a514.1 trillion.",
    "channel": "rss",
    "source": "financialjuice"
   }
