@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-28T15:36:02.880860+00:00",
+ "updated": "2026-12-28T15:41:02.854722+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9909450,
+   "ts": "2026-12-28T15:40:29+00:00",
+   "ingested": "2026-12-28T15:41:02.854269+00:00",
+   "headline": "Trump ends news conference on Cuba",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9909449,
    "ts": "2026-12-28T15:35:14+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-23T07:00:52+00:00",
    "ingested": "2026-12-23T07:01:44.115076+00:00",
    "headline": "Japan to cap long-term and super-long bond issuance at current levels in fiscal 2027 - Sources.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905740,
-   "ts": "2026-12-23T07:00:03+00:00",
-   "ingested": "2026-12-23T07:01:44.115120+00:00",
-   "headline": "German Imports Prices MoM Actual -0.3% (Forecast -, Previous 1.8%)",
    "channel": "rss",
    "source": "financialjuice"
   }
