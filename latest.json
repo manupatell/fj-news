@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-28T07:12:22.181785+00:00",
+ "updated": "2026-12-28T07:14:02.213849+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9908926,
+   "ts": "2026-12-28T07:08:51+00:00",
+   "ingested": "2026-12-28T07:14:02.213118+00:00",
+   "headline": "Trump: If Cuba makes moves, a more severe attack will come",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9908925,
+   "ts": "2026-12-28T07:08:32+00:00",
+   "ingested": "2026-12-28T07:14:02.213131+00:00",
+   "headline": "Trump: Destroyed military facility and naval shipyard in Havana",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9908924,
+   "ts": "2026-12-28T07:08:07+00:00",
+   "ingested": "2026-12-28T07:14:02.213141+00:00",
+   "headline": "Trump: US military has launched a precision strike against Cuba",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9908923,
+   "ts": "2026-12-28T07:07:44+00:00",
+   "ingested": "2026-12-28T07:14:02.213153+00:00",
+   "headline": "China's foreign ministry, on US export control legislation: Urge the US to listen carefully to the demands of all parties",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9908922,
+   "ts": "2026-12-28T07:06:18+00:00",
+   "ingested": "2026-12-28T07:14:02.213162+00:00",
+   "headline": "China's foreign ministry, on US export control legislation: China is firmly determined to safeguard its legitimate right to development",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9908921,
    "ts": "2026-12-28T07:11:48+00:00",
@@ -3959,46 +3999,6 @@
    "ts": "2026-12-22T13:52:00+00:00",
    "ingested": "2026-12-22T15:19:17.578271+00:00",
    "headline": "China: Accelerate development of tech innovation in market regulation.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9904701,
-   "ts": "2026-12-22T13:41:31+00:00",
-   "ingested": "2026-12-22T15:19:17.578282+00:00",
-   "headline": "Adviser to Iran's Supreme Leader: 'Terrorist' attack on Iranian nationals and interests in Iraq will not go unanswered - State Media",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9904700,
-   "ts": "2026-12-22T13:36:35+00:00",
-   "ingested": "2026-12-22T15:19:17.578292+00:00",
-   "headline": "China Semiconductor Association urges China to review tariff on US chip products.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9904679,
-   "ts": "2026-12-22T13:31:53+00:00",
-   "ingested": "2026-12-22T15:19:17.578303+00:00",
-   "headline": "Bitmine: alliance includes Bitmine, Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, ETHLabs, Fireblocks, Kraken.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9904678,
-   "ts": "2026-12-22T13:31:11+00:00",
-   "ingested": "2026-12-22T15:19:17.578313+00:00",
-   "headline": "Bitmine Immersion Technologies announces formation of Post-Quantum Institutional Alliance.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9904653,
-   "ts": "2026-12-22T13:15:00+00:00",
-   "ingested": "2026-12-22T15:19:17.578322+00:00",
-   "headline": "US ADP Wkly Employment Change Actual 4.75k (Forecast -, Previous 1.25k)",
    "channel": "rss",
    "source": "financialjuice"
   }
