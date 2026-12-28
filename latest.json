@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-28T19:31:02.973078+00:00",
+ "updated": "2026-12-28T19:32:42.920908+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9909635,
+   "ts": "2026-12-28T19:32:00+00:00",
+   "ingested": "2026-12-28T19:32:42.920389+00:00",
+   "headline": "NYMEX Nat Gas Jan. futures settle at $2.9870/MMBTU",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909634,
+   "ts": "2026-12-28T19:31:53+00:00",
+   "ingested": "2026-12-28T19:32:42.920406+00:00",
+   "headline": "NYMEX gasoline Jan. futures settle at $2.4168 a gallon",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909633,
+   "ts": "2026-12-28T19:31:44+00:00",
+   "ingested": "2026-12-28T19:32:42.920418+00:00",
+   "headline": "NYMEX diesel Jan. futures settle at $3.1516 a gallon",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909632,
+   "ts": "2026-12-28T19:31:33+00:00",
+   "ingested": "2026-12-28T19:32:42.920431+00:00",
+   "headline": "NYMEX WTI crude futures settle at $79.89 a barrel, down $1.04, 1.29%",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9909594,
    "ts": "2026-12-28T18:28:53+00:00",
@@ -3967,38 +3999,6 @@
    "ts": "2026-12-23T12:59:52+00:00",
    "ingested": "2026-12-23T13:00:21.044137+00:00",
    "headline": "Secured Overnight Financing Rate 4.17% December 22 vs 4.17% December 21.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9906069,
-   "ts": "2026-12-23T12:51:41+00:00",
-   "ingested": "2026-12-23T12:52:01.037541+00:00",
-   "headline": "Democrats ask watchdog to probe US statistics integrity - NPR",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905998,
-   "ts": "2026-12-23T12:00:19+00:00",
-   "ingested": "2026-12-23T12:05:21.024771+00:00",
-   "headline": "US MBA 30-Yr Mortgage Rate Actual 7.30% (Forecast -, Previous 7.32%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905997,
-   "ts": "2026-12-23T12:00:00+00:00",
-   "ingested": "2026-12-23T12:00:21.021582+00:00",
-   "headline": "US MBA Mortgage Applications Actual -6% (Forecast -, Previous -0.9%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905895,
-   "ts": "2026-12-23T09:35:43+00:00",
-   "ingested": "2026-12-23T09:37:00.983459+00:00",
-   "headline": "Goldman Sachs: Euro Area December Inflation - FJElite",
    "channel": "rss",
    "source": "financialjuice"
   }
