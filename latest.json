@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-28T16:11:02.857452+00:00",
+ "updated": "2026-12-28T16:17:42.856824+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9909477,
+   "ts": "2026-12-28T16:16:05+00:00",
+   "ingested": "2026-12-28T16:17:42.856350+00:00",
+   "headline": "Fed bids for 2-year notes total $6.8 bln. Fed bids for 6-Month bills total $7.7 bln",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9909475,
    "ts": "2026-12-28T16:09:14+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-23T07:33:30+00:00",
    "ingested": "2026-12-23T07:35:04.106528+00:00",
    "headline": "Japan to compile second supplementary budget of \u00a514.1 trillion.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905774,
-   "ts": "2026-12-23T07:33:23+00:00",
-   "ingested": "2026-12-23T07:35:04.106565+00:00",
-   "headline": "Japan's debt-servicing costs said to hit record \u00a534.7 trillion.",
    "channel": "rss",
    "source": "financialjuice"
   }
