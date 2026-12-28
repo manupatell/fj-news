@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-28T10:10:42.234377+00:00",
+ "updated": "2026-12-28T10:15:42.232576+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9909100,
+   "ts": "2026-12-28T10:14:24+00:00",
+   "ingested": "2026-12-28T10:15:42.231986+00:00",
+   "headline": "Deputy PM Tajani: Italy says the US should cease Cuba attacks",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9909091,
    "ts": "2026-12-28T09:49:14+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-22T18:18:40+00:00",
    "ingested": "2026-12-22T18:19:27.604312+00:00",
    "headline": "Mexico aims to keep Taiwan chips from inflating its US surplus.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905015,
-   "ts": "2026-12-22T18:06:39+00:00",
-   "ingested": "2026-12-22T18:07:47.554322+00:00",
-   "headline": "Nakilat: LNG carrier hit by object in Arabian Gulf on Dec. 22; vessel sustained damage, no injuries.",
    "channel": "rss",
    "source": "financialjuice"
   }
