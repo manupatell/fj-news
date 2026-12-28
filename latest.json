@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-28T16:01:02.858254+00:00",
+ "updated": "2026-12-28T16:11:02.857452+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9909475,
+   "ts": "2026-12-28T16:09:14+00:00",
+   "ingested": "2026-12-28T16:11:02.857003+00:00",
+   "headline": "WATCH LIVE: Trump at signing ceremony",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9909450,
    "ts": "2026-12-28T15:40:29+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-23T07:33:23+00:00",
    "ingested": "2026-12-23T07:35:04.106565+00:00",
    "headline": "Japan's debt-servicing costs said to hit record \u00a534.7 trillion.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905742,
-   "ts": "2026-12-23T07:00:52+00:00",
-   "ingested": "2026-12-23T07:01:44.115076+00:00",
-   "headline": "Japan to cap long-term and super-long bond issuance at current levels in fiscal 2027 - Sources.",
    "channel": "rss",
    "source": "financialjuice"
   }
