@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-28T09:49:02.236035+00:00",
+ "updated": "2026-12-28T09:50:42.265941+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9909091,
+   "ts": "2026-12-28T09:49:14+00:00",
+   "ingested": "2026-12-28T09:50:42.265214+00:00",
+   "headline": "Russian Foreign Ministry: It's clear the US wants to destroy Cuba's political system",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909090,
+   "ts": "2026-12-28T09:48:55+00:00",
+   "ingested": "2026-12-28T09:50:42.265227+00:00",
+   "headline": "Russia: US wants EU in Ukraine talks, stalling next round - IFX",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9909089,
    "ts": "2026-12-28T09:48:36+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-22T18:06:39+00:00",
    "ingested": "2026-12-22T18:07:47.554322+00:00",
    "headline": "Nakilat: LNG carrier hit by object in Arabian Gulf on Dec. 22; vessel sustained damage, no injuries.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905011,
-   "ts": "2026-12-22T18:02:59+00:00",
-   "ingested": "2026-12-22T18:04:27.559472+00:00",
-   "headline": "US 20 Yr Note Auction",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905006,
-   "ts": "2026-12-22T18:02:02+00:00",
-   "ingested": "2026-12-22T18:04:27.559492+00:00",
-   "headline": "US 20-Year Bond Bid-to-Cover Actual 2.800 (Forecast -, Previous 2.630)",
    "channel": "rss",
    "source": "financialjuice"
   }
