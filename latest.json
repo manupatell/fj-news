@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-28T08:39:02.211961+00:00",
+ "updated": "2026-12-28T08:44:02.213598+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9909031,
+   "ts": "2026-12-28T08:43:29+00:00",
+   "ingested": "2026-12-28T08:44:02.212894+00:00",
+   "headline": "Iran's state TV citing security official: Negotiations will begin, and the Strait of Hormuz will be reopened if Iran's seven conditions are met",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909030,
+   "ts": "2026-12-28T08:42:36+00:00",
+   "ingested": "2026-12-28T08:44:02.212911+00:00",
+   "headline": "Iran's state TV cites a security official as saying that a letter from the US requesting negotiations with Iran was sent to Iran through Qatar, the UAE, and Iraq",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909029,
+   "ts": "2026-12-28T08:42:12+00:00",
+   "ingested": "2026-12-28T08:44:02.212924+00:00",
+   "headline": "Trump cautioned that the US' posture could change if Cuba attempted to retaliate. If there is a response, which there shouldn't be - WSJ",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9909028,
    "ts": "2026-12-28T08:38:47+00:00",
@@ -3975,30 +3999,6 @@
    "ts": "2026-12-22T16:33:51+00:00",
    "ingested": "2026-12-22T16:34:27.544226+00:00",
    "headline": "BofA's Moynihan: Constructive growth puts economy in a good place.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9904905,
-   "ts": "2026-12-22T16:32:05+00:00",
-   "ingested": "2026-12-22T16:32:47.560789+00:00",
-   "headline": "US 52-Week Bill Bid-to-Cover Actual 3.250 (Forecast -, Previous 3.040)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9904904,
-   "ts": "2026-12-22T16:31:47+00:00",
-   "ingested": "2026-12-22T16:32:47.560801+00:00",
-   "headline": "US 52-Week Bill High Yield Actual 4.515% (Forecast -, Previous 4.365%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9904886,
-   "ts": "2026-12-22T16:15:47+00:00",
-   "ingested": "2026-12-22T16:16:07.572520+00:00",
-   "headline": "Fed bids for 52-Week bills total $4.7 bln",
    "channel": "rss",
    "source": "financialjuice"
   }
