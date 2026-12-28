@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-28T19:42:42.934640+00:00",
+ "updated": "2026-12-28T19:46:02.957907+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9909641,
+   "ts": "2026-12-28T19:45:14+00:00",
+   "ingested": "2026-12-28T19:46:02.957393+00:00",
+   "headline": "US turned bulk carrier away from Cuba before strike - WSJ",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9909635,
    "ts": "2026-12-28T19:32:00+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-23T13:24:49+00:00",
    "ingested": "2026-12-23T13:25:21.048832+00:00",
    "headline": "Two oil tankers attacked off Basra port - Iraq's State News Agency citing Security Information Service",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9906071,
-   "ts": "2026-12-23T12:59:52+00:00",
-   "ingested": "2026-12-23T13:00:21.044137+00:00",
-   "headline": "Secured Overnight Financing Rate 4.17% December 22 vs 4.17% December 21.",
    "channel": "rss",
    "source": "financialjuice"
   }
