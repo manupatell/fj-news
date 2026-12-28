@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-28T09:10:42.220835+00:00",
+ "updated": "2026-12-28T09:12:22.224960+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9909054,
+   "ts": "2026-12-28T09:10:32+00:00",
+   "ingested": "2026-12-28T09:12:22.224204+00:00",
+   "headline": "Kremlin aide: US strike on Cuba could affect Russia-US relations to some degree",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9909053,
    "ts": "2026-12-28T09:10:17+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-22T17:16:23+00:00",
    "ingested": "2026-12-22T17:17:47.564354+00:00",
    "headline": "Meta can't use Section 230 against ad deception suit. $META",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9904946,
-   "ts": "2026-12-22T17:05:26+00:00",
-   "ingested": "2026-12-22T17:06:07.547880+00:00",
-   "headline": "S&P: business and financial fundamentals strong but potential export-control violations, ongoing investigations pose downside credit risks. $NVDA",
    "channel": "rss",
    "source": "financialjuice"
   }
