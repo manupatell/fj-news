@@ -31703,3 +31703,7 @@
 {"guid": 9909559, "ts": "2026-12-28T17:45:28+00:00", "ingested": "2026-12-28T17:46:02.882081+00:00", "headline": "Fed bids for 5-year notes total $6.9 bln.", "channel": "rss", "source": "financialjuice"}
 {"guid": 9909560, "ts": "2026-12-28T17:45:36+00:00", "ingested": "2026-12-28T17:46:02.882065+00:00", "headline": "Fed bids for 3-month bills total $8.9 bln.", "channel": "rss", "source": "financialjuice"}
 {"guid": 9909566, "ts": "2026-12-28T18:00:19+00:00", "ingested": "2026-12-28T18:01:02.912306+00:00", "headline": "Treasury WI 5-year yield 4.880% before $70 billion auction.", "channel": "rss", "source": "financialjuice"}
+{"guid": 9909567, "ts": "2026-12-28T18:01:47+00:00", "ingested": "2026-12-28T18:02:42.892801+00:00", "headline": "US 3-Month Bill Bid-to-Cover Actual 2.92 (Forecast -, Previous 2.820)", "channel": "rss", "source": "financialjuice"}
+{"guid": 9909568, "ts": "2026-12-28T18:01:47+00:00", "ingested": "2026-12-28T18:02:42.892790+00:00", "headline": "US 3-Month Bill High Yield Actual 4.365% (Forecast -, Previous 4.345%)", "channel": "rss", "source": "financialjuice"}
+{"guid": 9909569, "ts": "2026-12-28T18:01:48+00:00", "ingested": "2026-12-28T18:02:42.892778+00:00", "headline": "US 5-Year Note High Yield Actual 4.888% (Forecast -, Previous 4.719%)", "channel": "rss", "source": "financialjuice"}
+{"guid": 9909571, "ts": "2026-12-28T18:02:28+00:00", "ingested": "2026-12-28T18:02:42.892745+00:00", "headline": "US 5-Year Note Bid-to-Cover Actual 2.26 (Forecast -, Previous 2.370)", "channel": "rss", "source": "financialjuice"}
