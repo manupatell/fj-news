@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-28T07:55:42.191079+00:00",
+ "updated": "2026-12-28T08:00:42.197434+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9908989,
+   "ts": "2026-12-28T07:59:55+00:00",
+   "ingested": "2026-12-28T08:00:42.196687+00:00",
+   "headline": "Cuban leaders did not want to leave, believing that the American threat of military force was not credible - NYT",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9908987,
    "ts": "2026-12-28T07:55:31+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-22T15:00:20+00:00",
    "ingested": "2026-12-22T15:19:17.578048+00:00",
    "headline": "Richmond Fed Comp. Index Actual 4 (Forecast 4, Previous 3)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9904807,
-   "ts": "2026-12-22T15:00:02+00:00",
-   "ingested": "2026-12-22T15:19:17.578061+00:00",
-   "headline": "US CB Consumer Confidence Actual 92.2 (Forecast 101.8, Previous 103.3)",
    "channel": "rss",
    "source": "financialjuice"
   }
