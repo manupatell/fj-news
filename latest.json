@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-28T07:35:42.214962+00:00",
+ "updated": "2026-12-28T07:37:22.206614+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9908964,
+   "ts": "2026-12-28T07:37:08+00:00",
+   "ingested": "2026-12-28T07:37:22.205846+00:00",
+   "headline": "US Sec. of Defense Hegseth: Know Cuba has been covertly procuring, assembling, storing, and testing attack drones",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9908963,
+   "ts": "2026-12-28T07:35:34+00:00",
+   "ingested": "2026-12-28T07:37:22.205867+00:00",
+   "headline": "US Secretary of State Rubio: The President ordered a strike on a drone program developed by the regime in Cuba, which was a threat to the national security of the United States",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9908962,
    "ts": "2026-12-28T07:34:59+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-22T14:01:21+00:00",
    "ingested": "2026-12-22T15:19:17.578190+00:00",
    "headline": "Hegseth summoned to testify before Senate panel on Jan. 12 - NYT.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9904719,
-   "ts": "2026-12-22T14:00:53+00:00",
-   "ingested": "2026-12-22T15:19:17.578201+00:00",
-   "headline": "Marvell LiquidSecurity 2 hardware security module receives NIST certification for post-quantum cryptography algorithms. $MRVL",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9904718,
-   "ts": "2026-12-22T14:00:29+00:00",
-   "ingested": "2026-12-22T15:19:17.578217+00:00",
-   "headline": "France keeps 2027 issuance target unchanged at record \u20ac340B net of buybacks, plans optional fourth monthly bond auction depending on demand - AFT.",
    "channel": "rss",
    "source": "financialjuice"
   }
