@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-29T15:00:32.201805+00:00",
+ "updated": "2026-12-29T15:07:22.144854+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9910587,
+   "ts": "2026-12-29T15:06:53+00:00",
+   "ingested": "2026-12-29T15:07:22.143948+00:00",
+   "headline": "Italy drops planned EU AI data center bid on demand concerns.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9910520,
    "ts": "2026-12-29T14:14:44+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-23T20:53:33+00:00",
    "ingested": "2026-12-23T20:55:02.226269+00:00",
    "headline": "US Treasury Secretary Bessent: Extending truce avoids unneeded disruption to the economy.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9906586,
-   "ts": "2026-12-23T20:51:43+00:00",
-   "ingested": "2026-12-23T20:53:22.222030+00:00",
-   "headline": "US Treasury's Bessent: US and China have agreed to a six-month extension of the Busan agreement to July 10th, 2027.",
    "channel": "rss",
    "source": "financialjuice"
   }
