@@ -1,12 +1,12 @@
 {
- "updated_et": "2026-12-28 22:38 ET",
+ "updated_et": "2026-12-29 14:09 ET",
  "horizon_days": 45,
  "note": "Scheduled releases that move ES/CL/GC. All times ET. minutes_until is relative to updated_et - recompute it from the current time, do not trust it as live.",
  "events": [
   {
    "name": "API Crude Inventories",
    "when_et": "2026-12-29 16:30 ET",
-   "minutes_until": 1071,
+   "minutes_until": 140,
    "moves": [
     "CL"
    ],
@@ -16,7 +16,7 @@
   {
    "name": "EIA Weekly Petroleum Status Report",
    "when_et": "2026-12-30 10:30 ET",
-   "minutes_until": 2151,
+   "minutes_until": 1220,
    "moves": [
     "CL"
    ],
@@ -25,7 +25,7 @@
   {
    "name": "API Crude Inventories",
    "when_et": "2027-01-05 16:30 ET",
-   "minutes_until": 11151,
+   "minutes_until": 10220,
    "moves": [
     "CL"
    ],
@@ -35,7 +35,7 @@
   {
    "name": "EIA Weekly Petroleum Status Report",
    "when_et": "2027-01-06 10:30 ET",
-   "minutes_until": 12231,
+   "minutes_until": 11300,
    "moves": [
     "CL"
    ],
@@ -44,7 +44,7 @@
   {
    "name": "Employment Situation",
    "when_et": "2027-01-08 08:30 ET",
-   "minutes_until": 14991,
+   "minutes_until": 14060,
    "moves": [
     "ES",
     "GC"
@@ -54,7 +54,7 @@
   {
    "name": "API Crude Inventories",
    "when_et": "2027-01-12 16:30 ET",
-   "minutes_until": 21231,
+   "minutes_until": 20300,
    "moves": [
     "CL"
    ],
@@ -64,7 +64,7 @@
   {
    "name": "Consumer Price Index",
    "when_et": "2027-01-13 08:30 ET",
-   "minutes_until": 22191,
+   "minutes_until": 21260,
    "moves": [
     "ES",
     "GC"
@@ -74,7 +74,7 @@
   {
    "name": "EIA Weekly Petroleum Status Report",
    "when_et": "2027-01-13 10:30 ET",
-   "minutes_until": 22311,
+   "minutes_until": 21380,
    "moves": [
     "CL"
    ],
@@ -83,7 +83,7 @@
   {
    "name": "Producer Price Index",
    "when_et": "2027-01-14 08:30 ET",
-   "minutes_until": 23631,
+   "minutes_until": 22700,
    "moves": [
     "ES",
     "GC"
@@ -93,7 +93,7 @@
   {
    "name": "API Crude Inventories",
    "when_et": "2027-01-19 16:30 ET",
-   "minutes_until": 31311,
+   "minutes_until": 30380,
    "moves": [
     "CL"
    ],
@@ -103,7 +103,7 @@
   {
    "name": "EIA Weekly Petroleum Status Report",
    "when_et": "2027-01-21 12:00 ET",
-   "minutes_until": 33921,
+   "minutes_until": 32990,
    "moves": [
     "CL"
    ],
@@ -113,7 +113,7 @@
   {
    "name": "API Crude Inventories",
    "when_et": "2027-01-26 16:30 ET",
-   "minutes_until": 41391,
+   "minutes_until": 40460,
    "moves": [
     "CL"
    ],
@@ -123,7 +123,7 @@
   {
    "name": "EIA Weekly Petroleum Status Report",
    "when_et": "2027-01-27 10:30 ET",
-   "minutes_until": 42471,
+   "minutes_until": 41540,
    "moves": [
     "CL"
    ],
@@ -132,7 +132,7 @@
   {
    "name": "Gross Domestic Product",
    "when_et": "2027-01-28 08:30 ET",
-   "minutes_until": 43791,
+   "minutes_until": 42860,
    "moves": [
     "ES",
     "GC"
@@ -142,7 +142,7 @@
   {
    "name": "Personal Income and Outlays",
    "when_et": "2027-01-28 08:30 ET",
-   "minutes_until": 43791,
+   "minutes_until": 42860,
    "moves": [
     "ES",
     "GC"
@@ -152,7 +152,7 @@
   {
    "name": "API Crude Inventories",
    "when_et": "2027-02-02 16:30 ET",
-   "minutes_until": 51471,
+   "minutes_until": 50540,
    "moves": [
     "CL"
    ],
@@ -162,7 +162,7 @@
   {
    "name": "EIA Weekly Petroleum Status Report",
    "when_et": "2027-02-03 10:30 ET",
-   "minutes_until": 52551,
+   "minutes_until": 51620,
    "moves": [
     "CL"
    ],
@@ -171,7 +171,7 @@
   {
    "name": "Employment Situation",
    "when_et": "2027-02-05 08:30 ET",
-   "minutes_until": 55311,
+   "minutes_until": 54380,
    "moves": [
     "ES",
     "GC"
@@ -181,7 +181,7 @@
   {
    "name": "API Crude Inventories",
    "when_et": "2027-02-09 16:30 ET",
-   "minutes_until": 61551,
+   "minutes_until": 60620,
    "moves": [
     "CL"
    ],
@@ -191,7 +191,7 @@
   {
    "name": "EIA Weekly Petroleum Status Report",
    "when_et": "2027-02-10 10:30 ET",
-   "minutes_until": 62631,
+   "minutes_until": 61700,
    "moves": [
     "CL"
    ],
@@ -200,7 +200,17 @@
   {
    "name": "Consumer Price Index",
    "when_et": "2027-02-11 08:30 ET",
-   "minutes_until": 63951,
+   "minutes_until": 63020,
+   "moves": [
+    "ES",
+    "GC"
+   ],
+   "source": "BLS"
+  },
+  {
+   "name": "Producer Price Index",
+   "when_et": "2027-02-12 08:30 ET",
+   "minutes_until": 64460,
    "moves": [
     "ES",
     "GC"
