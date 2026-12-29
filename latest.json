@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-29T01:42:43.665883+00:00",
+ "updated": "2026-12-29T01:47:43.680294+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9909881,
+   "ts": "2026-12-29T01:47:28+00:00",
+   "ingested": "2026-12-29T01:47:43.679753+00:00",
+   "headline": "China's foreign minister: coordination and collaboration among major nations vital to tackle global challenges",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909880,
+   "ts": "2026-12-29T01:47:14+00:00",
+   "ingested": "2026-12-29T01:47:43.679778+00:00",
+   "headline": "China\u2019s foreign minister: China-US summit was unprecedented, shaping new model for major power relations",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9909865,
    "ts": "2026-12-29T01:22:05+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-23T13:30:14+00:00",
    "ingested": "2026-12-23T13:32:02.171482+00:00",
    "headline": "US PCE Price Index YoY Actual 3.8% (Forecast 3.7%, Previous 3.8%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9906116,
-   "ts": "2026-12-23T13:30:11+00:00",
-   "ingested": "2026-12-23T13:32:02.171494+00:00",
-   "headline": "US Core PCE Price Index MoM Actual 0.2% (Forecast 0.2%, Previous 0.3%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9906115,
-   "ts": "2026-12-23T13:30:11+00:00",
-   "ingested": "2026-12-23T13:32:02.171530+00:00",
-   "headline": "US Real Personal Consumption MoM Actual 0.3% (Forecast 0.3%, Previous 0.0%)",
    "channel": "rss",
    "source": "financialjuice"
   }
