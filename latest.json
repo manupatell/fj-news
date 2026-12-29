@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-29T11:11:45.782757+00:00",
+ "updated": "2026-12-29T11:15:05.771237+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9910342,
+   "ts": "2026-12-29T11:13:41+00:00",
+   "ingested": "2026-12-29T11:15:05.770684+00:00",
+   "headline": "Tusk expresses concern that Russia aims to divide NATO members",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9910341,
    "ts": "2026-12-29T11:10:20+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-23T18:32:16+00:00",
    "ingested": "2026-12-23T18:32:44.383456+00:00",
    "headline": "BoC Meeting Minutes: Expects growth to rebound in 2027 after soft 4Q",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9906465,
-   "ts": "2026-12-23T18:32:00+00:00",
-   "ingested": "2026-12-23T18:32:44.383466+00:00",
-   "headline": "BoC Meeting Minutes: Near-term inflation outlook improved since Oct. MPR report",
    "channel": "rss",
    "source": "financialjuice"
   }
