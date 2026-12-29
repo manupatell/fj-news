@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-29T19:32:22.228786+00:00",
+ "updated": "2026-12-29T19:42:22.233040+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9910832,
+   "ts": "2026-12-29T19:40:55+00:00",
+   "ingested": "2026-12-29T19:42:22.232465+00:00",
+   "headline": "Brent crude futures settle at $89.37/bbl, down 78 cents, 0.87%",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9910826,
    "ts": "2026-12-29T19:31:59+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-23T23:50:22+00:00",
    "ingested": "2026-12-23T23:51:42.283521+00:00",
    "headline": "Japanese Foreign Bond Investment Actual -1,361.7B (Forecast -, Previous 611.5B ,Revision 621.7B)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9906763,
-   "ts": "2026-12-23T23:50:04+00:00",
-   "ingested": "2026-12-23T23:51:42.283533+00:00",
-   "headline": "fy2027 japan government bond sales to reach 168.5 trillion yen, steady with fy2026 initial budget: sources",
    "channel": "rss",
    "source": "financialjuice"
   }

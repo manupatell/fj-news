@@ -31816,3 +31816,4 @@
 {"guid": 9910824, "ts": "2026-12-29T19:31:07+00:00", "ingested": "2026-12-29T19:32:22.228050+00:00", "headline": "NYMEX gasoline January futures settle at $2.4194 a gallon", "channel": "rss", "source": "financialjuice"}
 {"guid": 9910825, "ts": "2026-12-29T19:31:16+00:00", "ingested": "2026-12-29T19:32:22.228039+00:00", "headline": "NYMEX diesel January futures settle at $3.0788 a gallon", "channel": "rss", "source": "financialjuice"}
 {"guid": 9910826, "ts": "2026-12-29T19:31:59+00:00", "ingested": "2026-12-29T19:32:22.228025+00:00", "headline": "NYMEX Nat Gas January futures settle at $3.0800/MMBtu", "channel": "rss", "source": "financialjuice"}
+{"guid": 9910832, "ts": "2026-12-29T19:40:55+00:00", "ingested": "2026-12-29T19:42:22.232465+00:00", "headline": "Brent crude futures settle at $89.37/bbl, down 78 cents, 0.87%", "channel": "rss", "source": "financialjuice"}
