@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-29T01:57:43.716295+00:00",
+ "updated": "2026-12-29T02:01:03.700429+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9909897,
+   "ts": "2026-12-29T02:00:03+00:00",
+   "ingested": "2026-12-29T02:01:03.699806+00:00",
+   "headline": "China\u2019s foreign minister: China, EU cooperated to settle economic and trade issues",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909896,
+   "ts": "2026-12-29T01:59:44+00:00",
+   "ingested": "2026-12-29T02:01:03.699828+00:00",
+   "headline": "China's foreign minister: China, EU sustain close high-level talks, advance multilateralism",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9909895,
    "ts": "2026-12-29T01:56:13+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-23T15:00:00+00:00",
    "ingested": "2026-12-23T15:04:24.368812+00:00",
    "headline": "US New Home Sales Change MoM Actual -11.1% (Forecast -7.3%, Previous 14.2%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9906198,
-   "ts": "2026-12-23T14:18:20+00:00",
-   "ingested": "2026-12-23T15:04:24.368823+00:00",
-   "headline": "Iran army claims vessel carrying gas hit mine in Hormuz - Tasnim",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9906181,
-   "ts": "2026-12-23T14:17:10+00:00",
-   "ingested": "2026-12-23T15:04:24.368832+00:00",
-   "headline": "Finland Air Force: Declines to comment on country of origin of object shot down in Finnish airspace.",
    "channel": "rss",
    "source": "financialjuice"
   }
