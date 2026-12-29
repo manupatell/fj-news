@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-29T19:05:42.209548+00:00",
+ "updated": "2026-12-29T19:14:02.257420+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9910803,
+   "ts": "2026-12-29T19:12:55+00:00",
+   "ingested": "2026-12-29T19:14:02.256762+00:00",
+   "headline": "FBI investigates theft of Google\u2019s state-of-the-art AI model - FT $GOOGL",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9910739,
    "ts": "2026-12-29T18:02:33+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-23T23:28:16+00:00",
    "ingested": "2026-12-23T23:30:02.273325+00:00",
    "headline": "South Korea's foreign minister tells Rubio: Korea's recent trade surplus not caused by unfair trade practices - Korean foreign ministry",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9906691,
-   "ts": "2026-12-23T22:46:32+00:00",
-   "ingested": "2026-12-23T22:48:22.273896+00:00",
-   "headline": "SK Hynix: To invest 13.4 trln won in AI fund. investment to be made in cash.",
    "channel": "rss",
    "source": "financialjuice"
   }
