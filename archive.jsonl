@@ -31812,3 +31812,7 @@
 {"guid": 9910738, "ts": "2026-12-29T18:01:53+00:00", "ingested": "2026-12-29T18:02:22.183959+00:00", "headline": "US 7-Year Bid-to-Cover Actual 2.3 (Forecast -, Previous 2.430)", "channel": "rss", "source": "financialjuice"}
 {"guid": 9910739, "ts": "2026-12-29T18:02:33+00:00", "ingested": "2026-12-29T18:04:02.208955+00:00", "headline": "US 7-Year Note Auction", "channel": "rss", "source": "financialjuice"}
 {"guid": 9910803, "ts": "2026-12-29T19:12:55+00:00", "ingested": "2026-12-29T19:14:02.256762+00:00", "headline": "FBI investigates theft of Google\u2019s state-of-the-art AI model - FT $GOOGL", "channel": "rss", "source": "financialjuice"}
+{"guid": 9910823, "ts": "2026-12-29T19:30:59+00:00", "ingested": "2026-12-29T19:32:22.228061+00:00", "headline": "NYMEX WTI crude futures settle at $78.93 a barrel, down 96 cents, 1.20%", "channel": "rss", "source": "financialjuice"}
+{"guid": 9910824, "ts": "2026-12-29T19:31:07+00:00", "ingested": "2026-12-29T19:32:22.228050+00:00", "headline": "NYMEX gasoline January futures settle at $2.4194 a gallon", "channel": "rss", "source": "financialjuice"}
+{"guid": 9910825, "ts": "2026-12-29T19:31:16+00:00", "ingested": "2026-12-29T19:32:22.228039+00:00", "headline": "NYMEX diesel January futures settle at $3.0788 a gallon", "channel": "rss", "source": "financialjuice"}
+{"guid": 9910826, "ts": "2026-12-29T19:31:59+00:00", "ingested": "2026-12-29T19:32:22.228025+00:00", "headline": "NYMEX Nat Gas January futures settle at $3.0800/MMBtu", "channel": "rss", "source": "financialjuice"}
