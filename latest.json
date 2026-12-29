@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-29T15:47:22.147498+00:00",
+ "updated": "2026-12-29T15:52:22.151776+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9910644,
+   "ts": "2026-12-29T15:51:24+00:00",
+   "ingested": "2026-12-29T15:52:22.150954+00:00",
+   "headline": "Vance to meet Israeli National Security Adviser on Tuesday - Axios.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9910628,
    "ts": "2026-12-29T15:36:03+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-23T21:03:58+00:00",
    "ingested": "2026-12-23T21:05:02.234155+00:00",
    "headline": "Micron reports a 9.6% passive stake in Wolfspeed as of Dec 18, 2026 - SEC Filing. $MU",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9906592,
-   "ts": "2026-12-23T21:02:00+00:00",
-   "ingested": "2026-12-23T21:03:22.217217+00:00",
-   "headline": "Russia and Ukraine start a 48-hour holiday truce",
    "channel": "rss",
    "source": "financialjuice"
   }
