@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-29T05:34:43.732727+00:00",
+ "updated": "2026-12-29T06:09:55.758378+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9910120,
+   "ts": "2026-12-29T06:00:05+00:00",
+   "ingested": "2026-12-29T06:09:55.757895+00:00",
+   "headline": "Russia S&P Global December manufacturing PMI at 51.9 Versus 48.9 in November",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9910075,
    "ts": "2026-12-29T05:01:52+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-23T17:59:21+00:00",
    "ingested": "2026-12-23T18:01:04.374263+00:00",
    "headline": "Libya's NOC Chairman: Hamada oil field operations resumed.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9906422,
-   "ts": "2026-12-23T17:45:38+00:00",
-   "ingested": "2026-12-23T17:46:04.374421+00:00",
-   "headline": "Fed bids for 5-year TIPS total $2.4 bln.",
    "channel": "rss",
    "source": "financialjuice"
   }
