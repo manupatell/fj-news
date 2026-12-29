@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-29T11:15:05.771237+00:00",
+ "updated": "2026-12-29T11:18:25.771796+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9910350,
+   "ts": "2026-12-29T11:18:04+00:00",
+   "ingested": "2026-12-29T11:18:25.771212+00:00",
+   "headline": "Tusk: Poland prepared to host US military base at any time",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9910342,
    "ts": "2026-12-29T11:13:41+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-23T18:32:27+00:00",
    "ingested": "2026-12-23T18:32:44.383443+00:00",
    "headline": "BoC Meeting Minutes: Members focused on whether to raise the policy rate at its December meeting or wait for more information ahead of the January decision.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9906466,
-   "ts": "2026-12-23T18:32:16+00:00",
-   "ingested": "2026-12-23T18:32:44.383456+00:00",
-   "headline": "BoC Meeting Minutes: Expects growth to rebound in 2027 after soft 4Q",
    "channel": "rss",
    "source": "financialjuice"
   }
