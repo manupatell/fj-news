@@ -1,7 +1,63 @@
 {
- "updated": "2026-12-29T20:39:02.278699+00:00",
+ "updated": "2026-12-29T21:50:23.626900+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9910919,
+   "ts": "2026-12-29T21:43:19+00:00",
+   "ingested": "2026-12-29T21:50:23.625922+00:00",
+   "headline": "US API Gasoline Stock Change Actual -2.1M (Forecast -, Previous 4.06M)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9910918,
+   "ts": "2026-12-29T21:43:05+00:00",
+   "ingested": "2026-12-29T21:50:23.625940+00:00",
+   "headline": "US API Cushing Stock Change Actual -0.4M (Forecast -, Previous 1.7M)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9910917,
+   "ts": "2026-12-29T21:42:50+00:00",
+   "ingested": "2026-12-29T21:50:23.625951+00:00",
+   "headline": "US API Distillate Stock Change Actual 1.1M (Forecast -, Previous 3.8M)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9910916,
+   "ts": "2026-12-29T21:42:35+00:00",
+   "ingested": "2026-12-29T21:50:23.625962+00:00",
+   "headline": "US API Crude Stock Change Actual 8.5M (Forecast -2.1M, Previous 2.484M)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9910888,
+   "ts": "2026-12-29T21:08:42+00:00",
+   "ingested": "2026-12-29T21:50:23.625972+00:00",
+   "headline": "Russia's Putin sends letter to North Korean leader Kim Jong Un - KCNA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9910864,
+   "ts": "2026-12-29T20:42:22+00:00",
+   "ingested": "2026-12-29T21:50:23.625984+00:00",
+   "headline": "Yemen's Houthis: Attacked Aramco pumping station east of Yanbu",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9910863,
+   "ts": "2026-12-29T20:41:51+00:00",
+   "ingested": "2026-12-29T21:50:23.625993+00:00",
+   "headline": "Yemen's Houthis: Attacked energy storage facility in Saudi Arabia's Najran and Jazan",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9910856,
    "ts": "2026-12-29T20:21:22+00:00",
@@ -3943,62 +3999,6 @@
    "ts": "2026-12-24T00:43:23+00:00",
    "ingested": "2026-12-24T00:45:02.312055+00:00",
    "headline": "Saudi civil defence: danger has passed in eastern province",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9906799,
-   "ts": "2026-12-24T00:36:36+00:00",
-   "ingested": "2026-12-24T00:38:22.288047+00:00",
-   "headline": "Bahrain's interior ministry: threat has ended",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9906784,
-   "ts": "2026-12-24T00:27:35+00:00",
-   "ingested": "2026-12-24T00:28:22.285840+00:00",
-   "headline": "Saudi civil defence issues warning of possible threat in eastern province",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9906783,
-   "ts": "2026-12-24T00:25:19+00:00",
-   "ingested": "2026-12-24T00:26:42.296514+00:00",
-   "headline": "Bahrain interior ministry issues warning of possible threat",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9906782,
-   "ts": "2026-12-24T00:21:25+00:00",
-   "ingested": "2026-12-24T00:21:42.295976+00:00",
-   "headline": "China PBOC likely to fix yuan midpoint at 6.7036 per dollar: estimate",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9906765,
-   "ts": "2026-12-23T23:51:04+00:00",
-   "ingested": "2026-12-23T23:56:42.280685+00:00",
-   "headline": "Japanese Foreign Stock Investment Actual -12.7B (Forecast -, Previous 793.9B ,Revision 793.7B)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9906764,
-   "ts": "2026-12-23T23:51:04+00:00",
-   "ingested": "2026-12-23T23:56:42.280703+00:00",
-   "headline": "Foreign Investment Japanese Bonds Actual -198.0B (Forecast -, Previous 728.0B ,Revision 730.9B)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9906762,
-   "ts": "2026-12-23T23:50:22+00:00",
-   "ingested": "2026-12-23T23:51:42.283506+00:00",
-   "headline": "Foreign Investment Japanese Stocks Actual 248.8B (Forecast -, Previous -547.1B)",
    "channel": "rss",
    "source": "financialjuice"
   }
