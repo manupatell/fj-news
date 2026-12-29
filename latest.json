@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-29T10:45:05.773133+00:00",
+ "updated": "2026-12-29T10:50:05.796677+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9910329,
+   "ts": "2026-12-29T10:49:11+00:00",
+   "ingested": "2026-12-29T10:50:05.796078+00:00",
+   "headline": "China to improve approaches on consumer goods trade-in",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9910237,
    "ts": "2026-12-29T08:41:37+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-23T18:03:12+00:00",
    "ingested": "2026-12-23T18:04:24.378915+00:00",
    "headline": "US 5-Year TIPS High Yield Actual 2.712% (Forecast -, Previous 2.367%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9906434,
-   "ts": "2026-12-23T18:00:53+00:00",
-   "ingested": "2026-12-23T18:01:04.374234+00:00",
-   "headline": "US Baker Hughes Oil Rig Count Actual 477 (Forecast -, Previous 476)",
    "channel": "rss",
    "source": "financialjuice"
   }
