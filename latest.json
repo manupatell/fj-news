@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-29T02:06:23.701885+00:00",
+ "updated": "2026-12-29T02:08:03.697187+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9909983,
+   "ts": "2026-12-29T02:06:55+00:00",
+   "ingested": "2026-12-29T02:08:03.696651+00:00",
+   "headline": "China\u2019s foreign minister: will uphold self-reliance principles, firmly protect China\u2019s sovereignty, security and development interests",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9909982,
    "ts": "2026-12-29T02:05:56+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-23T16:35:51+00:00",
    "ingested": "2026-12-23T16:36:04.403870+00:00",
    "headline": "ASML plans lobbying push against US AI chip bill that targeted Nvidia - CNBC. $NVDA $ASML",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9906340,
-   "ts": "2026-12-23T16:31:54+00:00",
-   "ingested": "2026-12-23T16:32:44.338875+00:00",
-   "headline": "UKMTO: Received a report of an incident south of Basra, Iraq. CSO reports that the tanker has been struck by an unknown projectile.",
    "channel": "rss",
    "source": "financialjuice"
   }
