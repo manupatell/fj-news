@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-29T11:18:25.771796+00:00",
+ "updated": "2026-12-29T11:20:05.764513+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9910351,
+   "ts": "2026-12-29T11:19:29+00:00",
+   "ingested": "2026-12-29T11:20:05.764013+00:00",
+   "headline": "Diaz-Canel holds phone call with Sheinbaum",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9910350,
    "ts": "2026-12-29T11:18:04+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-23T18:32:39+00:00",
    "ingested": "2026-12-23T18:34:24.462878+00:00",
    "headline": "BoC Meeting Minutes: Members were prepared to assess incoming information before considering further adjustments to monetary policy.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9906467,
-   "ts": "2026-12-23T18:32:27+00:00",
-   "ingested": "2026-12-23T18:32:44.383443+00:00",
-   "headline": "BoC Meeting Minutes: Members focused on whether to raise the policy rate at its December meeting or wait for more information ahead of the January decision.",
    "channel": "rss",
    "source": "financialjuice"
   }
