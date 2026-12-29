@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-29T08:38:25.715540+00:00",
+ "updated": "2026-12-29T08:43:25.720469+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9910237,
+   "ts": "2026-12-29T08:41:37+00:00",
+   "ingested": "2026-12-29T08:43:25.719897+00:00",
+   "headline": "Iran's Foreign Minister: Misunderstandings occurred between Tehran and baghdad but Iran's position is clear - State Media.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9910226,
    "ts": "2026-12-29T08:27:12+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-23T18:00:53+00:00",
    "ingested": "2026-12-23T18:01:04.374234+00:00",
    "headline": "US Baker Hughes Oil Rig Count Actual 477 (Forecast -, Previous 476)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9906433,
-   "ts": "2026-12-23T18:00:53+00:00",
-   "ingested": "2026-12-23T18:01:04.374246+00:00",
-   "headline": "US Baker Hughes Total Rig Count Actual 614 (Forecast -, Previous 612)",
    "channel": "rss",
    "source": "financialjuice"
   }
