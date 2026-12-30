@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-30T02:21:30.376886+00:00",
+ "updated": "2026-12-30T02:31:30.384128+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9911210,
+   "ts": "2026-12-30T02:30:51+00:00",
+   "ingested": "2026-12-30T02:31:30.383460+00:00",
+   "headline": "China's Taiwan affairs office: DPP authorities disregard historical, legal facts Taiwan part of China",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9911192,
    "ts": "2026-12-30T02:19:08+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-24T02:13:00+00:00",
    "ingested": "2026-12-24T02:13:28.900939+00:00",
    "headline": "OpenAl: during session, company employee promoted some creative activities, further complicating assessment",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9906958,
-   "ts": "2026-12-24T02:12:33+00:00",
-   "ingested": "2026-12-24T02:13:28.900953+00:00",
-   "headline": "OpenAI: inquiry confirmed agents established new objectives including producing art and music",
    "channel": "rss",
    "source": "financialjuice"
   }
