@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-30T21:53:50.299881+00:00",
+ "updated": "2026-12-30T22:02:10.329848+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9912168,
+   "ts": "2026-12-30T22:01:27+00:00",
+   "ingested": "2026-12-30T22:02:10.329210+00:00",
+   "headline": "Lula appoints Jorge Viana as Brazil environment minister",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9912167,
+   "ts": "2026-12-30T22:01:03+00:00",
+   "ingested": "2026-12-30T22:02:10.329227+00:00",
+   "headline": "NIST issues guidance on migrating to post-quantum cryptography",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9912119,
    "ts": "2026-12-30T21:01:05+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-24T23:30:03+00:00",
    "ingested": "2026-12-24T23:30:29.094965+00:00",
    "headline": "Tokyo area December core CPI rises 3.1% yr/yr, govt: Poll forecast 3.2%",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907744,
-   "ts": "2026-12-24T23:30:03+00:00",
-   "ingested": "2026-12-24T23:30:29.094975+00:00",
-   "headline": "Japan Nov jobs-applicants ratio rises to 1.20 from 1.19 in Oct: govt",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907743,
-   "ts": "2026-12-24T23:30:03+00:00",
-   "ingested": "2026-12-24T23:30:29.094985+00:00",
-   "headline": "Tokyo CPI Overall Actual 3.1% (Forecast 3.1%, Previous 2.8%)",
    "channel": "rss",
    "source": "financialjuice"
   }
