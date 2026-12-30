@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-30T13:33:29.226610+00:00",
+ "updated": "2026-12-30T13:40:09.208500+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9911723,
+   "ts": "2026-12-30T13:39:41+00:00",
+   "ingested": "2026-12-30T13:40:09.207880+00:00",
+   "headline": "Russian strike temporarily halts gas flows via Ukraine - Operator",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9911722,
    "ts": "2026-12-30T13:33:14+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-24T13:36:50+00:00",
    "ingested": "2026-12-24T13:38:08.528072+00:00",
    "headline": "Russia's Gazprom: Supplied 39.5 billion cubic metres of gas to China via power of Siberia in 2026",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907375,
-   "ts": "2026-12-24T12:20:48+00:00",
-   "ingested": "2026-12-24T12:21:28.505919+00:00",
-   "headline": "Zelenskiy: Ukraine will ask US to ensure appropriate communications with Russia to guarantee full ceasefire",
    "channel": "rss",
    "source": "financialjuice"
   }
