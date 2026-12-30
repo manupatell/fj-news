@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-30T18:28:43.849237+00:00",
+ "updated": "2026-12-30T18:33:43.857538+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9911990,
+   "ts": "2026-12-30T18:32:16+00:00",
+   "ingested": "2026-12-30T18:33:43.856962+00:00",
+   "headline": "Hackers unsuccessfully tried to compromise Anthropic at the same time as Google's breach - Source $GOOGL $ANT",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9911988,
    "ts": "2026-12-30T18:18:16+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-24T17:31:37+00:00",
    "ingested": "2026-12-24T17:33:21.530701+00:00",
    "headline": "White House: Trump signed a presidential memorandum directing his administration to identify presidential authorities available to defend American white-collar jobs from offshoring",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907591,
-   "ts": "2026-12-24T17:06:17+00:00",
-   "ingested": "2026-12-24T17:06:41.510116+00:00",
-   "headline": "Kuwait Army: Responding to hostile drone attacks",
    "channel": "rss",
    "source": "financialjuice"
   }
