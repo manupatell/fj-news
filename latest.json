@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-30T10:33:09.137839+00:00",
+ "updated": "2026-12-30T10:34:49.155103+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9911575,
+   "ts": "2026-12-30T10:34:27+00:00",
+   "ingested": "2026-12-30T10:34:49.154392+00:00",
+   "headline": "CHJ Industry cancels Hong Kong listing plan",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9911574,
+   "ts": "2026-12-30T10:33:58+00:00",
+   "ingested": "2026-12-30T10:34:49.154418+00:00",
+   "headline": "India central bank governor in financial stability report: aims to keep India\u2019s financial system resilient to emerging risks, including cyber threats",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9911572,
    "ts": "2026-12-30T10:31:35+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-24T07:08:45+00:00",
    "ingested": "2026-12-24T07:09:20.847269+00:00",
    "headline": "China Foreign Ministry, on US trade truce extension, chips legislation: Hope US, China will meet each other halfway.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907119,
-   "ts": "2026-12-24T06:14:06+00:00",
-   "ingested": "2026-12-24T06:19:20.834764+00:00",
-   "headline": "Japanese Chain Store Sales YoY Actual -0% (Forecast -, Previous 1%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907118,
-   "ts": "2026-12-24T06:14:06+00:00",
-   "ingested": "2026-12-24T06:19:20.834786+00:00",
-   "headline": "Japanese Leading Indicator Change Rev. Actual 0.2 (Forecast -, Previous 0.4)",
    "channel": "rss",
    "source": "financialjuice"
   }
