@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-30T22:05:30.311797+00:00",
+ "updated": "2026-12-30T22:10:30.311584+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9912182,
+   "ts": "2026-12-30T22:09:38+00:00",
+   "ingested": "2026-12-30T22:10:30.310999+00:00",
+   "headline": "Glorysoft (Shanghai) plans 6.7 million H shares in global offering",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9912181,
+   "ts": "2026-12-30T22:09:27+00:00",
+   "ingested": "2026-12-30T22:10:30.311017+00:00",
+   "headline": "S&P revises Lancaster City school district, Ohio outlook to negative",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9912180,
    "ts": "2026-12-30T22:03:49+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-24T23:30:05+00:00",
    "ingested": "2026-12-24T23:30:29.094932+00:00",
    "headline": "Tokyo area December CPI excluding fresh food, energy prices rises 2.6% yr/yr: govt",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907747,
-   "ts": "2026-12-24T23:30:05+00:00",
-   "ingested": "2026-12-24T23:30:29.094944+00:00",
-   "headline": "Tokyo area December overall CPI rises 3.1% year on year: govt",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907746,
-   "ts": "2026-12-24T23:30:05+00:00",
-   "ingested": "2026-12-24T23:30:29.094955+00:00",
-   "headline": "Japan Nov seasonally adjusted unemployment rate 2.5%: govt (Poll: 2.4%)",
    "channel": "rss",
    "source": "financialjuice"
   }
