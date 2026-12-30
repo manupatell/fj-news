@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-30T11:18:09.159885+00:00",
+ "updated": "2026-12-30T11:21:29.157333+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9911614,
+   "ts": "2026-12-30T11:20:45+00:00",
+   "ingested": "2026-12-30T11:21:29.156692+00:00",
+   "headline": "ECB's Kocher: Cutting deficits is the primary solution to bond jitters",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9911613,
+   "ts": "2026-12-30T11:20:33+00:00",
+   "ingested": "2026-12-30T11:21:29.156712+00:00",
+   "headline": "ECB's Kocher: No reason to consider emergency measures, Euro zone governments that are in too much debt need to do their homework",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9911612,
    "ts": "2026-12-30T11:17:56+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-24T09:16:24+00:00",
    "ingested": "2026-12-24T09:17:28.458413+00:00",
    "headline": "ECB's Stournaras: No need for more forceful response from ECB to the ongoing rise in inflation.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907239,
-   "ts": "2026-12-24T09:16:13+00:00",
-   "ingested": "2026-12-24T09:17:28.458425+00:00",
-   "headline": "ECB's Stournaras: Smooth adjustment needed to avoid hurting the real economy.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907189,
-   "ts": "2026-12-24T08:02:29+00:00",
-   "ingested": "2026-12-24T08:02:50.865324+00:00",
-   "headline": "Currency Strength Chart: Strongest: AUD, NZD, GBP, CHF, EUR, CAD, USD, JPY - Weakest",
    "channel": "rss",
    "source": "financialjuice"
   }
