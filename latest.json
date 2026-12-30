@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-30T14:45:09.225818+00:00",
+ "updated": "2026-12-30T14:46:49.225029+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9911775,
+   "ts": "2026-12-30T14:45:01+00:00",
+   "ingested": "2026-12-30T14:46:49.224411+00:00",
+   "headline": "US Chicago PMI Actual 53.9 (Forecast 56, Previous 57.4)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9911749,
    "ts": "2026-12-30T14:03:37+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-24T14:21:38+00:00",
    "ingested": "2026-12-24T14:51:31.516898+00:00",
    "headline": "Michael Burry buys Broadcom, says it is 'natural winner' as Nvidia's reign fades - CNBC. $AVGO $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907455,
-   "ts": "2026-12-24T14:04:19+00:00",
-   "ingested": "2026-12-24T14:51:31.516910+00:00",
-   "headline": "Nvidia and SpaceX have joined the industry group frontier model forum as new members - The Information. $NVDA $SPCX",
    "channel": "rss",
    "source": "financialjuice"
   }
