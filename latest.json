@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-30T11:16:29.166735+00:00",
+ "updated": "2026-12-30T11:18:09.159885+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9911612,
+   "ts": "2026-12-30T11:17:56+00:00",
+   "ingested": "2026-12-30T11:18:09.159265+00:00",
+   "headline": "ECB's Kocher: Markets are now somewhat calmer on French bonds",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9911602,
+   "ts": "2026-12-30T11:16:53+00:00",
+   "ingested": "2026-12-30T11:18:09.159283+00:00",
+   "headline": "ECB's Kocher: Over the longer term, the French government's deficit needs to be reduced - ORF Radio",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9911576,
    "ts": "2026-12-30T10:35:05+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-24T08:02:29+00:00",
    "ingested": "2026-12-24T08:02:50.865324+00:00",
    "headline": "Currency Strength Chart: Strongest: AUD, NZD, GBP, CHF, EUR, CAD, USD, JPY - Weakest",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907183,
-   "ts": "2026-12-24T08:01:09+00:00",
-   "ingested": "2026-12-24T08:02:50.865344+00:00",
-   "headline": "South Korea to issue 15.5t won of treasury bonds in January.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907182,
-   "ts": "2026-12-24T07:59:16+00:00",
-   "ingested": "2026-12-24T07:59:30.858113+00:00",
-   "headline": "UKMTO gets report of incident in vicinity of Shinas, Oman.",
    "channel": "rss",
    "source": "financialjuice"
   }
