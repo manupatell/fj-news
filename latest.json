@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-30T01:16:20.371712+00:00",
+ "updated": "2026-12-30T01:18:00.360564+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9911093,
+   "ts": "2026-12-30T01:16:50+00:00",
+   "ingested": "2026-12-30T01:18:00.359934+00:00",
+   "headline": "China sets official yuan midpoint at strongest level since July 11, 2022",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9911064,
    "ts": "2026-12-30T00:23:43+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-24T02:09:48+00:00",
    "ingested": "2026-12-24T02:10:08.902206+00:00",
    "headline": "OpenAI: decided to restart internal use of EIM-1 with stricter conditions",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9906953,
-   "ts": "2026-12-24T02:09:14+00:00",
-   "ingested": "2026-12-24T02:10:08.902221+00:00",
-   "headline": "OpenAI: no proof EIM-1 event impacted anyone beyond OpenAI, no sign it bypassed containment on its own",
    "channel": "rss",
    "source": "financialjuice"
   }
