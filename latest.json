@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-30T05:51:05.510621+00:00",
+ "updated": "2026-12-30T06:01:05.513109+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9911348,
+   "ts": "2026-12-30T06:00:22+00:00",
+   "ingested": "2026-12-30T06:01:05.512736+00:00",
+   "headline": "Finnish November GDP rises 0.4% year on year: Statistics Finland",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9911347,
+   "ts": "2026-12-30T06:00:03+00:00",
+   "ingested": "2026-12-30T06:01:05.512749+00:00",
+   "headline": "Russia S&P Global December services PMI drops to 47.6 from 49.2 in November",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9911287,
    "ts": "2026-12-30T04:49:38+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-24T03:51:23+00:00",
    "ingested": "2026-12-24T03:52:30.839850+00:00",
    "headline": "BoJ Governor Ueda: all developments crucial in assessing speed and timing of future rate increases",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907015,
-   "ts": "2026-12-24T03:50:57+00:00",
-   "ingested": "2026-12-24T03:52:30.839872+00:00",
-   "headline": "BoJ Governor Ueda: rising global AI demand to push up Japan's durable goods prices in short term",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9906441,
-   "ts": "2026-12-23T18:04:22+00:00",
-   "ingested": "2026-12-24T03:52:30.839972+00:00",
-   "headline": "US 5Yr Note Auction",
    "channel": "rss",
    "source": "financialjuice"
   }
