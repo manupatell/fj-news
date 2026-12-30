@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-30T04:42:45.487196+00:00",
+ "updated": "2026-12-30T04:51:05.481491+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9911287,
+   "ts": "2026-12-30T04:49:38+00:00",
+   "ingested": "2026-12-30T04:51:05.481041+00:00",
+   "headline": "Dollar/yen drops 0.27% to 162.3250",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9911253,
    "ts": "2026-12-30T03:31:25+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-23T18:04:22+00:00",
    "ingested": "2026-12-24T03:52:30.839972+00:00",
    "headline": "US 5Yr Note Auction",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907014,
-   "ts": "2026-12-24T03:50:37+00:00",
-   "ingested": "2026-12-24T03:50:50.790099+00:00",
-   "headline": "BoJ Governor Ueda: bank sees crucial to carefully evaluate how major shifts in economic and social environment affect key economic variables for monetary policy",
    "channel": "rss",
    "source": "financialjuice"
   }
