@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-30T00:07:03.630828+00:00",
+ "updated": "2026-12-30T00:08:43.638137+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9911053,
+   "ts": "2026-12-30T00:07:30+00:00",
+   "ingested": "2026-12-30T00:08:43.637549+00:00",
+   "headline": "Kataib Hezbollah: any disputes with Iraqi government must be resolved through state institutions",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9911052,
    "ts": "2026-12-30T00:06:35+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-24T02:04:44+00:00",
    "ingested": "2026-12-24T02:05:08.896578+00:00",
    "headline": "Saudi defense minister arrives in Beijing for official visit to discuss bilateral cooperation: Saudi defense ministry",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9906907,
-   "ts": "2026-12-24T02:01:38+00:00",
-   "ingested": "2026-12-24T02:01:48.903947+00:00",
-   "headline": "China ministry of transport launches second special maritime traffic enforcement round in waters east of Taiwan: CCTV",
    "channel": "rss",
    "source": "financialjuice"
   }
