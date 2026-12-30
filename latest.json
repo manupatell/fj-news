@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-30T13:11:49.226919+00:00",
+ "updated": "2026-12-30T13:20:09.197552+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9911702,
+   "ts": "2026-12-30T13:19:32+00:00",
+   "ingested": "2026-12-30T13:20:09.196956+00:00",
+   "headline": "Citigroup cuts BofA target price to $57 from $60",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9911682,
    "ts": "2026-12-30T13:00:22+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-24T11:49:00+00:00",
    "ingested": "2026-12-24T11:49:48.499394+00:00",
    "headline": "Rubio urges Trump to play long game on Cuba - WSJ",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907294,
-   "ts": "2026-12-24T10:36:52+00:00",
-   "ingested": "2026-12-24T10:37:28.522832+00:00",
-   "headline": "South Korea's NPS extends strategic FX hedging with BoK through 2027.",
    "channel": "rss",
    "source": "financialjuice"
   }
