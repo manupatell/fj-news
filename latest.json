@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-30T03:18:10.396302+00:00",
+ "updated": "2026-12-30T03:19:50.394837+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9911246,
+   "ts": "2026-12-30T03:19:21+00:00",
+   "ingested": "2026-12-30T03:19:50.394193+00:00",
+   "headline": "South Korea presidential office: to persist in diplomatic efforts for early US-North Korea talks - Yonhap",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9911217,
    "ts": "2026-12-30T02:46:57+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-24T03:49:33+00:00",
    "ingested": "2026-12-24T03:50:50.790158+00:00",
    "headline": "BoJ Governor Ueda: close public-private cooperation essential to address AI challenges and maximize economic gains",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907010,
-   "ts": "2026-12-24T03:49:21+00:00",
-   "ingested": "2026-12-24T03:50:50.790180+00:00",
-   "headline": "BoJ's Governor Ueda: if al adoption boosts productivity medium to long term, it could raise supply capacity, potential growth rate and exert downward pressure on inflation",
    "channel": "rss",
    "source": "financialjuice"
   }
