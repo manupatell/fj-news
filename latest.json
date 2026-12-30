@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-30T14:00:09.218108+00:00",
+ "updated": "2026-12-30T14:05:09.220526+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9911749,
+   "ts": "2026-12-30T14:03:37+00:00",
+   "ingested": "2026-12-30T14:05:09.219915+00:00",
+   "headline": "Rosaiclabs has told job candidates that Intel could buy it - The Information. $INTC",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9911729,
    "ts": "2026-12-30T13:59:35+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-24T14:04:19+00:00",
    "ingested": "2026-12-24T14:51:31.516910+00:00",
    "headline": "Nvidia and SpaceX have joined the industry group frontier model forum as new members - The Information. $NVDA $SPCX",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907454,
-   "ts": "2026-12-24T14:03:45+00:00",
-   "ingested": "2026-12-24T14:51:31.516921+00:00",
-   "headline": "Frontier Model Forum is developing an AI incident reporting framework - The Information.",
    "channel": "rss",
    "source": "financialjuice"
   }
