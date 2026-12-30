@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-30T12:43:09.196077+00:00",
+ "updated": "2026-12-30T12:49:59.198486+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9911672,
+   "ts": "2026-12-30T12:48:45+00:00",
+   "ingested": "2026-12-30T12:49:59.197867+00:00",
+   "headline": "Tesla\u2019s China-made EV production exceeds 1 mln vehicles in 2026 - Xinhua $TSLA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9911614,
    "ts": "2026-12-30T11:20:45+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-24T09:16:34+00:00",
    "ingested": "2026-12-24T09:17:28.458394+00:00",
    "headline": "ECB's Stournaras: ECB likely to pause rate hikes at its next meeting.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907240,
-   "ts": "2026-12-24T09:16:24+00:00",
-   "ingested": "2026-12-24T09:17:28.458413+00:00",
-   "headline": "ECB's Stournaras: No need for more forceful response from ECB to the ongoing rise in inflation.",
    "channel": "rss",
    "source": "financialjuice"
   }
