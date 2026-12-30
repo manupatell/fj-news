@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-30T22:13:50.370924+00:00",
+ "updated": "2026-12-30T22:15:30.326141+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9912187,
+   "ts": "2026-12-30T22:15:09+00:00",
+   "ingested": "2026-12-30T22:15:30.325499+00:00",
+   "headline": "Fitch Ratings releases global oil and gas ABS rating standards",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9912186,
+   "ts": "2026-12-30T22:14:18+00:00",
+   "ingested": "2026-12-30T22:15:30.325516+00:00",
+   "headline": "Luxshare ICT revises annual caps for continuing connected transactions",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9912185,
    "ts": "2026-12-30T22:13:10+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-25T00:08:15+00:00",
    "ingested": "2026-12-25T00:08:49.102857+00:00",
    "headline": "Tokyo overall consumer prices rise by more than 3% for first time since June 2025",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907750,
-   "ts": "2026-12-24T23:31:20+00:00",
-   "ingested": "2026-12-24T23:32:09.081878+00:00",
-   "headline": "Tokyo core CPI climbs over 3% for first time since June 2025",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907749,
-   "ts": "2026-12-24T23:30:06+00:00",
-   "ingested": "2026-12-24T23:30:29.094915+00:00",
-   "headline": "Japanese Unemployment Rate Actual 2.5% (Forecast 2.4%, Previous 2.4%)",
    "channel": "rss",
    "source": "financialjuice"
   }
