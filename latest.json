@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-30T13:30:09.201783+00:00",
+ "updated": "2026-12-30T13:33:29.226610+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9911722,
+   "ts": "2026-12-30T13:33:14+00:00",
+   "ingested": "2026-12-30T13:33:29.225960+00:00",
+   "headline": "US Sentiment: 2 Sessions Left for 2026, Volumes Thin, Risks are Live - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9911702,
    "ts": "2026-12-30T13:19:32+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-24T12:20:48+00:00",
    "ingested": "2026-12-24T12:21:28.505919+00:00",
    "headline": "Zelenskiy: Ukraine will ask US to ensure appropriate communications with Russia to guarantee full ceasefire",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907340,
-   "ts": "2026-12-24T11:49:00+00:00",
-   "ingested": "2026-12-24T11:49:48.499394+00:00",
-   "headline": "Rubio urges Trump to play long game on Cuba - WSJ",
    "channel": "rss",
    "source": "financialjuice"
   }
