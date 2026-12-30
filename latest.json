@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-30T07:54:25.532036+00:00",
+ "updated": "2026-12-30T08:01:05.542795+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9911434,
+   "ts": "2026-12-30T08:00:00+00:00",
+   "ingested": "2026-12-30T08:01:05.542414+00:00",
+   "headline": "Swiss KOF Indicator Actual 103.9 (Forecast 105.5, Previous 106.1)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9911394,
    "ts": "2026-12-30T06:41:24+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-24T04:00:57+00:00",
    "ingested": "2026-12-24T04:02:30.798687+00:00",
    "headline": "BoJ Governor Ueda: Must examine how AI, amid shifts in economic and social environment, impacts natural interest rate, core inflation, and key monetary policy factors",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907018,
-   "ts": "2026-12-24T03:58:08+00:00",
-   "ingested": "2026-12-24T03:59:10.797871+00:00",
-   "headline": "boj sees developments around al as key factor in timing and pace of monetary adjustment",
    "channel": "rss",
    "source": "financialjuice"
   }
