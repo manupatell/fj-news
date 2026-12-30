@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-30T19:02:03.850657+00:00",
+ "updated": "2026-12-30T19:03:50.259710+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9912019,
+   "ts": "2026-12-30T19:02:13+00:00",
+   "ingested": "2026-12-30T19:03:50.259110+00:00",
+   "headline": "Fed staff inflation forecast was higher than the one prepared for October meeting; outlook for GDP growth in 2026 and 2027 was a little stronger",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9912017,
+   "ts": "2026-12-30T19:02:03+00:00",
+   "ingested": "2026-12-30T19:03:50.259146+00:00",
+   "headline": "Fed Minutes: Many participants observed financial conditions had tightened somewhat, but on balance were not restraining aggregate demand",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9912016,
    "ts": "2026-12-30T19:01:53+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-24T18:33:28+00:00",
    "ingested": "2026-12-24T18:35:01.558524+00:00",
    "headline": "Total money market funds rose by $13.45b for week ended Dec. 23rd - ICI",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907642,
-   "ts": "2026-12-24T18:31:39+00:00",
-   "ingested": "2026-12-24T18:33:21.537097+00:00",
-   "headline": "NYMEX Nat Gas January futures settle at $3.4440/MMBTU",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907641,
-   "ts": "2026-12-24T18:31:33+00:00",
-   "ingested": "2026-12-24T18:33:21.537111+00:00",
-   "headline": "NYMEX diesel January futures settle at $3.1600 a gallon",
    "channel": "rss",
    "source": "financialjuice"
   }
