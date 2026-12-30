@@ -31927,3 +31927,4 @@
 {"guid": 9912041, "ts": "2026-12-30T19:31:05+00:00", "ingested": "2026-12-30T19:32:10.347018+00:00", "headline": "NYMEX WTI crude futures settle at $76.36 a barrel, down $2.57, 3.26%", "channel": "rss", "source": "financialjuice"}
 {"guid": 9912042, "ts": "2026-12-30T19:31:16+00:00", "ingested": "2026-12-30T19:32:10.347002+00:00", "headline": "NYMEX gasoline Jan. futures settle at $2.3985 a gallon", "channel": "rss", "source": "financialjuice"}
 {"guid": 9912043, "ts": "2026-12-30T19:31:23+00:00", "ingested": "2026-12-30T19:32:10.346985+00:00", "headline": "NYMEX diesel Jan. futures settle at $2.9876 a gallon", "channel": "rss", "source": "financialjuice"}
+{"guid": 9912044, "ts": "2026-12-30T19:32:01+00:00", "ingested": "2026-12-30T19:33:50.267679+00:00", "headline": "NYMEX Nat Gas Feb. futures settle at $2.7480/MMBTU", "channel": "rss", "source": "financialjuice"}
