@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-30T02:33:10.380484+00:00",
+ "updated": "2026-12-30T02:41:30.409831+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9911212,
+   "ts": "2026-12-30T02:40:41+00:00",
+   "ingested": "2026-12-30T02:41:30.409139+00:00",
+   "headline": "Oracle to borrow up to $16 billion for OpenAI's Jalapeno chip acquisition: The Information",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9911211,
    "ts": "2026-12-30T02:31:30+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-24T03:43:43+00:00",
    "ingested": "2026-12-24T03:44:10.826293+00:00",
    "headline": "BoJ governor Ueda: Japan's economy has rebounded moderately",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9906960,
-   "ts": "2026-12-24T02:13:46+00:00",
-   "ingested": "2026-12-24T02:15:08.892351+00:00",
-   "headline": "OpenAI: enhancing automated controls to spot case condition deviations and respond",
    "channel": "rss",
    "source": "financialjuice"
   }
