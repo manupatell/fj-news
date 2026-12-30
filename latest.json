@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-30T20:12:10.304558+00:00",
+ "updated": "2026-12-30T20:20:30.311423+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9912106,
+   "ts": "2026-12-30T20:19:31+00:00",
+   "ingested": "2026-12-30T20:20:30.310804+00:00",
+   "headline": "US official confirms Trump cabinet-level meeting on Iran today - Axios",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9912090,
    "ts": "2026-12-30T20:10:38+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-24T23:01:14+00:00",
    "ingested": "2026-12-24T23:02:09.077529+00:00",
    "headline": "Japan Tobacco Inc. statement on potential bid for Imperial Brands Plc",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907691,
-   "ts": "2026-12-24T19:54:46+00:00",
-   "ingested": "2026-12-24T19:55:01.551929+00:00",
-   "headline": "China repeats call for US to stop 'politicizing and weaponizing' trade and tech issues and halt the legislation process - Chinese Embassy in Washington",
    "channel": "rss",
    "source": "financialjuice"
   }
