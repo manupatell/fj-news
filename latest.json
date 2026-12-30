@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-30T00:00:23.676856+00:00",
+ "updated": "2026-12-30T00:07:03.630828+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9911052,
+   "ts": "2026-12-30T00:06:35+00:00",
+   "ingested": "2026-12-30T00:07:03.630142+00:00",
+   "headline": "Kataib Hezbollah: meeting between Iraqi prime minister and group's sec-gen 'thwarted efforts to create discord'",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9911051,
+   "ts": "2026-12-30T00:05:39+00:00",
+   "ingested": "2026-12-30T00:07:03.630156+00:00",
+   "headline": "Iraq's Iran-Backed Kataib Hezbollah: Committed to September Agreement with Government on Regulating Weapons",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9910987,
    "ts": "2026-12-29T23:00:04+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-24T02:01:38+00:00",
    "ingested": "2026-12-24T02:01:48.903947+00:00",
    "headline": "China ministry of transport launches second special maritime traffic enforcement round in waters east of Taiwan: CCTV",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9906906,
-   "ts": "2026-12-24T02:01:16+00:00",
-   "ingested": "2026-12-24T02:01:48.903959+00:00",
-   "headline": "no immediate Saudi response on Houthis' statement",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9906905,
-   "ts": "2026-12-24T02:01:00+00:00",
-   "ingested": "2026-12-24T02:01:48.903969+00:00",
-   "headline": "Yemen's Houthis say they struck Riyadh oil refinery",
    "channel": "rss",
    "source": "financialjuice"
   }
