@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-30T01:18:00.360564+00:00",
+ "updated": "2026-12-30T01:19:40.369828+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9911101,
+   "ts": "2026-12-30T01:19:28+00:00",
+   "ingested": "2026-12-30T01:19:40.369158+00:00",
+   "headline": "China's trade-weighted CFETS RMB index rises to 106.46, highest since March 14, 2022 - estimates",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9911093,
    "ts": "2026-12-30T01:16:50+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-24T02:10:04+00:00",
    "ingested": "2026-12-24T02:11:48.908922+00:00",
    "headline": "OpenAI: this is an internal security incident, no evidence of impact beyond OpenAI",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9906954,
-   "ts": "2026-12-24T02:09:48+00:00",
-   "ingested": "2026-12-24T02:10:08.902206+00:00",
-   "headline": "OpenAI: decided to restart internal use of EIM-1 with stricter conditions",
    "channel": "rss",
    "source": "financialjuice"
   }
