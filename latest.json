@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-31T15:13:09.172038+00:00",
+ "updated": "2026-12-31T15:14:49.176609+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9913039,
+   "ts": "2026-12-31T15:13:33+00:00",
+   "ingested": "2026-12-31T15:14:49.176146+00:00",
+   "headline": "WH Sr. Adviser Hassett on cybersecurity: We're following as closely as we can.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9913033,
    "ts": "2026-12-31T15:01:46+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-27T15:00:32+00:00",
    "ingested": "2026-12-27T15:01:24.298410+00:00",
    "headline": "Yemen's Houthi-run Al Masirah: 11 killed, 21 wounded in Saudi strike on market in Taiz; Saudi Arabia has no comment",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9908537,
-   "ts": "2026-12-27T13:31:56+00:00",
-   "ingested": "2026-12-27T13:33:04.246906+00:00",
-   "headline": "Saudi-led coalition: Yemen's Houthis hit transformer at Jeddah power station - post on X",
    "channel": "rss",
    "source": "financialjuice"
   }
