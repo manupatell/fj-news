@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-31T02:15:25.667048+00:00",
+ "updated": "2026-12-31T02:17:05.681117+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9912434,
+   "ts": "2026-12-31T02:16:46+00:00",
+   "ingested": "2026-12-31T02:17:05.680626+00:00",
+   "headline": "White House: Trump signs executive order banning money transfers to Somalia from or through the US",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9912433,
    "ts": "2026-12-31T02:05:04+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-25T09:45:04+00:00",
    "ingested": "2026-12-25T09:46:26.940826+00:00",
    "headline": "Kremlin on Russia's defense ministry accusing Ukraine of multiple ceasefire breaches: ceasefire is effective, hopes future pauses in fighting succeed",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907935,
-   "ts": "2026-12-25T09:03:31+00:00",
-   "ingested": "2026-12-25T09:04:46.950956+00:00",
-   "headline": "Russian forces respond appropriately to all Ukrainian ceasefire breaches - RIA",
    "channel": "rss",
    "source": "financialjuice"
   }
