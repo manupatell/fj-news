@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-31T19:41:06.103115+00:00",
+ "updated": "2026-12-31T19:42:46.100994+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9913246,
+   "ts": "2026-12-31T19:42:34+00:00",
+   "ingested": "2026-12-31T19:42:46.100265+00:00",
+   "headline": "Brent crude futures rise about 48% in 2026, the largest gains since 2021",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9913245,
    "ts": "2026-12-31T19:39:33+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-27T23:50:10+00:00",
    "ingested": "2026-12-27T23:50:21.119664+00:00",
    "headline": "Japan manufacturers report December output up 2.4% month-on-month, government forecasts -1.1%",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9908665,
-   "ts": "2026-12-27T23:50:08+00:00",
-   "ingested": "2026-12-27T23:50:21.119679+00:00",
-   "headline": "Japan Nov retail sales rise 2.2% year/year: govt (Poll: 2.4%)",
    "channel": "rss",
    "source": "financialjuice"
   }
