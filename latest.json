@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-31T15:51:49.190286+00:00",
+ "updated": "2026-12-31T16:01:49.194828+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9913102,
+   "ts": "2026-12-31T16:00:39+00:00",
+   "ingested": "2026-12-31T16:01:49.194325+00:00",
+   "headline": "US to sell $98 bln of 3-Month Bills on January 4, to settle on January 7, and $85 bln of 6-Month Bills on January 4, to settle on January 7.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9913065,
    "ts": "2026-12-31T15:30:19+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-27T20:55:52+00:00",
    "ingested": "2026-12-27T20:56:46.402844+00:00",
    "headline": "Trump on Iran: The Iranians would do well to be careful, they are overdoing the pressure they are applying.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9908611,
-   "ts": "2026-12-27T20:00:56+00:00",
-   "ingested": "2026-12-27T20:01:46.414926+00:00",
-   "headline": "Serbia's Radomir Saicic poised to win presidential race: Pollster Crta partial vote count shows",
    "channel": "rss",
    "source": "financialjuice"
   }
