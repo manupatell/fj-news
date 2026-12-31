@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-31T22:03:06.149474+00:00",
+ "updated": "2026-12-31T22:09:46.139063+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9913351,
+   "ts": "2026-12-31T22:09:00+00:00",
+   "ingested": "2026-12-31T22:09:46.138492+00:00",
+   "headline": "North Korean leader Kim's message: Cuba urged to deliver firm response to U.S. attack, Yonhap citing North Korean radio",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9913350,
+   "ts": "2026-12-31T22:09:00+00:00",
+   "ingested": "2026-12-31T22:09:46.138506+00:00",
+   "headline": "North Korean leader Kim sends congratulations to Cuban president: Yonhap citing North Korean radio",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9913349,
+   "ts": "2026-12-31T22:08:59+00:00",
+   "ingested": "2026-12-31T22:09:46.138517+00:00",
+   "headline": "North Korean leader Kim urges Cuban president to protect sovereignty: Yonhap citing North Korean radio",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9913336,
    "ts": "2026-12-31T22:01:50+00:00",
@@ -3975,30 +3999,6 @@
    "ts": "2026-12-27T23:55:41+00:00",
    "ingested": "2026-12-27T23:57:01.136759+00:00",
    "headline": "BoJ summary: one member said in raising rates beyond 1.5%, important to assess financial accommodation through economy, prices including household, corporate",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9908682,
-   "ts": "2026-12-27T23:54:50+00:00",
-   "ingested": "2026-12-27T23:55:21.118981+00:00",
-   "headline": "BOJ summary: One member said central bank shouldn\u2019t have fixed views on timing, speed of rate hikes",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9908681,
-   "ts": "2026-12-27T23:53:31+00:00",
-   "ingested": "2026-12-27T23:55:21.118995+00:00",
-   "headline": "BOJ summary: one member said focus on whether global rate hike outlooks persist next year",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9908680,
-   "ts": "2026-12-27T23:53:31+00:00",
-   "ingested": "2026-12-27T23:55:21.119005+00:00",
-   "headline": "Japan manufacturers report December output rises 2.4% m/m (prev forecast)",
    "channel": "rss",
    "source": "financialjuice"
   }
