@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-31T19:52:46.100183+00:00",
+ "updated": "2026-12-31T20:01:06.121397+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9913260,
+   "ts": "2026-12-31T20:00:55+00:00",
+   "ingested": "2026-12-31T20:01:06.120644+00:00",
+   "headline": "South Korean President Lee: We will pursue nuclear fuel talks with us for nuclear-powered submarines.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9913259,
+   "ts": "2026-12-31T20:00:45+00:00",
+   "ingested": "2026-12-31T20:01:06.120657+00:00",
+   "headline": "South Korean President Lee: Will tackle economic polarisation, make growth more inclusive",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9913246,
    "ts": "2026-12-31T19:42:34+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-27T23:50:17+00:00",
    "ingested": "2026-12-27T23:52:01.130110+00:00",
    "headline": "Japan manufacturers report January output up 13.6% m/m: govt",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9908667,
-   "ts": "2026-12-27T23:50:12+00:00",
-   "ingested": "2026-12-27T23:52:01.130123+00:00",
-   "headline": "Japan manufacturers report January output up 13.6% m/m, government says",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9908666,
-   "ts": "2026-12-27T23:50:10+00:00",
-   "ingested": "2026-12-27T23:50:21.119664+00:00",
-   "headline": "Japan manufacturers report December output up 2.4% month-on-month, government forecasts -1.1%",
    "channel": "rss",
    "source": "financialjuice"
   }
