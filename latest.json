@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-31T06:58:28.525890+00:00",
+ "updated": "2026-12-31T07:01:48.522318+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9912618,
+   "ts": "2026-12-31T07:00:42+00:00",
+   "ingested": "2026-12-31T07:01:48.521683+00:00",
+   "headline": "China foreign ministry spokesperson Mao Ning briefs",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9912617,
+   "ts": "2026-12-31T07:00:39+00:00",
+   "ingested": "2026-12-31T07:01:48.521695+00:00",
+   "headline": "China foreign ministry daily briefing underway in Beijing",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9912616,
+   "ts": "2026-12-31T07:00:34+00:00",
+   "ingested": "2026-12-31T07:01:48.521705+00:00",
+   "headline": "Turkey Nov. exports increase 9.1% y/y",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9912615,
+   "ts": "2026-12-31T07:00:34+00:00",
+   "ingested": "2026-12-31T07:01:48.521714+00:00",
+   "headline": "Turkey November imports increase 14.6% y/y",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9912614,
+   "ts": "2026-12-31T07:00:07+00:00",
+   "ingested": "2026-12-31T07:01:48.521722+00:00",
+   "headline": "Cab Payments Hldgs changes board and committee composition",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9912613,
    "ts": "2026-12-31T06:58:00+00:00",
@@ -3959,46 +3999,6 @@
    "ts": "2026-12-25T13:28:30+00:00",
    "ingested": "2026-12-25T13:29:27.016190+00:00",
    "headline": "Finland air force commander: received alert Wednesday from St. Petersburg regional air traffic control on unidentified object entering Finnish airspace",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9908004,
-   "ts": "2026-12-25T12:58:02+00:00",
-   "ingested": "2026-12-25T12:59:27.015394+00:00",
-   "headline": "Awami League: Sheikh Hasina to return to Bangladesh via Benapole land port on India-Bangladesh border on morning of December 28",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907995,
-   "ts": "2026-12-25T12:18:45+00:00",
-   "ingested": "2026-12-25T12:19:26.986739+00:00",
-   "headline": "Finland's foreign minister: summoned Russian ambassador, reiterated demand for explanation over serious airspace violation",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907991,
-   "ts": "2026-12-25T11:53:05+00:00",
-   "ingested": "2026-12-25T11:54:26.987121+00:00",
-   "headline": "China commerce ministry: U.S. should assume full responsibility for effects of export control laws",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907990,
-   "ts": "2026-12-25T11:52:52+00:00",
-   "ingested": "2026-12-25T11:54:26.987134+00:00",
-   "headline": "China commerce ministry: U.S. law would trigger major disruptions and turmoil in global supply chains",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907989,
-   "ts": "2026-12-25T11:52:41+00:00",
-   "ingested": "2026-12-25T11:54:26.987144+00:00",
-   "headline": "China commerce ministry: strongly opposes U.S. 2026 export control modernization act, vows decisive countermeasures",
    "channel": "rss",
    "source": "financialjuice"
   }
