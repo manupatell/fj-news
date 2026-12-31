@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-31T12:58:09.153535+00:00",
+ "updated": "2026-12-31T13:01:29.127589+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9912918,
+   "ts": "2026-12-31T13:00:14+00:00",
+   "ingested": "2026-12-31T13:01:29.127060+00:00",
+   "headline": "Secured overnight Financing rate 4.20% December 30th vs 4.21% Dec. 29th",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9912824,
    "ts": "2026-12-31T11:09:28+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-27T09:09:14+00:00",
    "ingested": "2026-12-27T09:09:26.345866+00:00",
    "headline": "China to reveal findings of probe into two trade barriers against US: Chinese commerce ministry",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9908469,
-   "ts": "2026-12-27T07:29:58+00:00",
-   "ingested": "2026-12-27T07:31:06.313101+00:00",
-   "headline": "Crew safe and accounted for, no environmental impact reported so far",
    "channel": "rss",
    "source": "financialjuice"
   }
