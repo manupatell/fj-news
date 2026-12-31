@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-31T20:26:06.135734+00:00",
+ "updated": "2026-12-31T20:31:06.119479+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9913270,
+   "ts": "2026-12-31T20:30:45+00:00",
+   "ingested": "2026-12-31T20:31:06.118884+00:00",
+   "headline": "Iran's Foreign Ministry Spokesperson: Planning to hold a meeting in the coming days in Iran with the participation of regional countries",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9913269,
    "ts": "2026-12-31T20:24:27+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-27T23:51:19+00:00",
    "ingested": "2026-12-27T23:52:01.130075+00:00",
    "headline": "Japan Nov industrial output rises 0.2% m/m: govt (Poll: +1.2%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9908671,
-   "ts": "2026-12-27T23:51:02+00:00",
-   "ingested": "2026-12-27T23:52:01.130085+00:00",
-   "headline": "Bank of Japan December meeting summary of opinions: one member said must monitor currency moves in guiding policy as they are key factors affecting domestic inflation",
    "channel": "rss",
    "source": "financialjuice"
   }
