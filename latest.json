@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-31T05:41:48.510456+00:00",
+ "updated": "2026-12-31T05:48:28.518508+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9912573,
+   "ts": "2026-12-31T05:48:03+00:00",
+   "ingested": "2026-12-31T05:48:28.517727+00:00",
+   "headline": "Saudi foreign direct investment net inflows hit SAR 17.2 billion in Q3: government data",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9912572,
+   "ts": "2026-12-31T05:47:47+00:00",
+   "ingested": "2026-12-31T05:48:28.517741+00:00",
+   "headline": "Saudi foreign direct investment net inflows rise 0.9% in Q3: govt data",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9912525,
    "ts": "2026-12-31T05:00:04+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-25T11:36:50+00:00",
    "ingested": "2026-12-25T11:37:46.974257+00:00",
    "headline": "Nato's Rutte: Nato stands in complete unity with ally Finland",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907980,
-   "ts": "2026-12-25T11:36:49+00:00",
-   "ingested": "2026-12-25T11:37:46.974269+00:00",
-   "headline": "Nato's Rutte: we will keep bolstering defenses along eastern flank",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907979,
-   "ts": "2026-12-25T11:36:49+00:00",
-   "ingested": "2026-12-25T11:37:46.974280+00:00",
-   "headline": "Nato's Rutte on Wednesday Incident: Another perilous episode stemming from Russia's war on Ukraine",
    "channel": "rss",
    "source": "financialjuice"
   }
