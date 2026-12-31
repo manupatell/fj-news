@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-31T00:05:05.368221+00:00",
+ "updated": "2026-12-31T00:08:25.430880+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9912294,
+   "ts": "2026-12-31T00:07:50+00:00",
+   "ingested": "2026-12-31T00:08:25.430307+00:00",
+   "headline": "China PBOC likely to set yuan midpoint at 6.6659 per dollar: Estimate",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9912265,
    "ts": "2026-12-30T23:44:33+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-25T07:07:43+00:00",
    "ingested": "2026-12-25T07:09:22.047769+00:00",
    "headline": "China foreign ministry: no one benefits from Trump signing chip bill into law, even US",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907899,
-   "ts": "2026-12-25T06:33:15+00:00",
-   "ingested": "2026-12-25T06:34:22.064309+00:00",
-   "headline": "Russia: car traffic starts on Crimean bridge under temporary traffic plan this morning",
    "channel": "rss",
    "source": "financialjuice"
   }
