@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-31T22:19:46.157934+00:00",
+ "updated": "2026-12-31T22:23:06.158604+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9913363,
+   "ts": "2026-12-31T22:22:39+00:00",
+   "ingested": "2026-12-31T22:23:06.158061+00:00",
+   "headline": "AI labs engage external safety auditors under White House agreement - Semafor",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9913351,
    "ts": "2026-12-31T22:09:00+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-27T23:56:16+00:00",
    "ingested": "2026-12-27T23:57:01.136749+00:00",
    "headline": "One member: yen's steeper-than-expected drop allows firms, especially large ones, to increase investment and wages",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9908683,
-   "ts": "2026-12-27T23:55:41+00:00",
-   "ingested": "2026-12-27T23:57:01.136759+00:00",
-   "headline": "BoJ summary: one member said in raising rates beyond 1.5%, important to assess financial accommodation through economy, prices including household, corporate",
    "channel": "rss",
    "source": "financialjuice"
   }
