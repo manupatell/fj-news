@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-31T15:21:29.230587+00:00",
+ "updated": "2026-12-31T15:29:49.185645+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9913063,
+   "ts": "2026-12-31T15:29:22+00:00",
+   "ingested": "2026-12-31T15:29:49.185024+00:00",
+   "headline": "Revised PBoC law gives digital yuan legal status.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9913062,
+   "ts": "2026-12-31T15:29:01+00:00",
+   "ingested": "2026-12-31T15:29:49.185045+00:00",
+   "headline": "Revised PBoC law sets dual monetary and macro-prudential framework",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9913061,
    "ts": "2026-12-31T15:20:40+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-27T19:53:46+00:00",
    "ingested": "2026-12-27T19:55:06.375978+00:00",
    "headline": "Senior Iranian official: US sent Iran message earlier this month requesting direct talks",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9908607,
-   "ts": "2026-12-27T19:36:02+00:00",
-   "ingested": "2026-12-27T19:36:46.434535+00:00",
-   "headline": "Sudanese foreign minister: Sudan recalled ambassador in Ethiopia's Addis Ababa for consultations",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9908602,
-   "ts": "2026-12-27T19:12:18+00:00",
-   "ingested": "2026-12-27T19:13:26.374078+00:00",
-   "headline": "Yemen's Houthis: attack on 'sensitive target' in Saudi capital Riyadh",
    "channel": "rss",
    "source": "financialjuice"
   }
