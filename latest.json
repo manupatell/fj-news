@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-31T14:53:09.171468+00:00",
+ "updated": "2026-12-31T15:02:39.271005+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9913033,
+   "ts": "2026-12-31T15:01:46+00:00",
+   "ingested": "2026-12-31T15:02:39.270428+00:00",
+   "headline": "US 4-Week Bill High Yield Actual 4.18% (Forecast -, Previous 4.165%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9913032,
+   "ts": "2026-12-31T15:01:45+00:00",
+   "ingested": "2026-12-31T15:02:39.270455+00:00",
+   "headline": "US 4-Week Bill Bid-to-Cover Actual 2.99 (Forecast -, Previous 2.89)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9913031,
    "ts": "2026-12-31T14:52:28+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-27T13:31:56+00:00",
    "ingested": "2026-12-27T13:33:04.246906+00:00",
    "headline": "Saudi-led coalition: Yemen's Houthis hit transformer at Jeddah power station - post on X",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9908531,
-   "ts": "2026-12-27T12:50:56+00:00",
-   "ingested": "2026-12-27T12:51:24.253287+00:00",
-   "headline": "Israel's bank governor Amir Yaron resigns: Bank of Israel statement",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9908530,
-   "ts": "2026-12-27T12:48:55+00:00",
-   "ingested": "2026-12-27T12:49:44.233331+00:00",
-   "headline": "Ukraine strikes Russian missile parts factory in Bryansk region, Zelenskiy says",
    "channel": "rss",
    "source": "financialjuice"
   }
