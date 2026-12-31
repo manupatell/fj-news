@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-31T20:22:46.113485+00:00",
+ "updated": "2026-12-31T20:26:06.135734+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9913269,
+   "ts": "2026-12-31T20:24:27+00:00",
+   "ingested": "2026-12-31T20:26:06.135013+00:00",
+   "headline": "Qatari Emir and Trump discuss in phone call diplomatic efforts to de-escalate and prevent widening of regional conflict - Amiri Diwan",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9913262,
    "ts": "2026-12-31T20:01:15+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-27T23:51:02+00:00",
    "ingested": "2026-12-27T23:52:01.130085+00:00",
    "headline": "Bank of Japan December meeting summary of opinions: one member said must monitor currency moves in guiding policy as they are key factors affecting domestic inflation",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9908670,
-   "ts": "2026-12-27T23:50:20+00:00",
-   "ingested": "2026-12-27T23:52:01.130093+00:00",
-   "headline": "Japan manufacturers report December output rise of 2.4% m/m (prev forecast:",
    "channel": "rss",
    "source": "financialjuice"
   }
