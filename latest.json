@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-31T09:36:48.577562+00:00",
+ "updated": "2026-12-31T09:38:28.570015+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9912757,
+   "ts": "2026-12-31T09:38:11+00:00",
+   "ingested": "2026-12-31T09:38:28.569455+00:00",
+   "headline": "Iran\u2019s Foreign Minister Araghchi: Path to ending war is there if the US is willing and serious",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9912756,
+   "ts": "2026-12-31T09:37:49+00:00",
+   "ingested": "2026-12-31T09:38:28.569469+00:00",
+   "headline": "China\u2019s President Xi: China to better coordinate development and security in 2027",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9912754,
    "ts": "2026-12-31T09:35:56+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-27T06:33:21+00:00",
    "ingested": "2026-12-27T06:34:09.024222+00:00",
    "headline": "Israeli military issues evacuation alert for residents of buildings in Lebanon's Nabi Chit village",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9908453,
-   "ts": "2026-12-27T05:03:52+00:00",
-   "ingested": "2026-12-27T05:04:08.994282+00:00",
-   "headline": "Kuwait November Bank Loans to Private Sector Grow 6.70% Year-on-Year: Central Bank",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9908452,
-   "ts": "2026-12-27T05:02:58+00:00",
-   "ingested": "2026-12-27T05:04:08.994300+00:00",
-   "headline": "Kuwait November M2 money supply down 0.23% y/y: central bank",
    "channel": "rss",
    "source": "financialjuice"
   }
