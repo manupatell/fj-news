@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-31T00:28:25.389259+00:00",
+ "updated": "2026-12-31T00:30:05.438243+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9912307,
+   "ts": "2026-12-31T00:29:18+00:00",
+   "ingested": "2026-12-31T00:30:05.437628+00:00",
+   "headline": "Saudi-led coalition: intercepted ballistic missile launched by Yemen's Houthis toward Riyadh",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9912294,
    "ts": "2026-12-31T00:07:50+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-25T07:08:16+00:00",
    "ingested": "2026-12-25T07:09:22.047757+00:00",
    "headline": "China foreign ministry: urges US to stop politicising and weaponising economic, trade, scientific and technological issues over Trump chip bill plan",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907908,
-   "ts": "2026-12-25T07:07:43+00:00",
-   "ingested": "2026-12-25T07:09:22.047769+00:00",
-   "headline": "China foreign ministry: no one benefits from Trump signing chip bill into law, even US",
    "channel": "rss",
    "source": "financialjuice"
   }
