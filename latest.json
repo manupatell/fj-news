@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-31T21:36:26.138013+00:00",
+ "updated": "2026-12-31T21:39:46.140618+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9913320,
+   "ts": "2026-12-31T21:38:41+00:00",
+   "ingested": "2026-12-31T21:39:46.139961+00:00",
+   "headline": "White House: For Canadian passenger vehicles and core automobile parts that qualify for preferential treatment under USMCA, tariff will only apply to value of non-US content",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9913319,
+   "ts": "2026-12-31T21:38:15+00:00",
+   "ingested": "2026-12-31T21:39:46.139975+00:00",
+   "headline": "White House: Tariffs on Canadian passenger vehicles will increase from 25% to 35% ad valorem",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9913308,
    "ts": "2026-12-31T21:25:42+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-27T23:53:06+00:00",
    "ingested": "2026-12-27T23:53:41.112725+00:00",
    "headline": "One member says must prioritise curbing inflation to stimulate consumption",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9908678,
-   "ts": "2026-12-27T23:52:37+00:00",
-   "ingested": "2026-12-27T23:53:41.112738+00:00",
-   "headline": "BOJ summary: one member said still considerable gap before financial conditions turn restrictive",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9908677,
-   "ts": "2026-12-27T23:52:14+00:00",
-   "ingested": "2026-12-27T23:53:41.112748+00:00",
-   "headline": "Japanese Retail Sales YoY Actual 2.2% (Forecast 2.5%, Previous 3.6%)",
    "channel": "rss",
    "source": "financialjuice"
   }
