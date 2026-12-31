@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-31T21:11:26.133375+00:00",
+ "updated": "2026-12-31T21:18:06.127087+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9913300,
+   "ts": "2026-12-31T21:17:54+00:00",
+   "ingested": "2026-12-31T21:18:06.126402+00:00",
+   "headline": "White House: Strengthening actions taken to adjust imports of automobiles and their parts into the US",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9913270,
    "ts": "2026-12-31T20:30:45+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-27T23:51:19+00:00",
    "ingested": "2026-12-27T23:52:01.130066+00:00",
    "headline": "BoJ summary: one member said risk of delaying rate hike at this meeting is large amid concerns over inflation impact from recent yen decline",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9908672,
-   "ts": "2026-12-27T23:51:19+00:00",
-   "ingested": "2026-12-27T23:52:01.130075+00:00",
-   "headline": "Japan Nov industrial output rises 0.2% m/m: govt (Poll: +1.2%)",
    "channel": "rss",
    "source": "financialjuice"
   }
