@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-31T09:30:08.580478+00:00",
+ "updated": "2026-12-31T09:36:48.577562+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9912754,
+   "ts": "2026-12-31T09:35:56+00:00",
+   "ingested": "2026-12-31T09:36:48.576992+00:00",
+   "headline": "\t\nRBA & RBNZ Interest Rate Probabilities",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9912682,
    "ts": "2026-12-31T08:09:29+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-27T05:02:58+00:00",
    "ingested": "2026-12-27T05:04:08.994300+00:00",
    "headline": "Kuwait November M2 money supply down 0.23% y/y: central bank",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9908434,
-   "ts": "2026-12-27T04:59:46+00:00",
-   "ingested": "2026-12-27T05:00:49.001621+00:00",
-   "headline": "Kuwait Oct bank lending to private sector rises 6.12% y/y: central bank",
    "channel": "rss",
    "source": "financialjuice"
   }
