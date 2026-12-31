@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-31T22:53:06.162894+00:00",
+ "updated": "2026-12-31T23:01:26.154126+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9913382,
+   "ts": "2026-12-31T23:01:02+00:00",
+   "ingested": "2026-12-31T23:01:26.153558+00:00",
+   "headline": "Canada\u2019s PM Carney: Canada is closely examining new U.S. tariffs and will act to protect Canadian workers and businesses if imposed",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9913379,
+   "ts": "2026-12-31T23:00:19+00:00",
+   "ingested": "2026-12-31T23:01:26.153575+00:00",
+   "headline": "Canada's PM Carney: tariff measures are completely unjustified and breach U.S. commitments under Canada-US-Mexico pact",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9913363,
    "ts": "2026-12-31T22:22:39+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-27T23:56:56+00:00",
    "ingested": "2026-12-27T23:58:41.127972+00:00",
    "headline": "BOJ summary: one member said if economy\u2019s momentum changes, central bank must act swiftly including rate cuts",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9908685,
-   "ts": "2026-12-27T23:56:18+00:00",
-   "ingested": "2026-12-27T23:57:01.136735+00:00",
-   "headline": "Japan November retail sales rise 2.2% year/year: govt (Poll: +2.4%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9908684,
-   "ts": "2026-12-27T23:56:16+00:00",
-   "ingested": "2026-12-27T23:57:01.136749+00:00",
-   "headline": "One member: yen's steeper-than-expected drop allows firms, especially large ones, to increase investment and wages",
    "channel": "rss",
    "source": "financialjuice"
   }
