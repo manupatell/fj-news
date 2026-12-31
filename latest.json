@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-31T02:56:45.578400+00:00",
+ "updated": "2026-12-31T02:58:25.594171+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9912463,
+   "ts": "2026-12-31T02:58:04+00:00",
+   "ingested": "2026-12-31T02:58:25.593615+00:00",
+   "headline": "China finance ministry: will not apply 25% tariffs on Canadian sea cucumber, geoduck and other shellfish, some shrimp, prawns, pork and fish",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9912462,
+   "ts": "2026-12-31T02:57:54+00:00",
+   "ingested": "2026-12-31T02:58:25.593631+00:00",
+   "headline": "China finance ministry: china to keep suspending 25% tariffs on Canadian lobster and crab",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9912461,
+   "ts": "2026-12-31T02:57:51+00:00",
+   "ingested": "2026-12-31T02:58:25.593645+00:00",
+   "headline": "China finance ministry: will keep suspending 100% tariffs on Canadian rapeseed meal and peas from Jan 1, 2027 to Dec 31, 2028",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9912460,
+   "ts": "2026-12-31T02:56:44+00:00",
+   "ingested": "2026-12-31T02:58:25.593656+00:00",
+   "headline": "China finance ministry adjusts tariff measures on certain imported goods from Canada",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9912459,
    "ts": "2026-12-31T02:56:11+00:00",
@@ -3967,38 +3999,6 @@
    "ts": "2026-12-25T10:46:46+00:00",
    "ingested": "2026-12-25T10:48:06.974265+00:00",
    "headline": "Finland's President Stubb: No basis to believe this was intentional act against Finland",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907959,
-   "ts": "2026-12-25T10:45:55+00:00",
-   "ingested": "2026-12-25T10:46:26.968614+00:00",
-   "headline": "Finland's President Stubb: Object shot down Wednesday in Finnish airspace likely a Russian missile with explosives",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907951,
-   "ts": "2026-12-25T10:13:48+00:00",
-   "ingested": "2026-12-25T10:14:46.948288+00:00",
-   "headline": "PBoC: to enhance capital market stabilization system, offer ample liquidity support",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907950,
-   "ts": "2026-12-25T10:13:39+00:00",
-   "ingested": "2026-12-25T10:14:46.948338+00:00",
-   "headline": "PBoC: to maintain yuan essentially stable at reasonable, balanced level",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907949,
-   "ts": "2026-12-25T10:13:27+00:00",
-   "ingested": "2026-12-25T10:14:46.948351+00:00",
-   "headline": "PBoC: to monitor, evaluate bond market from macroprudential view, track irrational trading by major investors",
    "channel": "rss",
    "source": "financialjuice"
   }
