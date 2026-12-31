@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-31T15:16:29.198732+00:00",
+ "updated": "2026-12-31T15:21:29.230587+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9913061,
+   "ts": "2026-12-31T15:20:40+00:00",
+   "ingested": "2026-12-31T15:21:29.230116+00:00",
+   "headline": "Fear and Greed Index: 43/100 = Fear",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9913049,
    "ts": "2026-12-31T15:15:57+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-27T19:12:18+00:00",
    "ingested": "2026-12-27T19:13:26.374078+00:00",
    "headline": "Yemen's Houthis: attack on 'sensitive target' in Saudi capital Riyadh",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9908601,
-   "ts": "2026-12-27T19:11:16+00:00",
-   "ingested": "2026-12-27T19:11:46.366252+00:00",
-   "headline": "Yemen's Houthis: attack on power station in Riyadh",
    "channel": "rss",
    "source": "financialjuice"
   }
