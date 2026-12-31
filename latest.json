@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-31T07:10:08.537301+00:00",
+ "updated": "2026-12-31T07:11:48.547782+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9912638,
+   "ts": "2026-12-31T07:10:04+00:00",
+   "ingested": "2026-12-31T07:11:48.547042+00:00",
+   "headline": "China to protect legitimate rights of its companies: Mao",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9912637,
+   "ts": "2026-12-31T07:10:04+00:00",
+   "ingested": "2026-12-31T07:11:48.547056+00:00",
+   "headline": "China top legislature approves changes to PBOC law, effective Apr 1: Xinhua",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9912636,
    "ts": "2026-12-31T07:09:50+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-25T22:41:38+00:00",
    "ingested": "2026-12-25T22:42:49.630673+00:00",
    "headline": "Kyiv currently under ballistic missile strike: FT reporter on X",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9908084,
-   "ts": "2026-12-25T20:32:21+00:00",
-   "ingested": "2026-12-25T20:32:49.671403+00:00",
-   "headline": "Finland defence ministry: Russian military plane suspected of breaching Finnish airspace over Gulf of Finland on Friday",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9908078,
-   "ts": "2026-12-25T19:33:48+00:00",
-   "ingested": "2026-12-25T19:34:05.777517+00:00",
-   "headline": "Iraq's Kataib Hezbollah says it struck US base in Kuwait Thursday - group's Telegram page",
    "channel": "rss",
    "source": "financialjuice"
   }
