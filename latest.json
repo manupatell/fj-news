@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-31T01:20:25.551952+00:00",
+ "updated": "2026-12-31T01:22:05.538295+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9912333,
+   "ts": "2026-12-31T01:21:34+00:00",
+   "ingested": "2026-12-31T01:22:05.537779+00:00",
+   "headline": "China cbank pumps 993.5 bln yuan via overnight reverse repos at 1.25%: statement",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9912307,
    "ts": "2026-12-31T00:29:18+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-25T07:08:50+00:00",
    "ingested": "2026-12-25T07:09:22.047740+00:00",
    "headline": "China foreign ministry on Trump planning to sign chip bill into law: urges US not to enact legislation or China will firmly respond",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907909,
-   "ts": "2026-12-25T07:08:16+00:00",
-   "ingested": "2026-12-25T07:09:22.047757+00:00",
-   "headline": "China foreign ministry: urges US to stop politicising and weaponising economic, trade, scientific and technological issues over Trump chip bill plan",
    "channel": "rss",
    "source": "financialjuice"
   }
