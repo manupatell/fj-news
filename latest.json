@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-31T16:21:49.192625+00:00",
+ "updated": "2026-12-31T16:26:49.189518+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9913121,
+   "ts": "2026-12-31T16:26:32+00:00",
+   "ingested": "2026-12-31T16:26:49.189033+00:00",
+   "headline": "House Democrats won't reauthorize China panel in rule pkg: Punchbowl",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9913102,
    "ts": "2026-12-31T16:00:39+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-27T20:56:21+00:00",
    "ingested": "2026-12-27T20:56:46.402831+00:00",
    "headline": "Trump: I have noticed an increase in Iranian military activity.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9908617,
-   "ts": "2026-12-27T20:55:52+00:00",
-   "ingested": "2026-12-27T20:56:46.402844+00:00",
-   "headline": "Trump on Iran: The Iranians would do well to be careful, they are overdoing the pressure they are applying.",
    "channel": "rss",
    "source": "financialjuice"
   }
