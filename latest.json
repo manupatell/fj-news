@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-31T23:01:26.154126+00:00",
+ "updated": "2026-12-31T23:09:46.162847+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9913396,
+   "ts": "2026-12-31T23:09:33+00:00",
+   "ingested": "2026-12-31T23:09:46.162146+00:00",
+   "headline": "Russia's Communist party leader Zyuganov: bilateral relations will grow between the two nations - KCNA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9913395,
+   "ts": "2026-12-31T23:08:04+00:00",
+   "ingested": "2026-12-31T23:09:46.162160+00:00",
+   "headline": "Russia's Communist Party Leader Zyuganov Sends Congratulatory Letter to North Korean Leader Kim: KCNA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9913382,
    "ts": "2026-12-31T23:01:02+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-27T23:58:56+00:00",
    "ingested": "2026-12-28T00:00:21.113179+00:00",
    "headline": "BOJ summary: one member said inflationary pressures to persist but must stay alert to increasing volatility in capital markets",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9908687,
-   "ts": "2026-12-27T23:58:20+00:00",
-   "ingested": "2026-12-27T23:58:41.127956+00:00",
-   "headline": "BOJ summary: cabinet office rep says BOJ must consider impact of rate hike on households with mortgages, smaller firms unable to pass on higher costs",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9908686,
-   "ts": "2026-12-27T23:56:56+00:00",
-   "ingested": "2026-12-27T23:58:41.127972+00:00",
-   "headline": "BOJ summary: one member said if economy\u2019s momentum changes, central bank must act swiftly including rate cuts",
    "channel": "rss",
    "source": "financialjuice"
   }
