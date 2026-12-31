@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-31T14:46:29.174524+00:00",
+ "updated": "2026-12-31T14:53:09.171468+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9913031,
+   "ts": "2026-12-31T14:52:28+00:00",
+   "ingested": "2026-12-31T14:53:09.170909+00:00",
+   "headline": "Armed military vehicles seen at Havana's Plaza de la Revolucion, western suburbs of Havana - witness",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9913015,
    "ts": "2026-12-31T14:45:43+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-27T12:48:55+00:00",
    "ingested": "2026-12-27T12:49:44.233331+00:00",
    "headline": "Ukraine strikes Russian missile parts factory in Bryansk region, Zelenskiy says",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9908526,
-   "ts": "2026-12-27T12:19:51+00:00",
-   "ingested": "2026-12-27T12:21:24.242124+00:00",
-   "headline": "Iraq names new navy and air defense chiefs: state news agency",
    "channel": "rss",
    "source": "financialjuice"
   }
