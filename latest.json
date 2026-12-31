@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-31T19:37:46.101956+00:00",
+ "updated": "2026-12-31T19:41:06.103115+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9913245,
+   "ts": "2026-12-31T19:39:33+00:00",
+   "ingested": "2026-12-31T19:41:06.102457+00:00",
+   "headline": "Brent crude futures settle at $90.33/bbl, up $6.01, 7.13%",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9913244,
    "ts": "2026-12-31T19:36:44+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-27T23:50:08+00:00",
    "ingested": "2026-12-27T23:50:21.119679+00:00",
    "headline": "Japan Nov retail sales rise 2.2% year/year: govt (Poll: 2.4%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9908664,
-   "ts": "2026-12-27T23:50:06+00:00",
-   "ingested": "2026-12-27T23:50:21.119690+00:00",
-   "headline": "Japan November industrial output rises 0.2% m/m: govt (Poll: +1.2%)",
    "channel": "rss",
    "source": "financialjuice"
   }
