@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-31T01:32:25.554093+00:00",
+ "updated": "2026-12-31T01:34:05.604057+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9912340,
+   "ts": "2026-12-31T01:33:16+00:00",
+   "ingested": "2026-12-31T01:34:05.603430+00:00",
+   "headline": "China December official manufacturing PMI at 49.5 vs 49.4 in November",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9912337,
    "ts": "2026-12-31T01:31:35+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-25T09:02:05+00:00",
    "ingested": "2026-12-25T09:03:06.943000+00:00",
    "headline": "Russian defence ministry: Ukraine breached ceasefire 3,210 times in past 24 hours",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907930,
-   "ts": "2026-12-25T09:01:28+00:00",
-   "ingested": "2026-12-25T09:03:06.943011+00:00",
-   "headline": "FDI into China falls 4.6% y/y in yuan terms in Jan-Nov: commerce ministry",
    "channel": "rss",
    "source": "financialjuice"
   }
