@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-31T02:51:15.563475+00:00",
+ "updated": "2026-12-31T02:56:45.578400+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9912459,
+   "ts": "2026-12-31T02:56:11+00:00",
+   "ingested": "2026-12-31T02:56:45.577886+00:00",
+   "headline": "China commerce ministry: exemptions effective Jan. 1, 2027, through Dec. 31, 2028",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9912458,
+   "ts": "2026-12-31T02:56:03+00:00",
+   "ingested": "2026-12-31T02:56:45.577903+00:00",
+   "headline": "China commerce ministry: will continue waiving extra tariffs on select Canadian imports under anti-discrimination rules",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9912457,
+   "ts": "2026-12-31T02:55:55+00:00",
+   "ingested": "2026-12-31T02:56:45.577915+00:00",
+   "headline": "China commerce ministry: announces changes to anti-discriminatory rules on Canada",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9912447,
    "ts": "2026-12-31T02:40:23+00:00",
@@ -3975,30 +3999,6 @@
    "ts": "2026-12-25T10:13:27+00:00",
    "ingested": "2026-12-25T10:14:46.948351+00:00",
    "headline": "PBoC: to monitor, evaluate bond market from macroprudential view, track irrational trading by major investors",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907948,
-   "ts": "2026-12-25T10:13:16+00:00",
-   "ingested": "2026-12-25T10:14:46.948361+00:00",
-   "headline": "PBoC: to gauge intensity, speed and timing of policy execution based on domestic and international conditions",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907947,
-   "ts": "2026-12-25T10:13:08+00:00",
-   "ingested": "2026-12-25T10:14:46.948371+00:00",
-   "headline": "PBoC: to maintain social financing expenses at low level",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907946,
-   "ts": "2026-12-25T10:12:55+00:00",
-   "ingested": "2026-12-25T10:13:06.991453+00:00",
-   "headline": "PBoC: to use combination of policy rate, reserve requirement ratio, open market operations to maintain liquidity",
    "channel": "rss",
    "source": "financialjuice"
   }
