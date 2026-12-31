@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-31T04:51:48.511822+00:00",
+ "updated": "2026-12-31T05:01:48.502028+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9912525,
+   "ts": "2026-12-31T05:00:04+00:00",
+   "ingested": "2026-12-31T05:01:48.501312+00:00",
+   "headline": "30 december 2026 - - -",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9912524,
    "ts": "2026-12-31T04:51:30+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-25T11:36:49+00:00",
    "ingested": "2026-12-25T11:37:46.974280+00:00",
    "headline": "Nato's Rutte on Wednesday Incident: Another perilous episode stemming from Russia's war on Ukraine",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907978,
-   "ts": "2026-12-25T11:36:47+00:00",
-   "ingested": "2026-12-25T11:37:46.974291+00:00",
-   "headline": "Nato's Rutte: I've maintained close contact with Finland's president",
    "channel": "rss",
    "source": "financialjuice"
   }
