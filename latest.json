@@ -1,7 +1,15 @@
 {
- "updated": "2027-01-01T19:11:02.808264+00:00",
+ "updated": "2027-01-01T19:21:02.838015+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": null,
+   "ts": "2026-12-31T12:00:00+00:00",
+   "ingested": "2027-01-01T19:21:02.837419+00:00",
+   "headline": "This RSS feed has closed. Use the FinancialJuice API instead",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9913780,
    "ts": "2027-01-01T18:49:48+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-28T11:10:50+00:00",
    "ingested": "2026-12-28T14:17:42.914245+00:00",
    "headline": "Cuba's D\u00edaz-Canel: Cuba will do everything possible to avoid a military escalation",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9909148,
-   "ts": "2026-12-28T11:10:41+00:00",
-   "ingested": "2026-12-28T14:17:42.914262+00:00",
-   "headline": "Diaz-Canel: Cuba won't renounce its right to defend itself",
    "channel": "rss",
    "source": "financialjuice"
   }
