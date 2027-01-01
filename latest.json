@@ -1,7 +1,15 @@
 {
- "updated": "2027-01-01T08:09:23.126115+00:00",
+ "updated": "2027-01-01T08:14:23.115389+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9913616,
+   "ts": "2027-01-01T08:13:42+00:00",
+   "ingested": "2027-01-01T08:14:23.114969+00:00",
+   "headline": "Egypt grants four gold exploration blocks to Canadian-backed Seba in latest licensing round: Mineral Resources Authority",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9913558,
    "ts": "2027-01-01T02:36:43+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-28T07:59:55+00:00",
    "ingested": "2026-12-28T08:00:42.196687+00:00",
    "headline": "Cuban leaders did not want to leave, believing that the American threat of military force was not credible - NYT",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9908987,
-   "ts": "2026-12-28T07:55:31+00:00",
-   "ingested": "2026-12-28T07:55:42.190358+00:00",
-   "headline": "Iran's foreign ministry spokesperson: Iran is not interfering in Iraqi internal affairs",
    "channel": "rss",
    "source": "financialjuice"
   }
