@@ -1,7 +1,15 @@
 {
- "updated": "2027-01-01T09:09:23.137535+00:00",
+ "updated": "2027-01-01T09:12:43.206297+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9913634,
+   "ts": "2027-01-01T09:12:04+00:00",
+   "ingested": "2027-01-01T09:12:43.205823+00:00",
+   "headline": "Pakistan December CPI rises 10.0% y/y: Statistics bureau",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9913629,
    "ts": "2027-01-01T08:48:28+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-28T08:08:09+00:00",
    "ingested": "2026-12-28T08:09:02.206583+00:00",
    "headline": "Iran's foreign ministry spokesperson: If they want diplomacy, our written proposal is still existent, which can be a start that leads to a reasonable result",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9908990,
-   "ts": "2026-12-28T08:00:58+00:00",
-   "ingested": "2026-12-28T08:02:22.201948+00:00",
-   "headline": "\t\nCurrency Strength Chart: Strongest: USD, CAD, CHF, GBP, NZD, EUR, JPY, AUD - Weakest",
    "channel": "rss",
    "source": "financialjuice"
   }
