@@ -1,7 +1,15 @@
 {
- "updated": "2027-01-01T00:49:20.376456+00:00",
+ "updated": "2027-01-01T00:51:00.388541+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9913455,
+   "ts": "2027-01-01T00:50:48+00:00",
+   "ingested": "2027-01-01T00:51:00.388054+00:00",
+   "headline": "Taiwan president Lai: Taiwan-US ties remain rock solid",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9913454,
    "ts": "2027-01-01T00:38:38+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-28T07:35:34+00:00",
    "ingested": "2026-12-28T07:37:22.205867+00:00",
    "headline": "US Secretary of State Rubio: The President ordered a strike on a drone program developed by the regime in Cuba, which was a threat to the national security of the United States",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9908962,
-   "ts": "2026-12-28T07:34:59+00:00",
-   "ingested": "2026-12-28T07:35:42.214239+00:00",
-   "headline": "US operation in Cuba was limited, with no further strikes planned - CBS",
    "channel": "rss",
    "source": "financialjuice"
   }
