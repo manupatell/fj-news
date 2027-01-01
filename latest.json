@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-31T23:49:46.197242+00:00",
+ "updated": "2027-01-01T00:01:26.176664+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9913420,
+   "ts": "2027-01-01T00:00:05+00:00",
+   "ingested": "2027-01-01T00:01:26.176028+00:00",
+   "headline": "S. Korea December imports jump 39.0% y/y, above poll estimate of 35.0%",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9913419,
+   "ts": "2027-01-01T00:00:04+00:00",
+   "ingested": "2027-01-01T00:01:26.176042+00:00",
+   "headline": "Korea Dec trade surplus at provisional $61.58 billion vs $48.65 billion in Nov",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9913418,
+   "ts": "2027-01-01T00:00:03+00:00",
+   "ingested": "2027-01-01T00:01:26.176053+00:00",
+   "headline": "Korea's December exports surge 103.3% y/y, outperforming poll estimate of 87.9%",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9913396,
    "ts": "2026-12-31T23:09:33+00:00",
@@ -3975,30 +3999,6 @@
    "ts": "2026-12-28T00:30:03+00:00",
    "ingested": "2026-12-28T00:30:41.136559+00:00",
    "headline": "Japan education minister Seki submits resignation to PM Takaichi",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9908697,
-   "ts": "2026-12-28T00:22:25+00:00",
-   "ingested": "2026-12-28T00:23:41.137322+00:00",
-   "headline": "China PBOC to set yuan midpoint at 6.6841 per dollar: estimate",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9908689,
-   "ts": "2026-12-27T23:59:01+00:00",
-   "ingested": "2026-12-28T00:00:21.113165+00:00",
-   "headline": "BoJ summary: one member says underlying inflation not necessarily rising",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9908688,
-   "ts": "2026-12-27T23:58:56+00:00",
-   "ingested": "2026-12-28T00:00:21.113179+00:00",
-   "headline": "BOJ summary: one member said inflationary pressures to persist but must stay alert to increasing volatility in capital markets",
    "channel": "rss",
    "source": "financialjuice"
   }
