@@ -1,7 +1,23 @@
 {
- "updated": "2027-01-01T02:36:10.435220+00:00",
+ "updated": "2027-01-01T02:37:50.411004+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9913558,
+   "ts": "2027-01-01T02:36:43+00:00",
+   "ingested": "2027-01-01T02:37:50.410481+00:00",
+   "headline": "Anthropic's Patil: boosting hiring and infrastructure investments in this area",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9913557,
+   "ts": "2027-01-01T02:36:08+00:00",
+   "ingested": "2027-01-01T02:37:50.410497+00:00",
+   "headline": "Anthropic's Patil: auditing own data collection methods, eliminating unnecessary information",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9913556,
    "ts": "2027-01-01T02:35:31+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-28T07:55:31+00:00",
    "ingested": "2026-12-28T07:55:42.190358+00:00",
    "headline": "Iran's foreign ministry spokesperson: Iran is not interfering in Iraqi internal affairs",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9908986,
-   "ts": "2026-12-28T07:55:21+00:00",
-   "ingested": "2026-12-28T07:55:42.190374+00:00",
-   "headline": "Iran's foreign ministry spokesperson: Iraqi government and political factions possess \"necessary maturity to resolve their internal issues\"",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9908984,
-   "ts": "2026-12-28T07:49:47+00:00",
-   "ingested": "2026-12-28T07:50:42.210883+00:00",
-   "headline": "Those with Trump in Florida during Cuba action included Marco Rubio, Pete Hegseth and chairman of Joint Chiefs of Staff, Dan Caine - CBS reporter on X",
    "channel": "rss",
    "source": "financialjuice"
   }
