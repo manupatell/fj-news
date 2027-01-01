@@ -1,7 +1,23 @@
 {
- "updated": "2027-01-01T17:24:22.789374+00:00",
+ "updated": "2027-01-01T17:32:42.779788+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9913758,
+   "ts": "2027-01-01T17:31:16+00:00",
+   "ingested": "2027-01-01T17:32:42.779373+00:00",
+   "headline": "Trump spoke with Israeli Prime Minister Gadi Eisenkot Thursday: Discussed Iran - Axios",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9913757,
+   "ts": "2027-01-01T17:31:15+00:00",
+   "ingested": "2027-01-01T17:32:42.779386+00:00",
+   "headline": "RBI: India to sell 70 billion rupees of 182-day treasury bills",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9913732,
    "ts": "2027-01-01T15:30:04+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-28T11:07:36+00:00",
    "ingested": "2026-12-28T14:17:42.914366+00:00",
    "headline": "Cuba's D\u00edaz-Canel: Armed forces remain ready to repel any aggression",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9909142,
-   "ts": "2026-12-28T11:07:16+00:00",
-   "ingested": "2026-12-28T14:17:42.914389+00:00",
-   "headline": "Cuba's D\u00edaz-Canel: It was a limited strike that left one person injured, and units of the Cuban fire department extinguished the small fire",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9909141,
-   "ts": "2026-12-28T11:05:02+00:00",
-   "ingested": "2026-12-28T14:17:42.914405+00:00",
-   "headline": "China condemns the US for attacking Cuba",
    "channel": "rss",
    "source": "financialjuice"
   }
