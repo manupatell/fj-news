@@ -1,7 +1,15 @@
 {
- "updated": "2027-01-01T18:02:42.859092+00:00",
+ "updated": "2027-01-01T18:07:42.799804+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9913767,
+   "ts": "2027-01-01T18:06:20+00:00",
+   "ingested": "2027-01-01T18:07:42.799360+00:00",
+   "headline": "UK foreign office: UK personnel in Iran temporarily pulled amid security concerns",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9913758,
    "ts": "2027-01-01T17:31:16+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-28T11:07:57+00:00",
    "ingested": "2026-12-28T14:17:42.914348+00:00",
    "headline": "Cuba's D\u00edaz-Canel: Pretext used by the US government is false",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9909143,
-   "ts": "2026-12-28T11:07:36+00:00",
-   "ingested": "2026-12-28T14:17:42.914366+00:00",
-   "headline": "Cuba's D\u00edaz-Canel: Armed forces remain ready to repel any aggression",
    "channel": "rss",
    "source": "financialjuice"
   }
