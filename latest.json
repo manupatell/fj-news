@@ -1,7 +1,15 @@
 {
- "updated": "2027-01-01T00:21:26.186789+00:00",
+ "updated": "2027-01-01T00:24:46.187678+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9913444,
+   "ts": "2027-01-01T00:23:46+00:00",
+   "ingested": "2027-01-01T00:24:46.187050+00:00",
+   "headline": "In New Year speech, Taiwan President Lai: Taiwan-made products and China-made goods are completely distinct and must never be conflated",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9913437,
    "ts": "2027-01-01T00:11:05+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-28T07:07:44+00:00",
    "ingested": "2026-12-28T07:14:02.213153+00:00",
    "headline": "China's foreign ministry, on US export control legislation: Urge the US to listen carefully to the demands of all parties",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9908922,
-   "ts": "2026-12-28T07:06:18+00:00",
-   "ingested": "2026-12-28T07:14:02.213162+00:00",
-   "headline": "China's foreign ministry, on US export control legislation: China is firmly determined to safeguard its legitimate right to development",
    "channel": "rss",
    "source": "financialjuice"
   }
