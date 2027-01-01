@@ -1,7 +1,15 @@
 {
- "updated": "2027-01-01T08:44:23.133596+00:00",
+ "updated": "2027-01-01T08:49:23.120189+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9913629,
+   "ts": "2027-01-01T08:48:28+00:00",
+   "ingested": "2027-01-01T08:49:23.119645+00:00",
+   "headline": "Yemen\u2019s Houthi-run Al Masirah: 11 killed, 17 wounded in Saudi strike on housing near cement factory north of Sanaa; Saudi Arabia silent",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9913616,
    "ts": "2027-01-01T08:13:42+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-28T08:00:58+00:00",
    "ingested": "2026-12-28T08:02:22.201948+00:00",
    "headline": "\t\nCurrency Strength Chart: Strongest: USD, CAD, CHF, GBP, NZD, EUR, JPY, AUD - Weakest",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9908989,
-   "ts": "2026-12-28T07:59:55+00:00",
-   "ingested": "2026-12-28T08:00:42.196687+00:00",
-   "headline": "Cuban leaders did not want to leave, believing that the American threat of military force was not credible - NYT",
    "channel": "rss",
    "source": "financialjuice"
   }
