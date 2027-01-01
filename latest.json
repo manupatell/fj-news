@@ -1,7 +1,15 @@
 {
- "updated": "2027-01-01T02:34:30.409350+00:00",
+ "updated": "2027-01-01T02:36:10.435220+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9913556,
+   "ts": "2027-01-01T02:35:31+00:00",
+   "ingested": "2027-01-01T02:36:10.434690+00:00",
+   "headline": "Anthropic's Patil: to release guidelines on company approach to user privacy",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9913555,
    "ts": "2027-01-01T02:34:16+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-28T07:49:47+00:00",
    "ingested": "2026-12-28T07:50:42.210883+00:00",
    "headline": "Those with Trump in Florida during Cuba action included Marco Rubio, Pete Hegseth and chairman of Joint Chiefs of Staff, Dan Caine - CBS reporter on X",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9908983,
-   "ts": "2026-12-28T07:49:18+00:00",
-   "ingested": "2026-12-28T07:50:42.210899+00:00",
-   "headline": "Russia\u2019s Deputy PM Novak: Russian diesel production exceeds domestic demand",
    "channel": "rss",
    "source": "financialjuice"
   }
