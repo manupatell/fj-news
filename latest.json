@@ -1,7 +1,31 @@
 {
- "updated": "2027-01-01T18:37:42.800900+00:00",
+ "updated": "2027-01-01T18:39:22.844477+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9913779,
+   "ts": "2027-01-01T18:38:52+00:00",
+   "ingested": "2027-01-01T18:39:22.844091+00:00",
+   "headline": "Ukmto: all crew reported safe, vessel undamaged",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9913778,
+   "ts": "2027-01-01T18:38:36+00:00",
+   "ingested": "2027-01-01T18:39:22.844103+00:00",
+   "headline": "UKMTO: unidentified projectile reaches sea near tanker",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9913777,
+   "ts": "2027-01-01T18:38:10+00:00",
+   "ingested": "2027-01-01T18:39:22.844112+00:00",
+   "headline": "UKMTO: report of incident 10 nm north of Sohar, Oman received",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9913767,
    "ts": "2027-01-01T18:06:20+00:00",
@@ -3975,30 +3999,6 @@
    "ts": "2026-12-28T11:09:54+00:00",
    "ingested": "2026-12-28T14:17:42.914287+00:00",
    "headline": "Cuba's D\u00edaz-Canel: Cuba warns the American people that their government is trying to drag them into another war that will cause massive loss of life",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9909146,
-   "ts": "2026-12-28T11:09:38+00:00",
-   "ingested": "2026-12-28T14:17:42.914309+00:00",
-   "headline": "Cuba's D\u00edaz-Can\u00e9: Cuba will not renounce its sovereign right to defend itself and to take all legitimate measures to do so",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9909145,
-   "ts": "2026-12-28T11:08:16+00:00",
-   "ingested": "2026-12-28T14:17:42.914331+00:00",
-   "headline": "Cuba's D\u00edaz-Canel: Cuba has neither acquired nor developed offensive weapons to attack US territory, and it will not do so in the future",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9909144,
-   "ts": "2026-12-28T11:07:57+00:00",
-   "ingested": "2026-12-28T14:17:42.914348+00:00",
-   "headline": "Cuba's D\u00edaz-Canel: Pretext used by the US government is false",
    "channel": "rss",
    "source": "financialjuice"
   }
