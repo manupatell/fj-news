@@ -1,7 +1,15 @@
 {
- "updated": "2027-01-01T00:54:20.374408+00:00",
+ "updated": "2027-01-01T00:57:40.375610+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9913460,
+   "ts": "2027-01-01T00:57:25+00:00",
+   "ingested": "2027-01-01T00:57:40.375117+00:00",
+   "headline": "Taiwan President Lai: Cabinet shuffle is not an urgent priority or under consideration now",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9913459,
    "ts": "2027-01-01T00:52:42+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-28T07:38:05+00:00",
    "ingested": "2026-12-28T07:39:02.182550+00:00",
    "headline": "Iran's foreign minister on talks with US: Our requests are clear, without meeting them, there will be no negotiations",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9908967,
-   "ts": "2026-12-28T07:37:53+00:00",
-   "ingested": "2026-12-28T07:39:02.182567+00:00",
-   "headline": "US Sec. of Defense Hegseth: Strikes delivered by US F-35 fighter jets",
    "channel": "rss",
    "source": "financialjuice"
   }
